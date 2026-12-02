@@ -2,7 +2,7 @@
   "schema": "search-loop-week-v1",
   "week": "2026-W49",
   "site": "learn.heygetonmylevel.com",
-  "generated_at": "2026-12-01T00:22:07.453Z",
+  "generated_at": "2026-12-02T09:26:18.831Z",
   "state": "off",
   "published": 0,
   "indexed": 1,
@@ -25,7 +25,9 @@
     "Search loop is switched off (mode=off)",
     "site config lowers the mode to off",
     "not read: AI answer misses (Boss OS does not know learn.heygetonmylevel.com (HTTP 404)); could not tell this run",
-    "BUILD skipped: mode=off"
+    "BUILD skipped: mode=off",
+    "REFRESH: /questions/is-my-child-reading-at-grade-level/ the page was edited after its draft was saved, so a re-render would undo that edit; left as it is",
+    "NAMED NOTE [REFRESH_NOTHING_CHANGED] 5 page(s) due, 1 checked, 0 changed"
   ],
   "lanes": {
     "ratio": {
@@ -61,9 +63,9 @@
     "new_candidates": [],
     "skipped": [],
     "rejected": [],
-    "could_not_tell": 7
+    "could_not_tell": 6
   },
   "comparison": "not read: FIND has not run since v1.16.0",
   "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/heygetonmylevel/actions/runs/46544568313"
+  "run_url": "https://github.com/seq23/heygetonmylevel/actions/runs/46850894783"
 }
