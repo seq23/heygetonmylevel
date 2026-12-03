@@ -62,7 +62,7 @@
         "how to determine a childs reading level",
         "how to test my childs reading level"
       ],
-      "inspected_at": "2026-12-02",
+      "inspected_at": "2026-12-03",
       "indexed": false,
       "refreshed": {
         "at": "2026-12-02",
@@ -160,7 +160,7 @@
       "extra_queries": [
         "reading level chart by age"
       ],
-      "inspected_at": "2026-12-02",
+      "inspected_at": "2026-12-03",
       "indexed": false
     },
     {
@@ -299,8 +299,15 @@
         "what is lexile level for 1st grade",
         "what is lexile level for 2nd grade"
       ],
-      "inspected_at": "2026-12-02",
-      "indexed": false
+      "inspected_at": "2026-12-03",
+      "indexed": false,
+      "refreshed": {
+        "at": "2026-12-03",
+        "changes": [],
+        "left": [
+          "the page was edited after its draft was saved, so a re-render would undo that edit; left as it is (the draft says \"what is the lexile level by grade\", the page does not)"
+        ]
+      }
     },
     {
       "slug": "lexile-level-by-grade-chart",
@@ -419,7 +426,7 @@
       "extra_queries": [
         "reading comprehension practice"
       ],
-      "inspected_at": "2026-12-02",
+      "inspected_at": "2026-12-03",
       "indexed": false
     },
     {
