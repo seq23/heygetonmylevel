@@ -1,34 +1,32 @@
 #!/usr/bin/env node
 // The only door a model call may go through in this repo's own automation.
 //
-// Owner policy, 11 Oct 2026: "nothing should be paid". This router reads
-// config/llm_routing.json, refuses to load unless policy.max_cost_usd is exactly
-// 0 and every listed model is priced $0 prompt and $0 completion, tries those
-// models in order, and NEVER falls back to a paid model. When no free model
-// answers it returns a named stop (nothing generated) instead of reaching for
-// one that costs money. A non-zero cost reported by the provider throws: that is
-// a policy breach and must fail the run loudly, not be logged and forgotten.
+// Owner policy, 11 Oct 2026: "nothing should be paid". Which models run is the
+// model plan (boss-os src/shared/models/chains.json, her yes 4 Dec 2026), read by
+// the shared free reader (search-loop/free-reader): kind 4 (public_bulk), its $0
+// lanes only, first to last. This file lists no models of its own. It refuses to
+// load unless config/llm_routing.json keeps max_cost_usd 0, no paid fallback and
+// no model list. When no free model answers it returns the reader's named stop
+// (nothing generated). A non-zero cost, or an answer from a model off the plan,
+// throws PaidCostError and fails the run loudly.
 //
 // Scope: scripts and workflows in this repository. The HeyGetOnMyLevel app's own
 // inference in supabase/functions/generate-reading is a separate lane, funded by the Lovable project credit
 // and recorded in config/product_inference.json; it does not come through here.
 //
 // CLI:
-//   node scripts/llm/free_router.mjs --check          live pricing still $0 for every configured model
-//   node scripts/llm/free_router.mjs --check --ping   ...and one free model answers a one-line prompt
+//   node scripts/llm/free_router.mjs --check          the plan reads and kind 4's OpenRouter models are still $0
+//   node scripts/llm/free_router.mjs --check --ping   ...and one free model answers a marked TEST prompt
 // Every CLI run prints exactly one `LLM_ROUTER_RECEIPT {...}` line.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { freeRead, checkFree, PaidCostError } from 'search-loop/free-reader';
 
+export { PaidCostError };
+export const PLAN_KIND = 4;
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 export const CONFIG_PATH = path.join(ROOT, 'config', 'llm_routing.json');
-export const OPENROUTER_BASE = 'https://openrouter.ai/api/v1';
-const MIN_CONTEXT = 32000;
-
-export class PaidCostError extends Error {
-  constructor(message, detail) { super(message); this.code = 'PAID_COST_REPORTED'; this.detail = detail; }
-}
 
 export function readConfig(file = CONFIG_PATH) {
   return JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -41,21 +39,8 @@ export function policyErrors(c) {
   if (c.policy?.max_cost_usd !== 0) e.push(`policy.max_cost_usd must be exactly 0 (found ${JSON.stringify(c.policy?.max_cost_usd)})`);
   if (c.policy?.paid_fallback !== false) e.push('policy.paid_fallback must be false');
   if (c.policy?.read_by !== 'scripts/llm/free_router.mjs') e.push('policy.read_by must name this router');
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(String(c.pricing_snapshot?.date || ''))) e.push('pricing_snapshot.date must be YYYY-MM-DD');
-  const models = Array.isArray(c.models) ? c.models : [];
-  if (models.length < 3 || models.length > 4) e.push(`models must be an ordered fallback list of 3-4 (found ${models.length})`);
-  const seen = new Set();
-  for (const m of models) {
-    const id = m?.id;
-    if (!id) { e.push('a model entry has no id'); continue; }
-    if (!/:free$/.test(id)) e.push(`${id}: every model id must end in :free`);
-    if (seen.has(id)) e.push(`${id}: listed twice`);
-    seen.add(id);
-    const p = m.pricing || {};
-    if (!('prompt' in p) || !('completion' in p)) e.push(`${id}: pricing.prompt and pricing.completion are required`);
-    for (const [k, v] of Object.entries(p)) if (String(v) !== '0') e.push(`${id}: pricing.${k} is ${JSON.stringify(v)}, not "0"`);
-    if (!(Number(m.context_length) >= MIN_CONTEXT)) e.push(`${id}: context_length ${m.context_length} is under 32k`);
-  }
+  // A model list here would be a second source of truth beside the plan: refused.
+  if ('models' in c) e.push('config lists models: the model plan (boss-os chains.json) is the only model list; remove "models"');
   return e;
 }
 
@@ -66,82 +51,50 @@ export function loadPolicy(config = readConfig()) {
     err.code = 'POLICY_REFUSED';
     throw err;
   }
-  return { models: config.models.map((m) => m.id), config };
-}
-
-// A cost the provider reports back. Anything above 0 is a breach, not a rounding error.
-export function assertFreeUsage(modelId, usage) {
-  const cost = Number(usage?.cost ?? 0);
-  if (cost > 0) throw new PaidCostError(`${modelId} reported usage.cost ${cost}; policy max_cost_usd is 0`, { modelId, usage });
-  return cost;
+  return { kind: PLAN_KIND, config };
 }
 
 /**
- * Ask the configured free models in order. Returns
- * `{ ok: true, model, text, usage }`, or `{ ok: false, named_stop, attempts }`
- * when every free model refused. Never reaches for a paid model.
+ * Ask the model plan's kind 4, $0 lanes only. Returns
+ * `{ ok: true, model, lane, text, attempts }`, or `{ ok: false, stop, named_stop, attempts }`
+ * when no free model answered (nothing generated). Throws PaidCostError on any
+ * reported cost or an answer from a model off the plan. Never reaches for a paid model.
  */
-export async function ask(prompt, { apiKey = process.env.OPENROUTER_API_KEY, maxTokens = 700, config } = {}) {
-  const { models } = loadPolicy(config ?? readConfig());
-  if (!apiKey) return { ok: false, named_stop: 'CREDENTIAL_REFUSED: OPENROUTER_API_KEY is not set; nothing generated.', attempts: [] };
-  const attempts = [];
-  for (const model of models) {
-    let res; let body;
-    try {
-      res = await fetch(`${OPENROUTER_BASE}/chat/completions`, {
-        method: 'POST',
-        headers: { authorization: `Bearer ${apiKey}`, 'content-type': 'application/json' },
-        // max_price 0 is the provider-side belt to the config's braces: OpenRouter
-        // itself refuses to route this call to anything that would charge.
-        body: JSON.stringify({ model, messages: [{ role: 'user', content: prompt }], max_tokens: maxTokens, usage: { include: true }, provider: { max_price: { prompt: 0, completion: 0 } } }),
-        signal: AbortSignal.timeout(120000)
-      });
-      body = await res.json();
-    } catch (err) {
-      attempts.push({ model, error: `${err.name}: ${err.message}` });
-      continue;
-    }
-    if (!res.ok) { attempts.push({ model, status: res.status, error: JSON.stringify(body).slice(0, 200) }); continue; }
-    const served = body?.model;
-    if (served && !models.includes(served) && !/:free$/.test(served)) {
-      throw new PaidCostError(`asked ${model}, served by ${served}, which is not on the free list`, { asked: model, served });
-    }
-    assertFreeUsage(model, body?.usage);
-    const text = body?.choices?.[0]?.message?.content ?? '';
-    if (!text.trim()) { attempts.push({ model, error: 'empty completion' }); continue; }
-    return { ok: true, model, text, usage: body.usage ?? null, attempts };
+export async function ask(prompt, { maxTokens = 700, config, env = process.env, fetchImpl = globalThis.fetch, plan, read = freeRead } = {}) {
+  loadPolicy(config ?? readConfig());
+  const r = await read({ kind: PLAN_KIND, prompt, maxTokens, env, fetchImpl, plan });
+  if (!r?.ok) {
+    const stop = r?.stop || 'NO_FREE_MODEL';
+    return { ok: false, stop, named_stop: `${stop}: ${r?.reason || 'the free reader returned no answer'}; nothing generated.`, attempts: r?.attempts || [] };
   }
-  return { ok: false, named_stop: `NO_FREE_MODEL_ANSWERED: ${models.length} free model(s) tried, none answered; nothing generated.`, attempts };
+  return { ok: true, model: r.model, lane: r.lane, text: r.text, attempts: r.attempts || [] };
 }
 
-// ─── CLI: --check (live pricing), --ping (one real free call) ─────────────────
-
-async function livePricing(models) {
-  const res = await fetch(`${OPENROUTER_BASE}/models`, { signal: AbortSignal.timeout(60000) });
-  if (!res.ok) return { ok: false, why: `openrouter /models answered ${res.status}` };
-  const byId = new Map(((await res.json()).data || []).map((m) => [m.id, m]));
-  const bad = [];
-  for (const id of models) {
-    const m = byId.get(id);
-    if (!m) { bad.push(`${id}: no longer listed`); continue; }
-    const p = m.pricing || {};
-    if (String(p.prompt) !== '0' || String(p.completion) !== '0') bad.push(`${id}: now prompt ${p.prompt} / completion ${p.completion}`);
-  }
-  return bad.length ? { ok: false, why: bad.join('; ') } : { ok: true, checked: models.length };
+// Keyless: the plan reads, kind 4 is known, and every OpenRouter model it runs is
+// still listed at $0. A model that now costs money, or a plan or price list that
+// cannot be read, is FAIL; nothing here ever counts as free by default.
+export async function checkLivePricing({ fetchImpl = globalThis.fetch, ping = false, env = process.env, check = checkFree } = {}) {
+  let r;
+  try { r = await check({ kind: PLAN_KIND, ping, env, fetchImpl }); } catch (err) { return { ok: false, problems: [String(err?.message || err)], notes: [] }; }
+  return { ok: r?.ok === true, problems: r?.problems || ['checkFree returned nothing'], notes: r?.notes || [], receipt: r?.receipt };
 }
+
+// ─── CLI: --check (plan + live pricing), --ping (one real free call) ──────────
 
 async function main(argv) {
-  const receipt = { at: new Date().toISOString(), config: 'config/llm_routing.json' };
-  let models;
-  try { ({ models } = loadPolicy()); receipt.models = models; receipt.policy = 'OK max_cost_usd=0'; }
+  const receipt = { at: new Date().toISOString(), config: 'config/llm_routing.json', models_from: `model plan kind ${PLAN_KIND}` };
+  try { loadPolicy(); receipt.policy = 'OK max_cost_usd=0'; }
   catch (err) { console.log(`LLM_ROUTER_RECEIPT ${JSON.stringify({ ...receipt, state: 'POLICY_REFUSED', why: err.message })}`); return 1; }
-  const live = await livePricing(models);
-  receipt.live_pricing = live.ok ? `all ${live.checked} still $0` : live.why;
+  const live = await checkLivePricing();
+  receipt.lanes = live.receipt?.lanes;
+  receipt.live_pricing = live.ok ? 'every OpenRouter model of the kind is still $0' : live.problems.join('; ');
   if (!live.ok) { console.log(`LLM_ROUTER_RECEIPT ${JSON.stringify({ ...receipt, state: 'PRICING_CHANGED' })}`); return 1; }
   if (!argv.includes('--ping')) { console.log(`LLM_ROUTER_RECEIPT ${JSON.stringify({ ...receipt, state: 'OK' })}`); return 0; }
-  const r = await ask('Reply with the single word: ready');
+  const r = await ask('TEST router health ping (an automated check, not a real request). Reply with the single word: ready', { maxTokens: 64 });
+  // A missing key or every lane out is a named stop and exit 0 (as before); a paid
+  // cost throws above and an unreadable plan or price list exits 1.
   if (!r.ok) { console.log(`LLM_ROUTER_RECEIPT ${JSON.stringify({ ...receipt, state: 'NAMED_STOP', named_stop: r.named_stop })}`); return 0; }
-  console.log(`LLM_ROUTER_RECEIPT ${JSON.stringify({ ...receipt, state: 'OK', ping_model: r.model, ping: r.text.trim().slice(0, 40), cost: Number(r.usage?.cost ?? 0) })}`);
+  console.log(`LLM_ROUTER_RECEIPT ${JSON.stringify({ ...receipt, state: 'OK', ping_lane: r.lane, ping_model: r.model, ping: r.text.trim().slice(0, 40), cost: 0 })}`);
   return 0;
 }
 
