@@ -3,7 +3,8 @@
  * Search Readiness i3 and i10: the zero-paid rule, enforced where it works.
  *
  * "A rule no code reads is a wish." This is the test that reads it:
- *   1. config/llm_routing.json is a $0-only policy (the free router's own policyErrors()).
+ *   1. config/llm_routing.json is a $0-only policy with no model list of its own (the free
+ *      router's own policyErrors()); models come only from the model plan (boss-os chains.json).
  *   2. docs/cost/zero-paid-llm.md exists and still says "nothing paid".
  *   3. CLAUDE.md still says "nothing paid", so the next agent in the repo meets the rule first.
  *   4. No provider endpoint is called from code that is neither the free router nor a lane
@@ -12,12 +13,16 @@
  *   node scripts/check-llm-routing.mjs
  *   node scripts/check-llm-routing.mjs --self-test
  *
+ * --self-test also walks the REAL router and shared reader (search-loop/free-reader) with a stub
+ * plan and a stubbed provider: no network, every named stop and every paid-cost refusal.
+ *
  * Rule 0: it exits 1 having scanned zero files, so it cannot pass while reading nothing.
  */
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { readConfig, policyErrors, CONFIG_PATH } from "./llm/free_router.mjs";
+import { readConfig, policyErrors, CONFIG_PATH, ask, checkLivePricing, PaidCostError, PLAN_KIND } from "./llm/free_router.mjs";
+import { resetFreeReader } from "search-loop/free-reader";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DOC = "docs/cost/zero-paid-llm.md";
@@ -60,7 +65,46 @@ export function unrecordedEndpoints(files, markers, recorded, readFile = read) {
   return out;
 }
 
-function selfTest() {
+/** The router on the real shared reader: a stub plan, a stubbed provider, no network. Returns failures. */
+export async function routerCases() {
+  const FREE = "test/free-model:free";
+  const plan = {
+    version: 1, cooldownMinutes: 1, geminiKeyPool: ["ZP_TEST_GEMINI_KEY"],
+    models: { gemini_free: ["gemini-test"], openrouter_free: [FREE], workers_ai: "@cf/test" },
+    lanes: { gemini_free: { pay: "free" }, openrouter_free: { pay: "free" }, claude_api: { pay: "capped" } },
+    kinds: { 4: { name: "public_bulk", order: [{ lane: "gemini_free" }, { lane: "openrouter_free" }, { lane: "claude_api" }] } },
+  };
+  const env = { OPENROUTER_API_KEY: "k" };
+  const config = readConfig();
+  const resp = (status, body) => async () => ({ ok: status < 300, status, headers: new Headers(), json: async () => body, text: async () => JSON.stringify(body) });
+  const run = async (o) => { resetFreeReader(); return ask("TEST prompt", { config, plan, env, ...o }); };
+  const throwsPaid = async (o) => { try { await run(o); return false; } catch (e) { return e instanceof PaidCostError; } };
+  const out = [];
+  const check = (what, ok) => { console.log(`${ok ? "ok  " : "FAIL"} ${what}`); if (!ok) out.push(what); };
+
+  const calls = [];
+  const r1 = await run({ fetchImpl: async (url) => { calls.push(String(url)); return { ok: false, status: 503, headers: new Headers(), json: async () => ({ error: { message: "down" } }), text: async () => "{}" }; } });
+  check(`every $0 lane down ends in NO_FREE_MODEL, nothing generated (got ${r1.stop})`, r1.ok === false && r1.stop === "NO_FREE_MODEL" && !("text" in r1));
+  check("only the plan's $0 lane was called", calls.length > 0 && calls.every((u) => u.includes("openrouter.ai")));
+  let fetched = false;
+  const nokey = await run({ env: {}, fetchImpl: async () => { fetched = true; return {}; } });
+  check(`no key ends in FREE_MODEL_KEY_MISSING with no network call (got ${nokey.stop}, fetched=${fetched})`, nokey.ok === false && nokey.stop === "FREE_MODEL_KEY_MISSING" && !fetched);
+  resetFreeReader({ plan: true });
+  const noplan = await ask("TEST prompt", { config, env, fetchImpl: async () => { throw new Error("offline"); } });
+  check(`an unreadable model plan ends in MODEL_PLAN_UNREADABLE (got ${noplan.stop})`, noplan.ok === false && noplan.stop === "MODEL_PLAN_UNREADABLE");
+  check("a reported cost throws PaidCostError", await throwsPaid({ fetchImpl: resp(200, { model: FREE, choices: [{ message: { content: "hi" } }], usage: { cost: 0.0003 } }) }));
+  check("an answer from a model off the plan throws PaidCostError", await throwsPaid({ fetchImpl: resp(200, { model: "openai/gpt-4o-mini", choices: [{ message: { content: "hi" } }], usage: { cost: 0 } }) }));
+  const ok = await run({ fetchImpl: resp(200, { model: FREE, choices: [{ message: { content: "hi" } }], usage: { cost: 0 } }) });
+  check("a $0 answer from the plan comes back OK", ok.ok === true && ok.model === FREE && ok.lane === "openrouter_free" && ok.text === "hi");
+  const priced = await checkLivePricing({ check: async () => { throw new Error("offline"); } });
+  check("an unreadable pricing check is FAIL, never free", priced.ok === false && priced.problems.length > 0);
+  let refused = false;
+  try { await ask("TEST prompt", { config: { ...config, models: [{ id: "openai/gpt-4o-mini" }] }, plan, env, fetchImpl: async () => { throw new Error("must not be called"); } }); } catch (e) { refused = e.code === "POLICY_REFUSED"; }
+  check("a config with its own model list is refused before any call", refused);
+  return out;
+}
+
+async function selfTest() {
   const markers = ["api\\.openai\\.com", "ai\\.gateway\\.lovable\\.dev"];
   const recorded = ["ai.gateway.lovable.dev"];
   const cases = [
@@ -77,17 +121,18 @@ function selfTest() {
     if (!ok) bad += 1;
   }
   const broken = policyErrors({ ...readConfig(), policy: { ...readConfig().policy, max_cost_usd: 0.01 } });
-  const paid = policyErrors({ ...readConfig(), models: [{ id: "anthropic/claude-opus-4", pricing: { prompt: "15", completion: "75" }, context_length: 200000 }] });
-  for (const [what, errs] of [["a non-zero max_cost_usd is refused", broken], ["a paid model id is refused", paid]]) {
+  const listed = policyErrors({ ...readConfig(), models: [{ id: "anthropic/claude-opus-4", pricing: { prompt: "15", completion: "75" }, context_length: 200000 }] });
+  for (const [what, errs] of [["a non-zero max_cost_usd is refused", broken], ["a model list coming back into the config is refused", listed]]) {
     const ok = errs.length >= 1;
     console.log(`${ok ? "ok  " : "FAIL"} ${what}`);
     if (!ok) bad += 1;
   }
+  bad += (await routerCases()).length;
   if (bad) { console.error(`check-llm-routing --self-test: ${bad} case(s) failed`); process.exit(1); }
   console.log("check-llm-routing --self-test: every case behaved");
 }
 
-function main() {
+async function main() {
   if (process.argv.includes("--self-test")) return selfTest();
   const errors = [];
   const config = readConfig();
@@ -113,7 +158,7 @@ function main() {
     console.error(`check-llm-routing: ${errors.length} problem(s)`);
     process.exit(1);
   }
-  console.log(`check-llm-routing OK: ${config.models.length} :free models, max_cost_usd 0, ${files.length} files scanned for ${markers.length} provider endpoints, ${recorded.length} recorded product endpoint(s)`);
+  console.log(`check-llm-routing OK: models from the model plan (kind ${PLAN_KIND}), max_cost_usd 0, ${files.length} files scanned for ${markers.length} provider endpoints, ${recorded.length} recorded product endpoint(s)`);
 }
 
-main();
+main().catch((err) => { console.error(`check-llm-routing failed: ${err.stack || err}`); process.exit(1); });

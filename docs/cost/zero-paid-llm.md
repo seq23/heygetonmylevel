@@ -19,23 +19,28 @@ call gets in: not by decision, but by a script that was allowed to choose.
 
 ## How it is enforced
 
-- **`config/llm_routing.json`** — the only models any lane may call: an ordered list of `:free`
-  models priced $0/$0 with ≥32k context, a dated `pricing_snapshot`, `max_cost_usd: 0`,
-  `paid_fallback: false`. Roster refreshed 3 November 2026 against the live OpenRouter list
-  (no key needed); `nvidia/nemotron-3-super-120b-a12b:free` was dropped because the list no
-  longer carries it.
-- **`scripts/llm/free_router.mjs`** — the one HTTP client. It refuses to load unless
-  `max_cost_usd` is exactly 0 and every listed model is priced $0/$0, tries the models in order,
-  and when none answers returns a **named stop** with nothing generated rather than reaching for a
-  model that costs money. A non-zero cost reported by the provider throws `PaidCostError` and
-  fails the run — a policy breach must be loud, not logged.
-  - `node scripts/llm/free_router.mjs --check` re-reads live pricing for every configured model.
-  - `node scripts/llm/free_router.mjs --check --ping` also makes one free model answer.
+- **The model plan** (boss-os `src/shared/models/chains.json`, her yes 4 December 2026) — the
+  only list of models any lane may call. This repo asks its kind 4 (public_bulk) and runs only its
+  $0 lanes, first to last.
+- **`config/llm_routing.json`** — `max_cost_usd: 0`, `paid_fallback: false`, and no model list
+  of its own: a `models` key coming back is refused by the router and by the check below.
+- **`scripts/llm/free_router.mjs`** — the one door. It refuses to load unless the config above
+  holds, then calls the shared reader `search-loop/free-reader` (pinned in `package.json`) for
+  kind 4, and when no free model answers returns the reader's **named stop**
+  (`NO_FREE_MODEL`, `FREE_MODEL_KEY_MISSING`, `MODEL_PLAN_UNREADABLE`) with nothing generated
+  rather than reaching for a model that costs money. A non-zero cost reported by the provider, or
+  an answer from a model off the plan, throws `PaidCostError` and fails the run — a policy breach
+  must be loud, not logged.
+  - `node scripts/llm/free_router.mjs --check` reads the plan and re-reads live OpenRouter
+    pricing for every model kind 4 would run; a price list it cannot read is a FAIL, never free.
+  - `node scripts/llm/free_router.mjs --check --ping` also makes one free model answer a marked
+    TEST prompt.
 - **`scripts/check-llm-routing.mjs`** — the test that reads this doc. It runs in `check.yml` and
-  fails the build when: the routing config is not a $0-only policy; this file is missing or stops
+  fails the build when: the routing config is not a $0-only policy or lists models of its own; this file is missing or stops
   saying *nothing paid*; `CLAUDE.md` stops saying *nothing paid*; or a provider endpoint is called
   from code that is in neither the free router nor `config/product_inference.json`. It exits 1
-  having scanned zero files, so it cannot pass while reading nothing.
+  having scanned zero files, so it cannot pass while reading nothing. Its `--self-test` walks the
+  real router and shared reader with a stub plan and a stubbed provider (no network).
 
 ## The open question on the product lane (3 November 2026)
 
