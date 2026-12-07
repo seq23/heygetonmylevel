@@ -600,6 +600,45 @@
           "position": 76
         }
       }
+    },
+    {
+      "start_date": "2026-11-07",
+      "end_date": "2026-12-04",
+      "days": 28,
+      "collected_at": "2026-12-07T21:16:12.788Z",
+      "totals": {
+        "clicks": 1,
+        "impressions": 35,
+        "ctr": 0.0286,
+        "position": 8.83
+      },
+      "queries": {
+        "get to my level": {
+          "impressions": 7,
+          "clicks": 0,
+          "position": 11.43
+        },
+        "upper elementary reading": {
+          "impressions": 2,
+          "clicks": 0,
+          "position": 15.5
+        },
+        "get my level": {
+          "impressions": 1,
+          "clicks": 0,
+          "position": 1
+        },
+        "get on my level": {
+          "impressions": 1,
+          "clicks": 0,
+          "position": 7
+        },
+        "heyget": {
+          "impressions": 1,
+          "clicks": 0,
+          "position": 7
+        }
+      }
     }
   ]
 }
