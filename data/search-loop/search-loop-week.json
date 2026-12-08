@@ -2,7 +2,7 @@
   "schema": "search-loop-week-v1",
   "week": "2026-W50",
   "site": "learn.heygetonmylevel.com",
-  "generated_at": "2026-12-08T00:47:35.281Z",
+  "generated_at": "2026-12-08T22:37:49.306Z",
   "state": "off",
   "published": 0,
   "indexed": 1,
@@ -61,9 +61,9 @@
     "new_candidates": [],
     "skipped": [],
     "rejected": [],
-    "could_not_tell": 6
+    "could_not_tell": 7
   },
   "comparison": "not read: FIND has not run since v1.16.0",
   "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/heygetonmylevel/actions/runs/47956870704"
+  "run_url": "https://github.com/seq23/heygetonmylevel/actions/runs/48178357754"
 }
