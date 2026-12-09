@@ -9,6 +9,8 @@
  *   3. CLAUDE.md still says "nothing paid", so the next agent in the repo meets the rule first.
  *   4. No provider endpoint is called from code that is neither the free router nor a lane
  *      recorded in config/product_inference.json. A new paid call site cannot appear unrecorded.
+ *   5. The one model plan: search-loop's model-call-check finds no model id or provider call
+ *      outside model-plan.allow.json (each exception listed there with its group and reason).
  *
  *   node scripts/check-llm-routing.mjs
  *   node scripts/check-llm-routing.mjs --self-test
@@ -21,6 +23,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { spawnSync } from "node:child_process";
 import { readConfig, policyErrors, CONFIG_PATH, ask, checkLivePricing, PaidCostError, PLAN_KIND } from "./llm/free_router.mjs";
 import { resetFreeReader } from "search-loop/free-reader";
 
@@ -152,6 +155,13 @@ async function main() {
     process.exit(1);
   }
   errors.push(...unrecordedEndpoints(files, markers, recorded));
+
+  // 5. The one model plan. A check that cannot run is a failure, never a pass.
+  const plan = spawnSync(process.execPath, [path.join(ROOT, "node_modules/search-loop/bin/model-call-check.mjs"), "--root", ROOT], { encoding: "utf8" });
+  if (plan.status !== 0) {
+    const lines = `${plan.stdout ?? ""}${plan.stderr ?? ""}`.split("\n").filter((l) => /^[A-Z_]+ |FAIL/.test(l));
+    errors.push(...(lines.length ? lines : [`model-call-check did not run (exit ${plan.status}, ${plan.error?.message ?? "no output"})`]).map((l) => `model plan: ${l}`));
+  } else console.log(plan.stdout.trim());
 
   if (errors.length) {
     for (const e of errors) console.error(`FAIL ${e}`);
