@@ -73,7 +73,7 @@
         "lovable-tagger": "^1.1.13",
         "postcss": "^8.5.6",
         "postgres": "^4.0.0",
-        "search-loop": "github:seq23/search-loop#v1.18.0",
+        "search-loop": "github:seq23/search-loop#v1.22.0",
         "tailwindcss": "^3.4.17",
         "typescript": "^5.8.3",
         "typescript-eslint": "^8.38.0",
@@ -858,7 +858,7 @@
 
     "scheduler": ["scheduler@0.23.2", "", { "dependencies": { "loose-envify": "^1.1.0" } }, "sha512-UOShsPwz7NrMUqhR6t0hWjFduvOzbtv7toDH1/hIrfRNIDBnnBWd0CwJTGvTpngVlmwGCdP9/Zl/tVrDqcuYzQ=="],
 
-    "search-loop": ["search-loop@github:seq23/search-loop#1299707", { "bin": { "search-loop": "bin/search-loop.mjs", "free-read": "bin/free-read.mjs" } }, "seq23-search-loop-1299707", "sha512-ADYI12T9uoy/JPuP1Dj34hVj/poaX4JsAiViQ8cakNpbEzwLNRRnXdgNpOxE4Sqn90w0Xqwx6AXP5shJBKG9cw=="],
+    "search-loop": ["search-loop@github:seq23/search-loop#91ddf62", { "bin": { "search-loop": "bin/search-loop.mjs", "free-read": "bin/free-read.mjs", "model-call-check": "bin/model-call-check.mjs" } }, "seq23-search-loop-91ddf62", "sha512-OOvANZ54CYssXJ9d5uooxJTve7hVcOzoTdW4BMggQl3YQHO1m6QEjT31DnUaoolo5EPmg/tgexIh1xKMNUeCIg=="],
 
     "semver": ["semver@7.7.2", "", { "bin": "bin/semver.js" }, "sha512-RF0Fw+rO5AMf9MAyaRXI4AV0Ulj5lMHqVxxdSgiVbixSCXoEmmX/jk0CuJw4+3SqroYO9VoUh+HcuJivvtJemA=="],
 
