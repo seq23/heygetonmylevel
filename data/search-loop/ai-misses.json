@@ -76,6 +76,11 @@
       "at": "2026-12-08T22:37:49.306Z",
       "status": "could_not_tell",
       "reason": "Boss OS does not know learn.heygetonmylevel.com (HTTP 404)"
+    },
+    {
+      "at": "2026-12-10T01:44:58.260Z",
+      "status": "could_not_tell",
+      "reason": "Boss OS does not know learn.heygetonmylevel.com (HTTP 404)"
     }
   ]
 }
