@@ -114,6 +114,9 @@
     },
     "2026-12-09": {
       "not_read": "no free analytics source configured for this site (analytics.ai_referrals)"
+    },
+    "2026-12-10": {
+      "not_read": "no free analytics source configured for this site (analytics.ai_referrals)"
     }
   }
 }
