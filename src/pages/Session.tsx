@@ -26,7 +26,7 @@ interface SkillPerformance {
 }
 
 interface SessionState {
-  phase: "loading" | "reading" | "questions" | "checkpoint";
+  phase: "loading" | "failed" | "reading" | "questions" | "checkpoint";
   passage: { id?: string; title: string; text: string } | null;
   questions: Question[];
   currentQuestionIndex: number;
@@ -138,6 +138,9 @@ const Session = () => {
         isCorrect: null,
         showTutor: true, // Default open on all devices
       }));
+    } else {
+      // Never leave the reader on a spinner that cannot finish.
+      setState((prev) => ({ ...prev, phase: "failed", passage: null }));
     }
   };
 
@@ -179,6 +182,8 @@ const Session = () => {
         phase: "questions",
         questions: questionsWithIds,
       }));
+    } else {
+      setState((prev) => ({ ...prev, phase: "failed" }));
     }
   };
 
@@ -370,6 +375,20 @@ const Session = () => {
                 <p className="text-muted-foreground">
                   {state.passage ? t("session.generating") : t("session.creating")}
                 </p>
+              </div>
+            )}
+
+            {/* The passage (or its questions) could not be loaded */}
+            {state.phase === "failed" && (
+              <div role="alert" className="flex flex-col items-center justify-center py-20 gap-4 text-center px-4">
+                <p className="text-lg">{state.passage ? t("session.questionsFailed") : t("session.passageFailed")}</p>
+                <button
+                  type="button"
+                  onClick={state.passage ? handleReadyForQuestions : loadNewPassage}
+                  className="min-h-[48px] px-6 py-3 rounded-xl bg-primary text-primary-foreground font-semibold hover:bg-primary/90 transition-colors"
+                >
+                  {t("session.tryAgain")}
+                </button>
               </div>
             )}
 
