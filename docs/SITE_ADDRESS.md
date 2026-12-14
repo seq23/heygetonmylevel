@@ -19,7 +19,10 @@ Moved 13 Dec 2026 from heygetonmylevel.com and learn.heygetonmylevel.com: that d
 5. **Connect the guides' address.** Cloudflare, Workers & Pages, `heygetonmylevel-learn`, Custom domains: add `learn.levels.time-2-read.com` first, then the `CNAME` above at Squarespace.
 6. **Auth.** The app has no accounts, sign-in page, password email or OAuth client. The backend still has a Site URL: set it to `https://levels.time-2-read.com`, with the one redirect URL `https://levels.time-2-read.com/**`, and remove the heygetonmylevel.com entries.
 7. **Visitor counts.** Cloudflare, Web Analytics, the heygetonmylevel.com site, Manage site: change the hostname to `levels.time-2-read.com`. The beacon in `index.html` is refused from any other hostname.
-8. **Prove it.** `gh workflow run` each of `post-deploy-live-check.yml`, `indexnow-after-deploy.yml`, `search-console-daily.yml` and `search-loop.yml`. The third adds the Search Console property for the app, the fourth the one for the guides.
+8. **Prove it.** Some of these workflows were switched off by hand when the old domain died. For each of
+   `post-deploy-live-check.yml`, `indexnow-after-deploy.yml`, `search-console-daily.yml`, `weekly-outcome-report.yml`,
+   `entity-backlink-watch.yml` and `search-loop.yml`, in that order: `gh workflow enable <file>`, then
+   `gh workflow run <file>`. `search-console-daily` adds the app's Search Console property, `search-loop` the guides' one.
 
 ## Until the address answers
 
