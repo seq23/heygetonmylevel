@@ -29,3 +29,25 @@ test("every workflow declares a least-privilege permissions block", () => {
     !/^\s{4}permissions:/m.test(readFileSync(join(dir, f), "utf8")));
   assert.deepEqual(missing, []);
 });
+
+test("workflow scripts piped into tee enable pipefail so script failures cannot be masked", () => {
+  const dir = ".github/workflows";
+  const files = readdirSync(dir).filter((f) => /\.ya?ml$/.test(f));
+  assert.ok(files.length > 0, "examined 0 workflows");
+  let pipedScripts = 0;
+  const unguarded = [];
+  for (const f of files) {
+    const src = readFileSync(join(dir, f), "utf8");
+    const lines = src.split("\n");
+    for (let i = 0; i < lines.length; i += 1) {
+      if (!/node\s+\S+.*\|\s*tee\b/.test(lines[i])) continue;
+      pipedScripts += 1;
+      const context = lines.slice(Math.max(0, i - 6), i + 1).join("\n");
+      if (!/\bset\s+-[a-z]*o\s+pipefail\b/.test(context)) {
+        unguarded.push(`${f}:${i + 1}`);
+      }
+    }
+  }
+  assert.ok(pipedScripts > 0, "examined 0 piped node-to-tee workflow steps");
+  assert.deepEqual(unguarded, []);
+});

@@ -66,6 +66,7 @@ jobs:
         env:
           REPORT_OUT: ${{ runner.temp }}/weekly-outcome-report.json
         run: |
+          set -o pipefail
           node scripts/weekly-outcome-report.mjs --self-test
           node scripts/weekly-outcome-report.mjs | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Keep the report
