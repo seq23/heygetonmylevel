@@ -20,16 +20,17 @@ export type Database = {
           grade_level: number
           id: string
           passage_text: string
-          questions: Json
+          questions: NonNullable<Json>
           skill_focus: string | null
           title: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           grade_level: number
           id?: string
           passage_text: string
-          questions: Json
+          questions: NonNullable<Json>
           skill_focus?: string | null
           title: string
         }
@@ -38,7 +39,7 @@ export type Database = {
           grade_level?: number
           id?: string
           passage_text?: string
-          questions?: Json
+          questions?: NonNullable<Json>
           skill_focus?: string | null
           title?: string
         }
@@ -53,6 +54,7 @@ export type Database = {
           request_count: number
           stat_date: string
         }
+        ComputedFields: never
         Insert: {
           city?: string
           country_code?: string
@@ -78,6 +80,7 @@ export type Database = {
           id: string
           stat_date: string
         }
+        ComputedFields: never
         Insert: {
           call_count?: number
           call_type?: string
@@ -101,6 +104,7 @@ export type Database = {
           skill_focus: string | null
           text: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           fk_grade_level: number
@@ -138,6 +142,7 @@ export type Database = {
           question_type: string
           text: string
         }
+        ComputedFields: never
         Insert: {
           correct_answer: string
           created_at?: string
@@ -174,6 +179,7 @@ export type Database = {
           hits: number
           window_start: string
         }
+        ComputedFields: never
         Insert: {
           bucket: string
           hits?: number
@@ -195,6 +201,7 @@ export type Database = {
           session_id: string
           user_answer: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -237,6 +244,7 @@ export type Database = {
           selected_reading_level: number | null
           start_time: string
         }
+        ComputedFields: never
         Insert: {
           assessment_taken?: boolean | null
           created_at?: string
