@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { Navigate, useNavigate } from "react-router-dom";
 import { 
   BookOpen, 
   Brain, 
@@ -130,8 +130,7 @@ const Dashboard = () => {
   const [theme, setTheme] = useState("");
 
   if (!session || !session.readingLevel) {
-    navigate("/");
-    return null;
+    return <Navigate to="/" replace />;
   }
 
   const handleStartSession = (skillFocus?: string) => {

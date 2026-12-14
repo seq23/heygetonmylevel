@@ -1,5 +1,5 @@
 import { useState, useCallback } from "react";
-import { useNavigate } from "react-router-dom";
+import { Navigate, useNavigate } from "react-router-dom";
 import { ArrowLeft, Volume2, Home, ChevronRight, Star, CheckCircle2, Play, RotateCcw } from "lucide-react";
 import { useTextToSpeech } from "@/hooks/useTextToSpeech";
 import { useSession } from "@/contexts/SessionContext";
@@ -379,8 +379,7 @@ const Phonics = () => {
   const [practicedPatterns, setPracticedPatterns] = useState<Set<string>>(new Set());
 
   if (!session) {
-    navigate("/");
-    return null;
+    return <Navigate to="/" replace />;
   }
 
   const activeCategory = phonicsData.find((c) => c.id === selectedCategory);
