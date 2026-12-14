@@ -1,11 +1,11 @@
 {
   "schema": "search-loop-config-v1",
-  "site": "learn.heygetonmylevel.com",
-  "base_url": "https://learn.heygetonmylevel.com",
+  "site": "learn.levels.time-2-read.com",
+  "base_url": "https://learn.levels.time-2-read.com",
   "site_name": "HeyGetOnMyLevel",
   "publisher": {
     "name": "HeyGetOnMyLevel",
-    "url": "https://heygetonmylevel.com"
+    "url": "https://levels.time-2-read.com"
   },
   "audience": "parents, homeschoolers and adult learners asking whether a child (or they) read at grade level, what a reading level means, how to find one, and how to practise reading every day",
   "voice": "plain, warm and calm; short sentences; general information, never a diagnosis; no medical, clinical, dyslexia or learning-disability claims; never promise grade jumps or results; no 'no screens' or anti-AI framing; suggest talking to the child's teacher or a qualified professional for any concern",
@@ -52,8 +52,8 @@
     "url": "https://time-2-read.com/pricing"
   },
   "allowed_link_targets": [
-    "https://learn.heygetonmylevel.com",
-    "https://heygetonmylevel.com",
+    "https://learn.levels.time-2-read.com",
+    "https://levels.time-2-read.com",
     "https://time-2-read.com"
   ],
   "mode": "off",
@@ -103,12 +103,12 @@
       "/assets/learn.css"
     ],
     "og_image": {
-      "url": "https://learn.heygetonmylevel.com/assets/og.jpg",
+      "url": "https://learn.levels.time-2-read.com/assets/og.jpg",
       "width": 1200,
       "height": 630
     },
-    "header_html": "<header class=\"site-header\"><div class=\"wrap\"><a class=\"brand\" href=\"/questions/\">HeyGetOnMyLevel</a><nav aria-label=\"Primary\"><a href=\"/questions/\">Reading questions</a><a href=\"https://heygetonmylevel.com/\">Reading practice app</a></nav></div></header>",
-    "footer_html": "<footer class=\"site-footer\"><div class=\"wrap\"><p>HeyGetOnMyLevel \u00b7 General reading information, not a diagnosis. Discuss individual concerns with a teacher or qualified professional.</p><a href=\"https://heygetonmylevel.com/privacy\">Privacy</a> \u00b7 <a href=\"https://heygetonmylevel.com/terms\">Terms</a></div></footer>"
+    "header_html": "<header class=\"site-header\"><div class=\"wrap\"><a class=\"brand\" href=\"/questions/\">HeyGetOnMyLevel</a><nav aria-label=\"Primary\"><a href=\"/questions/\">Reading questions</a><a href=\"https://levels.time-2-read.com/\">Reading practice app</a></nav></div></header>",
+    "footer_html": "<footer class=\"site-footer\"><div class=\"wrap\"><p>HeyGetOnMyLevel \u00b7 General reading information, not a diagnosis. Discuss individual concerns with a teacher or qualified professional.</p><a href=\"https://levels.time-2-read.com/privacy\">Privacy</a> \u00b7 <a href=\"https://levels.time-2-read.com/terms\">Terms</a></div></footer>"
   },
   "related": {
     "max_pages_per_new_page": 2,
@@ -118,11 +118,11 @@
     "skip_dirs": []
   },
   "gsc": {
-    "site_url_env": "GSC_SITE_URL"
+    "site_url": "https://learn.levels.time-2-read.com/"
   },
   "indexnow": {
     "key": "06acc33193fad58e3b116f69d73bb6c6",
-    "key_location": "https://learn.heygetonmylevel.com/06acc33193fad58e3b116f69d73bb6c6.txt"
+    "key_location": "https://learn.levels.time-2-read.com/06acc33193fad58e3b116f69d73bb6c6.txt"
   },
   "analytics": {
     "ai_referrals": "none",

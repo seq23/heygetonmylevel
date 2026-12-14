@@ -1,4 +1,4 @@
-# Daily Search Console truth for heygetonmylevel.com, committed to the repo.
+# Daily Search Console truth for levels.time-2-read.com, committed to the repo.
 #
 # Search Readiness checklist e4 and e5: the only true numbers, free, and once they
 # land in the repo every other job reads them instead of guessing. The
@@ -33,7 +33,22 @@ permissions:
   contents: write
 
 jobs:
+  host:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      live: ${{ steps.state.outputs.live }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Is the site's address live? (a named stop until it is, never a pass)
+        id: state
+        run: node scripts/host-state.mjs app
+
   collect:
+    needs: host
+    if: needs.host.outputs.live == 'true'
     runs-on: ubuntu-latest
     # ~4x the observed time for 11 URL inspections at 8 workers. A fault detector,
     # not a budget: a slow runner is not a hang.
@@ -48,6 +63,8 @@ jobs:
       # Rebase before writing, so a same-day push does not turn the commit into a conflict.
       - run: git pull --rebase origin main
 
+      - name: The Search Console property exists for this address
+        run: node scripts/gsc-property.mjs app
       - name: Query truth (rolling 28 days, with query history)
         run: npm run gsc:truth
       - name: Index coverage (URL Inspection over the sitemap)

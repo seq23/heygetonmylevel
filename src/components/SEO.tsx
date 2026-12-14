@@ -1,6 +1,7 @@
 import { Helmet } from "react-helmet-async";
+import site from "../../config/site.json";
 
-const SITE_URL = "https://heygetonmylevel.com";
+const SITE_URL = site.app;
 const SITE_NAME = "HeyGetOnMyLevel";
 const DEFAULT_OG = `${SITE_URL}/og-image.jpg`;
 // entity.json's @id — the one node that says who this site is.

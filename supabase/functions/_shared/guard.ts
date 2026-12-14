@@ -32,7 +32,9 @@ export interface Limits {
   globalPerDay: number;
 }
 
-const ALLOWED_ORIGIN = /^(https:\/\/(www\.)?heygetonmylevel\.com|https:\/\/[a-z0-9-]+\.(lovable\.app|lovableproject\.com)|http:\/\/localhost(:\d+)?)$/;
+// The app address is config/site.json's `app` (held equal by scripts/site-address.test.mjs). The
+// retired domain is not listed: it lapsed, so anyone could own it next.
+const ALLOWED_ORIGIN = /^(https:\/\/levels\.time-2-read\.com|https:\/\/[a-z0-9-]+\.(lovable\.app|lovableproject\.com)|http:\/\/localhost(:\d+)?)$/;
 
 export function corsFor(req: Request): Record<string, string> {
   const origin = req.headers.get("origin") || "";

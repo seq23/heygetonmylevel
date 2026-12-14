@@ -4,6 +4,9 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
 import PageByline from "@/components/PageByline";
+import site from "../../config/site.json";
+
+const SITE_HOST = new URL(site.app).host;
 
 const Install = () => {
   const navigate = useNavigate();
@@ -11,28 +14,28 @@ const Install = () => {
 
   const steps = {
     android: [
-      { en: "Open Chrome and go to heygetonmylevel.lovable.app", es: "Abre Chrome y ve a heygetonmylevel.lovable.app" },
+      { en: `Open Chrome and go to ${SITE_HOST}`, es: `Abre Chrome y ve a ${SITE_HOST}` },
       { en: "Tap the three-dot menu (⋮) in the top-right corner", es: "Toca el menú de tres puntos (⋮) en la esquina superior derecha" },
       { en: 'Select "Add to Home screen" or "Install app"', es: 'Selecciona "Añadir a pantalla de inicio" o "Instalar app"' },
       { en: "Tap Add / Install to confirm", es: "Toca Añadir / Instalar para confirmar" },
       { en: "The app icon will appear on your home screen", es: "El ícono de la app aparecerá en tu pantalla de inicio" },
     ],
     ipad: [
-      { en: "Open Safari and go to heygetonmylevel.lovable.app", es: "Abre Safari y ve a heygetonmylevel.lovable.app" },
+      { en: `Open Safari and go to ${SITE_HOST}`, es: `Abre Safari y ve a ${SITE_HOST}` },
       { en: "Tap the Share button (square with arrow) at the top", es: "Toca el botón Compartir (cuadro con flecha) en la parte superior" },
       { en: 'Scroll down and tap "Add to Home Screen"', es: 'Desplázate hacia abajo y toca "Añadir a pantalla de inicio"' },
       { en: "Tap Add in the top-right corner", es: "Toca Añadir en la esquina superior derecha" },
       { en: "The app will open in full-screen mode like a native app", es: "La app se abrirá en modo pantalla completa como una app nativa" },
     ],
     desktop: [
-      { en: "Open Chrome, Edge, or Brave and go to heygetonmylevel.lovable.app", es: "Abre Chrome, Edge o Brave y ve a heygetonmylevel.lovable.app" },
+      { en: `Open Chrome, Edge, or Brave and go to ${SITE_HOST}`, es: `Abre Chrome, Edge o Brave y ve a ${SITE_HOST}` },
       { en: "Look for the install icon (⊕) in the address bar", es: "Busca el ícono de instalación (⊕) en la barra de direcciones" },
       { en: 'Click "Install" when prompted', es: 'Haz clic en "Instalar" cuando se te solicite' },
       { en: "The app will open in its own window", es: "La app se abrirá en su propia ventana" },
     ],
     score7c: [
       { en: "Open the built-in browser on the SCORE 7c tablet", es: "Abre el navegador integrado en la tableta SCORE 7c" },
-      { en: "Navigate to heygetonmylevel.com", es: "Navega a heygetonmylevel.com" },
+      { en: `Navigate to ${SITE_HOST}`, es: `Navega a ${SITE_HOST}` },
       { en: "Tap the browser menu and select Add to Home Screen", es: "Toca el menú del navegador y selecciona Añadir a pantalla de inicio" },
       { en: "Confirm installation — the app will be available offline for previously visited content", es: "Confirma la instalación — la app estará disponible sin conexión para contenido previamente visitado" },
       { en: "For institutional deployment, a commercial license is required", es: "Para despliegue institucional, se requiere una licencia comercial" },

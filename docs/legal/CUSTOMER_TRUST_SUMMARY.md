@@ -194,8 +194,8 @@ The following documents are available upon request:
 
 | Document | Description |
 |----------|-------------|
-| Privacy Policy | Full privacy policy (also at heygetonmylevel.lovable.app/privacy) |
-| Terms of Service | Full terms (also at heygetonmylevel.lovable.app/terms) |
+| Privacy Policy | Full privacy policy (also at levels.time-2-read.com/privacy) |
+| Terms of Service | Full terms (also at levels.time-2-read.com/terms) |
 | Security Overview | Detailed security posture for enterprise evaluation |
 | Curriculum Map | 200-hour structured curriculum (downloadable .docx) |
 | Vendor & Subprocessor List | Complete vendor inventory with risk tiering and data flows |

@@ -14,7 +14,7 @@
 //     that is a real quiet window, written as OK with an empty row set;
 //   - 0 rows while the property reports impressions: exit 1 (a defect, not a
 //     quiet week).
-import { PROPERTY, SI_DIR, serviceAccount, accessToken, api, readJson, writeJson, ownerStep, GscError } from './lib/gsc_client.mjs';
+import { PROPERTY, SI_DIR, serviceAccount, accessToken, api, readJson, writeJson, ownerStep, windowsBefore, GscError } from './lib/gsc_client.mjs';
 
 const OUT = `${SI_DIR}/gsc_truth.json`;
 const HISTORY = `${SI_DIR}/gsc_query_history.json`;
@@ -92,8 +92,8 @@ async function main() {
   const queries = Object.fromEntries(Object.entries(byQuery).sort((a, b) => b[1].impressions - a[1].impressions || a[0].localeCompare(b[0]))
     .map(([q, v]) => [q, { impressions: v.impressions, clicks: v.clicks, position: v.impressions ? round(v.wpos / v.impressions) : null }]));
   const hist = readJson(HISTORY, { schema_version: '1.0', property: PROPERTY, windows: [] });
-  const windows = (hist.windows || []).filter((w) => w.end_date !== window.end_date);
-  windows.push({ ...window, collected_at, totals: doc.totals, queries });
+  const windows = windowsBefore(hist, window.end_date);
+  windows.push({ property: PROPERTY, ...window, collected_at, totals: doc.totals, queries });
   windows.sort((a, b) => a.end_date.localeCompare(b.end_date));
   writeJson(HISTORY, { schema_version: '1.0', property: PROPERTY, keep: HISTORY_KEEP, windows: windows.slice(-HISTORY_KEEP) });
 
