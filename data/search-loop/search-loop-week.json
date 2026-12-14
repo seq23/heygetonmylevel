@@ -1,8 +1,8 @@
 {
   "schema": "search-loop-week-v1",
   "week": "2026-W50",
-  "site": "learn.heygetonmylevel.com",
-  "generated_at": "2026-12-11T04:45:31.710Z",
+  "site": "learn.levels.time-2-read.com",
+  "generated_at": "2026-12-14T01:40:40.641Z",
   "state": "off",
   "published": 0,
   "indexed": 1,
@@ -24,7 +24,7 @@
   "notes": [
     "Search loop is switched off (mode=off)",
     "site config lowers the mode to off",
-    "not read: AI answer misses (Boss OS does not know learn.heygetonmylevel.com (HTTP 404)); could not tell this run",
+    "not read: AI answer misses (Boss OS does not know learn.levels.time-2-read.com (HTTP 404)); could not tell this run",
     "BUILD skipped: mode=off"
   ],
   "lanes": {
@@ -54,16 +54,16 @@
     "competition": "not read: no free, ToS-safe competition signal (SERP scraping is not used)"
   },
   "ai_misses": {
-    "read": "not read: Boss OS does not know learn.heygetonmylevel.com (HTTP 404)",
+    "read": "not read: Boss OS does not know learn.levels.time-2-read.com (HTTP 404)",
     "week": null,
     "misses": 0,
     "strengthened": [],
     "new_candidates": [],
     "skipped": [],
     "rejected": [],
-    "could_not_tell": 7
+    "could_not_tell": 5
   },
   "comparison": "not read: FIND has not run since v1.16.0",
   "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/heygetonmylevel/actions/runs/48715582257"
+  "run_url": "https://github.com/seq23/heygetonmylevel/actions/runs/49193233323"
 }
