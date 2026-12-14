@@ -1,0 +1,7 @@
+{
+  "$comment": "The one place this site's addresses live. The app, the build, the scripts and the workflows read them here; files that cannot read it (index.html, robots.txt, entity.json, search-loop.config.json, the edge-function guard) are held equal to it by scripts/site-address.test.mjs. Until move_deadline a host that does not answer yet is a named stop (SITE_NOT_LIVE); after it, a failure.",
+  "app": "https://levels.time-2-read.com",
+  "learn": "https://learn.levels.time-2-read.com",
+  "contact": "privacy@time-2-read.com",
+  "move_deadline": "2026-12-20"
+}

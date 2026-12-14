@@ -101,7 +101,7 @@ function selfTest() {
     ["a renamed node is caught", { ...good, name: "Something Else" }, 1],
     ["a dropped sameAs is caught", { ...good, sameAs: [] }, 1],
     ["a dropped parentOrganization is caught", { ...good, parentOrganization: undefined }, 1],
-    ["a different logo is caught", { ...good, logo: "https://heygetonmylevel.com/other.png" }, 1],
+    ["a different logo is caught", { ...good, logo: "https://levels.time-2-read.com/other.png" }, 1],
   ];
   let bad = 0;
   for (const [what, node, want] of must) {
@@ -111,7 +111,7 @@ function selfTest() {
     if (!ok) bad += 1;
   }
   const empty = entityErrors({ ...entity, sameAs: [] });
-  const onOwn = entityErrors({ ...entity, sameAs: ["https://heygetonmylevel.com/about"] });
+  const onOwn = entityErrors({ ...entity, sameAs: ["https://levels.time-2-read.com/about"] });
   for (const [what, errs] of [["an empty sameAs is refused", empty], ["a sameAs on our own host is refused", onOwn]]) {
     const ok = errs.length >= 1;
     console.log(`${ok ? "ok  " : "FAIL"} ${what}`);

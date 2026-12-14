@@ -5,7 +5,7 @@
  * "The build can pass and the edge can still serve the wrong thing (a Worker that 301'd
  * robots.txt did)." this holds the live host.
  *
- *   node scripts/live-check.mjs                      # https://heygetonmylevel.com
+ *   node scripts/live-check.mjs                      # https://levels.time-2-read.com
  *   node scripts/live-check.mjs --host example.com   # another host
  *   node scripts/live-check.mjs --self-test          # the check fails on each kind of miss
  *
@@ -31,10 +31,11 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { APP, hostOf } from "./site.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const DEFAULT_HOST = "heygetonmylevel.com";
-const UA = "Mozilla/5.0 (compatible; heygetonmylevel-live-check/1.0; +https://heygetonmylevel.com)";
+const DEFAULT_HOST = hostOf(APP);
+const UA = `Mozilla/5.0 (compatible; heygetonmylevel-live-check/1.0; +${APP})`;
 const MAX_BUILD_AGE_DAYS = 45;
 /** Every build from 3 Nov 2026 writes x-build-date; after this date its absence is a fault. */
 const STAMP_REQUIRED_FROM = "2026-12-01";
@@ -78,6 +79,12 @@ export function jsonLdNodes(html) {
 const typesOf = (n) => [n?.["@type"]].flat().filter(Boolean).map(String);
 const metaOf = (html, prop) => html.match(new RegExp(`<meta[^>]+(?:property|name)=["']${prop}["'][^>]+content=["']([^"']*)["']`, "i"))?.[1]
   ?? html.match(new RegExp(`<meta[^>]+content=["']([^"']*)["'][^>]+(?:property|name)=["']${prop}["']`, "i"))?.[1] ?? null;
+
+/** The canonical address a page declares, or null. */
+export function canonicalOf(html) {
+  const tag = html.match(/<link[^>]+rel=["']canonical["'][^>]*>/i)?.[0];
+  return tag?.match(/href=["']([^"']+)["']/i)?.[1] ?? null;
+}
 
 /** How old the published build is, in days, or null when it carries no stamp. */
 export function buildAgeDays(html, now = Date.now()) {
@@ -145,6 +152,8 @@ async function main() {
     if (!site) fail(`${where}: no WebSite node in the JSON-LD`);
     if (!/<title[^>]*>[^<]{10,}<\/title>/.test(r.body)) fail(`${where}: no usable <title>`);
     if (!metaOf(r.body, "description")) fail(`${where}: no meta description`);
+    const canonical = canonicalOf(r.body);
+    if (!canonical || !URL.canParse(canonical) || new URL(canonical).host !== host) fail(`${where}: canonical ${canonical ?? "(none)"} is not on ${host}`);
     if (org) {
       if (org.name && org.name !== entity.name) fail(`${where}: Organization name ${JSON.stringify(org.name)} is not entity.json's ${JSON.stringify(entity.name)}`);
       held(`${where} og:site_name`, Boolean(metaOf(r.body, "og:site_name")), "the page carries no og:site_name (Search Readiness f6)");
@@ -227,6 +236,9 @@ function selfTest() {
   const parsed = nodes.filter((n) => !n.__unparsable).length === 1 && nodes.some((n) => n.__unparsable);
   console.log(`${parsed ? "ok  " : "FAIL"} a broken JSON-LD block is caught, a good one is read`);
   if (!parsed) bad += 1;
+  const canon = canonicalOf('<link href="https://a.example/x" data-rh="true" rel="canonical"/>') === "https://a.example/x" && canonicalOf("<head></head>") === null;
+  console.log(`${canon ? "ok  " : "FAIL"} a page's canonical is read in either attribute order, and a missing one is null`);
+  if (!canon) bad += 1;
   const stampFree = buildAgeDays("<html><head></head></html>");
   console.log(`${stampFree === null ? "ok  " : "FAIL"} a page with no stamp has no age (${stampFree})`);
   if (stampFree !== null) bad += 1;

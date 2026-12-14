@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://heygetonmylevel.com/sitemap.xml
+Sitemap: https://levels.time-2-read.com/sitemap.xml

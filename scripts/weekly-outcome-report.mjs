@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Search Readiness i9: the weekly outcome report for heygetonmylevel.com.
+ * Search Readiness i9: the weekly outcome report for levels.time-2-read.com.
  *
  * "Without a report nobody notices a drop for a month." It reads only what
  * search-console-daily.yml already collected - data/search_intelligence/gsc_truth.json,
@@ -24,16 +24,20 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { APP, hostOf } from "./site.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = path.join(ROOT, "data", "search_intelligence");
-const DOMAIN = "heygetonmylevel.com";
+const DOMAIN = hostOf(APP);
 /** Under one impression per ten sitemap pages is the grid's own floor for "Google stopped showing it". */
 const IMPRESSIONS_PER_PAGE_FLOOR = 0.1;
 
 const read = (name) => JSON.parse(fs.readFileSync(path.join(DATA, name), "utf8"));
 const pct = (now, before) => (before > 0 ? ((now - before) / before) * 100 : null);
 const sign = (n) => (n > 0 ? `+${n}` : `${n}`);
+
+/** The weeks measured on this address. A window from before windows named their property belongs to the file's. */
+export const windowsFor = (history, property) => (history.windows ?? []).filter((w) => (w.property ?? history.property) === property);
 
 /** The verdict rules, pure so --self-test can hold them. */
 export function verdictOf({ impressions, prevImpressions, clicks, sitemapUrls, indexed, notIndexed, stops }) {
@@ -65,9 +69,9 @@ function build() {
   const truth = read("gsc_truth.json");
   const history = read("gsc_query_history.json");
   const coverage = read("index_coverage.json");
-  const windows = history.windows ?? [];
+  const windows = windowsFor(history, `${APP}/`);
   if (!windows.length) {
-    console.error("weekly-outcome-report: gsc_query_history.json records zero windows (nothing to compare)");
+    console.error(`weekly-outcome-report: gsc_query_history.json records zero windows for ${APP}/ (nothing to compare; run search-console-daily.yml first)`);
     process.exit(1);
   }
   const week = windows[windows.length - 1];
@@ -146,6 +150,10 @@ function selfTest() {
     console.log(`${ok ? "ok  " : "FAIL"} ${what} (${verdict}: ${reasons[0]})`);
     if (!ok) bad += 1;
   }
+  const mixed = { property: "https://new.example/", windows: [{ property: "https://old.example/", end_date: "a" }, { end_date: "b" }, { property: "https://new.example/", end_date: "c" }] };
+  const mine = windowsFor(mixed, "https://new.example/").map((w) => w.end_date).join();
+  console.log(`${mine === "b,c" ? "ok  " : "FAIL"} a week on another address is never compared with this one (${mine})`);
+  if (mine !== "b,c") bad += 1;
   if (bad) { console.error(`weekly-outcome-report --self-test: ${bad} case(s) failed`); process.exit(1); }
   console.log("weekly-outcome-report --self-test: every verdict rule behaved");
 }

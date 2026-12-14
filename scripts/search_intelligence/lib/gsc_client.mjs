@@ -1,8 +1,8 @@
 // Search Console client shared by the daily measurement collectors.
 //
-// The property is the URL-prefix property `https://heygetonmylevel.com/`, on which
-// the service account in GSC_SERVICE_ACCOUNT_JSON holds siteOwner (read back from
-// the live sites.list on 3 Nov 2026). There is no sc-domain property for this site.
+// The property is the URL-prefix property of the app address in config/site.json. The
+// daily workflow runs scripts/gsc-property.mjs first, which verifies and adds it for the
+// service account in GSC_SERVICE_ACCOUNT_JSON.
 //
 // Ported from the same collectors in the dailystory repo, which have been writing
 // time-2-read.com's daily truth since 26 Oct 2026.
@@ -14,15 +14,16 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { APP } from '../../site.mjs';
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
-export const PROPERTY = String(process.env.SEARCH_INTELLIGENCE_PROPERTY || 'https://heygetonmylevel.com/').trim();
-export const SITE_ORIGIN = 'https://heygetonmylevel.com';
+export const PROPERTY = String(process.env.SEARCH_INTELLIGENCE_PROPERTY || `${APP}/`).trim();
+export const SITE_ORIGIN = APP;
 export const SI_DIR = 'data/search_intelligence';
 // This repo generates its sitemap into dist/ at build time and commits none, so the
 // URL list is read from the live host - which is the published truth anyway - and
 // falls back to a local build when there is one.
-export const SITEMAP_URL = `${'https://heygetonmylevel.com'}/sitemap.xml`;
+export const SITEMAP_URL = `${APP}/sitemap.xml`;
 export const SITEMAP_FILE = 'dist/sitemap.xml';
 export const READONLY = 'https://www.googleapis.com/auth/webmasters.readonly';
 export const READWRITE = 'https://www.googleapis.com/auth/webmasters';
@@ -104,6 +105,15 @@ export function api(token) {
 export function readJson(rel, fallback = null) {
   try { return JSON.parse(fs.readFileSync(path.join(ROOT, rel), 'utf8')); } catch { return fallback; }
 }
+
+/**
+ * The recorded windows to keep when this property's window ending `endDate` is written. Each one
+ * names the property it was read from: a week on an old address is kept, and is never compared
+ * with a week on the new one (windowsFor in scripts/weekly-outcome-report.mjs).
+ */
+export const windowsBefore = (hist, endDate, property = PROPERTY) => (hist.windows || [])
+  .map((w) => ({ property: hist.property, ...w }))
+  .filter((w) => w.property !== property || w.end_date !== endDate);
 
 export function writeJson(rel, doc) {
   const full = path.join(ROOT, rel);

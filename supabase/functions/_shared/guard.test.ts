@@ -4,7 +4,7 @@
 import { assertEquals } from "https://deno.land/std@0.224.0/assert/mod.ts";
 import { makeHandler, LIMITS } from "../generate-reading/handler.ts";
 import { makeHandler as makeFeedback } from "../send-feedback/handler.ts";
-import { requireAdmin } from "./guard.ts";
+import { corsFor, requireAdmin } from "./guard.ts";
 
 const ANON = "anon-key-123";
 const USER_JWT = "user-jwt-abc";
@@ -120,4 +120,12 @@ Deno.test("every edge function keeps verify_jwt = true (the gateway checks signa
     const m = toml.match(new RegExp(`\\[functions\\.${f}\\]\\s*\\n\\s*verify_jwt\\s*=\\s*(\\w+)`));
     assertEquals(m?.[1], "true", `${f}: verify_jwt must be true in supabase/config.toml`);
   }
+});
+
+Deno.test("the browser may call from the site's own address, and not from the retired domain or a lookalike", () => {
+  const { app } = JSON.parse(Deno.readTextFileSync(new URL("../../../config/site.json", import.meta.url)));
+  const allowed = (origin: string) => corsFor(new Request("https://x/", { headers: { origin } }))["Access-Control-Allow-Origin"] ?? null;
+  assertEquals(allowed(app), app);
+  assertEquals(allowed("https://heygetonmylevel.lovable.app"), "https://heygetonmylevel.lovable.app");
+  for (const bad of ["https://" + ["heygetonmylevel", "com"].join("."), "https://levelsxtime-2-read.com", `${app}.evil.example`, "http://levels.time-2-read.com"]) assertEquals(allowed(bad), null, bad);
 });

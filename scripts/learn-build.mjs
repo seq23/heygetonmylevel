@@ -1,4 +1,4 @@
-// Builds learn.heygetonmylevel.com — the static reading-questions section — into learn-dist/.
+// Builds learn.levels.time-2-read.com — the static reading-questions section — into learn-dist/.
 // Cloudflare Pages (project heygetonmylevel-learn, git-connected) runs this on every push to
 // main that touches questions/ or learn-static/; it never depends on Lovable Publish.
 //
@@ -11,10 +11,11 @@
 // and the Search Console token ship; sitemap and redirects match the nonempty kept ledger.
 import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { renderGuide } from "./reading-page.mjs";
+import { LEARN } from "./site.mjs";
 import { join } from "node:path";
 import { tmpdir } from "node:os";
 
-export const BASE = "https://learn.heygetonmylevel.com";
+export const BASE = LEARN;
 export const ACTION = "https://time-2-read.com/pricing";
 const KEY = "06acc33193fad58e3b116f69d73bb6c6";
 const TOKEN = "google706548b58060eed8.html";

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Commit helper for the search loop (commit_command). Pages publish only when
-# learn.heygetonmylevel.com is live on Cloudflare Pages; until then the run is a proof
+# learn.levels.time-2-read.com is live on Cloudflare Pages; until then the run is a proof
 # run on main: pages are built and gated but not committed, and only the find ledger
 # (targets + discovery receipt) is kept so time-2-read.com's loop can see our claims.
 set -euo pipefail
@@ -12,7 +12,7 @@ if [ "$(bash .github/scripts/learn-host-live.sh)" = "true" ]; then
   git add -A questions data/search-loop learn-static
   msg="${COMMIT_MESSAGE:-search loop: daily pages, checks and ledger}"
 else
-  line="NAMED STOP [LEARN_HOST_NOT_LIVE] learn.heygetonmylevel.com does not serve the static section yet (DNS CNAME learn -> heygetonmylevel-learn.pages.dev missing at the registrar); pages were built and gated but not published (proof mode). The find ledger is kept."
+  line="NAMED STOP [LEARN_HOST_NOT_LIVE] learn.levels.time-2-read.com does not serve the static section yet (DNS CNAME learn.levels -> heygetonmylevel-learn.pages.dev missing, see docs/SITE_ADDRESS.md); pages were built and gated but not published (proof mode). The find ledger is kept."
   echo "$line" >&2; echo "$line" >> "$summary"
   for f in data/search-loop/targets.json data/search-loop/discovery-receipt.json; do [ -f "$f" ] && git add "$f"; done
   msg="search loop (proof mode): find ledger only"

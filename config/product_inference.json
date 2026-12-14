@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "repo": "heygetonmylevel",
-  "site": "heygetonmylevel.com",
+  "site": "levels.time-2-read.com",
   "scope": "The app's own inference, which runs only when a reader asks for a passage. Never read by scripts/llm/free_router.mjs and never an automation fallback.",
   "paid_lanes": [
     {

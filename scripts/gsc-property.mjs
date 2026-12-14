@@ -1,12 +1,15 @@
-// Makes sure Search Console has the learn.heygetonmylevel.com property, owned by the
-// portfolio service account (GSC_SERVICE_ACCOUNT_JSON), so the search loop can read clicks,
-// positions and index status. Idempotent; run only once the host is live (the HTML token
-// file google706548b58060eed8.html ships in learn-static/ and proves ownership).
-//   node scripts/learn-gsc-property.mjs
+// Makes sure Search Console has the property for one of this site's two hosts, owned by the
+// portfolio service account (GSC_SERVICE_ACCOUNT_JSON), so clicks, positions and index status
+// can be read. Idempotent; run only once the host is live (the HTML token file
+// google706548b58060eed8.html ships in public/ and learn-static/ and proves ownership).
+//   node scripts/gsc-property.mjs <app|learn>
 // Exit 0: property present (already, or just verified+added). Exit 1: a named problem.
 import { createSign } from "node:crypto";
+import { APP, LEARN } from "./site.mjs";
 
-const SITE = "https://learn.heygetonmylevel.com/";
+const origin = { app: APP, learn: LEARN }[process.argv[2]];
+if (!origin) { console.error("usage: gsc-property.mjs <app|learn>"); process.exit(2); }
+const SITE = `${origin}/`;
 const sa = JSON.parse(process.env.GSC_SERVICE_ACCOUNT_JSON || "{}");
 if (!sa.client_email) { console.log("NAMED STOP [SECRET_MISSING_GSC_SERVICE_ACCOUNT_JSON] property not checked"); process.exit(0); }
 

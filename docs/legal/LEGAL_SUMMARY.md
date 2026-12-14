@@ -11,7 +11,7 @@
 | Attribute | Details |
 |-----------|---------|
 | **Application Name** | HeyGetOnMyLevel |
-| **Website** | heygetonmylevel.lovable.app |
+| **Website** | levels.time-2-read.com |
 | **Purpose** | Free educational reading practice tool |
 | **Target Audience** | Users of all ages, including children |
 | **Business Model** | Free, no monetization, no advertising |

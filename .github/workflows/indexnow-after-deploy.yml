@@ -12,21 +12,38 @@ concurrency:
   group: indexnow-after-deploy
   cancel-in-progress: true
 jobs:
+  host:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      live: ${{ steps.state.outputs.live }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Is the site's address live? (a named stop until it is, never a pass)
+        id: state
+        run: node scripts/host-state.mjs app
+
   submit:
+    needs: host
+    if: needs.host.outputs.live == 'true'
     timeout-minutes: 25  # 20 min live-wait ceiling + submit; fault detector, not a budget
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
-      - name: Wait for the key file on the live host
+      - name: Wait for the key file and a sitemap that names this host
         run: |
+          host="$(node scripts/site.mjs app)"
           f="$(ls public | grep -E '^[0-9a-f]{32}\.txt$')"; key="${f%.txt}"
           deadline=$(( $(date +%s) + 1200 ))
-          until [ "$(curl -fsS "https://heygetonmylevel.com/${key}.txt" 2>/dev/null | tr -d '[:space:]')" = "$key" ]; do
-            if [ "$(date +%s)" -ge "$deadline" ]; then echo "::error::KEY_FILE_NOT_LIVE https://heygetonmylevel.com/${key}.txt after 20 min (publish not live yet)"; exit 1; fi
+          until [ "$(curl -fsS "https://${host}/${key}.txt" 2>/dev/null | tr -d '[:space:]')" = "$key" ] \
+            && curl -fsS "https://${host}/sitemap.xml" 2>/dev/null | grep -qF "<loc>https://${host}/"; do
+            if [ "$(date +%s)" -ge "$deadline" ]; then echo "::error::PUBLISH_NOT_LIVE https://${host} does not serve the key file and a sitemap naming ${host} after 20 min (press Publish in Lovable)"; exit 1; fi
             sleep 30
           done
-          echo "key file live on heygetonmylevel.com"
+          echo "key file and sitemap live on ${host}"
       - name: Submit sitemap URLs to IndexNow
-        run: node scripts/indexnow-submit.mjs heygetonmylevel.com
+        run: node scripts/indexnow-submit.mjs "$(node scripts/site.mjs app)"

@@ -3,6 +3,7 @@ import { Link, useNavigate } from "react-router-dom";
 import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
 import PageByline from "@/components/PageByline";
+import site from "../../config/site.json";
 
 /**
  * The page that says who publishes this app. Search engines and AI answer tools
@@ -24,11 +25,11 @@ const About = () => {
           {
             "@context": "https://schema.org",
             "@type": "AboutPage",
-            "@id": "https://heygetonmylevel.com/about#aboutpage",
-            url: "https://heygetonmylevel.com/about",
+            "@id": `${site.app}/about#aboutpage`,
+            url: `${site.app}/about`,
             name: "About HeyGetOnMyLevel",
-            mainEntity: { "@id": "https://heygetonmylevel.com/#organization" },
-            publisher: { "@id": "https://heygetonmylevel.com/#organization" },
+            mainEntity: { "@id": `${site.app}/#organization` },
+            publisher: { "@id": `${site.app}/#organization` },
           },
         ]}
       />

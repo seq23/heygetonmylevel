@@ -35,7 +35,22 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  host:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      live: ${{ steps.state.outputs.live }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Is the site's address live? (a named stop until it is, never a pass)
+        id: state
+        run: node scripts/host-state.mjs app
+
   live:
+    needs: host
+    if: needs.host.outputs.live == 'true'
     # The script makes ~25 requests and finishes in well under a minute; 6 is a fault detector,
     # not a budget.
     timeout-minutes: 6

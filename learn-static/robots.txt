@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://learn.heygetonmylevel.com/sitemap.xml
+Sitemap: https://learn.levels.time-2-read.com/sitemap.xml

@@ -4,6 +4,7 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
 import Time2ReadCallout from "@/components/Time2ReadCallout";
+import site from "../../config/site.json";
 
 const Index = () => {
   const { begin, isLoading, loadingAction } = useStartPractice();
@@ -26,23 +27,23 @@ const Index = () => {
           {
             "@context": "https://schema.org",
             "@type": "SoftwareApplication",
-            "@id": "https://heygetonmylevel.com/#app",
+            "@id": `${site.app}/#app`,
             name: "HeyGetOnMyLevel",
-            url: "https://heygetonmylevel.com/",
+            url: `${site.app}/`,
             applicationCategory: "EducationalApplication",
             // A browser PWA: it installs on phone, tablet and desktop from the page itself.
             operatingSystem: "Any (web browser); installable on Android, iOS, Windows and macOS",
             browserRequirements: "Requires JavaScript and a modern browser",
             inLanguage: ["en", "es"],
             isAccessibleForFree: true,
-            publisher: { "@id": "https://heygetonmylevel.com/#organization" },
+            publisher: { "@id": `${site.app}/#organization` },
             // The app is free to use and needs no account. The price is genuinely 0.
             offers: {
               "@type": "Offer",
               price: "0",
               priceCurrency: "USD",
               availability: "https://schema.org/InStock",
-              url: "https://heygetonmylevel.com/",
+              url: `${site.app}/`,
             },
           },
         ]}

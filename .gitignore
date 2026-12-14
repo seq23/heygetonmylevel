@@ -23,7 +23,7 @@ dist-ssr
 *.sln
 *.sw?
 
-# search loop (shared engine) and the static learn.heygetonmylevel.com build
+# search loop (shared engine) and the static learn.levels.time-2-read.com build
 .search-loop-engine/
 .search-loop-run.log
 learn-dist/

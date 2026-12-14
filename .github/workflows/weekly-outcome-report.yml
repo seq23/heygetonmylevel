@@ -32,7 +32,22 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  host:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      live: ${{ steps.state.outputs.live }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Is the site's address live? (a named stop until it is, never a pass)
+        id: state
+        run: node scripts/host-state.mjs app
+
   report:
+    needs: host
+    if: needs.host.outputs.live == 'true'
     timeout-minutes: 10
     runs-on: ubuntu-latest
     steps:
@@ -66,7 +81,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPORT: ${{ runner.temp }}/weekly-outcome-report.json
         run: |
-          title="Weekly outcome: heygetonmylevel.com is red"
+          title="Weekly outcome: levels.time-2-read.com is red"
           verdict=$(jq -r '.verdict' "$REPORT")
           open=$(gh issue list --state open --search "in:title \"$title\"" --json number --jq '.[0].number // empty')
           if [ "$verdict" = "red" ]; then

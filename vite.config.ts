@@ -4,8 +4,9 @@ import path from "path";
 import fs from "fs";
 import { pathToFileURL } from "url";
 import { componentTagger } from "lovable-tagger";
+import site from "./config/site.json";
 
-const SITE_URL = "https://heygetonmylevel.com";
+const SITE_URL = site.app;
 /** When this build was made, written into every prerendered page (see the live check). */
 const BUILD_DATE = new Date().toISOString();
 
