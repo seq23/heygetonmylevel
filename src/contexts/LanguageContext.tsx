@@ -130,6 +130,9 @@ const translations: Record<string, Record<Language, string>> = {
   "session.level": { en: "Level", es: "Nivel" },
   "session.creating": { en: "Creating your passage...", es: "Creando tu pasaje..." },
   "session.generating": { en: "Generating questions...", es: "Generando preguntas..." },
+  "session.passageFailed": { en: "We couldn't load your passage.", es: "No pudimos cargar tu pasaje." },
+  "session.questionsFailed": { en: "We couldn't load your questions.", es: "No pudimos cargar tus preguntas." },
+  "session.tryAgain": { en: "Try again", es: "Intentar de nuevo" },
   "session.readingHelp": {
     en: "Take your time reading. Need help? Ask your AI Reading Buddy! When you're ready, tap the button below to answer questions.",
     es: "Tómate tu tiempo para leer. ¿Necesitas ayuda? ¡Pregúntale a tu Compañero de Lectura! Cuando termines, toca el botón de abajo para responder preguntas.",
