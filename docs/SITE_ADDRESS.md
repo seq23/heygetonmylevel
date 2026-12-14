@@ -5,7 +5,7 @@ fails CI if a file drifts from it or a retired address comes back.
 
 | What | Address | Host | DNS record (zone time-2-read.com, at Squarespace Domains) |
 |---|---|---|---|
-| App | https://levels.time-2-read.com | Lovable (publishes from the Publish button, not on merge) | `A` `levels` -> `185.158.133.1`, `TXT` `_lovable.levels` -> the `lovable_verify=` value Lovable shows |
+| App | https://levels.time-2-read.com | Lovable (publishes from the Publish button, not on merge) | `A` `levels` -> `185.41.148.203`, `AAAA` `levels` -> `2a07:8240::203`, `TXT` `_lovable.levels` -> the `lovable_verify=` value Lovable shows |
 | Reading guides | https://learn.levels.time-2-read.com | Cloudflare Pages, project `heygetonmylevel-learn` (deploys on merge) | `CNAME` `learn.levels` -> `heygetonmylevel-learn.pages.dev` |
 
 Moved 13 Dec 2026 from heygetonmylevel.com and learn.heygetonmylevel.com: that domain lapsed on 11 Dec 2026.

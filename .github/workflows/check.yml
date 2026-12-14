@@ -43,7 +43,7 @@ jobs:
             grep -q '<div id="root"><' "$f" || { echo "empty root in $f"; exit 1; }
           done
       - name: No dead address comes back (source, static files and the built site), and a dead host is never a pass
-        run: node --test scripts/site-address.test.mjs
+        run: node --test scripts/site-address.test.mjs scripts/no-blank-redirect.test.mjs
       - name: The published Organization node matches entity.json (+ self-test)
         run: node scripts/check-entity-graph.mjs dist && node scripts/check-entity-graph.mjs --self-test
       - name: Nothing paid - routing config, the doc, the CLAUDE.md line, no unrecorded endpoint (+ self-test)

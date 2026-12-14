@@ -1,4 +1,4 @@
-import { useNavigate } from "react-router-dom";
+import { Navigate, useNavigate } from "react-router-dom";
 import {
   ArrowLeft,
   GraduationCap,
@@ -100,8 +100,7 @@ const SelectLevel = () => {
   };
 
   if (!session) {
-    navigate("/");
-    return null;
+    return <Navigate to="/" replace />;
   }
 
   return (

@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { useNavigate } from "react-router-dom";
+import { Navigate, useNavigate } from "react-router-dom";
 import { Trophy, BookOpen, Target, Star, ArrowRight } from "lucide-react";
 import { useSession } from "@/contexts/SessionContext";
 import { useLanguage } from "@/contexts/LanguageContext";
@@ -20,8 +20,7 @@ const Summary = () => {
   };
 
   if (!session) {
-    navigate("/");
-    return null;
+    return <Navigate to="/" replace />;
   }
 
   const accuracy =
