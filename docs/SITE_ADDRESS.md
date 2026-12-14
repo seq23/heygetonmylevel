@@ -18,7 +18,8 @@ Moved 13 Dec 2026 from heygetonmylevel.com and learn.heygetonmylevel.com: that d
 4. **Connect the app's address.** Lovable, More > Domains: connect `levels.time-2-read.com`, "Connect a different way", "Set up manually". Add the `A` and `TXT` records above at Squarespace, with the exact values Lovable shows. When it says Active: three dots, **Set as primary**. A second domain never becomes primary by itself.
 5. **Connect the guides' address.** Cloudflare, Workers & Pages, `heygetonmylevel-learn`, Custom domains: add `learn.levels.time-2-read.com` first, then the `CNAME` above at Squarespace.
 6. **Auth.** The app has no accounts, sign-in page, password email or OAuth client. The backend still has a Site URL: set it to `https://levels.time-2-read.com`, with the one redirect URL `https://levels.time-2-read.com/**`, and remove the heygetonmylevel.com entries.
-7. **Prove it.** `gh workflow run` each of `post-deploy-live-check.yml`, `indexnow-after-deploy.yml`, `search-console-daily.yml` and `search-loop.yml`. The third adds the Search Console property for the app, the fourth the one for the guides.
+7. **Visitor counts.** Cloudflare, Web Analytics, the heygetonmylevel.com site, Manage site: change the hostname to `levels.time-2-read.com`. The beacon in `index.html` is refused from any other hostname.
+8. **Prove it.** `gh workflow run` each of `post-deploy-live-check.yml`, `indexnow-after-deploy.yml`, `search-console-daily.yml` and `search-loop.yml`. The third adds the Search Console property for the app, the fourth the one for the guides.
 
 ## Until the address answers
 
