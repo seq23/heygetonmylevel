@@ -62,5 +62,6 @@ jobs:
           node-version: '20'
       - name: The live host serves what this repo says it should (+ self-test)
         run: |
+          set -o pipefail
           node scripts/live-check.mjs --self-test
           node scripts/live-check.mjs | tee -a "$GITHUB_STEP_SUMMARY"

@@ -46,7 +46,9 @@ jobs:
       - name: Fetch every profile, classify, self-heal entity.json
         env:
           WATCH_REPORT: ${{ runner.temp }}/entity-watch.json
-        run: node scripts/entity-backlink-watch.mjs | tee -a "$GITHUB_STEP_SUMMARY"
+        run: |
+          set -o pipefail
+          node scripts/entity-backlink-watch.mjs | tee -a "$GITHUB_STEP_SUMMARY"
       - name: The healed entity.json still matches the published node
         run: node scripts/check-entity-graph.mjs
       - name: Self-heal as a PR
