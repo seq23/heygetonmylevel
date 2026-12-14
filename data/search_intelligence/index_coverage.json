@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "truth_source": "google_search_console_url_inspection",
-  "property": "https://heygetonmylevel.com/",
-  "collected_at": "2026-12-07T21:16:28.147Z",
+  "property": "https://levels.time-2-read.com/",
+  "collected_at": "2026-12-14T01:40:43.225Z",
   "state": "OK",
   "named_stop": null,
   "sitemap_url_count": 11,
@@ -14,104 +14,16 @@
   },
   "summary": {
     "by_coverage_state": {
-      "Submitted and indexed": 6,
-      "Crawled - currently not indexed": 2,
-      "URL is unknown to Google": 2,
-      "Discovered - currently not indexed": 1
+      "URL is unknown to Google": 11
     },
     "by_verdict": {
-      "PASS": 6,
-      "NEUTRAL": 5
+      "NEUTRAL": 11
     }
   },
   "truth_boundary": "Google index state per URL at inspected_at. Not a ranking or traffic measure; impressions are in gsc_truth.json.",
   "urls": [
     {
-      "url": "https://heygetonmylevel.com/",
-      "verdict": "PASS",
-      "coverageState": "Submitted and indexed",
-      "lastCrawlTime": "2026-11-04T07:27:42Z",
-      "indexingState": "INDEXING_ALLOWED",
-      "robotsTxtState": "ALLOWED",
-      "pageFetchState": "SUCCESSFUL",
-      "googleCanonical": "https://heygetonmylevel.com/",
-      "userCanonical": "https://heygetonmylevel.com/",
-      "inspected_at": "2026-12-07T21:16:21.588Z"
-    },
-    {
-      "url": "https://heygetonmylevel.com/curriculum",
-      "verdict": "PASS",
-      "coverageState": "Submitted and indexed",
-      "lastCrawlTime": "2026-11-16T15:08:49Z",
-      "indexingState": "INDEXING_ALLOWED",
-      "robotsTxtState": "ALLOWED",
-      "pageFetchState": "SUCCESSFUL",
-      "googleCanonical": "https://heygetonmylevel.com/curriculum",
-      "userCanonical": "https://heygetonmylevel.com/curriculum",
-      "inspected_at": "2026-12-07T21:16:21.677Z"
-    },
-    {
-      "url": "https://heygetonmylevel.com/curriculum/early-elementary",
-      "verdict": "NEUTRAL",
-      "coverageState": "Crawled - currently not indexed",
-      "lastCrawlTime": "2026-10-19T03:22:30Z",
-      "indexingState": "INDEXING_ALLOWED",
-      "robotsTxtState": "ALLOWED",
-      "pageFetchState": "SUCCESSFUL",
-      "googleCanonical": "https://heygetonmylevel.com/curriculum/early-elementary",
-      "userCanonical": "https://heygetonmylevel.com/curriculum/early-elementary",
-      "inspected_at": "2026-12-07T21:16:28.146Z"
-    },
-    {
-      "url": "https://heygetonmylevel.com/curriculum/upper-elementary",
-      "verdict": "NEUTRAL",
-      "coverageState": "Crawled - currently not indexed",
-      "lastCrawlTime": "2026-10-17T16:30:01Z",
-      "indexingState": "INDEXING_ALLOWED",
-      "robotsTxtState": "ALLOWED",
-      "pageFetchState": "SUCCESSFUL",
-      "googleCanonical": "https://heygetonmylevel.com/curriculum/upper-elementary",
-      "userCanonical": "https://heygetonmylevel.com/curriculum/upper-elementary",
-      "inspected_at": "2026-12-07T21:16:21.477Z"
-    },
-    {
-      "url": "https://heygetonmylevel.com/curriculum/middle-school",
-      "verdict": "PASS",
-      "coverageState": "Submitted and indexed",
-      "lastCrawlTime": "2026-10-18T13:26:35Z",
-      "indexingState": "INDEXING_ALLOWED",
-      "robotsTxtState": "ALLOWED",
-      "pageFetchState": "SUCCESSFUL",
-      "googleCanonical": "https://heygetonmylevel.com/curriculum/middle-school",
-      "userCanonical": "https://heygetonmylevel.com/curriculum/middle-school",
-      "inspected_at": "2026-12-07T21:16:21.755Z"
-    },
-    {
-      "url": "https://heygetonmylevel.com/curriculum/high-school",
-      "verdict": "PASS",
-      "coverageState": "Submitted and indexed",
-      "lastCrawlTime": "2026-10-18T02:55:10Z",
-      "indexingState": "INDEXING_ALLOWED",
-      "robotsTxtState": "ALLOWED",
-      "pageFetchState": "SUCCESSFUL",
-      "googleCanonical": "https://heygetonmylevel.com/curriculum/high-school",
-      "userCanonical": "https://heygetonmylevel.com/curriculum/high-school",
-      "inspected_at": "2026-12-07T21:16:21.755Z"
-    },
-    {
-      "url": "https://heygetonmylevel.com/curriculum/college-adult",
-      "verdict": "NEUTRAL",
-      "coverageState": "Discovered - currently not indexed",
-      "lastCrawlTime": null,
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "googleCanonical": null,
-      "userCanonical": null,
-      "inspected_at": "2026-12-07T21:16:21.337Z"
-    },
-    {
-      "url": "https://heygetonmylevel.com/about",
+      "url": "https://levels.time-2-read.com/",
       "verdict": "NEUTRAL",
       "coverageState": "URL is unknown to Google",
       "lastCrawlTime": null,
@@ -120,22 +32,10 @@
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "googleCanonical": null,
       "userCanonical": null,
-      "inspected_at": "2026-12-07T21:16:21.869Z"
+      "inspected_at": "2026-12-14T01:40:37.100Z"
     },
     {
-      "url": "https://heygetonmylevel.com/install",
-      "verdict": "PASS",
-      "coverageState": "Submitted and indexed",
-      "lastCrawlTime": "2026-11-13T17:33:46Z",
-      "indexingState": "INDEXING_ALLOWED",
-      "robotsTxtState": "ALLOWED",
-      "pageFetchState": "SUCCESSFUL",
-      "googleCanonical": "https://heygetonmylevel.com/install",
-      "userCanonical": "https://heygetonmylevel.com/install",
-      "inspected_at": "2026-12-07T21:16:21.607Z"
-    },
-    {
-      "url": "https://heygetonmylevel.com/privacy",
+      "url": "https://levels.time-2-read.com/curriculum",
       "verdict": "NEUTRAL",
       "coverageState": "URL is unknown to Google",
       "lastCrawlTime": null,
@@ -144,19 +44,115 @@
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "googleCanonical": null,
       "userCanonical": null,
-      "inspected_at": "2026-12-07T21:16:27.893Z"
+      "inspected_at": "2026-12-14T01:40:37.126Z"
     },
     {
-      "url": "https://heygetonmylevel.com/terms",
-      "verdict": "PASS",
-      "coverageState": "Submitted and indexed",
-      "lastCrawlTime": "2026-11-07T22:31:08Z",
-      "indexingState": "INDEXING_ALLOWED",
-      "robotsTxtState": "ALLOWED",
-      "pageFetchState": "SUCCESSFUL",
-      "googleCanonical": "https://heygetonmylevel.com/terms",
-      "userCanonical": "https://heygetonmylevel.com/terms",
-      "inspected_at": "2026-12-07T21:16:27.774Z"
+      "url": "https://levels.time-2-read.com/curriculum/early-elementary",
+      "verdict": "NEUTRAL",
+      "coverageState": "URL is unknown to Google",
+      "lastCrawlTime": null,
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "googleCanonical": null,
+      "userCanonical": null,
+      "inspected_at": "2026-12-14T01:40:37.133Z"
+    },
+    {
+      "url": "https://levels.time-2-read.com/curriculum/upper-elementary",
+      "verdict": "NEUTRAL",
+      "coverageState": "URL is unknown to Google",
+      "lastCrawlTime": null,
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "googleCanonical": null,
+      "userCanonical": null,
+      "inspected_at": "2026-12-14T01:40:37.146Z"
+    },
+    {
+      "url": "https://levels.time-2-read.com/curriculum/middle-school",
+      "verdict": "NEUTRAL",
+      "coverageState": "URL is unknown to Google",
+      "lastCrawlTime": null,
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "googleCanonical": null,
+      "userCanonical": null,
+      "inspected_at": "2026-12-14T01:40:37.122Z"
+    },
+    {
+      "url": "https://levels.time-2-read.com/curriculum/high-school",
+      "verdict": "NEUTRAL",
+      "coverageState": "URL is unknown to Google",
+      "lastCrawlTime": null,
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "googleCanonical": null,
+      "userCanonical": null,
+      "inspected_at": "2026-12-14T01:40:37.167Z"
+    },
+    {
+      "url": "https://levels.time-2-read.com/curriculum/college-adult",
+      "verdict": "NEUTRAL",
+      "coverageState": "URL is unknown to Google",
+      "lastCrawlTime": null,
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "googleCanonical": null,
+      "userCanonical": null,
+      "inspected_at": "2026-12-14T01:40:37.153Z"
+    },
+    {
+      "url": "https://levels.time-2-read.com/about",
+      "verdict": "NEUTRAL",
+      "coverageState": "URL is unknown to Google",
+      "lastCrawlTime": null,
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "googleCanonical": null,
+      "userCanonical": null,
+      "inspected_at": "2026-12-14T01:40:37.142Z"
+    },
+    {
+      "url": "https://levels.time-2-read.com/install",
+      "verdict": "NEUTRAL",
+      "coverageState": "URL is unknown to Google",
+      "lastCrawlTime": null,
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "googleCanonical": null,
+      "userCanonical": null,
+      "inspected_at": "2026-12-14T01:40:43.209Z"
+    },
+    {
+      "url": "https://levels.time-2-read.com/privacy",
+      "verdict": "NEUTRAL",
+      "coverageState": "URL is unknown to Google",
+      "lastCrawlTime": null,
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "googleCanonical": null,
+      "userCanonical": null,
+      "inspected_at": "2026-12-14T01:40:43.211Z"
+    },
+    {
+      "url": "https://levels.time-2-read.com/terms",
+      "verdict": "NEUTRAL",
+      "coverageState": "URL is unknown to Google",
+      "lastCrawlTime": null,
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "googleCanonical": null,
+      "userCanonical": null,
+      "inspected_at": "2026-12-14T01:40:43.225Z"
     }
   ]
 }

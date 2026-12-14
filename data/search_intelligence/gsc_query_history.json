@@ -1,9 +1,10 @@
 {
   "schema_version": "1.0",
-  "property": "https://heygetonmylevel.com/",
+  "property": "https://levels.time-2-read.com/",
   "keep": 120,
   "windows": [
     {
+      "property": "https://heygetonmylevel.com/",
       "start_date": "2026-10-04",
       "end_date": "2026-10-31",
       "days": 28,
@@ -28,6 +29,7 @@
       }
     },
     {
+      "property": "https://heygetonmylevel.com/",
       "start_date": "2026-10-05",
       "end_date": "2026-11-01",
       "days": 28,
@@ -52,6 +54,7 @@
       }
     },
     {
+      "property": "https://heygetonmylevel.com/",
       "start_date": "2026-10-06",
       "end_date": "2026-11-02",
       "days": 28,
@@ -76,6 +79,7 @@
       }
     },
     {
+      "property": "https://heygetonmylevel.com/",
       "start_date": "2026-10-07",
       "end_date": "2026-11-03",
       "days": 28,
@@ -100,6 +104,7 @@
       }
     },
     {
+      "property": "https://heygetonmylevel.com/",
       "start_date": "2026-10-08",
       "end_date": "2026-11-04",
       "days": 28,
@@ -124,6 +129,7 @@
       }
     },
     {
+      "property": "https://heygetonmylevel.com/",
       "start_date": "2026-10-09",
       "end_date": "2026-11-05",
       "days": 28,
@@ -148,6 +154,7 @@
       }
     },
     {
+      "property": "https://heygetonmylevel.com/",
       "start_date": "2026-10-10",
       "end_date": "2026-11-06",
       "days": 28,
@@ -172,6 +179,7 @@
       }
     },
     {
+      "property": "https://heygetonmylevel.com/",
       "start_date": "2026-10-11",
       "end_date": "2026-11-07",
       "days": 28,
@@ -196,6 +204,7 @@
       }
     },
     {
+      "property": "https://heygetonmylevel.com/",
       "start_date": "2026-10-12",
       "end_date": "2026-11-08",
       "days": 28,
@@ -220,6 +229,7 @@
       }
     },
     {
+      "property": "https://heygetonmylevel.com/",
       "start_date": "2026-10-13",
       "end_date": "2026-11-09",
       "days": 28,
@@ -244,6 +254,7 @@
       }
     },
     {
+      "property": "https://heygetonmylevel.com/",
       "start_date": "2026-10-14",
       "end_date": "2026-11-10",
       "days": 28,
@@ -273,6 +284,7 @@
       }
     },
     {
+      "property": "https://heygetonmylevel.com/",
       "start_date": "2026-10-15",
       "end_date": "2026-11-11",
       "days": 28,
@@ -302,6 +314,7 @@
       }
     },
     {
+      "property": "https://heygetonmylevel.com/",
       "start_date": "2026-10-16",
       "end_date": "2026-11-12",
       "days": 28,
@@ -331,6 +344,7 @@
       }
     },
     {
+      "property": "https://heygetonmylevel.com/",
       "start_date": "2026-10-17",
       "end_date": "2026-11-13",
       "days": 28,
@@ -360,6 +374,7 @@
       }
     },
     {
+      "property": "https://heygetonmylevel.com/",
       "start_date": "2026-10-18",
       "end_date": "2026-11-14",
       "days": 28,
@@ -389,6 +404,7 @@
       }
     },
     {
+      "property": "https://heygetonmylevel.com/",
       "start_date": "2026-10-19",
       "end_date": "2026-11-15",
       "days": 28,
@@ -418,6 +434,7 @@
       }
     },
     {
+      "property": "https://heygetonmylevel.com/",
       "start_date": "2026-10-20",
       "end_date": "2026-11-16",
       "days": 28,
@@ -447,6 +464,7 @@
       }
     },
     {
+      "property": "https://heygetonmylevel.com/",
       "start_date": "2026-10-21",
       "end_date": "2026-11-17",
       "days": 28,
@@ -476,6 +494,7 @@
       }
     },
     {
+      "property": "https://heygetonmylevel.com/",
       "start_date": "2026-10-22",
       "end_date": "2026-11-18",
       "days": 28,
@@ -505,6 +524,7 @@
       }
     },
     {
+      "property": "https://heygetonmylevel.com/",
       "start_date": "2026-10-23",
       "end_date": "2026-11-19",
       "days": 28,
@@ -534,6 +554,7 @@
       }
     },
     {
+      "property": "https://heygetonmylevel.com/",
       "start_date": "2026-10-24",
       "end_date": "2026-11-20",
       "days": 28,
@@ -563,6 +584,7 @@
       }
     },
     {
+      "property": "https://heygetonmylevel.com/",
       "start_date": "2026-10-31",
       "end_date": "2026-11-27",
       "days": 28,
@@ -602,6 +624,7 @@
       }
     },
     {
+      "property": "https://heygetonmylevel.com/",
       "start_date": "2026-11-07",
       "end_date": "2026-12-04",
       "days": 28,
@@ -639,6 +662,20 @@
           "position": 7
         }
       }
+    },
+    {
+      "property": "https://levels.time-2-read.com/",
+      "start_date": "2026-11-14",
+      "end_date": "2026-12-11",
+      "days": 28,
+      "collected_at": "2026-12-14T01:40:29.960Z",
+      "totals": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      "queries": {}
     }
   ]
 }
