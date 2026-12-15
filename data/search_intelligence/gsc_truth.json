@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "truth_source": "google_search_console_search_analytics",
   "property": "https://levels.time-2-read.com/",
-  "collected_at": "2026-12-14T01:40:29.960Z",
+  "collected_at": "2026-12-15T04:07:34.613Z",
   "state": "OK",
   "named_stop": null,
   "window": {
-    "start_date": "2026-11-14",
-    "end_date": "2026-12-11",
+    "start_date": "2026-11-15",
+    "end_date": "2026-12-12",
     "days": 28
   },
   "totals": {

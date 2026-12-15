@@ -676,6 +676,20 @@
         "position": 0
       },
       "queries": {}
+    },
+    {
+      "property": "https://levels.time-2-read.com/",
+      "start_date": "2026-11-15",
+      "end_date": "2026-12-12",
+      "days": 28,
+      "collected_at": "2026-12-15T04:07:34.613Z",
+      "totals": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      "queries": {}
     }
   ]
 }

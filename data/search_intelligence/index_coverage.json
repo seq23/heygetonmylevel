@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "truth_source": "google_search_console_url_inspection",
   "property": "https://levels.time-2-read.com/",
-  "collected_at": "2026-12-14T01:40:43.225Z",
+  "collected_at": "2026-12-15T04:07:48.390Z",
   "state": "OK",
   "named_stop": null,
   "sitemap_url_count": 11,
@@ -14,10 +14,13 @@
   },
   "summary": {
     "by_coverage_state": {
-      "URL is unknown to Google": 11
+      "Submitted and indexed": 7,
+      "URL is unknown to Google": 3,
+      "Duplicate, Google chose different canonical than user": 1
     },
     "by_verdict": {
-      "NEUTRAL": 11
+      "PASS": 7,
+      "NEUTRAL": 4
     }
   },
   "truth_boundary": "Google index state per URL at inspected_at. Not a ranking or traffic measure; impressions are in gsc_truth.json.",
@@ -25,14 +28,14 @@
     {
       "url": "https://levels.time-2-read.com/",
       "verdict": "NEUTRAL",
-      "coverageState": "URL is unknown to Google",
-      "lastCrawlTime": null,
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "googleCanonical": null,
-      "userCanonical": null,
-      "inspected_at": "2026-12-14T01:40:37.100Z"
+      "coverageState": "Duplicate, Google chose different canonical than user",
+      "lastCrawlTime": "2026-12-14T03:40:36Z",
+      "indexingState": "INDEXING_ALLOWED",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://heygetonmylevel.com/",
+      "userCanonical": "https://levels.time-2-read.com/",
+      "inspected_at": "2026-12-15T04:07:42.242Z"
     },
     {
       "url": "https://levels.time-2-read.com/curriculum",
@@ -44,7 +47,7 @@
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "googleCanonical": null,
       "userCanonical": null,
-      "inspected_at": "2026-12-14T01:40:37.126Z"
+      "inspected_at": "2026-12-15T04:07:42.305Z"
     },
     {
       "url": "https://levels.time-2-read.com/curriculum/early-elementary",
@@ -56,55 +59,55 @@
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "googleCanonical": null,
       "userCanonical": null,
-      "inspected_at": "2026-12-14T01:40:37.133Z"
+      "inspected_at": "2026-12-15T04:07:42.266Z"
     },
     {
       "url": "https://levels.time-2-read.com/curriculum/upper-elementary",
-      "verdict": "NEUTRAL",
-      "coverageState": "URL is unknown to Google",
-      "lastCrawlTime": null,
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "googleCanonical": null,
-      "userCanonical": null,
-      "inspected_at": "2026-12-14T01:40:37.146Z"
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "lastCrawlTime": "2026-12-14T11:05:43Z",
+      "indexingState": "INDEXING_ALLOWED",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://levels.time-2-read.com/curriculum/upper-elementary",
+      "userCanonical": "https://levels.time-2-read.com/curriculum/upper-elementary",
+      "inspected_at": "2026-12-15T04:07:42.247Z"
     },
     {
       "url": "https://levels.time-2-read.com/curriculum/middle-school",
-      "verdict": "NEUTRAL",
-      "coverageState": "URL is unknown to Google",
-      "lastCrawlTime": null,
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "googleCanonical": null,
-      "userCanonical": null,
-      "inspected_at": "2026-12-14T01:40:37.122Z"
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "lastCrawlTime": "2026-12-14T10:59:21Z",
+      "indexingState": "INDEXING_ALLOWED",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://levels.time-2-read.com/curriculum/middle-school",
+      "userCanonical": "https://levels.time-2-read.com/curriculum/middle-school",
+      "inspected_at": "2026-12-15T04:07:42.206Z"
     },
     {
       "url": "https://levels.time-2-read.com/curriculum/high-school",
-      "verdict": "NEUTRAL",
-      "coverageState": "URL is unknown to Google",
-      "lastCrawlTime": null,
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "googleCanonical": null,
-      "userCanonical": null,
-      "inspected_at": "2026-12-14T01:40:37.167Z"
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "lastCrawlTime": "2026-12-14T10:57:03Z",
+      "indexingState": "INDEXING_ALLOWED",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://levels.time-2-read.com/curriculum/high-school",
+      "userCanonical": "https://levels.time-2-read.com/curriculum/high-school",
+      "inspected_at": "2026-12-15T04:07:42.390Z"
     },
     {
       "url": "https://levels.time-2-read.com/curriculum/college-adult",
-      "verdict": "NEUTRAL",
-      "coverageState": "URL is unknown to Google",
-      "lastCrawlTime": null,
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "googleCanonical": null,
-      "userCanonical": null,
-      "inspected_at": "2026-12-14T01:40:37.153Z"
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "lastCrawlTime": "2026-12-14T11:01:23Z",
+      "indexingState": "INDEXING_ALLOWED",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://levels.time-2-read.com/curriculum/college-adult",
+      "userCanonical": "https://levels.time-2-read.com/curriculum/college-adult",
+      "inspected_at": "2026-12-15T04:07:42.264Z"
     },
     {
       "url": "https://levels.time-2-read.com/about",
@@ -116,43 +119,43 @@
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "googleCanonical": null,
       "userCanonical": null,
-      "inspected_at": "2026-12-14T01:40:37.142Z"
+      "inspected_at": "2026-12-15T04:07:42.308Z"
     },
     {
       "url": "https://levels.time-2-read.com/install",
-      "verdict": "NEUTRAL",
-      "coverageState": "URL is unknown to Google",
-      "lastCrawlTime": null,
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "googleCanonical": null,
-      "userCanonical": null,
-      "inspected_at": "2026-12-14T01:40:43.209Z"
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "lastCrawlTime": "2026-12-14T06:53:19Z",
+      "indexingState": "INDEXING_ALLOWED",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://levels.time-2-read.com/install",
+      "userCanonical": "https://levels.time-2-read.com/install",
+      "inspected_at": "2026-12-15T04:07:48.336Z"
     },
     {
       "url": "https://levels.time-2-read.com/privacy",
-      "verdict": "NEUTRAL",
-      "coverageState": "URL is unknown to Google",
-      "lastCrawlTime": null,
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "googleCanonical": null,
-      "userCanonical": null,
-      "inspected_at": "2026-12-14T01:40:43.211Z"
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "lastCrawlTime": "2026-12-14T03:53:26Z",
+      "indexingState": "INDEXING_ALLOWED",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://levels.time-2-read.com/privacy",
+      "userCanonical": "https://levels.time-2-read.com/privacy",
+      "inspected_at": "2026-12-15T04:07:48.357Z"
     },
     {
       "url": "https://levels.time-2-read.com/terms",
-      "verdict": "NEUTRAL",
-      "coverageState": "URL is unknown to Google",
-      "lastCrawlTime": null,
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "googleCanonical": null,
-      "userCanonical": null,
-      "inspected_at": "2026-12-14T01:40:43.225Z"
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "lastCrawlTime": "2026-12-14T04:16:41Z",
+      "indexingState": "INDEXING_ALLOWED",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://levels.time-2-read.com/terms",
+      "userCanonical": "https://levels.time-2-read.com/terms",
+      "inspected_at": "2026-12-15T04:07:48.390Z"
     }
   ]
 }
