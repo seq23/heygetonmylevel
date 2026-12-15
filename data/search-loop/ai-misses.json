@@ -91,6 +91,11 @@
       "at": "2026-12-14T01:40:40.641Z",
       "status": "could_not_tell",
       "reason": "Boss OS does not know learn.levels.time-2-read.com (HTTP 404)"
+    },
+    {
+      "at": "2026-12-15T08:57:25.854Z",
+      "status": "could_not_tell",
+      "reason": "Boss OS does not know learn.levels.time-2-read.com (HTTP 404)"
     }
   ]
 }
