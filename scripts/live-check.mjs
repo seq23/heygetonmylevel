@@ -12,7 +12,8 @@
  * TWO TIERS, because this site is published BY HAND from Lovable, outside GitHub Actions.
  *
  *   Invariants are hard failures, whatever is published: robots.txt and sitemap.xml answer and
- *   are not redirected, every sitemap URL answers 200 without a redirect, the icons / og image /
+ *   are not redirected, the sitemap matches the deployed prerender route list, every route
+ *   answers 200 without a redirect, the icons / og image /
  *   manifest / IndexNow key / Search Console file answer, http and www reach the canonical host,
  *   and every page carries a parsable Organization and WebSite node, a title and a description.
  *
@@ -39,7 +40,6 @@ const UA = `Mozilla/5.0 (compatible; heygetonmylevel-live-check/1.0; +${APP})`;
 const MAX_BUILD_AGE_DAYS = 45;
 /** Every build from 3 Nov 2026 writes x-build-date; after this date its absence is a fault. */
 const STAMP_REQUIRED_FROM = "2026-12-01";
-const SAMPLE = 12;
 
 const problems = [];
 const waiting = [];
@@ -108,6 +108,29 @@ export function liveBuildState(html, { now = Date.now(), builtAt = null } = {}) 
   return { state: "current", age };
 }
 
+function sitemapCoverage(xml, expected, onProblem) {
+  const listed = new Set();
+  for (const match of xml.matchAll(/<loc>([^<]*)<\/loc>/g)) {
+    const url = match[1].trim();
+    if (listed.has(url)) onProblem(`sitemap.xml repeats ${url}`);
+    else if (!expected.has(url)) onProblem(`sitemap.xml lists unexpected URL ${url}`);
+    listed.add(url);
+  }
+  for (const url of expected) {
+    if (!listed.has(url)) onProblem(`sitemap.xml is missing ${url}`);
+  }
+}
+
+function routeUrls(body, origin) {
+  let routes;
+  try { routes = JSON.parse(body); } catch { return null; }
+  if (!Array.isArray(routes) || !routes.includes("/") || new Set(routes).size !== routes.length) return null;
+  if (routes.some((route) => typeof route !== "string" || !route.startsWith("/") ||
+    !URL.canParse(origin + route) || new URL(origin + route).origin !== origin ||
+    new URL(origin + route).pathname !== route || /[?#]/.test(route))) return null;
+  return new Set(routes.map((route) => origin + route));
+}
+
 async function main() {
   if (process.argv.includes("--self-test")) return selfTest();
   const hostArg = process.argv.indexOf("--host");
@@ -121,9 +144,10 @@ async function main() {
   if (robots && /^\s*Disallow:\s*\/\s*$/im.test(robots.body)) fail("robots.txt disallows the whole site");
 
   const sitemap = await mustAnswer(`${origin}/sitemap.xml`, "sitemap.xml");
-  const locs = sitemap ? [...sitemap.body.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim()) : [];
-  if (sitemap && locs.length < 10) fail(`sitemap.xml lists ${locs.length} URLs (expected at least 10)`);
-  for (const u of locs) if (new URL(u).hostname.replace(/^www\./, "") !== host.replace(/^www\./, "")) fail(`sitemap.xml lists ${u}, which is not on ${host}`);
+  const manifest = await mustAnswer(`${origin}/prerender-routes.json`, "prerender route list");
+  const expected = manifest && routeUrls(manifest.body, origin);
+  if (manifest && !expected) fail("prerender-routes.json is not a valid list of distinct site paths including /");
+  if (sitemap && expected) sitemapCoverage(sitemap.body, expected, fail);
 
   // ── Static surfaces the build ships ──────────────────────────────────────────
   // ── The homepage, and which build is actually out there ──────────────────────
@@ -139,11 +163,10 @@ async function main() {
     else await_publish(`AWAITING_PUBLISH ${what}: ${why} (${live.why})`);
   };
 
-  const pages = [`${origin}/`, ...locs.filter((u) => u !== `${origin}/`).slice(0, SAMPLE - 1)];
-  for (const url of pages) {
+  for (const url of expected ?? [`${origin}/`]) {
     const r = url === `${origin}/` ? home : await get(url);
     const where = new URL(url).pathname;
-    if (!r.ok) { fail(`sitemap URL ${url} answered ${r.status || r.error}${r.location ? ` -> ${r.location}` : ""}`); continue; }
+    if (r.status !== 200) { fail(`sitemap URL ${url} answered ${r.status || r.error}${r.location ? ` -> ${r.location}` : ""}`); continue; }
     const nodes = jsonLdNodes(r.body);
     if (nodes.some((n) => n.__unparsable)) fail(`${where}: a JSON-LD block does not parse`);
     const org = nodes.find((n) => typesOf(n).some((t) => /Organization/.test(t)));
@@ -242,6 +265,23 @@ function selfTest() {
   const stampFree = buildAgeDays("<html><head></head></html>");
   console.log(`${stampFree === null ? "ok  " : "FAIL"} a page with no stamp has no age (${stampFree})`);
   if (stampFree !== null) bad += 1;
+  const origin = "https://example.com";
+  const routes = ["/", ...Array.from({ length: 12 }, (_, index) => `/page-${index + 1}`)];
+  const expected = routeUrls(JSON.stringify(routes), origin);
+  const urls = routes.map((route) => origin + route);
+  const coverageCases = [
+    ["a complete sitemap passes", urls, []],
+    ["a missing page fails even above the old minimum", urls.slice(0, -1), [`sitemap.xml is missing ${urls.at(-1)}`]],
+    ["a duplicate cannot replace a missing page", [urls[0], ...urls.slice(0, -1)], [`sitemap.xml repeats ${urls[0]}`, `sitemap.xml is missing ${urls.at(-1)}`]],
+    ["an unexpected URL fails", [...urls, "https://other.example/"], ["sitemap.xml lists unexpected URL https://other.example/"]],
+  ];
+  for (const [what, listed, want] of coverageCases) {
+    const issues = [];
+    sitemapCoverage(listed.map((url) => `<loc>${url}</loc>`).join(""), expected, (issue) => issues.push(issue));
+    const ok = JSON.stringify(issues) === JSON.stringify(want);
+    console.log(`${ok ? "ok  " : "FAIL"} ${what}`);
+    if (!ok) bad += 1;
+  }
   if (bad) { console.error(`live-check --self-test: ${bad} case(s) failed`); process.exit(1); }
   console.log("live-check --self-test: every case behaved");
 }
