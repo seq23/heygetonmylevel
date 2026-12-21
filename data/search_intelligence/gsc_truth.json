@@ -2,24 +2,57 @@
   "schema_version": "1.0",
   "truth_source": "google_search_console_search_analytics",
   "property": "https://levels.time-2-read.com/",
-  "collected_at": "2026-12-15T04:07:34.613Z",
+  "collected_at": "2026-12-21T17:19:16.489Z",
   "state": "OK",
   "named_stop": null,
   "window": {
-    "start_date": "2026-11-15",
-    "end_date": "2026-12-12",
+    "start_date": "2026-11-21",
+    "end_date": "2026-12-18",
     "days": 28
   },
   "totals": {
     "clicks": 0,
-    "impressions": 0,
+    "impressions": 11,
     "ctr": 0,
-    "position": 0
+    "position": 32.36
   },
-  "row_count": 0,
-  "query_count": 0,
-  "page_count": 0,
-  "attributed_impressions": 0,
+  "row_count": 4,
+  "query_count": 4,
+  "page_count": 4,
+  "attributed_impressions": 6,
   "truth_boundary": "Rows are query x page for the window. Search Console withholds anonymised queries from query rows, so attributed_impressions is below totals.impressions; the property total is the headline number.",
-  "rows": []
+  "rows": [
+    {
+      "query": "college level reading",
+      "page": "https://levels.time-2-read.com/curriculum/college-adult",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 66.5
+    },
+    {
+      "query": "high school english curriculum",
+      "page": "https://levels.time-2-read.com/curriculum/high-school",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "query": "middle school reading level",
+      "page": "https://levels.time-2-read.com/curriculum/middle-school",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 71
+    },
+    {
+      "query": "upper elementary reading",
+      "page": "https://levels.time-2-read.com/curriculum/upper-elementary",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    }
+  ]
 }

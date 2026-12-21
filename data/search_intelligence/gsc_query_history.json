@@ -690,6 +690,41 @@
         "position": 0
       },
       "queries": {}
+    },
+    {
+      "property": "https://levels.time-2-read.com/",
+      "start_date": "2026-11-21",
+      "end_date": "2026-12-18",
+      "days": 28,
+      "collected_at": "2026-12-21T17:19:16.489Z",
+      "totals": {
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 32.36
+      },
+      "queries": {
+        "college level reading": {
+          "impressions": 2,
+          "clicks": 0,
+          "position": 66.5
+        },
+        "high school english curriculum": {
+          "impressions": 2,
+          "clicks": 0,
+          "position": 5
+        },
+        "middle school reading level": {
+          "impressions": 1,
+          "clicks": 0,
+          "position": 71
+        },
+        "upper elementary reading": {
+          "impressions": 1,
+          "clicks": 0,
+          "position": 10
+        }
+      }
     }
   ]
 }
