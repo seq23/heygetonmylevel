@@ -1,8 +1,8 @@
 {
   "schema": "search-loop-week-v1",
-  "week": "2026-W51",
+  "week": "2026-W52",
   "site": "learn.levels.time-2-read.com",
-  "generated_at": "2026-12-20T16:21:04.972Z",
+  "generated_at": "2026-12-21T20:29:36.755Z",
   "state": "off",
   "published": 0,
   "indexed": 1,
@@ -61,9 +61,9 @@
     "new_candidates": [],
     "skipped": [],
     "rejected": [],
-    "could_not_tell": 7
+    "could_not_tell": 8
   },
   "comparison": "not read: FIND has not run since v1.16.0",
   "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/heygetonmylevel/actions/runs/50649492727"
+  "run_url": "https://github.com/seq23/heygetonmylevel/actions/runs/50891819656"
 }
