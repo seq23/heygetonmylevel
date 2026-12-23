@@ -1,8 +1,11 @@
 import React, { createContext, useContext, useState, useCallback, useEffect } from "react";
 import { supabase } from "@/integrations/supabase/client";
 
+import { makeSessionSecret } from "@/lib/sessionSecret";
+
 interface SessionData {
   id: string;
+  secret: string;
   readingLevel: number | null;
   assessmentTaken: boolean;
   currentPassageId: string | null;
@@ -38,13 +41,15 @@ export const SessionProvider: React.FC<{ children: React.ReactNode }> = ({ child
       // The browser may add a session but never read it back (RLS: insert-only),
       // so the id is generated here and is the only key to the session.
       const id = crypto.randomUUID();
-      const { error } = await supabase.from("sessions").insert({ id });
+      const { secret, hash } = await makeSessionSecret();
+      const { error } = await supabase.from("sessions").insert({ id, secret_hash: hash });
 
       if (error) throw error;
       const data = { id };
 
       const newSession: SessionData = {
         id: data.id,
+        secret,
         readingLevel: null,
         assessmentTaken: false,
         currentPassageId: null,
@@ -72,6 +77,7 @@ export const SessionProvider: React.FC<{ children: React.ReactNode }> = ({ child
     try {
       const { error } = await supabase.rpc("update_session", {
         session_uuid: session.id,
+        p_secret: session.secret,
         p_reading_level: level,
       });
 
@@ -90,6 +96,7 @@ export const SessionProvider: React.FC<{ children: React.ReactNode }> = ({ child
     try {
       const { error } = await supabase.rpc("update_session", {
         session_uuid: session.id,
+        p_secret: session.secret,
         p_assessment_taken: taken,
       });
 
@@ -155,10 +162,10 @@ export const SessionProvider: React.FC<{ children: React.ReactNode }> = ({ child
 
     try {
       // Update end time
-      await supabase.rpc("update_session", { session_uuid: session.id, p_end: true });
+      await supabase.rpc("update_session", { session_uuid: session.id, p_secret: session.secret, p_end: true });
 
       // Delete all session data (cascade will handle related records)
-      await supabase.rpc("delete_session_data", { session_uuid: session.id });
+      await supabase.rpc("delete_session_data", { session_uuid: session.id, p_secret: session.secret });
 
       localStorage.removeItem("currentSessionId");
       setSession(null);
@@ -180,16 +187,21 @@ export const SessionProvider: React.FC<{ children: React.ReactNode }> = ({ child
     const handleBeforeUnload = () => {
       if (session?.id) {
         // Attempt to delete session data when user leaves
-        navigator.sendBeacon?.(
-          `${import.meta.env.VITE_SUPABASE_URL}/rest/v1/rpc/delete_session_data`,
-          JSON.stringify({ session_uuid: session.id })
-        );
+        // A keepalive fetch, not sendBeacon: the call needs the apikey header and a JSON content
+        // type, which a beacon cannot set. The secret proves this browser owns the session.
+        const key = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY;
+        fetch(`${import.meta.env.VITE_SUPABASE_URL}/rest/v1/rpc/delete_session_data`, {
+          method: "POST",
+          keepalive: true,
+          headers: { "Content-Type": "application/json", apikey: key, Authorization: `Bearer ${key}` },
+          body: JSON.stringify({ session_uuid: session.id, p_secret: session.secret }),
+        }).catch(() => {});
       }
     };
 
     window.addEventListener("beforeunload", handleBeforeUnload);
     return () => window.removeEventListener("beforeunload", handleBeforeUnload);
-  }, [session?.id]);
+  }, [session?.id, session?.secret]);
 
   return (
     <SessionContext.Provider

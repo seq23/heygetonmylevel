@@ -35,9 +35,16 @@ async function asAnon<T>(pg: PGlite, fn: () => Promise<T>): Promise<T> {
 const row = async (pg: PGlite, id: string) =>
   (await pg.query<{ lvl: number | null; taken: boolean | null; ended: boolean }>(
     "SELECT selected_reading_level AS lvl, assessment_taken AS taken, end_time IS NOT NULL AS ended FROM sessions WHERE id = $1", [id])).rows[0];
-const start = (pg: PGlite, id: string) => asAnon(pg, () => pg.query("INSERT INTO sessions (id) VALUES ($1)", [id]));
+// The browser's secret: random, kept in memory; the database gets only its SHA-256 hex (20261223120000).
+const secrets = new Map<string, string>();
+const sha = async (s: string) => [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)))].map((b) => b.toString(16).padStart(2, "0")).join("");
+const start = async (pg: PGlite, id: string) => {
+  const secret = [...crypto.getRandomValues(new Uint8Array(32))].map((b) => b.toString(16).padStart(2, "0")).join("");
+  secrets.set(id, secret);
+  return await asAnon(pg, async () => pg.query("INSERT INTO sessions (id, secret_hash) VALUES ($1, $2)", [id, await sha(secret)]));
+};
 const update = (pg: PGlite, id: string, lvl: number | null, taken: boolean | null = null, end = false) =>
-  asAnon(pg, () => pg.query("SELECT update_session($1, $2, $3, $4)", [id, lvl, taken, end]));
+  asAnon(pg, () => pg.query("SELECT update_session($1, $2, $3, $4, $5)", [id, secrets.get(id), lvl, taken, end]));
 
 Deno.test("the new migration is in the replay (the test reads the real files)", () => {
   assert(files.includes(NEW), `${NEW} missing from supabase/migrations`);
@@ -105,7 +112,7 @@ Deno.test("an ended session cannot be changed or reopened", async () => {
 Deno.test("only anon, authenticated and service_role may call it; anon still cannot UPDATE the table", async () => {
   const pg = await db();
   const can = async (r: string) => (await pg.query<{ ok: boolean }>(
-    "SELECT has_function_privilege($1, 'public.update_session(uuid,integer,boolean,boolean)', 'EXECUTE') AS ok", [r])).rows[0].ok;
+    "SELECT has_function_privilege($1, 'public.update_session(uuid,text,integer,boolean,boolean)', 'EXECUTE') AS ok", [r])).rows[0].ok;
   for (const r of ["anon", "authenticated", "service_role"]) assert(await can(r), `${r} lost EXECUTE`);
   assertEquals(await can("stranger"), false, "PUBLIC still holds EXECUTE");
   const id = crypto.randomUUID();
@@ -121,7 +128,7 @@ Deno.test("the migration changes no existing rows", async () => {
     ('00000000-0000-4000-8000-000000000001', now() - interval '3 days', NULL, 40, false),
     ('00000000-0000-4000-8000-000000000002', now(), now(), 2, true),
     ('00000000-0000-4000-8000-000000000003', now(), NULL, NULL, NULL)`);
-  const snap = async () => JSON.stringify((await pg.query("SELECT * FROM sessions ORDER BY id")).rows);
+  const snap = async () => JSON.stringify((await pg.query("SELECT id, start_time, end_time, selected_reading_level, assessment_taken, created_at FROM sessions ORDER BY id")).rows);
   const before = await snap();
   for (const f of files.slice(at)) await pg.exec(Deno.readTextFileSync(new URL(f, DIR)));
   assertEquals(await snap(), before);
