@@ -11,6 +11,7 @@ import { ContentError, audienceFor, mathSource, readingSource, writingSource } f
 import { loadSubject } from "../src/levels/load.mjs";
 import { deviceVoice, readAloud } from "../src/levels/speech.mjs";
 import { rng } from "../content/levels/math-gen/lib.mjs";
+import { runCheck } from "../content/levels/writing-checks.mjs";
 
 const dir = new URL("../content/levels/", import.meta.url);
 const json = (path) => JSON.parse(readFileSync(new URL(path, dir), "utf8"));
@@ -273,4 +274,16 @@ test("the level screens have no way to store or send anything", () => {
     const code = readFileSync(new URL(file, src), "utf8");
     assert.doesNotMatch(code, /\bfetch\s*\(|XMLHttpRequest|sendBeacon|WebSocket|localStorage|sessionStorage|indexedDB|document\.cookie|supabase|functions\.invoke/i, file);
   }
+});
+
+test("a letter's sign-off is not the last sentence, and a missing end mark above it is still found", () => {
+  const ends = (t) => runCheck("endmarks", t);
+  assert.equal(ends("Dear Sam,\nCome to my house.\nFrom,\nAna"), true);
+  assert.equal(ends("Dear Sam,\nCome to my house.\n\nYour friend,\nAna Lee"), true);
+  assert.equal(ends("Dear Sam,\nCome to my house.\nLove, Ana"), true);
+  assert.equal(ends("Dear Sam,\nCome to my house.\nThank you\nAna"), true);
+  assert.equal(ends("Dear Sam,\nCome to my house\nFrom,\nAna"), false);
+  assert.equal(ends("Dear Sam,\nCome to my house\nLove, Ana"), false);
+  assert.equal(ends("I like red, blue"), false);
+  assert.equal(ends("From,\nAna"), false);
 });

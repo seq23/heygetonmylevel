@@ -5,11 +5,23 @@ const words = (t) => t.match(/[A-Za-zÀ-ÿ0-9'’-]+/g) ?? [];
 const paragraphs = (t) => t.split(/\n+/).map((p) => p.trim()).filter(Boolean);
 const has = (t, list) => list.some((w) => new RegExp(`(^|[^A-Za-z])${w}([^A-Za-z]|$)`, "i").test(t));
 
+// A letter's sign-off ("From," then a name, or "Love, Sam") is not a sentence and needs no end mark.
+const beforeSignOff = (t) => {
+  const lines = paragraphs(t);
+  const short = (l = "") => words(l).length <= 4 && !/[.!?]["'”’)]?$/.test(l);
+  const closing = (l) => /^(sincerely|thank you|thanks|regards|best|from|love|your)\b/i.test(l);
+  const [above = "", last = ""] = lines.slice(-2);
+  let drop = 0;
+  if (short(last) && closing(last) && last.includes(",")) drop = 1;
+  else if (short(last) && short(above) && (above.endsWith(",") || closing(above))) drop = 2;
+  return drop && lines.length > drop ? lines.slice(0, -drop).join("\n") : t;
+};
+
 export const checks = {
   // every sentence starts with a capital letter or a number
   capitals: (t) => sentences(t).length > 0 && sentences(t).every((s) => /^["'“‘(]?[A-Z0-9]/.test(s)),
   // the last sentence has an end mark
-  endmarks: (t) => /[.!?]["'”’)]?\s*$/.test(t),
+  endmarks: (t) => /[.!?]["'”’)]?\s*$/.test(beforeSignOff(t)),
   // the same word typed twice in a row
   norepeat: (t) => !/\b([A-Za-z]+)\s+\1\b/i.test(t),
   // at least N words / sentences / paragraphs
