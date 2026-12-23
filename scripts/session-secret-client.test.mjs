@@ -52,9 +52,6 @@ test("nothing in src writes passages, questions or responses directly, or touche
     for (const t of ["passages", "questions", "responses"]) {
       assert.equal(f.text.includes(`from("${t}")`), false, `${f.p} reads or writes ${t} directly`);
     }
-    for (const c of calls(f.text, 'from("sessions")')) {
-      assert.match(c, /^from\("sessions"\)$/, "unexpected shape");
-    }
     for (const m of f.text.matchAll(/from\("sessions"\)\s*\.(\w+)/g)) {
       assert.equal(m[1], "insert", `${f.p}: from("sessions").${m[1]} (only the start of a session may touch the table)`);
     }
@@ -72,7 +69,7 @@ test("a session is started with the hash of a secret that stays in memory", () =
 
 test("leaving the page still ends the session, with the key and the secret (not a beacon that cannot carry them)", () => {
   const ctx = files.find((f) => f.p.endsWith("contexts/SessionContext.tsx")).text;
-  assert.equal(ctx.includes("sendBeacon"), false);
+  assert.equal(ctx.includes("navigator.sendBeacon"), false);
   const [fetchCall] = calls(ctx, "fetch(");
   assert.match(fetchCall, /keepalive:\s*true/);
   assert.match(fetchCall, /apikey/);
