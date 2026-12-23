@@ -1,0 +1,1382 @@
+{
+ "language": "es",
+ "grade": 2,
+ "passages": [
+  {
+   "id": "es.r.g02.child.p01",
+   "grade": 2,
+   "audience": "child",
+   "title": "Un día de lluvia",
+   "kind": "story",
+   "source": "made up",
+   "text": "Hoy llueve en Valle Lindo. Clara quiere salir, así que busca su paraguas amarillo. Se pone las botas y una chamarra. En la calle, los charcos brillan. Clara brinca en uno y el agua salta por todos lados. Un sapo verde la mira desde una piedra. Clara lo saluda con la mano. Después de un rato, vuelve a casa mojada y contenta.",
+   "questions": [
+    {
+     "id": "es.r.g02.child.p01.q1",
+     "skill": "reading.g02.m1.s1",
+     "difficulty": 1.7,
+     "question": "¿Qué palabra tiene una «h» que no suena?",
+     "why": "En «Hoy», la primera letra, la h, no suena.",
+     "choices": [
+      {
+       "text": "Clara",
+       "correct": false
+      },
+      {
+       "text": "botas",
+       "correct": false
+      },
+      {
+       "text": "Hoy",
+       "correct": true
+      },
+      {
+       "text": "piedra",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.child.p01.q2",
+     "skill": "reading.g02.m2.s1",
+     "difficulty": 2,
+     "question": "¿Qué palabra del cuento está formada por dos palabras?",
+     "why": "«Paraguas» se forma con «para» y «aguas».",
+     "choices": [
+      {
+       "text": "amarillo",
+       "correct": false
+      },
+      {
+       "text": "chamarra",
+       "correct": false
+      },
+      {
+       "text": "piedra",
+       "correct": false
+      },
+      {
+       "text": "paraguas",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.child.p01.q3",
+     "skill": "reading.g02.m3.s1",
+     "difficulty": 2,
+     "question": "¿De qué trata el cuento?",
+     "why": "El cuento dice que llueve y cuenta lo que hace Clara.",
+     "choices": [
+      {
+       "text": "De un sapo que aprende a nadar",
+       "correct": false
+      },
+      {
+       "text": "De cómo limpiar unas botas",
+       "correct": false
+      },
+      {
+       "text": "De Clara en un día de lluvia",
+       "correct": true
+      },
+      {
+       "text": "De un viaje a la playa",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g02.child.p02",
+   "grade": 2,
+   "audience": "child",
+   "title": "La ensalada de frutas",
+   "kind": "story",
+   "source": "made up",
+   "text": "Bruno y su abuela hacen una ensalada de frutas. Primero lavan las fresas y las uvas. Luego la abuela corta un melón. Después, Bruno pela dos plátanos con mucho cuidado. Al final, ponen todo en un plato grande y lo mezclan con una cuchara. ¡Se ve muy rica!",
+   "questions": [
+    {
+     "id": "es.r.g02.child.p02.q1",
+     "skill": "reading.g02.m4.s1",
+     "difficulty": 1.7,
+     "question": "¿Qué hacen Bruno y su abuela antes de cortar el melón?",
+     "why": "El cuento dice «Primero lavan las fresas y las uvas. Luego la abuela corta un melón».",
+     "choices": [
+      {
+       "text": "Pelan los plátanos",
+       "correct": false
+      },
+      {
+       "text": "Mezclan todo con la cuchara",
+       "correct": false
+      },
+      {
+       "text": "Lavan las fresas y las uvas",
+       "correct": true
+      },
+      {
+       "text": "Se comen la ensalada",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.child.p02.q2",
+     "skill": "reading.g02.m1.s2",
+     "difficulty": 2,
+     "question": "¿Qué palabra tiene dos vocales juntas en la misma sílaba?",
+     "why": "En «abuela», la u y la e suenan juntas: a-bue-la.",
+     "choices": [
+      {
+       "text": "melón",
+       "correct": false
+      },
+      {
+       "text": "abuela",
+       "correct": true
+      },
+      {
+       "text": "dos",
+       "correct": false
+      },
+      {
+       "text": "plato",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.child.p02.q3",
+     "skill": "reading.g02.m2.s2",
+     "difficulty": 2,
+     "question": "¿Cómo se divide en sílabas la palabra «plato»?",
+     "why": "La p y la l van juntas en la primera sílaba: pla-to.",
+     "choices": [
+      {
+       "text": "pl-ato",
+       "correct": false
+      },
+      {
+       "text": "p-la-to",
+       "correct": false
+      },
+      {
+       "text": "plat-o",
+       "correct": false
+      },
+      {
+       "text": "pla-to",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g02.child.p03",
+   "grade": 2,
+   "audience": "child",
+   "title": "El globo perdido",
+   "kind": "story",
+   "source": "made up",
+   "text": "Renata tiene un globo rojo. Lo lleva al parque atado con un hilo. De pronto, el hilo se le suelta y el globo sube hasta la rama de un árbol. Renata no puede alcanzarlo. Su hermano Raúl trae una escoba larga. Con mucho cuidado, engancha el hilo y baja el globo. Renata le da un fuerte abrazo.",
+   "questions": [
+    {
+     "id": "es.r.g02.child.p03.q1",
+     "skill": "reading.g02.m3.s2",
+     "difficulty": 2,
+     "question": "¿Cuál es la idea principal del cuento?",
+     "why": "Casi todo el cuento habla del globo atorado y de cómo Raúl lo baja.",
+     "choices": [
+      {
+       "text": "Raúl ayuda a Renata a bajar su globo",
+       "correct": true
+      },
+      {
+       "text": "Renata compra una escoba nueva",
+       "correct": false
+      },
+      {
+       "text": "Raúl aprende a volar un globo",
+       "correct": false
+      },
+      {
+       "text": "Los árboles del parque son muy altos",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.child.p03.q2",
+     "skill": "reading.g02.m4.s2",
+     "difficulty": 1.7,
+     "question": "¿Cuál es el problema de Renata?",
+     "why": "El cuento dice que el globo sube hasta una rama y Renata no puede alcanzarlo.",
+     "choices": [
+      {
+       "text": "Su globo queda en la rama de un árbol",
+       "correct": true
+      },
+      {
+       "text": "No encuentra a su hermano",
+       "correct": false
+      },
+      {
+       "text": "Se le rompe la escoba",
+       "correct": false
+      },
+      {
+       "text": "No la dejan ir al parque",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.child.p03.q3",
+     "skill": "reading.g02.m1.s3",
+     "difficulty": 2,
+     "question": "¿Qué palabra tiene el sonido «br»?",
+     "why": "«Abrazo» tiene «br»: a-bra-zo.",
+     "choices": [
+      {
+       "text": "globo",
+       "correct": false
+      },
+      {
+       "text": "abrazo",
+       "correct": true
+      },
+      {
+       "text": "hermano",
+       "correct": false
+      },
+      {
+       "text": "parque",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g02.child.p04",
+   "grade": 2,
+   "audience": "child",
+   "title": "El perro de Chela",
+   "kind": "story",
+   "source": "made up",
+   "text": "El perro de Chela se llama Trueno. Una tarde, Trueno llegó a la sala lleno de lodo. Dejó huellas en todo el piso. Chela llenó una tina con agua tibia y lo bañó con jabón. Trueno se sacudió y mojó a todos. Después, Chela lo secó con una toalla azul. Ahora Trueno está limpio y duerme en su cama.",
+   "questions": [
+    {
+     "id": "es.r.g02.child.p04.q1",
+     "skill": "reading.g02.m2.s3",
+     "difficulty": 1.7,
+     "question": "¿Qué palabra dice algo que ya pasó?",
+     "why": "«Bañó» dice que la acción ya ocurrió.",
+     "choices": [
+      {
+       "text": "bañó",
+       "correct": true
+      },
+      {
+       "text": "bañar",
+       "correct": false
+      },
+      {
+       "text": "bañará",
+       "correct": false
+      },
+      {
+       "text": "baña",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.child.p04.q2",
+     "skill": "reading.g02.m3.s3",
+     "difficulty": 2,
+     "question": "¿De qué color es la toalla?",
+     "why": "El cuento dice «lo secó con una toalla azul».",
+     "choices": [
+      {
+       "text": "Verde",
+       "correct": false
+      },
+      {
+       "text": "Roja",
+       "correct": false
+      },
+      {
+       "text": "Azul",
+       "correct": true
+      },
+      {
+       "text": "Blanca",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.child.p04.q3",
+     "skill": "reading.g02.m4.s3",
+     "difficulty": 2.3,
+     "question": "¿Cómo resuelve Chela el problema del lodo?",
+     "why": "Chela llena una tina, baña a Trueno y lo seca.",
+     "choices": [
+      {
+       "text": "Baña a Trueno y lo seca",
+       "correct": true
+      },
+      {
+       "text": "Deja a Trueno en el patio",
+       "correct": false
+      },
+      {
+       "text": "Le pone botas a Trueno",
+       "correct": false
+      },
+      {
+       "text": "Pinta el piso de otro color",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g02.child.p05",
+   "grade": 2,
+   "audience": "child",
+   "title": "El jardín de Pepe",
+   "kind": "story",
+   "source": "made up",
+   "text": "Pepe cuida un jardín pequeño detrás de su casa. Allí crece un girasol más alto que él. También hay flores blancas y una planta de chile. Cada mañana, Pepe riega la tierra con una regadera verde. Mira si hay hojas secas y las quita. Las abejas visitan las flores y Pepe las observa de lejos.",
+   "questions": [
+    {
+     "id": "es.r.g02.child.p05.q1",
+     "skill": "reading.g02.m1.s1",
+     "difficulty": 2,
+     "question": "¿En qué palabra la «u» no suena?",
+     "why": "En «pequeño», la u va después de la q y no suena.",
+     "choices": [
+      {
+       "text": "cuida",
+       "correct": false
+      },
+      {
+       "text": "pequeño",
+       "correct": true
+      },
+      {
+       "text": "abuelo",
+       "correct": false
+      },
+      {
+       "text": "nube",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.child.p05.q2",
+     "skill": "reading.g02.m2.s1",
+     "difficulty": 2,
+     "question": "¿Qué palabra del cuento está formada por dos palabras?",
+     "why": "«Girasol» se forma con «gira» y «sol».",
+     "choices": [
+      {
+       "text": "jardín",
+       "correct": false
+      },
+      {
+       "text": "regadera",
+       "correct": false
+      },
+      {
+       "text": "girasol",
+       "correct": true
+      },
+      {
+       "text": "mañana",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.child.p05.q3",
+     "skill": "reading.g02.m3.s1",
+     "difficulty": 1.7,
+     "question": "¿De qué trata el cuento?",
+     "why": "El cuento empieza con «Pepe cuida un jardín pequeño» y sigue con ese tema.",
+     "choices": [
+      {
+       "text": "De cómo Pepe cuida su jardín",
+       "correct": true
+      },
+      {
+       "text": "De una abeja que se pierde",
+       "correct": false
+      },
+      {
+       "text": "De una receta con chile",
+       "correct": false
+      },
+      {
+       "text": "De un paseo por el río",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g02.child.p06",
+   "grade": 2,
+   "audience": "child",
+   "title": "La carpa en la sala",
+   "kind": "story",
+   "source": "made up",
+   "text": "Los primos Gael y Luz quieren acampar, pero está lloviendo. Entonces hacen una carpa en la sala. Primero juntan dos sillas. Después ponen una cobija encima. Luego meten almohadas y una linterna. Por último, se acuestan adentro y Gael lee un cuento de dragones. Luz se ríe cuando él hace voces raras.",
+   "questions": [
+    {
+     "id": "es.r.g02.child.p06.q1",
+     "skill": "reading.g02.m4.s1",
+     "difficulty": 1.7,
+     "question": "¿Qué hacen los primos primero para armar la carpa?",
+     "why": "El cuento dice «Primero juntan dos sillas».",
+     "choices": [
+      {
+       "text": "Juntan dos sillas",
+       "correct": true
+      },
+      {
+       "text": "Ponen la cobija",
+       "correct": false
+      },
+      {
+       "text": "Meten las almohadas",
+       "correct": false
+      },
+      {
+       "text": "Leen un cuento",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.child.p06.q2",
+     "skill": "reading.g02.m1.s2",
+     "difficulty": 2,
+     "question": "¿Qué palabra tiene dos consonantes juntas en la misma sílaba, como «pl» o «br»?",
+     "why": "En «dragones», la d y la r suenan juntas: dra-go-nes.",
+     "choices": [
+      {
+       "text": "carpa",
+       "correct": false
+      },
+      {
+       "text": "almohadas",
+       "correct": false
+      },
+      {
+       "text": "dragones",
+       "correct": true
+      },
+      {
+       "text": "linterna",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.child.p06.q3",
+     "skill": "reading.g02.m2.s2",
+     "difficulty": 2.3,
+     "question": "¿Cómo se divide en sílabas la palabra «cobija»?",
+     "why": "«Cobija» tiene tres sílabas: co-bi-ja.",
+     "choices": [
+      {
+       "text": "cob-i-ja",
+       "correct": false
+      },
+      {
+       "text": "co-bij-a",
+       "correct": false
+      },
+      {
+       "text": "c-o-bija",
+       "correct": false
+      },
+      {
+       "text": "co-bi-ja",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g02.child.p07",
+   "grade": 2,
+   "audience": "child",
+   "title": "La llave de Memo",
+   "kind": "story",
+   "source": "made up",
+   "text": "Memo tiene una caja donde guarda sus carritos. La caja se abre con una llave chiquita. Un viernes, la llave no estaba. Memo buscó debajo de la cama y entre los libros. Su mamá le dijo que mirara en sus pantalones. ¡Allí estaba la llave, en la bolsa de atrás! Memo abrió la caja y jugó con sus carritos toda la tarde.",
+   "questions": [
+    {
+     "id": "es.r.g02.child.p07.q1",
+     "skill": "reading.g02.m3.s2",
+     "difficulty": 2,
+     "question": "¿Cuál es la idea principal del cuento?",
+     "why": "El cuento cuenta que la llave no estaba y que Memo la halló.",
+     "choices": [
+      {
+       "text": "Memo arma un carrito nuevo",
+       "correct": false
+      },
+      {
+       "text": "La mamá de Memo lava pantalones",
+       "correct": false
+      },
+      {
+       "text": "Memo ordena todos sus libros",
+       "correct": false
+      },
+      {
+       "text": "Memo pierde su llave y la encuentra",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.child.p07.q2",
+     "skill": "reading.g02.m4.s2",
+     "difficulty": 1.7,
+     "question": "¿Cuál es el problema de Memo?",
+     "why": "El cuento dice «la llave no estaba».",
+     "choices": [
+      {
+       "text": "Se le rompe un carrito",
+       "correct": false
+      },
+      {
+       "text": "No encuentra la llave de su caja",
+       "correct": true
+      },
+      {
+       "text": "No sabe leer sus libros",
+       "correct": false
+      },
+      {
+       "text": "La cama es muy pequeña",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.child.p07.q3",
+     "skill": "reading.g02.m1.s3",
+     "difficulty": 2,
+     "question": "¿En qué palabra la «r» suena fuerte, como en «perro»?",
+     "why": "«Carritos» lleva «rr», que suena fuerte.",
+     "choices": [
+      {
+       "text": "libros",
+       "correct": false
+      },
+      {
+       "text": "pero",
+       "correct": false
+      },
+      {
+       "text": "carritos",
+       "correct": true
+      },
+      {
+       "text": "tarde",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g02.child.p08",
+   "grade": 2,
+   "audience": "child",
+   "title": "El pastel caído",
+   "kind": "story",
+   "source": "made up",
+   "text": "Tere y su tío hornearon un pastel para el cumpleaños de la abuela. Cuando Tere lo llevaba a la mesa, tropezó con un juguete. Un lado del pastel quedó aplastado. Tere casi llora. Su tío le dijo: «Tengo una idea». Cubrieron el lado roto con fresas y crema. La abuela dijo que era el pastel más bonito del mundo.",
+   "questions": [
+    {
+     "id": "es.r.g02.child.p08.q1",
+     "skill": "reading.g02.m2.s3",
+     "difficulty": 1.7,
+     "question": "¿Qué palabra dice algo que ya pasó?",
+     "why": "«Tropezó» dice que la acción ya ocurrió.",
+     "choices": [
+      {
+       "text": "tropezar",
+       "correct": false
+      },
+      {
+       "text": "tropezó",
+       "correct": true
+      },
+      {
+       "text": "tropieza",
+       "correct": false
+      },
+      {
+       "text": "tropezará",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.child.p08.q2",
+     "skill": "reading.g02.m3.s3",
+     "difficulty": 2,
+     "question": "¿Con qué tropezó Tere?",
+     "why": "El cuento dice «tropezó con un juguete».",
+     "choices": [
+      {
+       "text": "Con una silla",
+       "correct": false
+      },
+      {
+       "text": "Con el gato",
+       "correct": false
+      },
+      {
+       "text": "Con un zapato",
+       "correct": false
+      },
+      {
+       "text": "Con un juguete",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.child.p08.q3",
+     "skill": "reading.g02.m4.s3",
+     "difficulty": 2.3,
+     "question": "¿Cómo arreglan el pastel?",
+     "why": "El cuento dice «Cubrieron el lado roto con fresas y crema».",
+     "choices": [
+      {
+       "text": "Hornean otro pastel",
+       "correct": false
+      },
+      {
+       "text": "Cubren el lado roto con fresas y crema",
+       "correct": true
+      },
+      {
+       "text": "Compran uno en una tienda",
+       "correct": false
+      },
+      {
+       "text": "Sirven solo galletas",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g02.adult.p01",
+   "grade": 2,
+   "audience": "adult",
+   "title": "La hora del almuerzo",
+   "kind": "story",
+   "source": "made up",
+   "text": "Héctor trabaja en una tienda de plantas. Al mediodía, sale a comer en una banca. Trae arroz con frijoles en un recipiente azul. Mientras come, habla con su compañera Berta. Ella le cuenta que su hijo ya sabe andar en bicicleta. Héctor se ríe y le muestra una foto de su huerto. Luego los dos vuelven a regar las plantas.",
+   "questions": [
+    {
+     "id": "es.r.g02.adult.p01.q1",
+     "skill": "reading.g02.m1.s1",
+     "difficulty": 1.7,
+     "question": "¿Qué palabra tiene una «h» que no suena?",
+     "why": "En «huerto», la primera letra, la h, no suena.",
+     "choices": [
+      {
+       "text": "compañera",
+       "correct": false
+      },
+      {
+       "text": "banca",
+       "correct": false
+      },
+      {
+       "text": "azul",
+       "correct": false
+      },
+      {
+       "text": "huerto",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.adult.p01.q2",
+     "skill": "reading.g02.m2.s1",
+     "difficulty": 2,
+     "question": "¿Qué palabra del cuento está formada por dos palabras?",
+     "why": "«Mediodía» se forma con «medio» y «día».",
+     "choices": [
+      {
+       "text": "mediodía",
+       "correct": true
+      },
+      {
+       "text": "recipiente",
+       "correct": false
+      },
+      {
+       "text": "compañera",
+       "correct": false
+      },
+      {
+       "text": "bicicleta",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.adult.p01.q3",
+     "skill": "reading.g02.m3.s1",
+     "difficulty": 2,
+     "question": "¿De qué trata el cuento?",
+     "why": "El cuento habla de lo que Héctor hace a la hora de comer.",
+     "choices": [
+      {
+       "text": "De una carrera de bicicletas",
+       "correct": false
+      },
+      {
+       "text": "De cómo cocinar frijoles",
+       "correct": false
+      },
+      {
+       "text": "Del almuerzo de Héctor en el trabajo",
+       "correct": true
+      },
+      {
+       "text": "De la compra de una banca",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g02.adult.p02",
+   "grade": 2,
+   "audience": "adult",
+   "title": "Un mueble nuevo",
+   "kind": "story",
+   "source": "made up",
+   "text": "Adela compró un librero para su sala. Venía en una caja plana. Primero sacó todas las piezas. Luego leyó las instrucciones con calma. Después unió los lados con tornillos. Al final, puso las tablas y colocó sus libros. Tardó una hora, pero quedó muy derecho. Su gato se subió enseguida a la tabla de arriba.",
+   "questions": [
+    {
+     "id": "es.r.g02.adult.p02.q1",
+     "skill": "reading.g02.m4.s1",
+     "difficulty": 1.7,
+     "question": "¿Qué hizo Adela justo después de sacar las piezas?",
+     "why": "El cuento dice «Primero sacó todas las piezas. Luego leyó las instrucciones».",
+     "choices": [
+      {
+       "text": "Puso los libros",
+       "correct": false
+      },
+      {
+       "text": "Leyó las instrucciones",
+       "correct": true
+      },
+      {
+       "text": "Unió los lados",
+       "correct": false
+      },
+      {
+       "text": "Colocó las tablas",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.adult.p02.q2",
+     "skill": "reading.g02.m1.s2",
+     "difficulty": 2,
+     "question": "¿Qué palabra tiene dos vocales juntas en la misma sílaba?",
+     "why": "En «piezas», la i y la e suenan juntas: pie-zas.",
+     "choices": [
+      {
+       "text": "caja",
+       "correct": false
+      },
+      {
+       "text": "sala",
+       "correct": false
+      },
+      {
+       "text": "gato",
+       "correct": false
+      },
+      {
+       "text": "piezas",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.adult.p02.q3",
+     "skill": "reading.g02.m2.s2",
+     "difficulty": 2,
+     "question": "¿Cómo se divide en sílabas la palabra «tabla»?",
+     "why": "La b y la l van juntas: ta-bla.",
+     "choices": [
+      {
+       "text": "tab-la",
+       "correct": false
+      },
+      {
+       "text": "t-abla",
+       "correct": false
+      },
+      {
+       "text": "tabl-a",
+       "correct": false
+      },
+      {
+       "text": "ta-bla",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g02.adult.p03",
+   "grade": 2,
+   "audience": "adult",
+   "title": "La ropa en el balcón",
+   "kind": "story",
+   "source": "made up",
+   "text": "Ramón lavó sus camisas y las colgó en el balcón. Más tarde, el cielo se puso gris. Él estaba en el trabajo y no podía volver. Entonces le escribió a su vecina Gloria. Ella tiene una copia de la llave. Gloria entró, metió las camisas en una canasta y cerró la puerta. Cuando empezó a llover, la ropa ya estaba seca y guardada.",
+   "questions": [
+    {
+     "id": "es.r.g02.adult.p03.q1",
+     "skill": "reading.g02.m3.s2",
+     "difficulty": 2,
+     "question": "¿Cuál es la idea principal del cuento?",
+     "why": "El cuento trata de la ropa en el balcón y de la ayuda de Gloria.",
+     "choices": [
+      {
+       "text": "Ramón compra camisas grises",
+       "correct": false
+      },
+      {
+       "text": "Gloria busca un trabajo nuevo",
+       "correct": false
+      },
+      {
+       "text": "Gloria ayuda a Ramón a salvar su ropa de la lluvia",
+       "correct": true
+      },
+      {
+       "text": "Ramón aprende a lavar una canasta",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.adult.p03.q2",
+     "skill": "reading.g02.m4.s2",
+     "difficulty": 1.7,
+     "question": "¿Cuál es el problema de Ramón?",
+     "why": "El cuento dice que el cielo se puso gris y que él no podía volver.",
+     "choices": [
+      {
+       "text": "Va a llover y él no puede volver",
+       "correct": true
+      },
+      {
+       "text": "Perdió la llave de su vecina",
+       "correct": false
+      },
+      {
+       "text": "Sus camisas le quedan chicas",
+       "correct": false
+      },
+      {
+       "text": "No tiene dónde colgar la ropa",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.adult.p03.q3",
+     "skill": "reading.g02.m1.s3",
+     "difficulty": 2,
+     "question": "¿Qué palabra tiene el sonido «gr»?",
+     "why": "«Gris» empieza con «gr».",
+     "choices": [
+      {
+       "text": "gris",
+       "correct": true
+      },
+      {
+       "text": "colgó",
+       "correct": false
+      },
+      {
+       "text": "Gloria",
+       "correct": false
+      },
+      {
+       "text": "guardada",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g02.adult.p04",
+   "grade": 2,
+   "audience": "adult",
+   "title": "Nota para Iván",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Iván: Ayer llegó una caja para ti. La puse junto a la puerta. También regué tus plantas y cerré la ventana del baño, porque estaba lloviendo mucho. El pan que dejaste se puso duro, así que hice pan tostado. Si necesitas algo del mercado, avísame antes de las cuatro. Tu prima, Celia",
+   "questions": [
+    {
+     "id": "es.r.g02.adult.p04.q1",
+     "skill": "reading.g02.m2.s3",
+     "difficulty": 1.7,
+     "question": "¿Qué palabra dice algo que está pasando en ese momento?",
+     "why": "«Lloviendo» dice que la acción está ocurriendo.",
+     "choices": [
+      {
+       "text": "llovió",
+       "correct": false
+      },
+      {
+       "text": "lloverá",
+       "correct": false
+      },
+      {
+       "text": "lloviendo",
+       "correct": true
+      },
+      {
+       "text": "llover",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.adult.p04.q2",
+     "skill": "reading.g02.m3.s3",
+     "difficulty": 2,
+     "question": "¿Dónde puso Celia la caja?",
+     "why": "La nota dice «La puse junto a la puerta».",
+     "choices": [
+      {
+       "text": "Debajo de la ventana",
+       "correct": false
+      },
+      {
+       "text": "Junto a la puerta",
+       "correct": true
+      },
+      {
+       "text": "Sobre la mesa",
+       "correct": false
+      },
+      {
+       "text": "En el baño",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.adult.p04.q3",
+     "skill": "reading.g02.m4.s3",
+     "difficulty": 2.3,
+     "question": "¿Qué hizo Celia con el pan duro?",
+     "why": "La nota dice «así que hice pan tostado».",
+     "choices": [
+      {
+       "text": "Lo dejó en la caja",
+       "correct": false
+      },
+      {
+       "text": "Lo llevó al mercado",
+       "correct": false
+      },
+      {
+       "text": "Se lo dio a las aves",
+       "correct": false
+      },
+      {
+       "text": "Pan tostado",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g02.adult.p05",
+   "grade": 2,
+   "audience": "adult",
+   "title": "El rompecabezas",
+   "kind": "story",
+   "source": "made up",
+   "text": "Los sábados, Olga arma un rompecabezas con su papá. Este tiene un barco, muchas nubes y un faro. Primero buscan las piezas de las orillas. El papá junta las azules porque son del mar. Olga prefiere las del barco. A veces pasan varios minutos sin hablar. Cuando ponen la última pieza, él prepara chocolate caliente.",
+   "questions": [
+    {
+     "id": "es.r.g02.adult.p05.q1",
+     "skill": "reading.g02.m1.s1",
+     "difficulty": 1.7,
+     "question": "¿En qué palabra la «u» no suena?",
+     "why": "En «porque», la u va después de la q y no suena.",
+     "choices": [
+      {
+       "text": "nubes",
+       "correct": false
+      },
+      {
+       "text": "porque",
+       "correct": true
+      },
+      {
+       "text": "cuando",
+       "correct": false
+      },
+      {
+       "text": "última",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.adult.p05.q2",
+     "skill": "reading.g02.m2.s1",
+     "difficulty": 2,
+     "question": "¿Qué palabra del cuento está formada por dos palabras?",
+     "why": "«Rompecabezas» se forma con «rompe» y «cabezas».",
+     "choices": [
+      {
+       "text": "chocolate",
+       "correct": false
+      },
+      {
+       "text": "rompecabezas",
+       "correct": true
+      },
+      {
+       "text": "caliente",
+       "correct": false
+      },
+      {
+       "text": "orillas",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.adult.p05.q3",
+     "skill": "reading.g02.m3.s1",
+     "difficulty": 2,
+     "question": "¿De qué trata el cuento?",
+     "why": "El cuento dice que Olga arma un rompecabezas con su papá.",
+     "choices": [
+      {
+       "text": "De Olga y su papá armando un rompecabezas",
+       "correct": true
+      },
+      {
+       "text": "De un viaje en barco",
+       "correct": false
+      },
+      {
+       "text": "De cómo hacer chocolate",
+       "correct": false
+      },
+      {
+       "text": "De una tormenta en el mar",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g02.adult.p06",
+   "grade": 2,
+   "audience": "adult",
+   "title": "Pan de plátano",
+   "kind": "story",
+   "source": "made up",
+   "text": "Sonia tiene tres plátanos muy maduros. Decide hacer pan. Primero aplasta los plátanos en un tazón. Después agrega huevos y aceite. Luego mezcla la harina con una cuchara grande. Al final, pone la masa en un molde y la mete al horno. La cocina huele tan bien que sus hijos llegan a preguntar cuándo estará listo.",
+   "questions": [
+    {
+     "id": "es.r.g02.adult.p06.q1",
+     "skill": "reading.g02.m4.s1",
+     "difficulty": 1.7,
+     "question": "¿Qué hace Sonia primero?",
+     "why": "El cuento dice «Primero aplasta los plátanos en un tazón».",
+     "choices": [
+      {
+       "text": "Agrega los huevos",
+       "correct": false
+      },
+      {
+       "text": "Mezcla la harina",
+       "correct": false
+      },
+      {
+       "text": "Aplasta los plátanos",
+       "correct": true
+      },
+      {
+       "text": "Mete el molde al horno",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.adult.p06.q2",
+     "skill": "reading.g02.m1.s2",
+     "difficulty": 2,
+     "question": "¿Qué palabra tiene dos consonantes juntas en la misma sílaba, como «pl» o «br»?",
+     "why": "En «grande», la g y la r suenan juntas: gran-de.",
+     "choices": [
+      {
+       "text": "molde",
+       "correct": false
+      },
+      {
+       "text": "tazón",
+       "correct": false
+      },
+      {
+       "text": "harina",
+       "correct": false
+      },
+      {
+       "text": "grande",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.adult.p06.q3",
+     "skill": "reading.g02.m2.s2",
+     "difficulty": 2.3,
+     "question": "¿Cómo se divide en sílabas la palabra «cuchara»?",
+     "why": "La «ch» no se separa: cu-cha-ra.",
+     "choices": [
+      {
+       "text": "cu-cha-ra",
+       "correct": true
+      },
+      {
+       "text": "cuc-ha-ra",
+       "correct": false
+      },
+      {
+       "text": "cu-ch-ara",
+       "correct": false
+      },
+      {
+       "text": "cuch-a-ra",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g02.adult.p07",
+   "grade": 2,
+   "audience": "adult",
+   "title": "El primer turno",
+   "kind": "story",
+   "source": "made up",
+   "text": "Hoy es el primer día de Darío en la cafetería. Está nervioso porque no sabe usar la máquina de café. Su compañera Irma le muestra cada botón despacio. Darío anota los pasos en una libreta pequeña. El primer café le sale con demasiada espuma. El segundo queda mejor. Al cerrar, Irma le dice que aprendió muy rápido.",
+   "questions": [
+    {
+     "id": "es.r.g02.adult.p07.q1",
+     "skill": "reading.g02.m3.s2",
+     "difficulty": 2,
+     "question": "¿Cuál es la idea principal del cuento?",
+     "why": "El cuento habla del primer día de Darío y de cómo Irma le enseña.",
+     "choices": [
+      {
+       "text": "Irma compra una libreta pequeña",
+       "correct": false
+      },
+      {
+       "text": "La cafetería cambia de máquina",
+       "correct": false
+      },
+      {
+       "text": "Darío cocina para su familia",
+       "correct": false
+      },
+      {
+       "text": "Darío aprende su nuevo trabajo con la ayuda de Irma",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.adult.p07.q2",
+     "skill": "reading.g02.m4.s2",
+     "difficulty": 1.7,
+     "question": "¿Cuál es el problema de Darío al empezar?",
+     "why": "El cuento dice que no sabe usar la máquina de café.",
+     "choices": [
+      {
+       "text": "Llega tarde a su turno",
+       "correct": false
+      },
+      {
+       "text": "No sabe usar la máquina de café",
+       "correct": true
+      },
+      {
+       "text": "Pierde su libreta",
+       "correct": false
+      },
+      {
+       "text": "No conoce a Irma",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.adult.p07.q3",
+     "skill": "reading.g02.m1.s3",
+     "difficulty": 2,
+     "question": "¿En qué palabra la «r» suena fuerte, como en «perro»?",
+     "why": "La «r» al principio de «rápido» suena fuerte.",
+     "choices": [
+      {
+       "text": "primer",
+       "correct": false
+      },
+      {
+       "text": "mejor",
+       "correct": false
+      },
+      {
+       "text": "rápido",
+       "correct": true
+      },
+      {
+       "text": "Irma",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g02.adult.p08",
+   "grade": 2,
+   "audience": "adult",
+   "title": "La bicicleta",
+   "kind": "story",
+   "source": "made up",
+   "text": "Efraín va al trabajo en bicicleta. Un lunes, la rueda de atrás estaba sin aire. No quería llegar tarde. Su vecino Saúl salió con un inflador en la mano. Entre los dos inflaron la rueda en pocos minutos. Efraín le dio las gracias y salió pedaleando. Esa tarde, le llevó a Saúl unas naranjas de su patio.",
+   "questions": [
+    {
+     "id": "es.r.g02.adult.p08.q1",
+     "skill": "reading.g02.m2.s3",
+     "difficulty": 1.7,
+     "question": "¿Qué palabra dice algo que ya pasó?",
+     "why": "«Salió» dice que la acción ya ocurrió.",
+     "choices": [
+      {
+       "text": "salió",
+       "correct": true
+      },
+      {
+       "text": "salir",
+       "correct": false
+      },
+      {
+       "text": "saldrá",
+       "correct": false
+      },
+      {
+       "text": "sale",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.adult.p08.q2",
+     "skill": "reading.g02.m3.s3",
+     "difficulty": 2,
+     "question": "¿Qué le llevó Efraín a Saúl?",
+     "why": "El cuento dice «le llevó a Saúl unas naranjas».",
+     "choices": [
+      {
+       "text": "Un inflador nuevo",
+       "correct": false
+      },
+      {
+       "text": "Un pan dulce",
+       "correct": false
+      },
+      {
+       "text": "Unas flores",
+       "correct": false
+      },
+      {
+       "text": "Unas naranjas",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.adult.p08.q3",
+     "skill": "reading.g02.m4.s3",
+     "difficulty": 2.3,
+     "question": "¿Cómo se resuelve el problema de la rueda?",
+     "why": "El cuento dice «Entre los dos inflaron la rueda».",
+     "choices": [
+      {
+       "text": "Efraín se va caminando",
+       "correct": false
+      },
+      {
+       "text": "Efraín y Saúl la inflan con un inflador",
+       "correct": true
+      },
+      {
+       "text": "Saúl le presta su bicicleta",
+       "correct": false
+      },
+      {
+       "text": "Efraín compra una rueda nueva",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

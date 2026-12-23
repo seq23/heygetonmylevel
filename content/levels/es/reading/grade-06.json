@@ -1,0 +1,1382 @@
+{
+ "language": "es",
+ "grade": 6,
+ "passages": [
+  {
+   "id": "es.r.g06.teen.p01",
+   "grade": 6,
+   "audience": "teen",
+   "title": "Una mesa más para almorzar",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Carta a la dirección de la Escuela Los Robles\nEn nuestra escuela hay doce mesas en el patio y en cada una caben seis personas. Sin embargo, a la hora del almuerzo salimos cerca de cien estudiantes. Muchos terminamos comiendo de pie o sentados en el piso, junto a la pared.\nPropongo que se coloquen cuatro mesas más en la parte del patio que ahora está vacía. Con ellas habría más lugares y nadie tendría que sostener la bandeja en las rodillas. Además, los estudiantes nuevos podrían sentarse con otros sin sentir que ocupan un sitio ajeno.\nCreo que el patio se vería mucho más alegre con mesas de colores, aunque eso es lo de menos. Lo importante es que todos tengan dónde comer con calma.\nVarios compañeros ofrecimos ayudar a limpiar las mesas nuevas por turnos. Ojalá puedan considerar esta idea antes de que empiece el próximo semestre.\nAtentamente,\nDaniela, en nombre del grupo de sexto",
+   "questions": [
+    {
+     "id": "es.r.g06.teen.p01.q1",
+     "skill": "reading.g06.m4.s1",
+     "difficulty": 5.7,
+     "question": "¿Cuál de estas afirmaciones de la carta es un hecho que se puede comprobar contando?",
+     "why": "La carta dice que «en nuestra escuela hay doce mesas en el patio», algo que se puede contar.",
+     "choices": [
+      {
+       "text": "El patio se vería mucho más alegre con mesas de colores.",
+       "correct": false
+      },
+      {
+       "text": "Ojalá la dirección considere la idea antes del próximo semestre.",
+       "correct": false
+      },
+      {
+       "text": "En el patio hay doce mesas y en cada una caben seis personas.",
+       "correct": true
+      },
+      {
+       "text": "Lo importante es que todos tengan dónde comer con calma.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.teen.p01.q2",
+     "skill": "reading.g06.m4.s2",
+     "difficulty": 6,
+     "question": "¿Qué pide principalmente la autora de la carta?",
+     "why": "La carta dice: «Propongo que se coloquen cuatro mesas más».",
+     "choices": [
+      {
+       "text": "Que los estudiantes coman dentro del salón.",
+       "correct": false
+      },
+      {
+       "text": "Que pinten de colores las mesas que ya hay.",
+       "correct": false
+      },
+      {
+       "text": "Que cambien la hora del almuerzo de sexto.",
+       "correct": false
+      },
+      {
+       "text": "Que pongan cuatro mesas más en el patio.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.teen.p01.q3",
+     "skill": "reading.g06.m4.s3",
+     "difficulty": 6.3,
+     "question": "¿Qué razón apoya de forma más directa lo que pide la carta?",
+     "why": "La carta explica que salen cerca de cien estudiantes y que las mesas no alcanzan.",
+     "choices": [
+      {
+       "text": "Las doce mesas no alcanzan para todos los que salen a almorzar.",
+       "correct": true
+      },
+      {
+       "text": "El próximo semestre va a empezar dentro de poco tiempo.",
+       "correct": false
+      },
+      {
+       "text": "Hay una parte del patio que casi nadie conoce todavía.",
+       "correct": false
+      },
+      {
+       "text": "Las mesas de colores hacen que un patio se vea más alegre.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g06.teen.p02",
+   "grade": 6,
+   "audience": "teen",
+   "title": "El huerto en cubetas",
+   "kind": "story",
+   "source": "made up",
+   "text": "Cuando el maestro Ibáñez propuso un huerto, la clase miró por la ventana y solo vio cemento. No había ni un metro de tierra.\n—Entonces vamos a traer la tierra nosotros —dijo él.\nCada estudiante consiguió una cubeta vieja. Primero les abrieron agujeros en el fondo para que saliera el agua. Luego pusieron piedras pequeñas, tierra y semillas. Al principio, varias plantas se secaron porque las cubetas quedaron en la sombra toda la mañana y al sol fuerte toda la tarde, sin que nadie las regara.\nLa clase no se rindió. Hicieron una lista de turnos para regar temprano y movieron las cubetas junto a una pared que recibía una luz más suave. Kevin anotaba en un cuaderno qué planta crecía mejor en cada lugar.\nEn dos meses había cilantro, rábanos y hojas de lechuga. No era un campo grande, pero alcanzó para una ensalada que compartieron entre todos. Desde entonces, otras dos clases han pedido consejos para empezar su propio huerto de cubetas.",
+   "questions": [
+    {
+     "id": "es.r.g06.teen.p02.q1",
+     "skill": "reading.g06.m3.s1",
+     "difficulty": 5.7,
+     "question": "¿Cuál es la idea central del texto?",
+     "why": "La clase no tenía tierra, resolvió los problemas y logró cosechar en cubetas.",
+     "choices": [
+      {
+       "text": "Con ingenio y constancia se puede cultivar aun sin un terreno.",
+       "correct": true
+      },
+      {
+       "text": "Regar por la tarde es mejor que regar por la mañana.",
+       "correct": false
+      },
+      {
+       "text": "El cilantro y los rábanos son las plantas más fáciles de cuidar.",
+       "correct": false
+      },
+      {
+       "text": "Las escuelas con patios de cemento deberían construir campos.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.teen.p02.q2",
+     "skill": "reading.g06.m3.s2",
+     "difficulty": 6,
+     "question": "¿Cómo desarrolla el texto la idea de que la clase no se rindió?",
+     "why": "Después de decir que varias plantas se secaron, el texto cuenta los turnos de riego y el cambio de lugar.",
+     "choices": [
+      {
+       "text": "Explica paso a paso cómo se cocina una ensalada con lo cosechado.",
+       "correct": false
+      },
+      {
+       "text": "Cuenta un problema y después los cambios que hicieron para resolverlo.",
+       "correct": true
+      },
+      {
+       "text": "Presenta las opiniones a favor y en contra de tener un huerto.",
+       "correct": false
+      },
+      {
+       "text": "Compara el huerto de esta clase con los huertos de otras escuelas.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.teen.p02.q3",
+     "skill": "reading.g06.m3.s3",
+     "difficulty": 6.3,
+     "question": "¿Cuál es el mejor resumen del texto, sin opiniones personales?",
+     "why": "Solo ese resumen cuenta los hechos principales sin juzgarlos.",
+     "choices": [
+      {
+       "text": "El maestro Ibáñez preparó una ensalada riquísima para toda la clase.",
+       "correct": false
+      },
+      {
+       "text": "Kevin escribió en un cuaderno qué planta crecía mejor junto a la pared.",
+       "correct": false
+      },
+      {
+       "text": "Una clase tuvo la excelente idea de sembrar, y todas las escuelas deberían imitarla.",
+       "correct": false
+      },
+      {
+       "text": "Una clase sin tierra sembró en cubetas, corrigió sus errores y cosechó en dos meses.",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g06.teen.p03",
+   "grade": 6,
+   "audience": "teen",
+   "title": "La caja sin nombre",
+   "kind": "story",
+   "source": "made up",
+   "text": "El lunes apareció una caja sobre el escritorio de la biblioteca. No tenía nombre ni nota. La señora Paz, la bibliotecaria, pidió a Yesenia que la ayudara a averiguar de quién era.\nDentro había tres cuadernos de música, un lápiz muy gastado y un boleto de autobús de la ruta 7.\n—Vamos a hacer un inventario —dijo la señora Paz—, o sea, una lista de todo lo que hay, cosa por cosa.\nYesenia abrió los cuadernos. Las canciones estaban escritas para un instrumento de viento, porque en varias páginas alguien había anotado: «Respirar aquí». En la última hoja había un dibujo de un atril junto a una ventana redonda.\nYesenia conocía esa ventana. Era la única así en toda la escuela y estaba en el salón de música, donde la banda ensayaba los viernes por la tarde.\n—Ya sé dónde preguntar —dijo.\nEl viernes, un muchacho de octavo grado vio la caja y soltó un suspiro largo. La había dejado en la biblioteca mientras buscaba un libro y llevaba cuatro días preguntándose dónde estaría.",
+   "questions": [
+    {
+     "id": "es.r.g06.teen.p03.q1",
+     "skill": "reading.g06.m1.s1",
+     "difficulty": 5.7,
+     "question": "En el texto, ¿qué significa la palabra «inventario»?",
+     "why": "La señora Paz lo explica: «una lista de todo lo que hay, cosa por cosa».",
+     "choices": [
+      {
+       "text": "Una nota para pedir perdón.",
+       "correct": false
+      },
+      {
+       "text": "Una lista de las cosas que hay.",
+       "correct": true
+      },
+      {
+       "text": "Un invento hecho en la escuela.",
+       "correct": false
+      },
+      {
+       "text": "Un horario de los ensayos.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.teen.p03.q2",
+     "skill": "reading.g06.m2.s1",
+     "difficulty": 6,
+     "question": "¿Qué se puede concluir sobre el dueño de la caja?",
+     "why": "Los cuadernos tienen canciones para un instrumento de viento y el dibujo muestra el salón de música.",
+     "choices": [
+      {
+       "text": "Quiere dejar la música y regalar sus cuadernos.",
+       "correct": false
+      },
+      {
+       "text": "Toca un instrumento de viento y ensaya con la banda.",
+       "correct": true
+      },
+      {
+       "text": "Es un estudiante nuevo que todavía no conoce la escuela.",
+       "correct": false
+      },
+      {
+       "text": "Trabaja en la biblioteca y ayuda a la señora Paz.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.teen.p03.q3",
+     "skill": "reading.g06.m2.s2",
+     "difficulty": 6.3,
+     "question": "¿Qué pista muestra mejor que las canciones son para un instrumento de viento?",
+     "why": "La nota «Respirar aquí» indica que el músico usa el aire para tocar.",
+     "choices": [
+      {
+       "text": "Las anotaciones que dicen «Respirar aquí».",
+       "correct": true
+      },
+      {
+       "text": "El día en que apareció la caja.",
+       "correct": false
+      },
+      {
+       "text": "El lápiz muy gastado que había dentro.",
+       "correct": false
+      },
+      {
+       "text": "El boleto de autobús de la ruta 7.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g06.teen.p04",
+   "grade": 6,
+   "audience": "teen",
+   "title": "El último tramo",
+   "kind": "story",
+   "source": "made up",
+   "text": "La pista de la escuela nunca le había parecido tan larga a Josué. El sol caía de lado y las gradas estaban casi vacías. Solo su abuela agitaba un pañuelo amarillo desde la tercera fila.\nEn la primera vuelta corrió con los demás. En la segunda, el grupo empezó a alejarse. Para la tercera, sus piernas eran dos sacos de arena y cada bocanada de aire le costaba el doble.\n«Puedo salirme ahora», pensó. Nadie lo iba a regañar. El entrenador había dicho que era su primera carrera y que lo importante era aprender.\nEntonces oyó la voz de su abuela, que no gritaba su lugar ni el tiempo. Gritaba solamente:\n—¡Un paso, Josué! ¡Ahora otro!\nJosué dejó de mirar a los que iban adelante. Miró la línea blanca a un metro de sus zapatos, luego la siguiente y luego la siguiente.\nCruzó la meta de último. La abuela ya había bajado de las gradas y lo esperaba con los brazos abiertos, como si acabara de ganar una medalla.",
+   "questions": [
+    {
+     "id": "es.r.g06.teen.p04.q1",
+     "skill": "reading.g06.m1.s2",
+     "difficulty": 5.7,
+     "question": "¿Qué sensación transmite la frase «las gradas estaban casi vacías»?",
+     "why": "La imagen de las gradas casi vacías, con solo la abuela, hace sentir que Josué tiene poca compañía.",
+     "choices": [
+      {
+       "text": "Que la carrera ya terminó hace mucho rato.",
+       "correct": false
+      },
+      {
+       "text": "Que la escuela está cerrada ese día.",
+       "correct": false
+      },
+      {
+       "text": "Que todos esperan que Josué gane.",
+       "correct": false
+      },
+      {
+       "text": "Que Josué corre casi sin público que lo anime.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.teen.p04.q2",
+     "skill": "reading.g06.m1.s3",
+     "difficulty": 6,
+     "question": "¿Qué quiere decir «sus piernas eran dos sacos de arena»?",
+     "why": "La frase va junto a que cada bocanada de aire le costaba el doble: está muy cansado.",
+     "choices": [
+      {
+       "text": "Que sentía las piernas muy pesadas y cansadas.",
+       "correct": true
+      },
+      {
+       "text": "Que tenía arena dentro de los zapatos.",
+       "correct": false
+      },
+      {
+       "text": "Que corría sobre una pista cubierta de arena.",
+       "correct": false
+      },
+      {
+       "text": "Que llevaba peso extra para entrenar.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.teen.p04.q3",
+     "skill": "reading.g06.m2.s3",
+     "difficulty": 6.3,
+     "question": "¿Cuál de estas ideas NO está apoyada por el texto?",
+     "why": "El entrenador dijo que lo importante era aprender; nada dice que se enojara.",
+     "choices": [
+      {
+       "text": "Josué pensó en abandonar durante la carrera.",
+       "correct": false
+      },
+      {
+       "text": "El entrenador se enojó porque Josué llegó de último.",
+       "correct": true
+      },
+      {
+       "text": "La abuela animó a Josué sin hablar de ganar.",
+       "correct": false
+      },
+      {
+       "text": "Era la primera carrera en la que competía Josué.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g06.teen.p05",
+   "grade": 6,
+   "audience": "teen",
+   "title": "Bicicletas bajo techo",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Volante del club de ciclismo de la Escuela Cerro Azul\n¡Pongamos un techo en el estacionamiento de bicicletas!\nEste semestre, cuarenta y dos estudiantes llegan a la escuela en bicicleta, según la lista de registro de la entrada. El estacionamiento no tiene techo. Cada vez que llueve, los asientos se empapan y muchas cadenas amanecen con óxido.\nPedimos que se construya un techo sencillo sobre las barras donde dejamos las bicicletas. Así se mantendrían secas y durarían más tiempo. También sería más fácil animar a otros a venir pedaleando, porque nadie disfruta regresar a casa sobre un asiento mojado.\nA nuestro parecer, las bicicletas son la forma más divertida de llegar a clases. Tal vez no todos piensen igual, pero todos pueden estar de acuerdo en que vale la pena cuidarlas.\nSi quieres apoyar la idea, firma la hoja que estará en la puerta de la biblioteca hasta el viernes. Entregaremos las firmas a la directora la próxima semana.",
+   "questions": [
+    {
+     "id": "es.r.g06.teen.p05.q1",
+     "skill": "reading.g06.m4.s1",
+     "difficulty": 5.7,
+     "question": "¿Cuál de estas frases del volante es una opinión?",
+     "why": "«La forma más divertida» es un juicio que empieza con «A nuestro parecer».",
+     "choices": [
+      {
+       "text": "Las bicicletas son la forma más divertida de llegar a clases.",
+       "correct": true
+      },
+      {
+       "text": "La hoja estará en la puerta de la biblioteca hasta el viernes.",
+       "correct": false
+      },
+      {
+       "text": "El estacionamiento de bicicletas no tiene techo.",
+       "correct": false
+      },
+      {
+       "text": "Cuarenta y dos estudiantes llegan a la escuela en bicicleta.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.teen.p05.q2",
+     "skill": "reading.g06.m4.s2",
+     "difficulty": 6,
+     "question": "¿De qué quiere convencer el volante a quienes lo leen?",
+     "why": "El título y el segundo párrafo piden un techo para las bicicletas.",
+     "choices": [
+      {
+       "text": "De que hay que arreglar las cadenas con óxido.",
+       "correct": false
+      },
+      {
+       "text": "De que la escuela necesita más barras para bicicletas.",
+       "correct": false
+      },
+      {
+       "text": "De que todos deben venir a la escuela en bicicleta.",
+       "correct": false
+      },
+      {
+       "text": "De que conviene poner un techo en el estacionamiento.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.teen.p05.q3",
+     "skill": "reading.g06.m4.s3",
+     "difficulty": 6.3,
+     "question": "¿Cómo apoya el volante la necesidad del techo?",
+     "why": "El volante explica que con la lluvia los asientos se empapan y las cadenas se oxidan.",
+     "choices": [
+      {
+       "text": "Cuenta la historia de un estudiante que perdió su bicicleta.",
+       "correct": false
+      },
+      {
+       "text": "Dice que otras escuelas ya tienen uno igual.",
+       "correct": false
+      },
+      {
+       "text": "Describe el daño que la lluvia causa a las bicicletas.",
+       "correct": true
+      },
+      {
+       "text": "Compara el precio de varios modelos de techo.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g06.teen.p06",
+   "grade": 6,
+   "audience": "teen",
+   "title": "La feria de ciencias de Ana",
+   "kind": "story",
+   "source": "made up",
+   "text": "Ana quería presentar un volcán en la feria de ciencias, pero ya había otros tres. Su tía le hizo una pregunta sencilla:\n—¿Qué te da curiosidad de verdad?\nAna pensó en el pan que su tía dejaba reposar antes de meterlo al horno. ¿Por qué crecía? Decidió investigarlo.\nPreparó tres tazones con la misma cantidad de harina, agua y levadura. A uno lo dejó en un lugar frío, a otro en la mesa de la cocina y al tercero en un sitio tibio. Cada veinte minutos midió la altura de la masa y la anotó.\nLa masa del sitio tibio creció más rápido. La del lugar frío casi no cambió durante la primera hora. Ana repitió la prueba otro día para ver si ocurría lo mismo, y los resultados fueron parecidos.\nEn la feria no hubo explosiones ni humo en su mesa. Aun así, varias personas se quedaron mirando sus dibujos y haciéndole preguntas. Ana descubrió que podía contestarlas todas, porque había observado cada paso con sus propios ojos.",
+   "questions": [
+    {
+     "id": "es.r.g06.teen.p06.q1",
+     "skill": "reading.g06.m3.s1",
+     "difficulty": 5.7,
+     "question": "¿Qué idea central expresa el texto?",
+     "why": "Ana investiga algo que le da curiosidad y por eso puede explicar cada paso.",
+     "choices": [
+      {
+       "text": "Hacer pan en casa es más fácil de lo que parece.",
+       "correct": false
+      },
+      {
+       "text": "Los volcanes son el proyecto menos interesante de una feria.",
+       "correct": false
+      },
+      {
+       "text": "Investigar algo que da curiosidad permite entenderlo bien.",
+       "correct": true
+      },
+      {
+       "text": "Para ganar una feria hay que presentar algo que haga ruido.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.teen.p06.q2",
+     "skill": "reading.g06.m3.s2",
+     "difficulty": 6,
+     "question": "¿Qué aporta al texto que Ana repitiera la prueba otro día?",
+     "why": "El texto dice que la repitió «para ver si ocurría lo mismo», y así se confirmó el resultado.",
+     "choices": [
+      {
+       "text": "Explica por qué su tía hacía pan con frecuencia.",
+       "correct": false
+      },
+      {
+       "text": "Muestra que ella quiso comprobar sus resultados.",
+       "correct": true
+      },
+      {
+       "text": "Cuenta cómo cambió de tema antes de la feria.",
+       "correct": false
+      },
+      {
+       "text": "Muestra que la primera prueba le había salido mal.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.teen.p06.q3",
+     "skill": "reading.g06.m3.s3",
+     "difficulty": 6.3,
+     "question": "¿Cuál es el mejor resumen sin opiniones?",
+     "why": "Ese resumen recoge la pregunta, la prueba, el resultado y la presentación sin juzgar.",
+     "choices": [
+      {
+       "text": "Ana hizo el proyecto más bonito de la feria y demostró que los volcanes aburren.",
+       "correct": false
+      },
+      {
+       "text": "La tía de Ana deja reposar el pan antes de meterlo al horno.",
+       "correct": false
+      },
+      {
+       "text": "Ana comparó masa a tres temperaturas, vio que la tibia creció más y lo presentó.",
+       "correct": true
+      },
+      {
+       "text": "Ana midió la masa cada veinte minutos con mucha paciencia y muy buena letra.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g06.teen.p07",
+   "grade": 6,
+   "audience": "teen",
+   "title": "El mensaje del entrenador",
+   "kind": "story",
+   "source": "made up",
+   "text": "El sábado por la mañana, Brayan encontró un mensaje en el teléfono de su mamá. Era del entrenador de fútbol:\n«El partido sigue en pie, pero cambiamos de cancha. La del parque Las Palmas quedó anegada por la lluvia de anoche. Jugaremos en la cancha de la escuela. Lleguen media hora antes y traigan la camiseta blanca».\nBrayan leyó la palabra «anegada» dos veces. Miró por la ventana: la calle todavía brillaba y junto a la acera corría un hilo de agua.\n—Mamá, ¿la camiseta blanca está limpia?\n—Está colgada en el patio desde ayer —dijo ella.\nBrayan salió corriendo. La camiseta seguía en la cuerda, tan mojada que pesaba el doble. La exprimió, la puso cerca de la ventana y revisó el reloj: faltaban tres horas para salir.\nSu hermano mayor, que miraba desde la puerta, se rio bajito. Luego entró a su cuarto y volvió con una camiseta blanca doblada.\n—Te va a quedar grande —advirtió—, pero está seca.",
+   "questions": [
+    {
+     "id": "es.r.g06.teen.p07.q1",
+     "skill": "reading.g06.m1.s1",
+     "difficulty": 5.7,
+     "question": "Según el contexto, ¿qué significa que la cancha quedó «anegada»?",
+     "why": "La frase sigue con «por la lluvia de anoche», y la calle todavía brillaba.",
+     "choices": [
+      {
+       "text": "Que la pintaron de nuevo.",
+       "correct": false
+      },
+      {
+       "text": "Que se llenó de agua.",
+       "correct": true
+      },
+      {
+       "text": "Que la cerraron con llave.",
+       "correct": false
+      },
+      {
+       "text": "Que se quedó sin luz.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.teen.p07.q2",
+     "skill": "reading.g06.m2.s1",
+     "difficulty": 6,
+     "question": "¿Por qué la camiseta de Brayan estaba mojada?",
+     "why": "La camiseta estaba colgada en el patio desde ayer y anoche llovió.",
+     "choices": [
+      {
+       "text": "Porque Brayan la usó en la cancha del parque.",
+       "correct": false
+      },
+      {
+       "text": "Porque se quedó afuera durante la lluvia.",
+       "correct": true
+      },
+      {
+       "text": "Porque su hermano la acababa de lavar.",
+       "correct": false
+      },
+      {
+       "text": "Porque alguien la dejó caer en la calle.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.teen.p07.q3",
+     "skill": "reading.g06.m2.s2",
+     "difficulty": 6.3,
+     "question": "¿Qué evidencia muestra que el hermano mayor decidió ayudar a Brayan?",
+     "why": "Volvió de su cuarto con una camiseta blanca seca.",
+     "choices": [
+      {
+       "text": "Miró desde la puerta y se rio bajito.",
+       "correct": false
+      },
+      {
+       "text": "Avisó que el partido cambiaba de cancha.",
+       "correct": false
+      },
+      {
+       "text": "Entró a su cuarto y volvió con una camiseta blanca.",
+       "correct": true
+      },
+      {
+       "text": "Revisó el reloj y vio que faltaban tres horas.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g06.teen.p08",
+   "grade": 6,
+   "audience": "teen",
+   "title": "La primera semana",
+   "kind": "story",
+   "source": "made up",
+   "text": "Durante la primera semana, Lucía almorzó junto a la puerta. Desde ahí veía las mesas llenas y oía un río de palabras en inglés que pasaba demasiado rápido para atraparlas.\nEn la clase de arte no hacía falta hablar tanto. La maestra pidió dibujar un lugar querido. Lucía pintó el patio de su antigua casa: una pila de agua, una hamaca y un árbol de mango cargado de fruta.\nLa muchacha de al lado, que se llamaba Priya, miró el dibujo un buen rato. Después sacó su propia hoja. También había un árbol de mango.\n—Mi abuela —dijo Priya despacio, señalando el árbol.\n—La mía también —contestó Lucía.\nNo sabían muchas palabras en común. Aun así, al día siguiente Priya arrastró una silla hasta la puerta, se sentó junto a Lucía y abrió su lonchera. El miércoles ya eran tres. El viernes, las tres caminaron juntas hasta una mesa del centro.",
+   "questions": [
+    {
+     "id": "es.r.g06.teen.p08.q1",
+     "skill": "reading.g06.m1.s2",
+     "difficulty": 5.7,
+     "question": "¿Qué sugiere el autor al decir que Priya «arrastró una silla hasta la puerta»?",
+     "why": "Priya lleva su propia silla al lugar donde Lucía almorzaba sola.",
+     "choices": [
+      {
+       "text": "Que quiso acercarse a Lucía a propósito.",
+       "correct": true
+      },
+      {
+       "text": "Que la maestra la obligó a cambiar de lugar.",
+       "correct": false
+      },
+      {
+       "text": "Que estaba molesta y hacía mucho ruido.",
+       "correct": false
+      },
+      {
+       "text": "Que las sillas de la escuela estaban rotas.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.teen.p08.q2",
+     "skill": "reading.g06.m1.s3",
+     "difficulty": 6,
+     "question": "¿Qué significa «un río de palabras en inglés que pasaba demasiado rápido»?",
+     "why": "La frase sigue con «para atraparlas»: Lucía no lograba entender lo que oía.",
+     "choices": [
+      {
+       "text": "Que Lucía leía muy rápido un libro escrito en inglés.",
+       "correct": false
+      },
+      {
+       "text": "Que había una fuente de agua cerca de las mesas del almuerzo.",
+       "correct": false
+      },
+      {
+       "text": "Que la gente hablaba sin parar y Lucía no alcanzaba a entender.",
+       "correct": true
+      },
+      {
+       "text": "Que los demás estudiantes hablaban de un viaje por un río.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.teen.p08.q3",
+     "skill": "reading.g06.m2.s3",
+     "difficulty": 6.3,
+     "question": "¿Cuál de estas ideas NO se puede sostener con el texto?",
+     "why": "El texto dice que no sabían muchas palabras en común, así que no hablaban con soltura entre ellas.",
+     "choices": [
+      {
+       "text": "Con los días, Lucía dejó de almorzar sola.",
+       "correct": false
+      },
+      {
+       "text": "En la clase de arte Lucía pudo expresarse sin hablar mucho.",
+       "correct": false
+      },
+      {
+       "text": "Las dos asociaban el árbol de mango con su abuela.",
+       "correct": false
+      },
+      {
+       "text": "Priya y Lucía hablaban con soltura el mismo idioma.",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g06.adult.p01",
+   "grade": 6,
+   "audience": "adult",
+   "title": "Un horario con más tiempo",
+   "kind": "doc",
+   "source": "made up",
+   "text": "A la gerencia de la tienda\nEl horario de trabajo se publica los viernes por la tarde, apenas tres días antes de que comience la semana. Solicito que se publique con dos semanas de anticipación.\nMuchos de nosotros tenemos otras responsabilidades. Varias personas de mi turno cuidan a niños o a familiares mayores, y ese cuidado no se puede organizar de un día para otro. El mes pasado hubo cuatro cambios de turno de último momento y uno de esos turnos quedó sin cubrir.\nCon un horario más temprano podríamos fijar nuestras citas en los días libres. Probablemente también habría menos mensajes urgentes los domingos por la noche, que imagino que a ustedes les gustan tan poco como a nosotros. La tienda podría seguir haciendo cambios cuando llegue tarde una entrega, siempre que primero consulte a la persona afectada.\nEstoy convencida de que este cambio beneficiaría a todo el equipo. ¿Podríamos probarlo durante dos meses y comparar cuántos turnos quedan sin cubrir?\nGracias por su atención,\nMarisol Ferrer",
+   "questions": [
+    {
+     "id": "es.r.g06.adult.p01.q1",
+     "skill": "reading.g06.m4.s1",
+     "difficulty": 5.7,
+     "question": "¿Cuál de estas afirmaciones es un hecho que los registros podrían confirmar?",
+     "why": "Los cambios de turno del mes pasado quedan anotados y se pueden revisar.",
+     "choices": [
+      {
+       "text": "Este cambio beneficiaría a todo el equipo.",
+       "correct": false
+      },
+      {
+       "text": "A la gerencia tampoco le gustan los mensajes del domingo.",
+       "correct": false
+      },
+      {
+       "text": "El mes pasado hubo cuatro cambios de turno de último momento.",
+       "correct": true
+      },
+      {
+       "text": "Con el nuevo horario habría menos mensajes urgentes.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.adult.p01.q2",
+     "skill": "reading.g06.m4.s2",
+     "difficulty": 6,
+     "question": "¿Cuál es la petición principal de la carta?",
+     "why": "La carta dice: «Solicito que se publique con dos semanas de anticipación».",
+     "choices": [
+      {
+       "text": "Dejar de enviar mensajes los domingos.",
+       "correct": false
+      },
+      {
+       "text": "Publicar el horario dos semanas antes.",
+       "correct": true
+      },
+      {
+       "text": "Prohibir los cambios de turno.",
+       "correct": false
+      },
+      {
+       "text": "Contratar más personas para el turno.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.adult.p01.q3",
+     "skill": "reading.g06.m4.s3",
+     "difficulty": 6.3,
+     "question": "¿Qué razón apoya de forma más directa la petición?",
+     "why": "El segundo párrafo explica que el cuidado de niños y mayores no se organiza de un día para otro.",
+     "choices": [
+      {
+       "text": "La autora propone probar el nuevo horario durante un par de meses.",
+       "correct": false
+      },
+      {
+       "text": "El horario se publica hoy los viernes por la tarde.",
+       "correct": false
+      },
+      {
+       "text": "Las entregas de la tienda a veces llegan más tarde de lo esperado.",
+       "correct": false
+      },
+      {
+       "text": "Algunos compañeros necesitan tiempo para organizar el cuidado de su familia.",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g06.adult.p02",
+   "grade": 6,
+   "audience": "adult",
+   "title": "La biblioteca de herramientas",
+   "kind": "story",
+   "source": "made up",
+   "text": "En el barrio Las Acacias, un taladro nuevo podía pasar años dentro de un clóset. Se compraba para colgar un estante, se usaba una tarde y después quedaba olvidado.\nUn grupo de vecinos decidió juntar esas herramientas en un cuarto del centro comunitario. Cada persona podía donar lo que casi no usaba. A cambio, podía pedir prestado lo que necesitara durante una semana.\nAl principio hubo dudas. ¿Y si las cosas volvían rotas? ¿Y si no volvían? Los voluntarios crearon un cuaderno de préstamos y pidieron que cada herramienta se revisara al salir y al regresar. Quien encontraba una falla la anotaba, y un vecino que sabe de motores ofreció los sábados para reparar.\nUn año después, la colección tiene escaleras, sierras, una máquina de coser y hasta una carretilla. Pero muchos dicen que lo mejor no son los objetos. Mientras esperan su turno, los vecinos conversan, se explican cómo hacer un arreglo y a veces quedan en ayudarse el fin de semana.",
+   "questions": [
+    {
+     "id": "es.r.g06.adult.p02.q1",
+     "skill": "reading.g06.m3.s1",
+     "difficulty": 5.7,
+     "question": "¿Cuál es la idea central del texto?",
+     "why": "El texto muestra que compartir herramientas sirve para aprovecharlas y también une a los vecinos.",
+     "choices": [
+      {
+       "text": "Compartir herramientas evita compras poco usadas y acerca a los vecinos.",
+       "correct": true
+      },
+      {
+       "text": "Todos los centros comunitarios deben tener una máquina de coser.",
+       "correct": false
+      },
+      {
+       "text": "Prestar herramientas casi siempre termina en objetos rotos o perdidos.",
+       "correct": false
+      },
+      {
+       "text": "Los taladros nuevos se dañan cuando pasan años dentro de un clóset.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.adult.p02.q2",
+     "skill": "reading.g06.m3.s2",
+     "difficulty": 6,
+     "question": "¿Qué función cumplen las preguntas «¿Y si las cosas volvían rotas? ¿Y si no volvían?»?",
+     "why": "Esas dudas dan paso al cuaderno de préstamos y a las revisiones que se crearon.",
+     "choices": [
+      {
+       "text": "Invitan al lector a donar sus propias herramientas.",
+       "correct": false
+      },
+      {
+       "text": "Demuestran que el proyecto tuvo que cerrar pronto.",
+       "correct": false
+      },
+      {
+       "text": "Explican cuántas herramientas tiene hoy la colección.",
+       "correct": false
+      },
+      {
+       "text": "Presentan dudas que luego se atienden con reglas y ayuda.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.adult.p02.q3",
+     "skill": "reading.g06.m3.s3",
+     "difficulty": 6.3,
+     "question": "¿Cuál es el mejor resumen, sin opiniones de quien resume?",
+     "why": "Ese resumen cuenta qué hicieron los vecinos, cómo lo cuidaron y qué resultó.",
+     "choices": [
+      {
+       "text": "Comprar un taladro para usarlo una sola tarde es una tontería evidente.",
+       "correct": false
+      },
+      {
+       "text": "Un vecino que sabe de motores repara las herramientas los sábados.",
+       "correct": false
+      },
+      {
+       "text": "Unos vecinos crearon un sistema de préstamo de herramientas que creció y los unió.",
+       "correct": true
+      },
+      {
+       "text": "Unos vecinos muy generosos tuvieron la mejor idea que ha habido en un barrio.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g06.adult.p03",
+   "grade": 6,
+   "audience": "adult",
+   "title": "El turno de Rogelio",
+   "kind": "story",
+   "source": "made up",
+   "text": "Rogelio llevaba tres semanas en el almacén cuando notó algo raro. Los lunes, las cajas de la zona cuatro nunca coincidían con la lista. Siempre faltaban algunas, y al día siguiente aparecían en la zona seis.\nSu compañera Nadia le restó importancia. «Es una discrepancia pequeña», dijo. «La lista dice una cosa, el estante dice otra y el martes todo vuelve a cuadrar».\nRogelio no quedó tranquilo. El lunes siguiente llegó temprano y observó. El camión del fin de semana descargaba junto a la puerta lateral. Las personas del turno de la noche, con prisa por terminar, dejaban las cajas en la zona más cercana a esa puerta: la seis. En la pantalla, sin embargo, las registraban en la cuatro, como indicaba la etiqueta.\nNo culpó a nadie. Propuso pintar un número grande sobre cada zona y dejar un espacio junto a la puerta lateral para las cajas que todavía no tuvieran lugar. La encargada aceptó probarlo. Dos lunes después, la lista y los estantes decían lo mismo.",
+   "questions": [
+    {
+     "id": "es.r.g06.adult.p03.q1",
+     "skill": "reading.g06.m1.s1",
+     "difficulty": 5.7,
+     "question": "En el texto, ¿qué es una «discrepancia»?",
+     "why": "Nadia la describe: «La lista dice una cosa, el estante dice otra».",
+     "choices": [
+      {
+       "text": "Una diferencia entre dos datos que deberían coincidir.",
+       "correct": true
+      },
+      {
+       "text": "Una discusión fuerte entre dos compañeros de trabajo.",
+       "correct": false
+      },
+      {
+       "text": "Una caja que llega rota en el camión del fin de semana.",
+       "correct": false
+      },
+      {
+       "text": "Una regla nueva que pone la encargada del almacén.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.adult.p03.q2",
+     "skill": "reading.g06.m2.s1",
+     "difficulty": 6,
+     "question": "¿Qué se puede concluir sobre la causa del problema?",
+     "why": "El turno de la noche dejaba las cajas en la zona seis pero las registraba en la cuatro.",
+     "choices": [
+      {
+       "text": "La pantalla cambiaba sola los números de las zonas los lunes.",
+       "correct": false
+      },
+      {
+       "text": "Las cajas se guardaban en un lugar distinto del que se registraba.",
+       "correct": true
+      },
+      {
+       "text": "El camión entregaba menos cajas de las que decía la etiqueta.",
+       "correct": false
+      },
+      {
+       "text": "Alguien se llevaba cajas del almacén durante el fin de semana.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.adult.p03.q3",
+     "skill": "reading.g06.m2.s2",
+     "difficulty": 6.3,
+     "question": "¿Qué observación apoya mejor esa conclusión?",
+     "why": "Rogelio vio que las cajas quedaban en la seis y se registraban en la cuatro.",
+     "choices": [
+      {
+       "text": "La encargada aceptó probar durante dos lunes la propuesta de Rogelio.",
+       "correct": false
+      },
+      {
+       "text": "Rogelio llevaba tres semanas trabajando en el almacén.",
+       "correct": false
+      },
+      {
+       "text": "La noche dejaba las cajas en la zona seis y las anotaba en la cuatro.",
+       "correct": true
+      },
+      {
+       "text": "Nadia pensaba que la diferencia no tenía importancia.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g06.adult.p04",
+   "grade": 6,
+   "audience": "adult",
+   "title": "La última parada",
+   "kind": "story",
+   "source": "made up",
+   "text": "El autobús de las once y cuarto iba casi vacío. Amparo apoyó la frente en el vidrio y contó las paradas que faltaban. Había limpiado oficinas durante ocho horas y los pies le latían dentro de los zapatos.\nEn su bolso llevaba el cuaderno de la clase de inglés. Lo abrió sobre las rodillas, miró la primera línea y las letras empezaron a nadar.\n—¿Examen? —preguntó el chofer por el espejo.\n—Mañana.\nEl hombre asintió y no dijo nada más. Pero en la siguiente parada, donde no esperaba nadie, dejó encendida la luz del fondo, la que normalmente apagaba a esa hora.\nAmparo leyó la primera línea en voz baja. Luego la segunda. Cuando el autobús frenó frente a su calle, había repasado tres páginas. Guardó el cuaderno, se levantó despacio y, antes de bajar, le dio las gracias al chofer. Él levantó dos dedos del volante, sin voltear.\n—Suerte mañana —dijo.",
+   "questions": [
+    {
+     "id": "es.r.g06.adult.p04.q1",
+     "skill": "reading.g06.m1.s2",
+     "difficulty": 5.7,
+     "question": "¿Qué sensación transmite la frase «los pies le latían dentro de los zapatos»?",
+     "why": "La frase va después de las ocho horas limpiando oficinas.",
+     "choices": [
+      {
+       "text": "Una prisa enorme por salir corriendo.",
+       "correct": false
+      },
+      {
+       "text": "Una alegría difícil de esconder.",
+       "correct": false
+      },
+      {
+       "text": "Un cansancio que se siente en el cuerpo.",
+       "correct": true
+      },
+      {
+       "text": "Un frío intenso que la hace temblar.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.adult.p04.q2",
+     "skill": "reading.g06.m1.s3",
+     "difficulty": 6,
+     "question": "¿Qué quiere decir que «las letras empezaron a nadar»?",
+     "why": "Amparo está tan cansada que le cuesta fijar la vista en la línea.",
+     "choices": [
+      {
+       "text": "Que por el cansancio le costaba enfocar lo que leía.",
+       "correct": true
+      },
+      {
+       "text": "Que las letras eran demasiado grandes y claras.",
+       "correct": false
+      },
+      {
+       "text": "Que la lección del libro trataba sobre nadar.",
+       "correct": false
+      },
+      {
+       "text": "Que el cuaderno se había mojado con la lluvia.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.adult.p04.q3",
+     "skill": "reading.g06.m2.s3",
+     "difficulty": 6.3,
+     "question": "¿Cuál de estas suposiciones NO está apoyada por el texto?",
+     "why": "El texto no dice en ningún momento que Amparo y el chofer se conocieran de antes.",
+     "choices": [
+      {
+       "text": "Amparo tenía un examen de inglés al día siguiente.",
+       "correct": false
+      },
+      {
+       "text": "El chofer quiso ayudar a Amparo a estudiar.",
+       "correct": false
+      },
+      {
+       "text": "Amparo había trabajado muchas horas ese día.",
+       "correct": false
+      },
+      {
+       "text": "El chofer y Amparo son amigos desde hace muchos años.",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g06.adult.p05",
+   "grade": 6,
+   "audience": "adult",
+   "title": "Una banca en la parada",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Carta a los vecinos de la calle del Molino\nEstimados vecinos:\nLa parada de autobús frente a la panadería no tiene dónde sentarse. Entre las siete y las ocho de la mañana he contado hasta quince personas esperando allí. Varias son mayores y algunas cargan bolsas o llevan niños pequeños.\nPropongo que pidamos juntos una banca a la oficina de transporte. La acera es ancha en ese punto, así que una banca no estorbaría el paso de quienes caminan o usan silla de ruedas. Además, el autobús pasa cada veinticinco minutos según el horario publicado, y estar de pie todo ese tiempo resulta pesado para cualquiera.\nEn mi opinión, una banca de madera quedaría preciosa frente a la panadería, pero lo que de verdad importa es que exista.\nLa solicitud necesita firmas de personas que vivan en el barrio. El sábado estaré en la panadería de nueve a once con la hoja. Si no puede pasar, deje su nombre con don Elías, en la caja.\nCon aprecio,\nTeresa, del número 14",
+   "questions": [
+    {
+     "id": "es.r.g06.adult.p05.q1",
+     "skill": "reading.g06.m4.s1",
+     "difficulty": 5.7,
+     "question": "¿Cuál de estas frases de la carta es una opinión?",
+     "why": "La autora la presenta con «En mi opinión» y usa la palabra «preciosa».",
+     "choices": [
+      {
+       "text": "Teresa estará en la panadería el sábado de nueve a once.",
+       "correct": false
+      },
+      {
+       "text": "La parada frente a la panadería no tiene dónde sentarse.",
+       "correct": false
+      },
+      {
+       "text": "El autobús pasa cada veinticinco minutos según el horario.",
+       "correct": false
+      },
+      {
+       "text": "Una banca de madera quedaría preciosa frente a la panadería.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.adult.p05.q2",
+     "skill": "reading.g06.m4.s2",
+     "difficulty": 6,
+     "question": "¿Qué quiere Teresa que hagan sus vecinos?",
+     "why": "Escribe: «Propongo que pidamos juntos una banca».",
+     "choices": [
+      {
+       "text": "Que construyan ellos mismos una banca de madera.",
+       "correct": false
+      },
+      {
+       "text": "Que ayuden a ensanchar la acera frente a la panadería.",
+       "correct": false
+      },
+      {
+       "text": "Que pidan que el autobús pase con más frecuencia.",
+       "correct": false
+      },
+      {
+       "text": "Que apoyen con su firma la solicitud de una banca.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.adult.p05.q3",
+     "skill": "reading.g06.m4.s3",
+     "difficulty": 6.3,
+     "question": "¿Cómo responde la carta a la posible preocupación de que la banca estorbe?",
+     "why": "La carta dice que la acera es ancha en ese punto y no se estorbaría el paso.",
+     "choices": [
+      {
+       "text": "Explica que la acera es ancha y quedaría espacio para pasar.",
+       "correct": true
+      },
+      {
+       "text": "Propone poner la banca dentro de la panadería.",
+       "correct": false
+      },
+      {
+       "text": "Promete quitar la banca durante las horas de más gente.",
+       "correct": false
+      },
+      {
+       "text": "Dice que casi nadie camina por esa acera en la mañana.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g06.adult.p06",
+   "grade": 6,
+   "audience": "adult",
+   "title": "Aprender a preguntar",
+   "kind": "story",
+   "source": "made up",
+   "text": "Cuando Efraín empezó en la cocina del restaurante, decía «sí» a todo. Temía que una pregunta lo hiciera parecer lento. El segundo día, el jefe le pidió que picara la cebolla «en juliana» y Efraín la cortó en cubitos. Tuvieron que empezar de nuevo.\nAquella noche escribió en una libreta la palabra que no había entendido. Al día siguiente se acercó a Olga, la cocinera de más experiencia, y le pidió que le mostrara. Ella cortó media cebolla en tiras finas, sin burlarse.\nDesde entonces, Efraín cambió de costumbre. Si no entendía una orden, la repetía con sus propias palabras: «¿Tiras finas para la sopa de mañana?». A veces acertaba y a veces no, pero el error se corregía antes de tocar el cuchillo.\nDos meses después llegó un ayudante nuevo que también decía «sí» demasiado rápido. Efraín lo notó enseguida. Puso una cebolla sobre la tabla y le dijo:\n—Primero te la muestro yo. Después me preguntas lo que quieras.",
+   "questions": [
+    {
+     "id": "es.r.g06.adult.p06.q1",
+     "skill": "reading.g06.m3.s1",
+     "difficulty": 5.7,
+     "question": "¿Cuál es la idea central del texto?",
+     "why": "Efraín deja de fingir que entiende y, al preguntar, evita errores y luego ayuda a otro.",
+     "choices": [
+      {
+       "text": "Preguntar a tiempo ayuda a aprender el trabajo y a evitar errores.",
+       "correct": true
+      },
+      {
+       "text": "Quien tiene experiencia suele burlarse de quien apenas empieza.",
+       "correct": false
+      },
+      {
+       "text": "Los ayudantes nuevos deben obedecer sin interrumpir al jefe.",
+       "correct": false
+      },
+      {
+       "text": "Cortar cebolla es la tarea más difícil de una cocina de restaurante.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.adult.p06.q2",
+     "skill": "reading.g06.m3.s2",
+     "difficulty": 6,
+     "question": "¿Qué muestra el final, con la llegada del ayudante nuevo?",
+     "why": "Efraín reconoce en otro su antigua costumbre y ofrece enseñarle.",
+     "choices": [
+      {
+       "text": "Que Efraín ahora enseña lo que a él le costó aprender.",
+       "correct": true
+      },
+      {
+       "text": "Que Olga ya no trabaja en el restaurante.",
+       "correct": false
+      },
+      {
+       "text": "Que el jefe cambió para siempre su forma de dar órdenes.",
+       "correct": false
+      },
+      {
+       "text": "Que Efraín teme perder su puesto en la cocina.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.adult.p06.q3",
+     "skill": "reading.g06.m3.s3",
+     "difficulty": 6.3,
+     "question": "¿Cuál resumen cuenta lo esencial sin agregar opiniones?",
+     "why": "Solo ese resumen sigue los hechos principales y no juzga a nadie.",
+     "choices": [
+      {
+       "text": "Efraín hizo muy mal en mentir, pero por suerte Olga es una persona maravillosa.",
+       "correct": false
+      },
+      {
+       "text": "Efraín anotó en una libreta una palabra que no había entendido en la cocina.",
+       "correct": false
+      },
+      {
+       "text": "El mejor empleado del restaurante es sin duda el que más preguntas hace.",
+       "correct": false
+      },
+      {
+       "text": "Efraín fingía entender, empezó a preguntar y después ayudó a un ayudante nuevo.",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g06.adult.p07",
+   "grade": 6,
+   "audience": "adult",
+   "title": "La nota en la lavandería",
+   "kind": "story",
+   "source": "made up",
+   "text": "Doña Hilda encontró la nota pegada en la secadora número tres:\n«A quien corresponda: saqué su ropa porque la máquina había terminado hacía rato. La dejé doblada en la canasta azul, encima de la mesa. No quise que se arrugara. Disculpe el atrevimiento».\nHilda miró el reloj de la pared. Había salido a comprar leche y se había quedado conversando casi cuarenta minutos. En la lavandería había un letrero que pedía retirar la ropa en cuanto acabara el ciclo, porque los sábados siempre había fila.\nEn la canasta azul estaban las camisas de su nieto, los calcetines en pares y el mantel de flores doblado en cuatro. No faltaba nada.\nJunto a la puerta, una mujer joven esperaba mientras su propia ropa daba vueltas. Sostenía a un bebé dormido y evitaba mirar hacia la mesa.\nHilda se sentó a su lado.\n—Con un brazo ocupado, usted dobló más derecho que yo con los dos —le dijo.\nLa joven sonrió, por fin, y levantó la vista.",
+   "questions": [
+    {
+     "id": "es.r.g06.adult.p07.q1",
+     "skill": "reading.g06.m1.s1",
+     "difficulty": 5.7,
+     "question": "En la nota, ¿qué significa «atrevimiento»?",
+     "why": "La persona se disculpa por haber tocado ropa ajena sin permiso.",
+     "choices": [
+      {
+       "text": "Llegar tarde a recoger una cosa.",
+       "correct": false
+      },
+      {
+       "text": "Doblar la ropa de manera descuidada.",
+       "correct": false
+      },
+      {
+       "text": "Hacer algo sin haber pedido permiso.",
+       "correct": true
+      },
+      {
+       "text": "Usar una máquina que estaba dañada.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.adult.p07.q2",
+     "skill": "reading.g06.m2.s1",
+     "difficulty": 6,
+     "question": "¿Quién escribió probablemente la nota?",
+     "why": "La joven tiene ropa en la lavandería, evita mirar la mesa e Hilda le habla de cómo dobló.",
+     "choices": [
+      {
+       "text": "El nieto de doña Hilda.",
+       "correct": false
+      },
+      {
+       "text": "La mujer joven que esperaba con el bebé.",
+       "correct": true
+      },
+      {
+       "text": "La persona de la tienda que le vendió la leche.",
+       "correct": false
+      },
+      {
+       "text": "El dueño de la lavandería.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.adult.p07.q3",
+     "skill": "reading.g06.m2.s2",
+     "difficulty": 6.3,
+     "question": "¿Qué detalle apoya mejor que Hilda no estaba molesta?",
+     "why": "Se sienta junto a la joven y elogia lo bien que dobló la ropa.",
+     "choices": [
+      {
+       "text": "En la lavandería había un letrero sobre los ciclos.",
+       "correct": false
+      },
+      {
+       "text": "Miró el reloj de la pared al leer la nota.",
+       "correct": false
+      },
+      {
+       "text": "Había salido a comprar leche y tardó en volver.",
+       "correct": false
+      },
+      {
+       "text": "Se sentó a su lado y elogió cómo había doblado la ropa.",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g06.adult.p08",
+   "grade": 6,
+   "audience": "adult",
+   "title": "El jardín de enfrente",
+   "kind": "story",
+   "source": "made up",
+   "text": "Desde que se mudó, Baltasar miraba con desconfianza el terreno de enfrente. Era un rectángulo de hierba alta y botellas vacías que parecía bostezar de aburrimiento entre dos edificios.\nUna mañana vio a la vecina del segundo piso agachada entre la maleza, con guantes y una bolsa. No le preguntó nada. Cerró la cortina.\nAl día siguiente había dos personas. El jueves, cinco. El sábado, Baltasar bajó «solo a mirar» y terminó cargando piedras hasta el mediodía.\nLa vecina, que se llamaba Irma, le explicó que el dueño del terreno les había dado permiso por escrito para sembrar durante dos años. Nadie sabía qué pasaría después.\n—¿Y si luego lo quitan? —preguntó Baltasar.\nIrma se encogió de hombros y le pasó una manguera.\n—Habremos tenido dos años de tomates.\nEn julio, el rectángulo gris era una mancha verde. Baltasar abría la cortina antes de preparar el café, para ver cómo había amanecido.",
+   "questions": [
+    {
+     "id": "es.r.g06.adult.p08.q1",
+     "skill": "reading.g06.m1.s2",
+     "difficulty": 5.7,
+     "question": "¿Qué efecto produce decir que el terreno «parecía bostezar de aburrimiento»?",
+     "why": "La imagen presenta el terreno como un lugar abandonado y sin vida antes del jardín.",
+     "choices": [
+      {
+       "text": "Hace verlo como un sitio alegre donde jugar.",
+       "correct": false
+      },
+      {
+       "text": "Hace verlo como un lugar abandonado y sin vida.",
+       "correct": true
+      },
+      {
+       "text": "Hace verlo como un campo listo para cosechar.",
+       "correct": false
+      },
+      {
+       "text": "Hace verlo como un lugar peligroso y ruidoso.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.adult.p08.q2",
+     "skill": "reading.g06.m1.s3",
+     "difficulty": 6,
+     "question": "¿Qué quiere decir la frase «el rectángulo gris era una mancha verde»?",
+     "why": "Para julio, el terreno sembrado se había llenado de plantas.",
+     "choices": [
+      {
+       "text": "Que alguien había pintado el suelo de verde.",
+       "correct": false
+      },
+      {
+       "text": "Que una pared del edificio tenía moho.",
+       "correct": false
+      },
+      {
+       "text": "Que el terreno se había llenado de plantas.",
+       "correct": true
+      },
+      {
+       "text": "Que la manguera había dejado un charco.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.adult.p08.q3",
+     "skill": "reading.g06.m2.s3",
+     "difficulty": 6.3,
+     "question": "¿Cuál de estas ideas NO se puede apoyar con el texto?",
+     "why": "El permiso es por dos años y nadie sabe qué pasará después, así que no es para siempre.",
+     "choices": [
+      {
+       "text": "Baltasar terminó interesándose por el jardín.",
+       "correct": false
+      },
+      {
+       "text": "El jardín tiene permiso para quedarse allí para siempre.",
+       "correct": true
+      },
+      {
+       "text": "Más personas se fueron sumando a la limpieza.",
+       "correct": false
+      },
+      {
+       "text": "Irma cree que el jardín vale la pena aunque no dure.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

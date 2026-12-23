@@ -2,10 +2,10 @@
 import { useEffect, useRef, useState } from "react";
 import { readAloud } from "./speech.mjs";
 import type { Item } from "./engine.mjs";
+import { WORDS } from "./words.mjs";
 
 /** A second tap of a double tap must not answer the next question. */
 const SETTLE_MS = 400;
-export const NO_VOICE = "This device cannot read aloud. Ask a grown-up to read it with you.";
 
 interface Props {
   item: Item;
@@ -15,9 +15,11 @@ interface Props {
   onChoose: (index: number) => void;
   /** Whether "Read it to me" is offered. Never on the reading check: that would test listening. */
   canRead: boolean;
+  lang?: "en" | "es";
 }
 
-const Question = ({ item, progress, chosen = null, onChoose, canRead }: Props) => {
+const Question = ({ item, progress, chosen = null, onChoose, canRead, lang = "en" }: Props) => {
+  const w = WORDS[lang];
   const heading = useRef<HTMLHeadingElement>(null);
   const shownAt = useRef(0);
   const [noVoice, setNoVoice] = useState(false);
@@ -37,8 +39,8 @@ const Question = ({ item, progress, chosen = null, onChoose, canRead }: Props) =
   };
 
   const read = () => {
-    const said = [item.passage, item.question, ...item.choices.map((c, i) => `Choice ${i + 1}. ${c}.`)].filter(Boolean).join(" \n");
-    readAloud(window, said, () => setNoVoice(true));
+    const said = [item.passage, item.question, ...item.choices.map((c, i) => w.choiceSaid(i + 1, c))].filter(Boolean).join(" \n");
+    readAloud(window, said, () => setNoVoice(true), lang);
   };
 
   return (
@@ -52,9 +54,9 @@ const Question = ({ item, progress, chosen = null, onChoose, canRead }: Props) =
       )}
       <h2 className="ques" tabIndex={-1} ref={heading}>{item.question}</h2>
       {canRead && (
-        <button type="button" className="link" onClick={read}>Read it to me</button>
+        <button type="button" className="link" onClick={read}>{w.readToMe}</button>
       )}
-      {canRead && noVoice && <p className="flag" role="alert">{NO_VOICE}</p>}
+      {canRead && noVoice && <p className="flag" role="alert">{w.noVoice}</p>}
       <div className="stack">
         {item.choices.map((choice, i) => (
           <button
@@ -65,8 +67,8 @@ const Question = ({ item, progress, chosen = null, onChoose, canRead }: Props) =
             onClick={() => choose(i)}
           >
             {choice}
-            {shown && i === item.answer && <strong> (right answer)</strong>}
-            {shown && i === chosen && i !== item.answer && <strong> (your pick)</strong>}
+            {shown && i === item.answer && <strong> {w.rightAnswer}</strong>}
+            {shown && i === chosen && i !== item.answer && <strong> {w.yourPick}</strong>}
           </button>
         ))}
       </div>

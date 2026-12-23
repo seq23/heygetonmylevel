@@ -1,0 +1,1382 @@
+{
+ "language": "es",
+ "grade": 7,
+ "passages": [
+  {
+   "id": "es.r.g07.teen.p01",
+   "grade": 7,
+   "audience": "teen",
+   "title": "Dos avisos sobre el parque",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Aviso 1, publicado por la administración del parque Los Pinos\nLa cancha de baloncesto estará cerrada del 3 al 14 de marzo. Durante esas dos semanas se reparará el piso, que tiene varias grietas, y se cambiarán los dos aros. El resto del parque seguirá abierto en su horario habitual, de siete de la mañana a siete de la tarde. Pedimos a los visitantes que no crucen la cinta de protección. Las personas que tengan dudas pueden preguntar en la caseta de la entrada, donde también encontrarán el calendario de actividades del mes.\n\nAviso 2, mensaje de un vecino en el grupo del barrio\n¡Atención! Me dijeron que van a cerrar la cancha del parque del 3 al 14 de marzo para arreglar el piso. ¡Por fin! Yo me torcí un pie allí el año pasado. Mientras tanto, mis hijos tendrán que practicar sus tiros en el patio de la casa. Eso sí, escuché que todo el parque quedará cerrado, así que busquen otro lugar para caminar. No sé si van a tocar los aros, ojalá que sí, porque uno está chueco. Si alguien tiene más datos, que avise, por favor.",
+   "questions": [
+    {
+     "id": "es.r.g07.teen.p01.q1",
+     "skill": "reading.g07.m4.s1",
+     "difficulty": 6.7,
+     "question": "¿En qué dato coinciden los dos avisos?",
+     "why": "Ambos dicen que la cancha se cerrará «del 3 al 14 de marzo» para arreglar el piso.",
+     "choices": [
+      {
+       "text": "En que alguien se lastimó en la cancha.",
+       "correct": false
+      },
+      {
+       "text": "En las fechas en que se cerrará la cancha.",
+       "correct": true
+      },
+      {
+       "text": "En que el parque entero estará cerrado esos días.",
+       "correct": false
+      },
+      {
+       "text": "En el horario en que abre el parque.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.teen.p01.q2",
+     "skill": "reading.g07.m4.s2",
+     "difficulty": 7,
+     "question": "¿En qué punto se contradicen las dos fuentes?",
+     "why": "El aviso 1 dice que el resto del parque seguirá abierto; el vecino escuchó que todo quedará cerrado.",
+     "choices": [
+      {
+       "text": "En si el piso de la cancha necesita reparación.",
+       "correct": false
+      },
+      {
+       "text": "En la cantidad de aros que tiene la cancha.",
+       "correct": false
+      },
+      {
+       "text": "En si el resto del parque seguirá abierto.",
+       "correct": true
+      },
+      {
+       "text": "En el mes en que comienzan las obras.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.teen.p01.q3",
+     "skill": "reading.g07.m4.s3",
+     "difficulty": 7.3,
+     "question": "Quieres saber si podrás caminar en el parque en marzo. ¿Qué fuente conviene más y por qué?",
+     "why": "El aviso 1 viene de la administración del parque; el vecino solo cuenta lo que escuchó.",
+     "choices": [
+      {
+       "text": "El aviso 1, porque lo publica quien administra el parque.",
+       "correct": true
+      },
+      {
+       "text": "El aviso 2, porque el vecino conoce bien la cancha.",
+       "correct": false
+      },
+      {
+       "text": "Cualquiera de los dos, porque dicen exactamente lo mismo.",
+       "correct": false
+      },
+      {
+       "text": "El aviso 2, porque el vecino usa signos de exclamación.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g07.teen.p02",
+   "grade": 7,
+   "audience": "teen",
+   "title": "La nueva máquina de la cafetería",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Artículo para el periódico estudiantil\nLa escuela por fin se atrevió a salir de la prehistoria: desde el lunes hay en la cafetería una máquina para recargar botellas de agua. Los pocos que todavía defienden la vieja fuente, ese chorrito triste que apenas mojaba los labios, tendrán que buscarse otro pasatiempo. La máquina es alta, brillante y tan sencilla que basta con acercar la botella para que el agua empiece a caer.\nLa nueva máquina llena una botella en pocos segundos y muestra un contador con las botellas que ya se han recargado. En su primera semana, el número pasó de seiscientas. Es evidente que todos están encantados.\nAlgunos se quejan de que ahora se forma una fila a la hora del almuerzo. Exageran. Cualquier persona sensata sabe que esperar un ratito es un precio ridículo a cambio de agua fresca.\nLa directora anunció que, si la máquina funciona bien, podría instalarse otra junto al gimnasio el próximo año. Ojalá no tarde. Quienes practican deporte merecen lo mismo que quienes almuerzan. Mientras llega ese día, lo mejor que podemos hacer es traer una botella, ponernos en la fila con buena cara y celebrar que, por una vez, algo cambió para bien.",
+   "questions": [
+    {
+     "id": "es.r.g07.teen.p02.q1",
+     "skill": "reading.g07.m3.s1",
+     "difficulty": 6.7,
+     "question": "¿Cuál de estas expresiones muestra con más claridad que el artículo toma partido?",
+     "why": "«Salir de la prehistoria» se burla de lo que había antes y alaba el cambio.",
+     "choices": [
+      {
+       "text": "«Muestra un contador»",
+       "correct": false
+      },
+      {
+       "text": "«El próximo año»",
+       "correct": false
+      },
+      {
+       "text": "«Salir de la prehistoria»",
+       "correct": true
+      },
+      {
+       "text": "«Desde el lunes»",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.teen.p02.q2",
+     "skill": "reading.g07.m3.s2",
+     "difficulty": 7,
+     "question": "¿Qué información falta para saber si «todos están encantados»?",
+     "why": "El contador dice cuántas botellas se llenaron, pero no lo que opinan las personas.",
+     "choices": [
+      {
+       "text": "Qué opinan los estudiantes, porque contar botellas no lo dice.",
+       "correct": true
+      },
+      {
+       "text": "Cuántas botellas se llenaron durante la primera semana.",
+       "correct": false
+      },
+      {
+       "text": "En qué lugar de la escuela está puesta la nueva máquina.",
+       "correct": false
+      },
+      {
+       "text": "Quién anunció que el próximo año podría haber otra junto al gimnasio.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.teen.p02.q3",
+     "skill": "reading.g07.m3.s3",
+     "difficulty": 7.3,
+     "question": "¿Qué quiere el autor que piensen los lectores sobre quienes se quejan de la fila?",
+     "why": "Dice que «exageran» y que cualquier persona sensata aceptaría esperar.",
+     "choices": [
+      {
+       "text": "Que deberían encargarse de ordenar la fila.",
+       "correct": false
+      },
+      {
+       "text": "Que su queja no merece tomarse en serio.",
+       "correct": true
+      },
+      {
+       "text": "Que prefieren quedarse sin almorzar.",
+       "correct": false
+      },
+      {
+       "text": "Que tienen razón y hay que escucharlos.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g07.teen.p03",
+   "grade": 7,
+   "audience": "teen",
+   "title": "Cómo nació el mural",
+   "kind": "story",
+   "source": "made up",
+   "text": "La pared del gimnasio era gris desde que cualquiera podía recordar. Este año dejó de serlo, pero no de un día para otro.\nPrimero, la maestra de arte invitó a los estudiantes a entregar bocetos. Llegaron veintisiete, desde un dragón hasta un mapa del barrio. Después, un grupo de todos los grados eligió tres ideas y las unió en un solo diseño: manos que sostienen libros, herramientas y semillas. La idea, según explicó el grupo, era mostrar que en la escuela se aprende de muchas maneras distintas.\nA continuación vino la parte menos vistosa. Hubo que lavar la pared, dejarla secar y cubrirla con una capa de pintura blanca. Sin esa base, explicó la maestra, los colores se habrían descascarado en pocos meses.\nLuego dibujaron una cuadrícula sobre el boceto y otra, mucho más grande, sobre la pared. Cada equipo copió su cuadro, línea por línea. Así, hasta quienes aseguraban que no sabían dibujar lograron trazar dedos, páginas y hojas del tamaño de una puerta.\nPor último, pintaron. El día de la inauguración, varios padres preguntaron quién era el artista. Los estudiantes se miraron entre sí y levantaron la mano todos a la vez.",
+   "questions": [
+    {
+     "id": "es.r.g07.teen.p03.q1",
+     "skill": "reading.g07.m2.s1",
+     "difficulty": 6.7,
+     "question": "¿Cómo está organizado principalmente el texto?",
+     "why": "Palabras como «primero», «después», «a continuación», «luego» y «por último» marcan el orden.",
+     "choices": [
+      {
+       "text": "Como una comparación entre dos murales.",
+       "correct": false
+      },
+      {
+       "text": "En el orden en que ocurrieron los pasos.",
+       "correct": true
+      },
+      {
+       "text": "Como un problema con varias soluciones opuestas.",
+       "correct": false
+      },
+      {
+       "text": "Como una lista de razones a favor del arte.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.teen.p03.q2",
+     "skill": "reading.g07.m2.s2",
+     "difficulty": 7,
+     "question": "¿Por qué incluye el autor el párrafo sobre lavar la pared y ponerle una base?",
+     "why": "La maestra explica que sin la base los colores se habrían descascarado.",
+     "choices": [
+      {
+       "text": "Para mostrar que la preparación fue necesaria para que la pintura durara.",
+       "correct": true
+      },
+      {
+       "text": "Para quejarse de que los estudiantes tuvieron que limpiar el gimnasio.",
+       "correct": false
+      },
+      {
+       "text": "Para probar que la pared gris era más bonita que el mural terminado.",
+       "correct": false
+      },
+      {
+       "text": "Para explicar por qué el grupo eligió el dibujo de las manos con libros.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.teen.p03.q3",
+     "skill": "reading.g07.m2.s3",
+     "difficulty": 7.3,
+     "question": "¿Cómo se relaciona el final con lo que se contó antes?",
+     "why": "Todos levantan la mano porque el diseño y la pintura fueron trabajo de muchos equipos.",
+     "choices": [
+      {
+       "text": "Confirma que el mural fue obra de muchas personas.",
+       "correct": true
+      },
+      {
+       "text": "Revela que la maestra pintó el mural ella sola.",
+       "correct": false
+      },
+      {
+       "text": "Muestra que los padres habían enviado los bocetos.",
+       "correct": false
+      },
+      {
+       "text": "Anuncia que el mural se va a borrar pronto.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g07.teen.p04",
+   "grade": 7,
+   "audience": "teen",
+   "title": "La pregunta de Julián",
+   "kind": "story",
+   "source": "made up",
+   "text": "Julián no era un muchacho entrometido, pero sí curioso, y en su casa sabían distinguir una cosa de la otra. El curioso pregunta cómo funciona la radio; el entrometido quiere saber con quién habló su hermana y a qué hora.\nAquella tarde, su abuelo estaba reparando una lámpara. La habían encontrado en el fondo de un armario, sin pantalla y con el cable pelado. Trabajaba sin prisa, con los lentes en la punta de la nariz y los tornillos alineados sobre un trapo.\n—¿Por qué los pones en fila? —preguntó Julián.\n—Porque el último que sale es el primero que entra.\nJulián no entendió la respuesta de inmediato. Se quedó mirando hasta que vio al abuelo recoger el tornillo del extremo y ponerlo en su sitio, y después el siguiente.\nEl abuelo era ahorrativo. Algunos vecinos decían tacaño, pero se equivocaban: guardaba cada cable y cada clavo, y sin embargo nunca dudaba en regalarlos a quien los necesitara.\nCuando la bombilla se encendió, el abuelo no dijo nada. Solo le pasó el destornillador a Julián, mango por delante, y empujó hacia él una segunda lámpara, mucho más vieja. El muchacho la miró con una mezcla de susto y orgullo, se sentó derecho y empezó por buscar un trapo limpio.",
+   "questions": [
+    {
+     "id": "es.r.g07.teen.p04.q1",
+     "skill": "reading.g07.m1.s1",
+     "difficulty": 6.7,
+     "question": "Según el texto, ¿qué diferencia hay entre «curioso» y «entrometido»?",
+     "why": "El curioso pregunta cómo funciona algo; el entrometido quiere saber asuntos ajenos.",
+     "choices": [
+      {
+       "text": "No hay diferencia: las dos palabras se usan para regañar a alguien.",
+       "correct": false
+      },
+      {
+       "text": "El curioso casi no habla; el entrometido hace preguntas sobre la radio.",
+       "correct": false
+      },
+      {
+       "text": "El curioso es un niño pequeño; el entrometido es siempre una persona mayor.",
+       "correct": false
+      },
+      {
+       "text": "El curioso quiere entender cosas; el entrometido se mete en asuntos ajenos.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.teen.p04.q2",
+     "skill": "reading.g07.m1.s2",
+     "difficulty": 7,
+     "question": "¿Por qué el texto rechaza que al abuelo lo llamen «tacaño»?",
+     "why": "Guardaba todo, pero «nunca dudaba en regalarlos»: eso es ser ahorrativo, no tacaño.",
+     "choices": [
+      {
+       "text": "Porque «tacaño» es negativo y él compartía lo que guardaba.",
+       "correct": true
+      },
+      {
+       "text": "Porque el abuelo nunca guardaba cables ni clavos.",
+       "correct": false
+      },
+      {
+       "text": "Porque «tacaño» es un elogio que el abuelo no merecía.",
+       "correct": false
+      },
+      {
+       "text": "Porque el abuelo prefería gastar su dinero en cosas siempre nuevas.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.teen.p04.q3",
+     "skill": "reading.g07.m1.s3",
+     "difficulty": 7.3,
+     "question": "En este texto, ¿qué quiere decir que los tornillos estaban «alineados»?",
+     "why": "El abuelo los pone «en fila» para saber el orden en que vuelven a entrar.",
+     "choices": [
+      {
+       "text": "Apretados con fuerza dentro de la lámpara.",
+       "correct": false
+      },
+      {
+       "text": "Colocados en fila, uno junto a otro.",
+       "correct": true
+      },
+      {
+       "text": "De acuerdo con una misma opinión.",
+       "correct": false
+      },
+      {
+       "text": "Mezclados en un montón sobre la mesa.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g07.teen.p05",
+   "grade": 7,
+   "audience": "teen",
+   "title": "Dos relatos de una excursión",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Del informe de la maestra Robles\nEl jueves, treinta y un estudiantes de séptimo visitaron el acuario. Salimos de la escuela a las ocho y cuarto y regresamos a las dos. El autobús tardó más de lo previsto a la ida por una calle cerrada. Los alumnos completaron la guía de observación; la sala de las medusas fue donde más preguntas hicieron. Antes de salir, cada equipo entregó un dibujo de su animal preferido con tres datos anotados. Un estudiante olvidó su almuerzo y compartimos con él.\n\nDel cuaderno de Mateo, alumno de séptimo\n¡El mejor jueves del año! El viaje de ida fue eterno, creo que pasamos como tres horas en el autobús. Las medusas parecían bolsas de luz flotando y me quedé mirándolas hasta que la maestra me llamó dos veces. Yo olvidé mi almuerzo, qué vergüenza, pero terminé comiendo mejor que nadie porque todos me dieron algo. También dibujé un pulpo, aunque me salió con siete brazos y tuve que añadir otro a última hora. Volvimos a las dos. Ojalá pudiéramos ir cada mes.",
+   "questions": [
+    {
+     "id": "es.r.g07.teen.p05.q1",
+     "skill": "reading.g07.m4.s1",
+     "difficulty": 6.7,
+     "question": "¿Qué hecho aparece tanto en el informe como en el cuaderno?",
+     "why": "La maestra dice que un estudiante olvidó su almuerzo y compartieron; Mateo cuenta que fue él.",
+     "choices": [
+      {
+       "text": "En la excursión participaron treinta y un estudiantes.",
+       "correct": false
+      },
+      {
+       "text": "Un estudiante no llevó almuerzo y otros compartieron con él.",
+       "correct": true
+      },
+      {
+       "text": "El grupo pasó exactamente tres horas dentro del autobús.",
+       "correct": false
+      },
+      {
+       "text": "El autobús se retrasó a la ida porque había una calle cerrada.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.teen.p05.q2",
+     "skill": "reading.g07.m4.s2",
+     "difficulty": 7,
+     "question": "¿En qué se diferencia sobre todo el cuaderno de Mateo del informe?",
+     "why": "Mateo usa exclamaciones y cuenta lo que sintió; la maestra registra horas y cantidades.",
+     "choices": [
+      {
+       "text": "Da la hora de salida y el número exacto de alumnos.",
+       "correct": false
+      },
+      {
+       "text": "Explica que el grupo no llegó a ver las medusas.",
+       "correct": false
+      },
+      {
+       "text": "Cuenta sus sensaciones y deseos, no solo lo que pasó.",
+       "correct": true
+      },
+      {
+       "text": "Dice que el regreso fue a las cinco de la tarde.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.teen.p05.q3",
+     "skill": "reading.g07.m4.s3",
+     "difficulty": 7.3,
+     "question": "¿Qué fuente responde mejor cuánto duró la excursión?",
+     "why": "El informe da la hora de salida y la de regreso; Mateo solo calcula a ojo.",
+     "choices": [
+      {
+       "text": "El informe, porque anota la hora de salida y la de regreso.",
+       "correct": true
+      },
+      {
+       "text": "Ninguna, porque ninguno de los dos textos menciona jamás una hora.",
+       "correct": false
+      },
+      {
+       "text": "El cuaderno, porque Mateo dice que el viaje fue eterno.",
+       "correct": false
+      },
+      {
+       "text": "El cuaderno, porque Mateo viajó dentro del autobús.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g07.teen.p06",
+   "grade": 7,
+   "audience": "teen",
+   "title": "Adiós a la mochila de ladrillos",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Carta de un grupo de estudiantes\nA quien organiza los horarios:\nTodos los días arrastramos mochilas que parecen rellenas de ladrillos. Es un castigo absurdo. Cargamos libros para seis materias aunque algunas clases apenas los abren. Hay días en que subimos las escaleras con el libro de ciencias, el de historia y dos cuadernos gruesos, y luego ninguno sale de la mochila.\nHicimos una prueba sencilla: diez voluntarios pesaron sus mochilas un martes. La más liviana pesaba cuatro kilos y la más pesada, nueve. Anotamos los resultados en una hoja que pueden pedirnos cuando quieran revisarla.\nProponemos que cada salón tenga un juego de libros que se quede allí. Así los ejemplares personales podrían permanecer en casa para hacer las tareas. Cualquiera con dos dedos de frente entiende que es la solución perfecta.\nSabemos que las espaldas de los estudiantes importan más que cualquier otra cosa. Por eso esperamos una respuesta pronto. Si la escuela dice que no, quedará claro que prefiere vernos caminar doblados como camellos cansados.\nGracias por leernos,\nValeria y compañeros de 7.º B",
+   "questions": [
+    {
+     "id": "es.r.g07.teen.p06.q1",
+     "skill": "reading.g07.m3.s1",
+     "difficulty": 6.7,
+     "question": "¿Cuál de estas frases de la carta está cargada de emoción en lugar de informar?",
+     "why": "«Un castigo absurdo» juzga con fuerza; las otras frases solo dan datos o proponen algo.",
+     "choices": [
+      {
+       "text": "«Cada salón tenga un juego de libros».",
+       "correct": false
+      },
+      {
+       "text": "«La más liviana pesaba cuatro kilos».",
+       "correct": false
+      },
+      {
+       "text": "«Es un castigo absurdo».",
+       "correct": true
+      },
+      {
+       "text": "«Diez voluntarios pesaron sus mochilas».",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.teen.p06.q2",
+     "skill": "reading.g07.m3.s2",
+     "difficulty": 7,
+     "question": "¿Qué asunto importante deja sin mencionar la carta?",
+     "why": "Propone un juego de libros en cada salón, pero no dice cómo se conseguirían ni cuánto costarían.",
+     "choices": [
+      {
+       "text": "Cuánto pesaban las mochilas de los diez voluntarios.",
+       "correct": false
+      },
+      {
+       "text": "Dónde quedarían los ejemplares personales de cada alumno.",
+       "correct": false
+      },
+      {
+       "text": "Para cuántas materias tienen que cargar libros los estudiantes.",
+       "correct": false
+      },
+      {
+       "text": "Cómo se conseguirían y pagarían los libros para cada salón.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.teen.p06.q3",
+     "skill": "reading.g07.m3.s3",
+     "difficulty": 7.3,
+     "question": "¿Qué intenta lograr la última frase sobre la respuesta de la escuela?",
+     "why": "Presenta un «no» como si la escuela quisiera verlos sufrir, para presionarla.",
+     "choices": [
+      {
+       "text": "Explicar con calma las razones que la escuela podría tener.",
+       "correct": false
+      },
+      {
+       "text": "Presionar para que digan que sí, pintando mal un posible «no».",
+       "correct": true
+      },
+      {
+       "text": "Contar un paseo en el que los alumnos vieron camellos.",
+       "correct": false
+      },
+      {
+       "text": "Retirar la propuesta por si la escuela no está de acuerdo.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g07.teen.p07",
+   "grade": 7,
+   "audience": "teen",
+   "title": "Un problema y tres intentos",
+   "kind": "story",
+   "source": "made up",
+   "text": "La biblioteca del segundo piso tenía un enemigo pequeño y constante: el ruido. La puerta daba justo frente a las escaleras y, en cada cambio de clase, entraban voces, pasos y golpes de casilleros. Quienes querían leer terminaban mirando el techo. Algunos preferían irse a un pasillo, y otros dejaron de ir por completo.\nEl primer intento fue un letrero que pedía silencio. Funcionó dos días. Al tercero, nadie lo miraba, como si hubiera pasado a formar parte de la pared.\nEl segundo fue cerrar la puerta. El ruido bajó, pero muchos creían que la biblioteca no estaba abierta y pasaban de largo. La bibliotecaria, la señora Quiroga, contó menos visitas esa semana que en cualquier otra del mes.\nEl tercer intento salió de una alumna, Noemí. Propuso mover las mesas de lectura al fondo, detrás de los estantes más altos, y dejar cerca de la entrada el mostrador y las revistas, donde las conversaciones cortas no molestaban. Los libros harían de pared.\nLa puerta volvió a quedar abierta. El ruido sigue allí, pero ahora llega cansado a las mesas.",
+   "questions": [
+    {
+     "id": "es.r.g07.teen.p07.q1",
+     "skill": "reading.g07.m2.s1",
+     "difficulty": 6.7,
+     "question": "¿Qué estructura tiene principalmente el texto?",
+     "why": "Presenta el ruido como problema y luego tres intentos para resolverlo.",
+     "choices": [
+      {
+       "text": "Problema y soluciones que se prueban una tras otra.",
+       "correct": true
+      },
+      {
+       "text": "Comparación entre dos bibliotecas de ciudades distintas.",
+       "correct": false
+      },
+      {
+       "text": "Biografía de una bibliotecaria desde que era niña.",
+       "correct": false
+      },
+      {
+       "text": "Descripción de cada sección de libros, estante por estante.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.teen.p07.q2",
+     "skill": "reading.g07.m2.s2",
+     "difficulty": 7,
+     "question": "¿Qué función cumple el párrafo sobre cerrar la puerta?",
+     "why": "Cerrar la puerta bajó el ruido, pero también las visitas, así que hizo falta otra idea.",
+     "choices": [
+      {
+       "text": "Explica por qué a Noemí no le gustaba leer en la biblioteca.",
+       "correct": false
+      },
+      {
+       "text": "Demuestra que el letrero funcionó mejor de lo esperado.",
+       "correct": false
+      },
+      {
+       "text": "Muestra que una solución puede traer un problema nuevo.",
+       "correct": true
+      },
+      {
+       "text": "Prueba que las escaleras no hacían tanto ruido.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.teen.p07.q3",
+     "skill": "reading.g07.m2.s3",
+     "difficulty": 7.3,
+     "question": "¿Cómo avanza la idea desde los primeros intentos hasta el de Noemí?",
+     "why": "Los dos primeros atacan el ruido en la entrada; Noemí cambia la distribución del espacio.",
+     "choices": [
+      {
+       "text": "Se pasa de pedir silencio a prohibir la entrada en los cambios de clase.",
+       "correct": false
+      },
+      {
+       "text": "Se pasa de cerrar la puerta a mudar la biblioteca al primer piso.",
+       "correct": false
+      },
+      {
+       "text": "Se pasa de mover los muebles a colocar un letrero más grande.",
+       "correct": false
+      },
+      {
+       "text": "Se pasa de frenar el ruido a organizar el espacio para alejarse de él.",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g07.teen.p08",
+   "grade": 7,
+   "audience": "teen",
+   "title": "El equipo de la señora Lin",
+   "kind": "story",
+   "source": "made up",
+   "text": "En el club de robótica, la señora Lin no repartía elogios como volantes. Cuando decía «está bien», quería decir que funcionaba. Cuando decía «está muy bien pensado», el equipo lo recordaba toda la semana.\nEl equipo tenía tres semanas para construir un robot capaz de avanzar en línea recta hasta una marca de cinta en el piso.\nEse martes, el robot giraba en círculos. Camilo insistía en que había que cambiar el motor. Era terco: repetía su idea sin escuchar. Aisha, en cambio, era persistente: probaba, anotaba lo que ocurría y volvía a probar de otra manera.\nLa señora Lin observaba desde su escritorio sin intervenir. Solo levantó la vista para preguntar qué habían cambiado entre una prueba y la siguiente.\nDespués de una hora, Aisha notó que una rueda estaba más floja que la otra. La apretó con una llave pequeña. El robot avanzó derecho, cruzó la línea y chocó suavemente con la pata de una silla.\n—Fallamos —murmuró Camilo, viendo el choque.\n—No —contestó la señora Lin—. Hace diez minutos no iba a ninguna parte. Ahora va demasiado lejos. Ese es un problema mucho mejor.\nCamilo se quedó pensando, tomó el cuaderno de Aisha y preguntó dónde podía anotar.",
+   "questions": [
+    {
+     "id": "es.r.g07.teen.p08.q1",
+     "skill": "reading.g07.m1.s1",
+     "difficulty": 6.7,
+     "question": "¿En qué se distinguen «terco» y «persistente» según el texto?",
+     "why": "Camilo repite sin escuchar; Aisha prueba, anota y cambia la forma de intentarlo.",
+     "choices": [
+      {
+       "text": "El terco anota todo en un cuaderno; el persistente confía en su memoria.",
+       "correct": false
+      },
+      {
+       "text": "El terco se rinde a la primera; el persistente nunca se anima a empezar nada.",
+       "correct": false
+      },
+      {
+       "text": "El terco trabaja solo en casa; el persistente solo trabaja en el club.",
+       "correct": false
+      },
+      {
+       "text": "El terco repite su idea sin escuchar; el persistente prueba de otras maneras.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.teen.p08.q2",
+     "skill": "reading.g07.m1.s2",
+     "difficulty": 7,
+     "question": "¿Cuál de estas palabras del texto presenta a una persona de forma positiva?",
+     "why": "«Persistente» elogia que Aisha siga intentando con método.",
+     "choices": [
+      {
+       "text": "Terco",
+       "correct": false
+      },
+      {
+       "text": "Persistente",
+       "correct": true
+      },
+      {
+       "text": "Fallamos",
+       "correct": false
+      },
+      {
+       "text": "Floja",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.teen.p08.q3",
+     "skill": "reading.g07.m1.s3",
+     "difficulty": 7.3,
+     "question": "¿Qué significa que la señora Lin «no repartía elogios como volantes»?",
+     "why": "La frase sigue explicando que sus elogios eran pocos y por eso valían mucho.",
+     "choices": [
+      {
+       "text": "Que no permitía repartir papeles dentro del club.",
+       "correct": false
+      },
+      {
+       "text": "Que nunca decía nada bueno sobre ningún trabajo.",
+       "correct": false
+      },
+      {
+       "text": "Que felicitaba poco y solo cuando había un motivo.",
+       "correct": true
+      },
+      {
+       "text": "Que escribía sus felicitaciones en hojas impresas.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g07.adult.p01",
+   "grade": 7,
+   "audience": "adult",
+   "title": "Dos versiones de la mudanza",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Folleto de la empresa Mudanzas El Faro\nTrasladamos su hogar sin preocupaciones. Nuestro equipo llega puntual, envuelve los muebles en mantas y ofrece un precio fijo acordado por escrito antes del día de la mudanza. El precio incluye el camión y dos cargadores durante un máximo de cinco horas. Cada hora adicional se cobra aparte. Para reservar, pedimos una lista de los muebles grandes y la dirección de salida y de llegada con al menos una semana de anticipación.\n\nReseña de una clienta, Pilar S.\nContraté a El Faro el mes pasado. Llegaron a las ocho en punto y envolvieron todo con cuidado; no apareció ni un rasguño. Los dos cargadores fueron amables y hasta me ayudaron a armar la cama. El precio por escrito fue el que me cobraron por las primeras cinco horas, pero nadie me avisó por teléfono que después habría un cargo por hora. Tardamos siete, en parte porque mi edificio no tiene ascensor, y la factura final me sorprendió. Volvería a llamarlos, pero preguntaría antes qué pasa si se alargan.",
+   "questions": [
+    {
+     "id": "es.r.g07.adult.p01.q1",
+     "skill": "reading.g07.m4.s1",
+     "difficulty": 6.7,
+     "question": "¿En qué coinciden el folleto y la reseña?",
+     "why": "El folleto promete envolver los muebles en mantas y Pilar confirma que envolvieron todo con cuidado.",
+     "choices": [
+      {
+       "text": "En que la mudanza de Pilar tardó solo cinco horas.",
+       "correct": false
+      },
+      {
+       "text": "En que la empresa protege los muebles al trasladarlos.",
+       "correct": true
+      },
+      {
+       "text": "En que el precio no cambia aunque el trabajo dure más.",
+       "correct": false
+      },
+      {
+       "text": "En que el edificio de la clienta no tiene ascensor.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.adult.p01.q2",
+     "skill": "reading.g07.m4.s2",
+     "difficulty": 7,
+     "question": "¿Qué aporta la reseña que no aparece en el folleto?",
+     "why": "Pilar cuenta que nadie le avisó por teléfono del cargo por hora y que la factura la sorprendió.",
+     "choices": [
+      {
+       "text": "Que el precio se acuerda por escrito antes de la mudanza.",
+       "correct": false
+      },
+      {
+       "text": "Que la empresa cobra aparte cada hora después de la quinta.",
+       "correct": false
+      },
+      {
+       "text": "Que el precio incluye el camión y dos cargadores.",
+       "correct": false
+      },
+      {
+       "text": "Que una clienta no supo del cargo extra hasta que le afectó.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.adult.p01.q3",
+     "skill": "reading.g07.m4.s3",
+     "difficulty": 7.3,
+     "question": "Quieres saber cuántas horas cubre el precio fijo. ¿Qué fuente lo responde mejor?",
+     "why": "Las condiciones están en el folleto de la empresa: «un máximo de cinco horas».",
+     "choices": [
+      {
+       "text": "El folleto, porque la empresa indica el máximo de horas incluidas.",
+       "correct": true
+      },
+      {
+       "text": "La reseña, porque menciona que el equipo llegó a las ocho.",
+       "correct": false
+      },
+      {
+       "text": "Ninguna, porque las dos hablan solamente de los muebles.",
+       "correct": false
+      },
+      {
+       "text": "La reseña, porque Pilar explica que su mudanza tardó siete horas.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g07.adult.p02",
+   "grade": 7,
+   "audience": "adult",
+   "title": "Una app para todo, dicen",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Columna de opinión de un boletín vecinal\nEl administrador del edificio nos invita, con entusiasmo de vendedor ambulante, a reportar las averías en una aplicación nueva. Adiós a la libreta de la portería, ese objeto tan peligrosamente fácil de usar. Según parece, escribir «gotea la llave del segundo piso» con un bolígrafo era una costumbre que ya no podíamos tolerar.\nLa aplicación, según el anuncio, ordena los reportes, guarda la fecha y avisa cuando el arreglo está terminado. Suena maravilloso. Lo que el anuncio no grita es que en el edificio viven personas sin teléfono inteligente y otras que apenas leen la pantalla sin lentes.\nSe nos dice que «cualquiera aprende en un minuto». Invito al autor de la frase a pasar una tarde con mi vecino del quinto, que todavía llama al televisor «el aparato». Cuando termine la tarde, si aún conserva la paciencia, podrá repetir su frase mirándolo a los ojos.\nNo pido que se entierre la tecnología. Pido algo muy modesto: que la libreta siga en su sitio y que quien la use reciba la misma atención que quien toque botones.",
+   "questions": [
+    {
+     "id": "es.r.g07.adult.p02.q1",
+     "skill": "reading.g07.m3.s1",
+     "difficulty": 6.7,
+     "question": "¿Qué expresión revela que el autor se burla del anuncio del administrador?",
+     "why": "Compararlo con un «vendedor ambulante» hace ver su entusiasmo como pura propaganda.",
+     "choices": [
+      {
+       "text": "«En el edificio viven personas»",
+       "correct": false
+      },
+      {
+       "text": "«Guarda la fecha»",
+       "correct": false
+      },
+      {
+       "text": "«Con entusiasmo de vendedor ambulante»",
+       "correct": true
+      },
+      {
+       "text": "«Que la libreta siga en su sitio»",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.adult.p02.q2",
+     "skill": "reading.g07.m3.s2",
+     "difficulty": 7,
+     "question": "¿Qué dato que ayudaría a juzgar la aplicación NO aparece en la columna?",
+     "why": "La columna no dice cuántos vecinos tendrían dificultad para usarla.",
+     "choices": [
+      {
+       "text": "Qué pide el autor para quienes usan la libreta.",
+       "correct": false
+      },
+      {
+       "text": "Dónde se anotaban antes las averías.",
+       "correct": false
+      },
+      {
+       "text": "Qué cosas promete hacer la nueva aplicación.",
+       "correct": false
+      },
+      {
+       "text": "Cuántos vecinos no podrían usar la aplicación.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.adult.p02.q3",
+     "skill": "reading.g07.m3.s3",
+     "difficulty": 7.3,
+     "question": "¿Qué quiere el autor que ocurra?",
+     "why": "Lo dice al final: que la libreta siga y que sus usuarios reciban la misma atención.",
+     "choices": [
+      {
+       "text": "Que la aplicación nueva se instale lo antes posible.",
+       "correct": false
+      },
+      {
+       "text": "Que la libreta se mantenga junto a la aplicación.",
+       "correct": true
+      },
+      {
+       "text": "Que el vecino del quinto compre un televisor.",
+       "correct": false
+      },
+      {
+       "text": "Que se prohíba usar teléfonos en la portería.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g07.adult.p03",
+   "grade": 7,
+   "audience": "adult",
+   "title": "Por qué el pedido llega tarde",
+   "kind": "story",
+   "source": "made up",
+   "text": "En el taller de costura de doña Berta, los uniformes se entregaban tarde casi todos los meses. La primera explicación fue que las costureras trabajaban despacio. La segunda, que las máquinas eran viejas. Las dos sonaban razonables, y nadie se había tomado el trabajo de comprobarlas.\nBerta decidió seguir un pedido de principio a fin. Con una libreta en la mano, anotó dónde estaba cada prenda al terminar el día. El lunes entraba la orden. El martes se cortaba la tela. El miércoles y el jueves las piezas esperaban, apiladas, porque faltaban los botones y los cierres. Nadie los pedía hasta que la prenda ya estaba cortada, y el proveedor tardaba dos días en enviarlos. Por eso se cosía el viernes, con prisa, y lo que no alcanzaba quedaba para la semana siguiente.\nEl retraso, entonces, no nacía en las máquinas ni en las manos. Nacía en el orden de las tareas.\nDesde ese mes, los botones y cierres se piden el mismo lunes en que llega la orden. Las máquinas siguen siendo viejas y las costureras no corren más que antes. Los uniformes, sin embargo, salen el jueves. Berta guarda todavía la libreta, abierta en la página donde escribió dos veces la palabra «esperando».",
+   "questions": [
+    {
+     "id": "es.r.g07.adult.p03.q1",
+     "skill": "reading.g07.m2.s1",
+     "difficulty": 6.7,
+     "question": "¿Cómo está estructurado principalmente el texto?",
+     "why": "Presenta un problema, lo sigue día por día hasta hallar la causa y muestra la solución.",
+     "choices": [
+      {
+       "text": "Ofrece las opiniones de varios clientes sobre los uniformes.",
+       "correct": false
+      },
+      {
+       "text": "Plantea un problema, encuentra su causa y muestra la solución.",
+       "correct": true
+      },
+      {
+       "text": "Compara punto por punto dos talleres de costura rivales.",
+       "correct": false
+      },
+      {
+       "text": "Describe una por una las partes de una máquina de coser antigua.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.adult.p03.q2",
+     "skill": "reading.g07.m2.s2",
+     "difficulty": 7,
+     "question": "¿Para qué incluye el autor las dos primeras explicaciones del retraso?",
+     "why": "Las dos resultan equivocadas: el retraso nacía en el orden de las tareas.",
+     "choices": [
+      {
+       "text": "Para descartarlas después con lo que Berta observa.",
+       "correct": true
+      },
+      {
+       "text": "Para presentar a las personas que trabajan allí.",
+       "correct": false
+      },
+      {
+       "text": "Para demostrar que las costureras eran lentas.",
+       "correct": false
+      },
+      {
+       "text": "Para recomendar que se compren máquinas nuevas.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.adult.p03.q3",
+     "skill": "reading.g07.m2.s3",
+     "difficulty": 7.3,
+     "question": "¿Qué papel tiene el recorrido de lunes a viernes en la explicación?",
+     "why": "El recorrido muestra que las piezas esperaban porque los botones se pedían tarde.",
+     "choices": [
+      {
+       "text": "Muestra paso a paso dónde se producía la espera.",
+       "correct": true
+      },
+      {
+       "text": "Prueba que el proveedor nunca enviaba los pedidos.",
+       "correct": false
+      },
+      {
+       "text": "Explica cómo se elige el color de cada tela.",
+       "correct": false
+      },
+      {
+       "text": "Cuenta las actividades de descanso de Berta.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g07.adult.p04",
+   "grade": 7,
+   "audience": "adult",
+   "title": "Franco o grosero",
+   "kind": "story",
+   "source": "made up",
+   "text": "En la recepción del taller mecánico trabajan dos personas que dicen la verdad, pero no de la misma manera. Los dos conocen bien el taller, saben cuánto tarda cada reparación y revisan la agenda antes de contestar.\nCuando un cliente pregunta si su camioneta estará lista hoy, Gustavo responde: «Imposible. ¿No ve la fila?». Él se considera franco. Dice que así nadie pierde el tiempo con ilusiones. Sus compañeros usan otra palabra: grosero.\nYadira, en el mismo caso, contesta: «Hoy no llegamos. Puedo asegurarle que la tendrá mañana antes del mediodía, y le llamo si algo cambia». Tampoco adorna la realidad ni promete lo que no puede cumplir. Sencillamente, piensa en quién la escucha.\nEl dueño, don Ramiro, no quiere empleados aduladores, de esos que dicen «claro que sí» y luego quedan mal. Quiere empleados amables. La diferencia le parece enorme: el adulador busca quedar bien en el momento; el amable busca que la otra persona pueda organizar su día.\nPor eso les pidió a los dos que, antes de dar una mala noticia, pensaran qué podían ofrecer junto con ella: una hora probable, una llamada o una alternativa.\nEl viernes, un cliente furioso salió de la oficina de Yadira más tranquilo de lo que entró, aunque la respuesta seguía siendo no.",
+   "questions": [
+    {
+     "id": "es.r.g07.adult.p04.q1",
+     "skill": "reading.g07.m1.s1",
+     "difficulty": 6.7,
+     "question": "Según don Ramiro, ¿qué diferencia a un empleado adulador de uno amable?",
+     "why": "El adulador busca quedar bien en el momento; el amable, que la persona pueda organizarse.",
+     "choices": [
+      {
+       "text": "El adulador es franco y directo; el amable prefiere no decir la verdad.",
+       "correct": false
+      },
+      {
+       "text": "El adulador quiere quedar bien ya; el amable ayuda a que el otro se organice.",
+       "correct": true
+      },
+      {
+       "text": "El adulador atiende por teléfono; el amable solo atiende en la recepción.",
+       "correct": false
+      },
+      {
+       "text": "El adulador casi siempre dice que no; el amable acepta todo lo que le piden.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.adult.p04.q2",
+     "skill": "reading.g07.m1.s2",
+     "difficulty": 7,
+     "question": "¿Qué valoración tiene la palabra que usan los compañeros para describir a Gustavo?",
+     "why": "Lo llaman «grosero», una palabra que critica su forma de hablar.",
+     "choices": [
+      {
+       "text": "Positiva: elogia que diga la verdad.",
+       "correct": false
+      },
+      {
+       "text": "Positiva: celebra que responda rápido.",
+       "correct": false
+      },
+      {
+       "text": "Negativa: critica la falta de cortesía.",
+       "correct": true
+      },
+      {
+       "text": "Neutral: solo indica cuál es su puesto.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.adult.p04.q3",
+     "skill": "reading.g07.m1.s3",
+     "difficulty": 7.3,
+     "question": "En el texto, ¿qué significa que Yadira «no adorna la realidad»?",
+     "why": "La frase sigue: tampoco «promete lo que no puede cumplir».",
+     "choices": [
+      {
+       "text": "Que no escucha lo que le explica el cliente.",
+       "correct": false
+      },
+      {
+       "text": "Que no conoce bien los problemas que tiene la camioneta.",
+       "correct": false
+      },
+      {
+       "text": "Que no hace parecer las cosas mejores de lo que son.",
+       "correct": true
+      },
+      {
+       "text": "Que no pone flores ni cuadros en su oficina.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g07.adult.p05",
+   "grade": 7,
+   "audience": "adult",
+   "title": "Dos horarios para el centro comunitario",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Cartel en la puerta del Centro Comunitario La Ribera\nHorario de invierno. Lunes a viernes, de 9 a 20 h. Sábados, de 10 a 14 h. Domingos cerrado. La sala de computadoras cierra una hora antes que el resto del edificio. Las clases de inglés de los martes y jueves comienzan a las 18:30. Inscripción en recepción. Las personas inscritas deben traer un cuaderno. El préstamo de computadoras es gratuito y dura un máximo de una hora por visita.\n\nMensaje de texto de Nelson a su prima\nPrima, fui al centro el martes y la clase de inglés está buenísima, empieza a las 6:30 de la tarde. El profe explica con calma. Nos hizo practicar cómo pedir un pasaje y todos terminamos riéndonos de nuestros acentos. Creo que los sábados abren hasta la tarde, así que podrías ir a las computadoras después de tu turno de las tres. Entre semana cierran a las 8, pero llega temprano porque siempre hay gente. No te olvides de anotarte, a mí me inscribieron en la recepción en cinco minutos.",
+   "questions": [
+    {
+     "id": "es.r.g07.adult.p05.q1",
+     "skill": "reading.g07.m4.s1",
+     "difficulty": 6.7,
+     "question": "¿En qué información coinciden el cartel y el mensaje?",
+     "why": "Las 18:30 del cartel son las 6:30 de la tarde que menciona Nelson.",
+     "choices": [
+      {
+       "text": "En la hora a la que comienza la clase de inglés.",
+       "correct": true
+      },
+      {
+       "text": "En que el profesor explica con calma.",
+       "correct": false
+      },
+      {
+       "text": "En que el sábado se abre hasta la tarde.",
+       "correct": false
+      },
+      {
+       "text": "En que la sala de computadoras cierra una hora antes.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.adult.p05.q2",
+     "skill": "reading.g07.m4.s2",
+     "difficulty": 7,
+     "question": "¿Qué dato del mensaje contradice el cartel?",
+     "why": "El cartel dice que los sábados se abre hasta las 14 h, así que a las tres ya estará cerrado.",
+     "choices": [
+      {
+       "text": "Que entre semana el centro cierra a las ocho.",
+       "correct": false
+      },
+      {
+       "text": "Que la clase empieza a las seis y media de la tarde.",
+       "correct": false
+      },
+      {
+       "text": "Que la inscripción se hace en la recepción.",
+       "correct": false
+      },
+      {
+       "text": "Que la prima podrá ir el sábado después de las tres.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.adult.p05.q3",
+     "skill": "reading.g07.m4.s3",
+     "difficulty": 7.3,
+     "question": "Quieres saber a qué hora cierra la sala de computadoras un miércoles. ¿Qué fuente conviene y qué respuesta da?",
+     "why": "El cartel dice que entre semana se cierra a las 20 h y que la sala cierra una hora antes.",
+     "choices": [
+      {
+       "text": "El mensaje: la sala cierra a las 3 de la tarde.",
+       "correct": false
+      },
+      {
+       "text": "El cartel: la sala cierra a las 20 h.",
+       "correct": false
+      },
+      {
+       "text": "El cartel: la sala cierra a las 19 h.",
+       "correct": true
+      },
+      {
+       "text": "El mensaje: la sala cierra a las 8 de la noche.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g07.adult.p06",
+   "grade": 7,
+   "audience": "adult",
+   "title": "El mercado que queremos",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Volante repartido en la plaza\n¡Salvemos el alma del barrio! Algunos quieren mudar el mercado de los domingos al estacionamiento de la zona industrial, ese desierto de cemento donde ni las palomas se detienen. Allí no hay un solo árbol, ni una fuente, ni una banca donde descansar las piernas.\nDesde hace años, en la plaza, los puestos de frutas, pan y artesanías reúnen a familias enteras. Los niños corren entre las bancas y los mayores conversan a la sombra. Allí el panadero ya sabe cuál es tu pan favorito antes de que abras la boca, y la señora de las flores te guarda el ramo más bonito. ¿De verdad vamos a cambiar todo eso por un rincón gris?\nQuienes apoyan el traslado hablan de «orden». Nosotros hablamos de vida.\nEs cierto que la plaza queda algo apretada. Pero un poco de estrechez es el precio de la alegría, y cualquier vecino de corazón lo sabe.\nFirme en el puesto de jugos este domingo. Traiga a su familia, a sus amigos y a todo el que alguna vez haya sido feliz bajo estos árboles. Entre más firmas, más difícil será que nos quiten lo nuestro.\nComité de amigos de la plaza",
+   "questions": [
+    {
+     "id": "es.r.g07.adult.p06.q1",
+     "skill": "reading.g07.m3.s1",
+     "difficulty": 6.7,
+     "question": "¿Qué expresión se usa para que el otro lugar parezca desagradable?",
+     "why": "«Desierto de cemento» hace ver el estacionamiento como un sitio vacío y sin vida.",
+     "choices": [
+      {
+       "text": "«A la sombra»",
+       "correct": false
+      },
+      {
+       "text": "«En el puesto de jugos»",
+       "correct": false
+      },
+      {
+       "text": "«El mercado de los domingos»",
+       "correct": false
+      },
+      {
+       "text": "«Ese desierto de cemento»",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.adult.p06.q2",
+     "skill": "reading.g07.m3.s2",
+     "difficulty": 7,
+     "question": "¿Qué deja sin explicar el volante?",
+     "why": "Menciona que otros hablan de «orden», pero no cuenta sus razones para el traslado.",
+     "choices": [
+      {
+       "text": "Las razones de quienes proponen mudar el mercado.",
+       "correct": true
+      },
+      {
+       "text": "El nombre del grupo de vecinos que repartió el volante.",
+       "correct": false
+      },
+      {
+       "text": "El día y el lugar donde se puede firmar.",
+       "correct": false
+      },
+      {
+       "text": "Los tipos de puestos que hay hoy en la plaza.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.adult.p06.q3",
+     "skill": "reading.g07.m3.s3",
+     "difficulty": 7.3,
+     "question": "¿Qué quiere el comité que hagan quienes lean el volante?",
+     "why": "El último párrafo pide firmar para impedir el traslado.",
+     "choices": [
+      {
+       "text": "Pedir que se ponga orden en los puestos.",
+       "correct": false
+      },
+      {
+       "text": "Ir a vender frutas a la zona industrial.",
+       "correct": false
+      },
+      {
+       "text": "Dejar de visitar el mercado de la plaza los domingos.",
+       "correct": false
+      },
+      {
+       "text": "Firmar para que el mercado se quede en la plaza.",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g07.adult.p07",
+   "grade": 7,
+   "audience": "adult",
+   "title": "Antes de reclamar",
+   "kind": "story",
+   "source": "made up",
+   "text": "Las quejas por un producto defectuoso suelen perderse por falta de orden. Un reclamo claro avanza mucho más que uno furioso, y prepararlo toma menos tiempo del que parece.\nLo primero es reunir las pruebas: el recibo, una foto del daño y la fecha en que se notó. Sin eso, la conversación se convierte en una palabra contra otra. También ayuda revisar la garantía y las condiciones de la tienda, que suelen indicar cuántos días hay para reclamar.\nLo segundo es decidir qué se quiere. ¿Un cambio, una reparación, la devolución? Quien no lo sabe acepta a menudo la primera oferta y luego se arrepiente.\nCon las pruebas y la meta, llega el momento de escribir. Conviene un mensaje breve, en orden: qué se compró, qué falló y qué se pide. Los insultos sobran; quien lee es, casi siempre, alguien que no fabricó nada. Un tono cortés no quita firmeza y hace más probable que la respuesta llegue pronto.\nPor último, hay que anotar cada respuesta, con día y nombre. Si la primera persona no puede resolverlo, la segunda no tendrá que empezar de cero, y el cliente tampoco.",
+   "questions": [
+    {
+     "id": "es.r.g07.adult.p07.q1",
+     "skill": "reading.g07.m2.s1",
+     "difficulty": 6.7,
+     "question": "¿Qué estructura sigue principalmente el texto?",
+     "why": "Usa «lo primero», «lo segundo» y «por último» para dar pasos en orden.",
+     "choices": [
+      {
+       "text": "Una historia sobre un cliente y su licuadora.",
+       "correct": false
+      },
+      {
+       "text": "Una comparación entre dos tiendas del barrio.",
+       "correct": false
+      },
+      {
+       "text": "Una serie de pasos presentados en orden.",
+       "correct": true
+      },
+      {
+       "text": "Una discusión entre un vendedor y un fabricante.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.adult.p07.q2",
+     "skill": "reading.g07.m2.s2",
+     "difficulty": 7,
+     "question": "¿Para qué sirve el primer párrafo?",
+     "why": "Explica que las quejas se pierden por falta de orden y así justifica los pasos que siguen.",
+     "choices": [
+      {
+       "text": "Para indicar cómo pedir la devolución del dinero.",
+       "correct": false
+      },
+      {
+       "text": "Para describir con detalle el daño de un producto en particular.",
+       "correct": false
+      },
+      {
+       "text": "Para advertir que reclamar casi nunca funciona.",
+       "correct": false
+      },
+      {
+       "text": "Para explicar por qué vale la pena preparar el reclamo.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.adult.p07.q3",
+     "skill": "reading.g07.m2.s3",
+     "difficulty": 7.3,
+     "question": "¿Por qué el paso de escribir aparece después de los otros dos?",
+     "why": "El texto dice: «Con las pruebas y la meta, llega el momento de escribir».",
+     "choices": [
+      {
+       "text": "Porque primero hay que hablar con la segunda persona de la tienda.",
+       "correct": false
+      },
+      {
+       "text": "Porque escribir es opcional y casi nadie necesita hacerlo nunca.",
+       "correct": false
+      },
+      {
+       "text": "Porque el mensaje se apoya en las pruebas y en lo que se quiere pedir.",
+       "correct": true
+      },
+      {
+       "text": "Porque el recibo solo se entrega después de enviar el mensaje.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g07.adult.p08",
+   "grade": 7,
+   "audience": "adult",
+   "title": "La palabra de la supervisora",
+   "kind": "story",
+   "source": "made up",
+   "text": "Cuando la supervisora Ofelia evaluaba a alguien, escogía las palabras como quien escoge fruta: una por una y apretando un poco. Antes de cerrar un informe lo leía en voz baja, para oír cómo sonaría en boca de otra persona.\nDe Iván escribió que era cuidadoso. El primer borrador decía «lento», pero lo tachó. Iván tardaba más que otros en preparar los paquetes, sí, pero en seis meses ningún envío suyo había llegado roto ni a la dirección equivocada. Eso no era lentitud. Era revisar dos veces la etiqueta y cerrar cada caja como si el contenido fuera suyo.\nDe otro empleado, muy rápido, escribió que era apresurado. «Rápido» habría sonado como un premio, y las cajas mal cerradas que devolvían cada semana no lo merecían.\nUna colega le preguntó si no daba lo mismo.\n—No da lo mismo —respondió Ofelia—. Un informe se guarda. Dentro de un año alguien lo leerá sin haber visto a esta gente trabajar, y lo único que tendrá de ellos será mi vocabulario.\nLuego volvió a la pantalla, leyó su frase sobre Iván por tercera vez y la dejó como estaba.",
+   "questions": [
+    {
+     "id": "es.r.g07.adult.p08.q1",
+     "skill": "reading.g07.m1.s1",
+     "difficulty": 6.7,
+     "question": "¿Qué diferencia marca Ofelia entre «rápido» y «apresurado»?",
+     "why": "Habría usado «rápido» como premio; «apresurado» señala que la prisa causa errores.",
+     "choices": [
+      {
+       "text": "«Apresurado» describe a quien trabaja despacio y con mucho cuidado.",
+       "correct": false
+      },
+      {
+       "text": "«Apresurado» sugiere que la prisa provoca errores; «rápido» suena a elogio.",
+       "correct": true
+      },
+      {
+       "text": "«Apresurado» es un elogio mayor que «rápido» y se usa para premiar.",
+       "correct": false
+      },
+      {
+       "text": "No marca ninguna diferencia entre las dos, como le explica con calma a su colega.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.adult.p08.q2",
+     "skill": "reading.g07.m1.s2",
+     "difficulty": 7,
+     "question": "¿Qué efecto tiene cambiar «lento» por «cuidadoso» al hablar de Iván?",
+     "why": "«Cuidadoso» presenta su ritmo como algo bueno, ya que sus envíos no fallan.",
+     "choices": [
+      {
+       "text": "Indica que Iván debe trabajar más deprisa.",
+       "correct": false
+      },
+      {
+       "text": "Oculta que Iván envió paquetes rotos.",
+       "correct": false
+      },
+      {
+       "text": "Convierte un gran elogio en una crítica muy dura.",
+       "correct": false
+      },
+      {
+       "text": "Convierte una crítica en una valoración positiva.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.adult.p08.q3",
+     "skill": "reading.g07.m1.s3",
+     "difficulty": 7.3,
+     "question": "¿Qué significa que Ofelia escogía las palabras «como quien escoge fruta»?",
+     "why": "El texto aclara: «una por una y apretando un poco», es decir, con mucho cuidado.",
+     "choices": [
+      {
+       "text": "Que hacía sus informes mientras comía fruta.",
+       "correct": false
+      },
+      {
+       "text": "Que prefería las palabras dulces aunque fueran falsas.",
+       "correct": false
+      },
+      {
+       "text": "Que escribía sin pensar lo primero que le venía.",
+       "correct": false
+      },
+      {
+       "text": "Que las examinaba con cuidado antes de usarlas.",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

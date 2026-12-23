@@ -1,0 +1,1382 @@
+{
+ "language": "es",
+ "grade": 8,
+ "passages": [
+  {
+   "id": "es.r.g08.teen.p01",
+   "grade": 8,
+   "audience": "teen",
+   "title": "Qué es un algoritmo",
+   "kind": "story",
+   "source": "made up",
+   "text": "La maestra Duarte empezó la clase de computación sin encender ninguna pantalla. Puso sobre la mesa un pan, un frasco de crema de maní y un cuchillo.\n—Díganme cómo preparar un sándwich —pidió—. Yo haré exactamente lo que digan, ni más ni menos.\n—Ponga la crema en el pan —dijo alguien.\nElla colocó el frasco cerrado encima del paquete. La clase estalló en risas.\nDespués de varios intentos, los estudiantes lograron una lista precisa: abrir el paquete, sacar dos rebanadas, abrir el frasco, tomar crema con el cuchillo y así hasta el final.\n—Eso —explicó la maestra— es un algoritmo: una serie de pasos claros y ordenados que resuelve una tarea y que, en algún momento, termina.\nPara que no lo olvidaran, comparó el algoritmo con una receta escrita para un cocinero que obedece todo, pero que no adivina nada. Un programa de computadora es así. No entiende lo que quisiste decir; ejecuta lo que escribiste. Por eso, aclaró, cuando falla, casi nunca conviene enojarse con la máquina. Conviene volver a leer las instrucciones. Antes de salir, cada estudiante escribió en su cuaderno los pasos para sacarle punta a un lápiz. Varios descubrieron que habían olvidado meter el lápiz en el sacapuntas.",
+   "questions": [
+    {
+     "id": "es.r.g08.teen.p01.q1",
+     "skill": "reading.g08.m1.s1",
+     "difficulty": 7.7,
+     "question": "¿Cómo define el texto la palabra «algoritmo»?",
+     "why": "La maestra lo dice: «una serie de pasos claros y ordenados que resuelve una tarea y que, en algún momento, termina».",
+     "choices": [
+      {
+       "text": "Una lista de errores que aparece cada vez que un programa deja de funcionar.",
+       "correct": false
+      },
+      {
+       "text": "Una máquina que entiende lo que una persona quiso decir en realidad.",
+       "correct": false
+      },
+      {
+       "text": "Una receta secreta que solamente conocen los cocineros con experiencia.",
+       "correct": false
+      },
+      {
+       "text": "Una serie de pasos claros y ordenados que resuelve una tarea y termina.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.teen.p01.q2",
+     "skill": "reading.g08.m1.s2",
+     "difficulty": 8,
+     "question": "¿Qué ayuda a entender la comparación con una receta para un cocinero que no adivina nada?",
+     "why": "La comparación muestra que la computadora sigue las instrucciones al pie de la letra.",
+     "choices": [
+      {
+       "text": "Que las instrucciones deben ser exactas porque nada se da por entendido.",
+       "correct": true
+      },
+      {
+       "text": "Que las recetas de cocina son más difíciles que los programas.",
+       "correct": false
+      },
+      {
+       "text": "Que programar solo sirve para hacer tareas relacionadas con la cocina.",
+       "correct": false
+      },
+      {
+       "text": "Que un programa puede completar por sí mismo los pasos que faltan.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.teen.p01.q3",
+     "skill": "reading.g08.m1.s3",
+     "difficulty": 8.3,
+     "question": "En este texto, «ejecuta» tiene un sentido técnico. ¿Qué significa?",
+     "why": "El texto opone «lo que quisiste decir» a lo que el programa «ejecuta», es decir, realiza.",
+     "choices": [
+      {
+       "text": "Toca una pieza de música con un instrumento.",
+       "correct": false
+      },
+      {
+       "text": "Castiga a quien escribió mal una orden.",
+       "correct": false
+      },
+      {
+       "text": "Realiza las instrucciones que están escritas.",
+       "correct": true
+      },
+      {
+       "text": "Adivina la intención de quien lo usa.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g08.teen.p02",
+   "grade": 8,
+   "audience": "teen",
+   "title": "Las plantas de la ventana",
+   "kind": "story",
+   "source": "made up",
+   "text": "Rubén estaba convencido de que sus plantas de frijol crecían más porque les ponía música. Se lo contó a su prima Carla con tanto entusiasmo que ella quiso ver los datos.\nÉl le mostró la maceta de su cuarto: el tallo medía veintidós centímetros. La maceta de la cocina, que no escuchaba nada, apenas llegaba a catorce.\n—La de tu cuarto está junto a la ventana —observó Carla—. La de la cocina, en un rincón.\nRubén abrió la boca y la volvió a cerrar.\n—Además, es una planta contra una planta —siguió ella—. Quizá esa semilla venía más fuerte.\nNo le dijo que la música no sirviera. Le dijo que todavía no lo sabía. Para averiguarlo, propuso sembrar diez semillas iguales, poner las diez macetas en la misma ventana, darles la misma agua y hacer sonar música solo cerca de cinco, separadas por un cartón grueso y en otra habitación con la misma luz si el sonido se colaba.\nRubén anotó todo. Luego preguntó, con menos seguridad que antes, si tendría que comprar más tierra. Carla le dijo que con media bolsa bastaba y se ofreció a medir los tallos cada viernes, sin saber de antemano qué macetas habían escuchado la música.",
+   "questions": [
+    {
+     "id": "es.r.g08.teen.p02.q1",
+     "skill": "reading.g08.m2.s1",
+     "difficulty": 7.7,
+     "question": "¿Qué dato presentó Rubén para apoyar su afirmación?",
+     "why": "Mostró la diferencia de altura: veintidós centímetros frente a catorce.",
+     "choices": [
+      {
+       "text": "Su prima Carla había hecho la misma prueba el año anterior.",
+       "correct": false
+      },
+      {
+       "text": "La planta con música medía ocho centímetros más que la otra.",
+       "correct": true
+      },
+      {
+       "text": "Las diez macetas de la ventana crecieron exactamente igual.",
+       "correct": false
+      },
+      {
+       "text": "La planta de la cocina recibía más luz que la de su cuarto.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.teen.p02.q2",
+     "skill": "reading.g08.m2.s2",
+     "difficulty": 8,
+     "question": "¿Por qué la prueba de Rubén es una evidencia débil?",
+     "why": "Carla señala que las macetas tenían distinta luz y que solo comparó una planta con otra.",
+     "choices": [
+      {
+       "text": "Porque se lo contó a su prima con demasiado entusiasmo.",
+       "correct": false
+      },
+      {
+       "text": "Porque comparó solo dos plantas y además recibían distinta luz.",
+       "correct": true
+      },
+      {
+       "text": "Porque midió las plantas en centímetros y no en pulgadas.",
+       "correct": false
+      },
+      {
+       "text": "Porque las plantas de frijol no pueden crecer dentro de una casa.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.teen.p02.q3",
+     "skill": "reading.g08.m2.s3",
+     "difficulty": 8.3,
+     "question": "¿Qué haría falta para saber si la música influye?",
+     "why": "Carla propone diez semillas iguales con la misma luz y agua, y música solo para cinco.",
+     "choices": [
+      {
+       "text": "Comparar varias plantas iguales que solo se diferencien en la música.",
+       "correct": true
+      },
+      {
+       "text": "Medir otra vez las dos plantas que Rubén ya tiene.",
+       "correct": false
+      },
+      {
+       "text": "Preguntar a más personas si creen que a las plantas les gusta la música.",
+       "correct": false
+      },
+      {
+       "text": "Poner música más fuerte a la planta que ya es más alta.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g08.teen.p03",
+   "grade": 8,
+   "audience": "teen",
+   "title": "El último ensayo",
+   "kind": "story",
+   "source": "made up",
+   "text": "Faltaban dos días para la presentación y el grupo de teatro era una fiesta. La corona de cartón se caía cada vez que el rey movía la cabeza, el árbol estornudaba en mitad de los discursos y hasta la profesora Ríos tuvo que taparse la boca para no reírse.\n—Otra vez desde el principio —decía, fingiendo severidad, y todos volvían a su lugar dando saltitos.\nEntonces sonó el teléfono de la profesora. Ella escuchó sin decir casi nada. Cuando colgó, dobló el guion por la mitad y se quedó mirándolo.\nExplicó que la familia de Tomás, el narrador, se mudaba a otro estado. Se irían el sábado, antes de la función.\nNadie habló. El árbol se quitó las ramas de los brazos y las dejó en el piso, una junto a otra. El rey sostenía su corona sin saber dónde ponerla.\nTomás carraspeó.\n—Todavía es jueves —dijo—. Si quieren, hacemos la obra hoy. Con público o sin él.\nLa profesora abrió otra vez el guion y lo alisó con la mano, despacio. Luego miró el reloj, mandó a dos estudiantes a avisar en los salones vecinos y pidió que nadie se quitara el disfraz.",
+   "questions": [
+    {
+     "id": "es.r.g08.teen.p03.q1",
+     "skill": "reading.g08.m3.s1",
+     "difficulty": 7.7,
+     "question": "¿Cuál es el tono del primer párrafo?",
+     "why": "La corona que se cae y el árbol que estornuda crean un ambiente divertido.",
+     "choices": [
+      {
+       "text": "Alegre y juguetón.",
+       "correct": true
+      },
+      {
+       "text": "Frío y distante.",
+       "correct": false
+      },
+      {
+       "text": "Solemne y triste.",
+       "correct": false
+      },
+      {
+       "text": "Tenso y amenazante.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.teen.p03.q2",
+     "skill": "reading.g08.m3.s2",
+     "difficulty": 8,
+     "question": "Después de la llamada, ¿qué detalles crean un ambiente de tristeza?",
+     "why": "El silencio, las ramas dejadas en el piso y la corona sin dueño muestran el desánimo.",
+     "choices": [
+      {
+       "text": "El silencio y las ramas que el árbol deja en el piso.",
+       "correct": true
+      },
+      {
+       "text": "La corona que se cae cuando el rey mueve la cabeza.",
+       "correct": false
+      },
+      {
+       "text": "La profesora que se tapa la boca para no reírse.",
+       "correct": false
+      },
+      {
+       "text": "Los saltitos de todos al volver a su lugar.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.teen.p03.q3",
+     "skill": "reading.g08.m3.s3",
+     "difficulty": 8.3,
+     "question": "¿Dónde cambia principalmente el tono del texto?",
+     "why": "La llamada interrumpe las risas y da paso a la noticia de la mudanza.",
+     "choices": [
+      {
+       "text": "Cuando el árbol estornuda en mitad de un discurso.",
+       "correct": false
+      },
+      {
+       "text": "Cuando la profesora pide empezar desde el principio.",
+       "correct": false
+      },
+      {
+       "text": "Cuando se menciona que faltan dos días.",
+       "correct": false
+      },
+      {
+       "text": "Cuando suena el teléfono de la profesora.",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g08.teen.p04",
+   "grade": 8,
+   "audience": "teen",
+   "title": "¿Tareas los fines de semana?",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Discurso para el debate de octavo grado\nPropongo que no se asignen tareas los fines de semana.\nMi primera razón es que necesitamos tiempo para descansar y volver con la cabeza despejada. En una encuesta que hice en mi salón, dieciocho de veinticinco compañeros dijeron que dedican más de tres horas del domingo a terminar trabajos.\nMi segunda razón es que muchos tenemos otras ocupaciones esos días: cuidar a hermanos menores, ayudar en el negocio de la familia o practicar un deporte.\nAdemás, mi color favorito es el azul, así que los sábados deberían ser libres.\nSé que algunos maestros dirán que sin práctica se olvida lo aprendido. Tienen razón en que practicar importa. Por eso no pido menos práctica, sino mejor repartida: veinte minutos más de lunes a jueves, o unos momentos al final de cada clase, cuando el maestro está presente para resolver dudas. Así nadie tendría que adivinar solo en casa cómo se hace un ejercicio nuevo. Los lunes, además, llegaríamos con más ganas de participar.\nPido que probemos la idea durante un semestre y comparemos las calificaciones antes y después. Si bajan, seré el primero en decir que me equivoqué.",
+   "questions": [
+    {
+     "id": "es.r.g08.teen.p04.q1",
+     "skill": "reading.g08.m4.s1",
+     "difficulty": 7.7,
+     "question": "¿Cuál de estas partes del discurso es una evidencia?",
+     "why": "La encuesta da un número que apoya la primera razón.",
+     "choices": [
+      {
+       "text": "Pido que probemos la idea durante un semestre completo y comparemos las calificaciones.",
+       "correct": false
+      },
+      {
+       "text": "Propongo que no se asignen tareas durante los fines de semana.",
+       "correct": false
+      },
+      {
+       "text": "Necesitamos tiempo para descansar y volver con la cabeza despejada.",
+       "correct": false
+      },
+      {
+       "text": "Dieciocho de veinticinco compañeros dedican más de tres horas del domingo a tareas.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.teen.p04.q2",
+     "skill": "reading.g08.m4.s2",
+     "difficulty": 8,
+     "question": "¿Qué razón del discurso no tiene relación con lo que se propone?",
+     "why": "Que el azul sea su color favorito no dice nada sobre las tareas del fin de semana.",
+     "choices": [
+      {
+       "text": "La de cuidar a hermanos menores.",
+       "correct": false
+      },
+      {
+       "text": "La de practicar algún deporte.",
+       "correct": false
+      },
+      {
+       "text": "La del color favorito.",
+       "correct": true
+      },
+      {
+       "text": "La de la necesidad de descansar.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.teen.p04.q3",
+     "skill": "reading.g08.m4.s3",
+     "difficulty": 8.3,
+     "question": "¿Cómo responde el orador a quienes dicen que sin práctica se olvida lo aprendido?",
+     "why": "Acepta que practicar importa y propone repartir la práctica durante la semana.",
+     "choices": [
+      {
+       "text": "Se burla de los maestros que opinan de esa manera.",
+       "correct": false
+      },
+      {
+       "text": "Les da la razón en parte y propone practicar de lunes a jueves.",
+       "correct": true
+      },
+      {
+       "text": "No hace caso de esa idea y vuelve a hablar solamente de su color favorito.",
+       "correct": false
+      },
+      {
+       "text": "Niega que practicar sirva para recordar lo que se aprende.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g08.teen.p05",
+   "grade": 8,
+   "audience": "teen",
+   "title": "La palabra «red»",
+   "kind": "story",
+   "source": "made up",
+   "text": "Cuando el tío Nando oyó que su sobrina Mariela iba a «configurar la red», se ofreció enseguida a ayudar. Fue al garaje y volvió con la malla que usaba para pescar.\nNo era una broma del todo. Para él, una red siempre había sido eso: hilos anudados que atrapan peces.\nMariela le explicó que, en computación, una red es un conjunto de aparatos conectados entre sí para intercambiar información. Su teléfono, la computadora y la impresora de la casa podían formar una.\n—¿Y dónde están los hilos? —preguntó él.\n—Algunos son cables. Otros no se ven: la señal viaja por el aire.\nMariela buscó una imagen que su tío pudiera tocar. Tomó la malla y señaló los nudos. Cada nudo, dijo, era como un aparato; cada hilo, un camino por el que pueden pasar los mensajes. Si un hilo se rompe, a veces queda otro camino para llegar al mismo nudo.\nEl tío Nando examinó su malla con respeto nuevo. Después preguntó si la impresora también se enredaba, y Mariela tuvo que admitir que bastante a menudo. Esa noche el tío guardó la malla en el garaje con los nudos hacia arriba, como si temiera cortar la comunicación.",
+   "questions": [
+    {
+     "id": "es.r.g08.teen.p05.q1",
+     "skill": "reading.g08.m1.s1",
+     "difficulty": 7.7,
+     "question": "Según el texto, ¿qué es una red en computación?",
+     "why": "Mariela la define como aparatos conectados entre sí para intercambiar información.",
+     "choices": [
+      {
+       "text": "Un cable muy largo que solamente une el teléfono con la pared.",
+       "correct": false
+      },
+      {
+       "text": "Una malla de hilos anudados que sirve para atrapar peces.",
+       "correct": false
+      },
+      {
+       "text": "Un programa que ordena todos los mensajes según la persona que los envía.",
+       "correct": false
+      },
+      {
+       "text": "Un conjunto de aparatos conectados para intercambiar información.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.teen.p05.q2",
+     "skill": "reading.g08.m1.s2",
+     "difficulty": 8,
+     "question": "En la comparación de Mariela, ¿qué representa cada nudo de la malla?",
+     "why": "Dice que cada nudo «era como un aparato» y cada hilo, un camino.",
+     "choices": [
+      {
+       "text": "Un mensaje enviado.",
+       "correct": false
+      },
+      {
+       "text": "Una persona que pesca.",
+       "correct": false
+      },
+      {
+       "text": "Un camino roto.",
+       "correct": false
+      },
+      {
+       "text": "Un aparato conectado.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.teen.p05.q3",
+     "skill": "reading.g08.m1.s3",
+     "difficulty": 8.3,
+     "question": "¿Qué diferencia entre los dos sentidos de «red» explica la confusión del tío?",
+     "why": "Para el tío es la malla de pescar; Mariela habla de aparatos que se comunican.",
+     "choices": [
+      {
+       "text": "Él cree que es un deporte y ella cree que es una impresora.",
+       "correct": false
+      },
+      {
+       "text": "Los dos usan la palabra con el mismo sentido desde el principio.",
+       "correct": false
+      },
+      {
+       "text": "Él piensa en el objeto de pescar y ella en aparatos comunicados.",
+       "correct": true
+      },
+      {
+       "text": "Él piensa en una computadora y ella en una malla de colores.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g08.teen.p06",
+   "grade": 8,
+   "audience": "teen",
+   "title": "Lo que prueba una foto",
+   "kind": "story",
+   "source": "made up",
+   "text": "La foto circuló por el grupo del salón un miércoles: el patio de la escuela lleno de charcos y, en el centro, un pato.\n«¡Hay patos viviendo en la escuela!», escribió Ernesto. Para él, la imagen lo decía todo.\nJimena no estaba tan segura. Una foto, contestó, muestra que en ese instante había un pato en ese lugar, siempre que sea una foto auténtica y de nuestra escuela. No muestra que viva allí.\nErnesto añadió que su amigo Saúl había oído un «cuac» el martes. Jimena respondió que alguien que cuenta que oyó algo es una pista, pero no una muy firme. Podía haber sido otro animal, un juguete o el propio Saúl.\n—Entonces, ¿qué te convencería? —preguntó Ernesto, un poco molesto.\nJimena lo pensó. Ver patos varios días, a distintas horas. Encontrar un nido. Que el conserje, que abre la escuela cada mañana, confirmara que los ve con frecuencia.\nEl viernes los dos llegaron temprano. No había ningún pato, pero Ernesto ya llevaba una libreta para anotar. En la primera página escribió la fecha, la hora y una frase corta: «Hoy no vi ninguno». Jimena la leyó y dijo que eso también era un dato.",
+   "questions": [
+    {
+     "id": "es.r.g08.teen.p06.q1",
+     "skill": "reading.g08.m2.s1",
+     "difficulty": 7.7,
+     "question": "¿Qué demuestra la foto, si es auténtica y de esa escuela?",
+     "why": "Jimena dice que muestra que en ese instante había un pato en ese lugar.",
+     "choices": [
+      {
+       "text": "Que en cierto momento hubo un pato en el patio.",
+       "correct": true
+      },
+      {
+       "text": "Que varios patos viven en la escuela desde hace meses.",
+       "correct": false
+      },
+      {
+       "text": "Que el conserje alimenta a los patos cada mañana.",
+       "correct": false
+      },
+      {
+       "text": "Que hay un nido escondido junto a los charcos.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.teen.p06.q2",
+     "skill": "reading.g08.m2.s2",
+     "difficulty": 8,
+     "question": "¿Por qué el «cuac» que oyó Saúl es una evidencia débil?",
+     "why": "Jimena explica que el sonido podía venir de otro animal, un juguete o el propio Saúl.",
+     "choices": [
+      {
+       "text": "Porque Ernesto no quiso creer lo que le contaba su amigo.",
+       "correct": false
+      },
+      {
+       "text": "Porque Saúl lo oyó un martes y la foto se tomó un miércoles.",
+       "correct": false
+      },
+      {
+       "text": "Porque solo es el relato de un sonido que pudo tener otro origen.",
+       "correct": true
+      },
+      {
+       "text": "Porque los patos nunca hacen ningún sonido dentro de una escuela.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.teen.p06.q3",
+     "skill": "reading.g08.m2.s3",
+     "difficulty": 8.3,
+     "question": "¿Cuál de estas pruebas apoyaría mejor que los patos viven allí?",
+     "why": "Jimena pide ver patos varios días y encontrar un nido.",
+     "choices": [
+      {
+       "text": "Un dibujo de un pato hecho en la clase de arte.",
+       "correct": false
+      },
+      {
+       "text": "Otra copia de la misma foto enviada por más personas.",
+       "correct": false
+      },
+      {
+       "text": "Un nido en el patio y patos vistos durante varios días.",
+       "correct": true
+      },
+      {
+       "text": "Que Ernesto repita su opinión con más fuerza.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g08.teen.p07",
+   "grade": 8,
+   "audience": "teen",
+   "title": "Carta desde el campamento",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Querida abuela:\nMe preguntaste si me iba a adaptar. Los primeros días habría contestado que no. La cabaña olía a calcetín mojado, el despertador era un señor con una campana y yo no conocía ni un solo nombre. Conté las noches que faltaban: trece. Las conté dos veces, por si me había equivocado a mi favor.\nEl cuarto día me tocó remar con una niña llamada Abril. Ella no hablaba mucho y yo tampoco, así que al principio solo se oía el agua. Dimos tres vueltas en el mismo sitio antes de entender que las dos remábamos hacia lados contrarios. Nos reímos tanto que casi se nos va un remo.\nDesde entonces las cosas cambiaron de color. La cabaña sigue oliendo igual, pero ahora es «nuestra» cabaña. El señor de la campana se llama Fermín y cuenta unos chistes malísimos que ya me sé. Hasta la sopa de los miércoles, que al principio me parecía agua triste, ahora me la termino.\nAyer aprendí a encender la linterna sin despertar a nadie, que aquí es un talento muy respetado.\nAnoche volví a contar las noches. Quedan cinco, y me parecieron poquísimas.\nGuárdame un poco de tu arroz con leche.\nTu nieta que rema torcido,\nCamila",
+   "questions": [
+    {
+     "id": "es.r.g08.teen.p07.q1",
+     "skill": "reading.g08.m3.s1",
+     "difficulty": 7.7,
+     "question": "¿Cuál es el tono de la parte final de la carta?",
+     "why": "Camila bromea, pide arroz con leche y lamenta que queden pocas noches.",
+     "choices": [
+      {
+       "text": "Enojado y exigente, porque quiere que vayan a buscarla pronto.",
+       "correct": false
+      },
+      {
+       "text": "Cariñoso y contento, con un poco de pena porque el campamento se acaba.",
+       "correct": true
+      },
+      {
+       "text": "Asustado y nervioso, porque todavía no conoce a nadie.",
+       "correct": false
+      },
+      {
+       "text": "Muy serio y formal, como un informe oficial sobre las reglas que tiene el lugar.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.teen.p07.q2",
+     "skill": "reading.g08.m3.s2",
+     "difficulty": 8,
+     "question": "Al principio, ¿qué palabras muestran mejor que Camila quería irse?",
+     "why": "Contar las noches dos veces por si fueran menos muestra sus ganas de volver.",
+     "choices": [
+      {
+       "text": "«El señor de la campana se llama Fermín y cuenta unos chistes malísimos».",
+       "correct": false
+      },
+      {
+       "text": "«Guárdame un poco de tu arroz con leche».",
+       "correct": false
+      },
+      {
+       "text": "«Las conté dos veces, por si me había equivocado a mi favor».",
+       "correct": true
+      },
+      {
+       "text": "«Me tocó remar con una niña llamada Abril».",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.teen.p07.q3",
+     "skill": "reading.g08.m3.s3",
+     "difficulty": 8.3,
+     "question": "¿Qué momento marca el cambio de tono?",
+     "why": "Después de la risa con Abril, «las cosas cambiaron de color».",
+     "choices": [
+      {
+       "text": "La llegada a una cabaña que huele a calcetín mojado.",
+       "correct": false
+      },
+      {
+       "text": "El primer toque de la campana por la mañana.",
+       "correct": false
+      },
+      {
+       "text": "El paseo en que Camila y Abril reman y se ríen.",
+       "correct": true
+      },
+      {
+       "text": "La pregunta que la abuela le había hecho antes.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g08.teen.p08",
+   "grade": 8,
+   "audience": "teen",
+   "title": "Un árbol para el patio",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Propuesta al consejo estudiantil\nDeberíamos usar los fondos de la venta de galletas para plantar un árbol en la esquina sur del patio, en lugar de comprar otro trofeo para la vitrina.\nLa razón principal es la sombra. En septiembre y en mayo, esa esquina recibe sol toda la tarde. Ayer a las dos puse la mano sobre la banca de metal y tuve que quitarla enseguida. Un árbol, con los años, permitiría sentarse allí, leer o esperar el autobús sin buscar otro lugar.\nOtra razón es que un árbol lo disfrutarían estudiantes que todavía no han llegado a la escuela. El trofeo, en cambio, se queda detrás de un vidrio y pocos se detienen a mirarlo.\nAlguien podría objetar que tarda mucho en crecer y que quienes juntamos el dinero casi no veremos su sombra. Es verdad. Pero la banca donde nos sentamos, los libros de la biblioteca y la cancha también los consiguieron personas que se fueron antes. Nos toca hacer lo mismo. El club de jardinería ya ofreció enseñarnos a regarlo y a protegerlo durante los primeros veranos.\nPor último, quienes prefieren el trofeo deben saber que mi hermano opina que los trofeos son aburridos.",
+   "questions": [
+    {
+     "id": "es.r.g08.teen.p08.q1",
+     "skill": "reading.g08.m4.s1",
+     "difficulty": 7.7,
+     "question": "¿Cuál es la afirmación principal que la propuesta quiere defender?",
+     "why": "El primer párrafo pide usar los fondos para plantar un árbol en vez de comprar un trofeo.",
+     "choices": [
+      {
+       "text": "Un árbol tarda muchos años en dar buena sombra.",
+       "correct": false
+      },
+      {
+       "text": "La biblioteca consiguió libros gracias a otras personas.",
+       "correct": false
+      },
+      {
+       "text": "Conviene gastar los fondos en un árbol y no en un trofeo.",
+       "correct": true
+      },
+      {
+       "text": "La banca de metal estaba muy caliente ayer a las dos.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.teen.p08.q2",
+     "skill": "reading.g08.m4.s2",
+     "difficulty": 8,
+     "question": "¿Qué argumento de la propuesta no sirve para apoyar la idea?",
+     "why": "La opinión del hermano sobre los trofeos no es una razón comprobada para plantar un árbol.",
+     "choices": [
+      {
+       "text": "Que la esquina sur recibe sol durante toda la tarde.",
+       "correct": false
+      },
+      {
+       "text": "Que otros estudiantes disfrutarán el árbol más adelante.",
+       "correct": false
+      },
+      {
+       "text": "Que la banca de metal se calienta demasiado.",
+       "correct": false
+      },
+      {
+       "text": "Que su hermano opina que los trofeos son aburridos.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.teen.p08.q3",
+     "skill": "reading.g08.m4.s3",
+     "difficulty": 8.3,
+     "question": "¿Cómo contesta el texto a la objeción de que el árbol crece despacio?",
+     "why": "Admite que es verdad y recuerda que otras personas dejaron cosas que hoy se disfrutan.",
+     "choices": [
+      {
+       "text": "Dice que la sombra en realidad no le importa a nadie.",
+       "correct": false
+      },
+      {
+       "text": "La acepta y recuerda que hoy se disfruta lo que otros dejaron antes.",
+       "correct": true
+      },
+      {
+       "text": "Propone comprar el trofeo ahora y plantar el árbol mucho después.",
+       "correct": false
+      },
+      {
+       "text": "Asegura que el árbol estará grande antes de que termine el año.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g08.adult.p01",
+   "grade": 8,
+   "audience": "adult",
+   "title": "Qué significa «depreciación»",
+   "kind": "story",
+   "source": "made up",
+   "text": "En el curso nocturno de contabilidad básica, Ramona tropezó con la palabra «depreciación». Sabía que «apreciar» es estimar a alguien, así que supuso que se trataba de dejar de querer una cosa.\nEl instructor, el señor Peña, tomó como ejemplo la furgoneta de una panadería. El día en que se compra vale cierta cantidad. Cinco años después, con muchos kilómetros encima, vale bastante menos, aunque siga funcionando. Las llantas, el motor y la pintura han trabajado cada madrugada llevando pan a las tiendas del barrio.\nLa depreciación, explicó, es la forma en que los libros de un negocio reparten el costo de un bien a lo largo de los años en que se usa. No se anota todo como gasto el primer mes, porque la furgoneta servirá durante mucho tiempo. Se anota una parte cada año, y así se ve mejor cuánto costó de verdad trabajar en cada período.\n—Piensen en una vela —añadió—. No se consume de golpe al encenderla; cada hora gasta un pedacito.\nRamona anotó la comparación y, al margen, escribió que en este salón «depreciar» no tenía nada que ver con el cariño. Aunque, pensó al salir, su vieja mochila cumplía los dos sentidos: valía poquísimo y ella la quería muchísimo.",
+   "questions": [
+    {
+     "id": "es.r.g08.adult.p01.q1",
+     "skill": "reading.g08.m1.s1",
+     "difficulty": 7.7,
+     "question": "¿Cómo define el instructor la depreciación?",
+     "why": "Dice que es la forma de repartir en los libros el costo de un bien durante los años de uso.",
+     "choices": [
+      {
+       "text": "Como el cariño que una persona deja de sentir por sus cosas.",
+       "correct": false
+      },
+      {
+       "text": "Como el dinero que un negocio gana cada vez que vende una furgoneta.",
+       "correct": false
+      },
+      {
+       "text": "Como el reparto del costo de un bien entre los años en que se usa.",
+       "correct": true
+      },
+      {
+       "text": "Como la reparación que necesita un vehículo después de cinco años.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.adult.p01.q2",
+     "skill": "reading.g08.m1.s2",
+     "difficulty": 8,
+     "question": "¿Qué aclara la comparación con la vela?",
+     "why": "La vela se gasta poco a poco, igual que el costo se reparte con el tiempo.",
+     "choices": [
+      {
+       "text": "Que el bien se va gastando poco a poco y no de una sola vez.",
+       "correct": true
+      },
+      {
+       "text": "Que todo el gasto se debe anotar el primer día.",
+       "correct": false
+      },
+      {
+       "text": "Que las cosas dejan de funcionar de un momento a otro.",
+       "correct": false
+      },
+      {
+       "text": "Que las panaderías necesitan velas cuando se va la luz.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.adult.p01.q3",
+     "skill": "reading.g08.m1.s3",
+     "difficulty": 8.3,
+     "question": "¿Qué diferencia entre el sentido cotidiano y el técnico descubre Ramona?",
+     "why": "Anota que allí «depreciar» no tiene nada que ver con el cariño.",
+     "choices": [
+      {
+       "text": "En la vida diaria solo se aplica a las furgonetas.",
+       "correct": false
+      },
+      {
+       "text": "No hay ninguna diferencia entre los dos usos.",
+       "correct": false
+      },
+      {
+       "text": "En contabilidad significa querer más una cosa vieja.",
+       "correct": false
+      },
+      {
+       "text": "En contabilidad se habla de valor y costo, no de afecto.",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g08.adult.p02",
+   "grade": 8,
+   "audience": "adult",
+   "title": "El experimento del mostrador",
+   "kind": "story",
+   "source": "made up",
+   "text": "Gloria, dueña de una pequeña papelería, afirmaba que mover los cuadernos junto a la caja había subido las ventas. Como prueba señalaba un sábado excelente: había vendido treinta y ocho, cuando lo normal eran unos quince.\nSu sobrino Iker, que estudiaba de noche, le preguntó qué fecha había sido. Resultó ser el último sábado antes del comienzo de las clases.\n—Ese día habrías vendido muchos cuadernos aunque los guardaras en el techo —dijo él.\nGloria se rio, pero no se dio por vencida. Una clienta le había comentado que ahora «se ven más».\nIker reconoció que el comentario contaba, aunque era una sola voz. Le propuso algo más paciente: anotar las ventas durante ocho semanas corrientes, cuatro con los cuadernos junto a la caja y cuatro en su estante de siempre, alternando una y una, y sin cambiar los precios. También convenía apuntar si había alguna feria, lluvia fuerte o cualquier cosa rara en la calle.\n—Ocho semanas es mucho —protestó ella.\n—Menos que reorganizar la tienda entera por un solo sábado.\nGloria abrió el calendario y marcó la primera semana.",
+   "questions": [
+    {
+     "id": "es.r.g08.adult.p02.q1",
+     "skill": "reading.g08.m2.s1",
+     "difficulty": 7.7,
+     "question": "¿Qué evidencia ofrece Gloria primero para apoyar su afirmación?",
+     "why": "Señala un sábado en que vendió treinta y ocho cuadernos en vez de unos quince.",
+     "choices": [
+      {
+       "text": "Una rebaja en el precio de los cuadernos.",
+       "correct": false
+      },
+      {
+       "text": "Un sábado en el que vendió muchos más cuadernos de lo normal.",
+       "correct": true
+      },
+      {
+       "text": "Un registro diario de las ventas de cuadernos de ocho semanas completas.",
+       "correct": false
+      },
+      {
+       "text": "La opinión de su sobrino, que estudia por la noche.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.adult.p02.q2",
+     "skill": "reading.g08.m2.s2",
+     "difficulty": 8,
+     "question": "¿Por qué esa evidencia es débil?",
+     "why": "Fue el último sábado antes de las clases, cuando se venden muchos cuadernos de todos modos.",
+     "choices": [
+      {
+       "text": "Porque ese día las ventas podían subir por el regreso a clases.",
+       "correct": true
+      },
+      {
+       "text": "Porque treinta y ocho es menos de lo que vende siempre.",
+       "correct": false
+      },
+      {
+       "text": "Porque los sábados la papelería permanece cerrada.",
+       "correct": false
+      },
+      {
+       "text": "Porque Gloria no sabe contar bien los cuadernos que vende cada sábado.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.adult.p02.q3",
+     "skill": "reading.g08.m2.s3",
+     "difficulty": 8.3,
+     "question": "¿Qué prueba daría una respuesta más confiable?",
+     "why": "Iker propone comparar ocho semanas corrientes, alternando el lugar y sin cambiar precios.",
+     "choices": [
+      {
+       "text": "Mover los cuadernos y bajar al mismo tiempo su precio.",
+       "correct": false
+      },
+      {
+       "text": "Comparar varias semanas normales con los cuadernos en cada lugar.",
+       "correct": true
+      },
+      {
+       "text": "Preguntarle a la misma clienta si sigue pensando igual.",
+       "correct": false
+      },
+      {
+       "text": "Esperar al próximo comienzo de clases y contar ese solo día.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g08.adult.p03",
+   "grade": 8,
+   "audience": "adult",
+   "title": "Aviso en el edificio",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Estimados residentes:\nLes damos una excelente noticia, al menos en teoría: el ascensor, ese viejo amigo que desde hace meses decide por su cuenta en qué piso detenerse, será renovado.\nSí, ese mismo que la semana pasada llevó a un vecino a pasear tres veces por el sótano cuando solo quería llegar a su cocina.\nLos trabajos comenzarán el lunes 8 y durarán tres semanas. Durante ese tiempo no habrá ascensor. Sabemos que las escaleras son muy populares entre quienes no tienen que usarlas.\nAhora hablamos en serio. Si usted o alguien de su hogar no puede subir o bajar escaleras, comuníquese con la administración antes del viernes. Vamos a organizar, caso por caso, ayuda con las compras, la basura y las entregas, y a estudiar otras soluciones para quienes no puedan salir. Nadie debe quedarse sin atender. La oficina recibe avisos en persona, por teléfono o con una nota debajo de la puerta.\nLes pedimos también no dejar objetos en los descansos. Una bicicleta mal puesta puede convertirse en un obstáculo peligroso para todos. La empresa encargada colocará un cartel en la entrada con las fechas y avisará si hay algún cambio.\nGracias por su paciencia y, desde ya, por sus piernas.\nLa administración",
+   "questions": [
+    {
+     "id": "es.r.g08.adult.p03.q1",
+     "skill": "reading.g08.m3.s1",
+     "difficulty": 7.7,
+     "question": "¿Cuál es el tono de los dos primeros párrafos?",
+     "why": "El «viejo amigo» que se detiene donde quiere y las escaleras «populares» son bromas.",
+     "choices": [
+      {
+       "text": "Furioso, con duros reproches contra todos los residentes del edificio.",
+       "correct": false
+      },
+      {
+       "text": "Triste, como una despedida para siempre.",
+       "correct": false
+      },
+      {
+       "text": "Humorístico, con bromas sobre el ascensor y las escaleras.",
+       "correct": true
+      },
+      {
+       "text": "Completamente neutral, sin ninguna gracia.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.adult.p03.q2",
+     "skill": "reading.g08.m3.s2",
+     "difficulty": 8,
+     "question": "¿Qué expresión ayuda a crear ese tono?",
+     "why": "«Muy populares entre quienes no tienen que usarlas» dice en broma que a nadie le gusta subirlas.",
+     "choices": [
+      {
+       "text": "«Les pedimos también no dejar objetos en los descansos»",
+       "correct": false
+      },
+      {
+       "text": "«Populares entre quienes no tienen que usarlas»",
+       "correct": true
+      },
+      {
+       "text": "«Antes del viernes»",
+       "correct": false
+      },
+      {
+       "text": "«Comenzarán el lunes 8»",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.adult.p03.q3",
+     "skill": "reading.g08.m3.s3",
+     "difficulty": 8.3,
+     "question": "¿Dónde pasa el aviso de la broma a la seriedad?",
+     "why": "La frase «Ahora hablamos en serio» anuncia el cambio.",
+     "choices": [
+      {
+       "text": "En la firma final de la administración.",
+       "correct": false
+      },
+      {
+       "text": "En la frase que da las gracias por las piernas.",
+       "correct": false
+      },
+      {
+       "text": "En la primera línea, cuando saluda a los residentes.",
+       "correct": false
+      },
+      {
+       "text": "En el párrafo que empieza con «Ahora hablamos en serio».",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g08.adult.p04",
+   "grade": 8,
+   "audience": "adult",
+   "title": "Carta sobre el horario de la biblioteca",
+   "kind": "doc",
+   "source": "made up",
+   "text": "A la dirección de la biblioteca del barrio\nPido que la biblioteca abra hasta las nueve de la noche los martes y jueves.\nMuchas personas que trabajamos salimos después de las seis, la hora actual de cierre. Para nosotros, una biblioteca que cierra a esa hora es como una puerta pintada en la pared.\nDurante dos semanas conté, con permiso del personal, cuántas personas llegaban entre las seis y las seis y media y encontraban cerrado. Fueron cuarenta y una.\nEntiendo que abrir más tarde exige personal y cuesta dinero. Se podría compensar abriendo a las once en vez de las nueve esos dos días, porque en la mañana, según he observado, la sala suele estar casi vacía. Propongo probarlo de septiembre a diciembre y revisar después cuántas personas usan el nuevo horario. Así las horas de trabajo serían las mismas.\nAlgunos dirán que ya existe el préstamo en línea. No todos tienen conexión en casa, y una pantalla tampoco ofrece una mesa tranquila donde estudiar.\nPor último, el edificio es de ladrillo rojo, lo cual es razón suficiente para ampliar el horario.\nCordialmente,\nArturo Benítez",
+   "questions": [
+    {
+     "id": "es.r.g08.adult.p04.q1",
+     "skill": "reading.g08.m4.s1",
+     "difficulty": 7.7,
+     "question": "¿Cuál es la evidencia que Arturo reunió para apoyar su petición?",
+     "why": "Contó cuarenta y una personas que llegaron después del cierre y encontraron cerrado.",
+     "choices": [
+      {
+       "text": "La comparación de la biblioteca cerrada con una puerta pintada en la pared.",
+       "correct": false
+      },
+      {
+       "text": "La existencia de un servicio de préstamo en línea.",
+       "correct": false
+      },
+      {
+       "text": "Su petición de abrir hasta las nueve dos días por semana.",
+       "correct": false
+      },
+      {
+       "text": "El conteo de cuarenta y una personas que encontraron cerrado.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.adult.p04.q2",
+     "skill": "reading.g08.m4.s2",
+     "difficulty": 8,
+     "question": "¿Qué razón de la carta no se relaciona con lo que se pide?",
+     "why": "El color de los ladrillos no tiene nada que ver con el horario.",
+     "choices": [
+      {
+       "text": "Que el edificio es de ladrillo rojo.",
+       "correct": true
+      },
+      {
+       "text": "Que no todos tienen conexión en casa.",
+       "correct": false
+      },
+      {
+       "text": "Que en la mañana la sala suele estar casi vacía.",
+       "correct": false
+      },
+      {
+       "text": "Que muchas personas salen del trabajo después de las seis.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.adult.p04.q3",
+     "skill": "reading.g08.m4.s3",
+     "difficulty": 8.3,
+     "question": "¿Cómo responde Arturo al problema del costo?",
+     "why": "Propone abrir más tarde en la mañana para que las horas de trabajo sean las mismas.",
+     "choices": [
+      {
+       "text": "Propone cambiar horas de la mañana por horas de la noche.",
+       "correct": true
+      },
+      {
+       "text": "Sugiere reemplazar la sala por el préstamo en línea.",
+       "correct": false
+      },
+      {
+       "text": "Pide que los empleados trabajen más horas sin cobrar.",
+       "correct": false
+      },
+      {
+       "text": "Asegura que abrir más tarde no le cuesta nada a nadie.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g08.adult.p05",
+   "grade": 8,
+   "audience": "adult",
+   "title": "La «señal» y el «ruido»",
+   "kind": "story",
+   "source": "made up",
+   "text": "En su primera semana en el centro de llamadas, Dolores escuchó a un técnico decir que en una grabación había demasiado ruido. Se quitó los audífonos y miró alrededor. La sala estaba en silencio.\nEl técnico, Álvaro, le explicó que en su oficio llaman «ruido» a cualquier cosa que estorba la información que se quiere recibir. La información útil es la «señal». El zumbido en una llamada es ruido, pero también pueden serlo, en una hoja de datos, los registros repetidos que confunden un resultado.\nDolores puso cara de duda y él cambió de estrategia.\n—Imagina que buscas a una amiga en una plaza llena —dijo—. Ella es la señal. Todas las demás personas, aunque estén calladas, son ruido para ti en ese momento.\nEsa tarde Dolores revisó un informe y encontró la misma queja copiada seis veces. Parecía un problema enorme y era uno solo. Borró con cuidado las repeticiones, dejó una sola copia y anotó al margen cuántas había quitado, para que otra persona pudiera revisarlo. Lo marcó y, al entregarlo, probó la palabra nueva. Álvaro levantó el pulgar sin decir nada, que en aquella sala era la mejor manera de no hacer ruido.",
+   "questions": [
+    {
+     "id": "es.r.g08.adult.p05.q1",
+     "skill": "reading.g08.m1.s1",
+     "difficulty": 7.7,
+     "question": "¿Cómo define Álvaro el «ruido» en su oficio?",
+     "why": "Dice que es cualquier cosa que estorba la información que se quiere recibir.",
+     "choices": [
+      {
+       "text": "Cualquier sonido muy fuerte dentro de una sala.",
+       "correct": false
+      },
+      {
+       "text": "Una queja que llega una sola vez por teléfono.",
+       "correct": false
+      },
+      {
+       "text": "La información útil que contiene una llamada.",
+       "correct": false
+      },
+      {
+       "text": "Todo lo que estorba la información que se busca.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.adult.p05.q2",
+     "skill": "reading.g08.m1.s2",
+     "difficulty": 8,
+     "question": "En la comparación de la plaza, ¿qué representa la amiga?",
+     "why": "Álvaro dice: «Ella es la señal».",
+     "choices": [
+      {
+       "text": "El zumbido que molesta.",
+       "correct": false
+      },
+      {
+       "text": "La señal que se quiere encontrar.",
+       "correct": true
+      },
+      {
+       "text": "El silencio de la sala.",
+       "correct": false
+      },
+      {
+       "text": "Los registros repetidos del informe.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.adult.p05.q3",
+     "skill": "reading.g08.m1.s3",
+     "difficulty": 8.3,
+     "question": "¿Qué muestra que Dolores ya entiende el sentido técnico de la palabra?",
+     "why": "Reconoce que las copias de una misma queja estorban y confunden el resultado.",
+     "choices": [
+      {
+       "text": "Se quita los audífonos para comprobar si la sala está en silencio.",
+       "correct": false
+      },
+      {
+       "text": "Pide a sus compañeros que hablen en voz más baja.",
+       "correct": false
+      },
+      {
+       "text": "Busca a una amiga en una plaza llena de gente.",
+       "correct": false
+      },
+      {
+       "text": "Reconoce como ruido una queja copiada seis veces en un informe.",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g08.adult.p06",
+   "grade": 8,
+   "audience": "adult",
+   "title": "¿Quién dejó abierta la llave?",
+   "kind": "story",
+   "source": "made up",
+   "text": "El huerto comunitario amaneció inundado y don Plácido ya tenía culpable.\n—Fue Wilson —anunció—. Siempre riega los domingos.\nLa coordinadora, Nieves, no discutió. Preguntó qué se sabía con certeza. Se sabía que el lunes a las siete la llave estaba abierta. Se sabía que Wilson solía regar los domingos, pero la costumbre no decía que hubiera ido ese domingo.\nPlácido agregó que había visto huellas de botas junto a la manguera y que Wilson usaba botas. Nieves miró los pies del propio Plácido, luego los suyos: botas, como casi todos allí.\nEntonces revisaron el cuaderno donde cada persona apunta la hora en que entra y sale. El domingo no aparecía el nombre de Wilson. Tampoco eso cerraba el asunto, observó Nieves, porque más de uno olvida escribir. Don Plácido reconoció, en voz muy baja, que él mismo se había saltado el cuaderno dos veces ese mes. Haría falta preguntarle directamente, o hablar con la señora de la casa de al lado, que desde su ventana ve la entrada.\nLa vecina contó que el domingo Wilson estaba en una boda en otra ciudad y que ella misma había ayudado a cuidar a su perro.\nPlácido se rascó la cabeza y fue a buscar un trapeador.",
+   "questions": [
+    {
+     "id": "es.r.g08.adult.p06.q1",
+     "skill": "reading.g08.m2.s1",
+     "difficulty": 7.7,
+     "question": "¿Qué dato se conocía con certeza sobre el problema?",
+     "why": "El texto dice que el lunes a las siete la llave estaba abierta.",
+     "choices": [
+      {
+       "text": "Las huellas eran de las botas de Wilson.",
+       "correct": false
+      },
+      {
+       "text": "Nadie había olvidado escribir en el cuaderno.",
+       "correct": false
+      },
+      {
+       "text": "El lunes por la mañana la llave estaba abierta.",
+       "correct": true
+      },
+      {
+       "text": "Wilson había regado el huerto el domingo.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.adult.p06.q2",
+     "skill": "reading.g08.m2.s2",
+     "difficulty": 8,
+     "question": "¿Por qué las huellas de botas no prueban que fue Wilson?",
+     "why": "Casi todos en el huerto usan botas, así que las huellas podían ser de cualquiera.",
+     "choices": [
+      {
+       "text": "Porque casi todas las personas del huerto usan botas.",
+       "correct": true
+      },
+      {
+       "text": "Porque las huellas estaban lejos de la manguera.",
+       "correct": false
+      },
+      {
+       "text": "Porque Wilson nunca se pone botas para regar.",
+       "correct": false
+      },
+      {
+       "text": "Porque Nieves no llegó a mirar las huellas.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.adult.p06.q3",
+     "skill": "reading.g08.m2.s3",
+     "difficulty": 8.3,
+     "question": "¿Qué información resultó más útil para descartar a Wilson?",
+     "why": "La vecina contó que ese domingo él estaba en otra ciudad.",
+     "choices": [
+      {
+       "text": "La opinión de don Plácido sobre lo ocurrido.",
+       "correct": false
+      },
+      {
+       "text": "Su costumbre de regar siempre los domingos.",
+       "correct": false
+      },
+      {
+       "text": "La falta de su nombre en el cuaderno de entradas.",
+       "correct": false
+      },
+      {
+       "text": "El testimonio de que ese día estaba en otra ciudad.",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g08.adult.p07",
+   "grade": 8,
+   "audience": "adult",
+   "title": "Última noche en la panadería",
+   "kind": "story",
+   "source": "made up",
+   "text": "Treinta y un años abrió don Evaristo la panadería de la esquina, y la última noche la cerró como todas. Pasó el trapo por el mostrador en círculos. Contó las monedas. Revisó dos veces que el horno estuviera apagado. Después descolgó el delantal, lo dobló en cuatro y lo dejó sobre una silla, sin saber si debía llevárselo.\nAfuera llovía sin ganas. En la vitrina quedaba un solo pan dulce, y nadie iba a venir ya por él.\nSe sentó en el banco donde descansaba a media mañana. La silla de su mujer, la que ella usaba para hacer las cuentas, estaba vacía desde hacía dos inviernos, y él no había tenido ánimo de moverla.\nEntonces golpearon el vidrio. Eran los gemelos de la casa azul, empapados, y detrás su madre, y detrás el cartero, y la maestra jubilada, y media cuadra con paraguas. Alguien traía una olla de chocolate caliente.\n—¿Pensaba irse sin convidarnos? —preguntó la maestra.\nEvaristo quiso contestar y no le salió la voz. Abrió la puerta de par en par, encendió todas las luces y empezó a partir el pan dulce en pedazos muy pequeños, para que alcanzara.",
+   "questions": [
+    {
+     "id": "es.r.g08.adult.p07.q1",
+     "skill": "reading.g08.m3.s1",
+     "difficulty": 7.7,
+     "question": "¿Cuál es el tono antes de que golpeen el vidrio?",
+     "why": "La lluvia sin ganas, el único pan y la silla vacía transmiten tristeza y añoranza.",
+     "choices": [
+      {
+       "text": "Furioso y amargo.",
+       "correct": false
+      },
+      {
+       "text": "Melancólico y callado.",
+       "correct": true
+      },
+      {
+       "text": "Burlón y ligero.",
+       "correct": false
+      },
+      {
+       "text": "Festivo y ruidoso.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.adult.p07.q2",
+     "skill": "reading.g08.m3.s2",
+     "difficulty": 8,
+     "question": "¿Qué detalle contribuye más a ese tono?",
+     "why": "La silla que usaba su mujer lleva dos inviernos vacía y él no ha podido moverla.",
+     "choices": [
+      {
+       "text": "La silla vacía que Evaristo no se ha animado a mover.",
+       "correct": true
+      },
+      {
+       "text": "Los gemelos de la casa azul, que llegan empapados por la lluvia.",
+       "correct": false
+      },
+      {
+       "text": "La olla de chocolate caliente que alguien trae.",
+       "correct": false
+      },
+      {
+       "text": "Las luces encendidas al final de la noche.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.adult.p07.q3",
+     "skill": "reading.g08.m3.s3",
+     "difficulty": 8.3,
+     "question": "¿Cómo cambia el tono al final?",
+     "why": "La llegada de los vecinos convierte la despedida solitaria en un momento cálido.",
+     "choices": [
+      {
+       "text": "Se vuelve muy tenso porque los vecinos vienen a reclamarle algo.",
+       "correct": false
+      },
+      {
+       "text": "Se mantiene igual de solitario hasta la última línea.",
+       "correct": false
+      },
+      {
+       "text": "Se vuelve cálido y emocionado con la llegada de los vecinos.",
+       "correct": true
+      },
+      {
+       "text": "Se vuelve cómico porque el pan cae bajo la lluvia.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g08.adult.p08",
+   "grade": 8,
+   "audience": "adult",
+   "title": "Trabajar un día desde casa",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Propuesta a la coordinación del equipo de facturación\nProponemos que cada persona del equipo pueda trabajar desde casa un día por semana.\nEn primer lugar, la revisión de facturas exige concentración, y en la oficina abierta las interrupciones son constantes. Durante la prueba de cuatro semanas que ya autorizaron para dos compañeras, ellas procesaron en casa un promedio de cincuenta y dos facturas diarias, frente a cuarenta y cuatro en la oficina, con la misma cantidad de errores.\nEn segundo lugar, se ahorra el tiempo de traslado, que para algunos suma casi dos horas entre ida y vuelta.\nReconocemos dos límites. Dos personas son muy poca gente para sacar conclusiones sobre todo el equipo, y quienes acaban de entrar necesitan aprender cerca de los demás. Tampoco sabemos todavía si el resultado se mantiene en las semanas de cierre de mes, cuando llega mucho más trabajo. Por eso pedimos ampliar la prueba a todo el equipo durante tres meses y dejar fuera, por ahora, a quienes lleven menos de noventa días. Cada viernes compartiríamos los números con la coordinación, y si los errores aumentan o los compañeros nuevos quedan desatendidos, el equipo volvería al horario actual sin discusión.\nQuienes se opongan seguramente nunca han querido trabajar en zapatillas, así que su opinión no debe contar.",
+   "questions": [
+    {
+     "id": "es.r.g08.adult.p08.q1",
+     "skill": "reading.g08.m4.s1",
+     "difficulty": 7.7,
+     "question": "¿Qué función cumple el promedio de facturas procesadas en casa?",
+     "why": "Es un dato de la prueba que apoya la razón sobre la concentración.",
+     "choices": [
+      {
+       "text": "Es la objeción que plantea la coordinación.",
+       "correct": false
+      },
+      {
+       "text": "Es una evidencia que apoya una de las razones.",
+       "correct": true
+      },
+      {
+       "text": "Es la afirmación principal de la propuesta.",
+       "correct": false
+      },
+      {
+       "text": "Es una opinión sin ningún dato detrás.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.adult.p08.q2",
+     "skill": "reading.g08.m4.s2",
+     "difficulty": 8,
+     "question": "¿Qué parte del texto contiene un razonamiento que no se sostiene?",
+     "why": "Que alguien no quiera trabajar en zapatillas no es motivo para ignorar su opinión.",
+     "choices": [
+      {
+       "text": "La que reconoce que dos personas son poca gente.",
+       "correct": false
+      },
+      {
+       "text": "La que descarta a los opositores por las zapatillas.",
+       "correct": true
+      },
+      {
+       "text": "La que menciona el tiempo de traslado.",
+       "correct": false
+      },
+      {
+       "text": "La que habla de las interrupciones en la oficina.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.adult.p08.q3",
+     "skill": "reading.g08.m4.s3",
+     "difficulty": 8.3,
+     "question": "¿Cómo atiende la propuesta las posibles dudas sobre sus datos?",
+     "why": "Reconoce que dos personas son pocas y pide una prueba más amplia de tres meses.",
+     "choices": [
+      {
+       "text": "Admite sus límites y pide una prueba más amplia.",
+       "correct": true
+      },
+      {
+       "text": "Oculta que la prueba duró solamente cuatro semanas.",
+       "correct": false
+      },
+      {
+       "text": "Afirma que dos personas bastan para decidirlo todo.",
+       "correct": false
+      },
+      {
+       "text": "Pide aprobar el cambio para siempre sin más pruebas.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

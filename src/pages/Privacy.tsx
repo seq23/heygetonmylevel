@@ -12,6 +12,7 @@ const Privacy = () => {
         title="Privacy Policy — HeyGetOnMyLevel"
         description="HeyGetOnMyLevel collects no personal information and keeps no account. Sessions are ephemeral and zero-PII. Read the full privacy commitment."
         path="/privacy"
+        alternates={{ en: "/privacy", es: "/es/privacidad" }}
       />
       {/* Header */}
       <header className="sticky top-0 bg-background/80 backdrop-blur-sm border-b border-border z-10">

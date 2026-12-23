@@ -1,0 +1,1382 @@
+{
+ "language": "es",
+ "grade": 4,
+ "passages": [
+  {
+   "id": "es.r.g04.child.p01",
+   "grade": 4,
+   "audience": "child",
+   "title": "El último turno en el columpio",
+   "kind": "story",
+   "source": "made up",
+   "text": "En el parque de Villa Jacaranda solo hay un columpio grande. Esa tarde, Inés llevaba veinte minutos esperando. Cuando por fin le tocó, vio llegar a un niño más pequeño que caminaba con muletas. Él se quedó mirando el columpio, apretó los labios y bajó la vista. Inés ya tenía las manos en las cadenas. Miró al niño, miró el columpio y suspiró.\n—Ve tú primero —dijo, y detuvo el asiento para que él pudiera sentarse sin prisa.\nEl niño se llamaba Simón. Le explicó que casi nunca alcanzaba turno porque tardaba en llegar. Inés lo empujó despacio y contó en voz alta cada vaivén. Al rato, Simón le propuso turnarse de diez en diez. Ella aceptó con una sonrisa enorme.",
+   "questions": [
+    {
+     "id": "es.r.g04.child.p01.q1",
+     "skill": "reading.g04.m4.s1",
+     "difficulty": 3.7,
+     "question": "¿Qué hace Inés cuando ve a Simón y por qué?",
+     "why": "El cuento dice que Simón miró el columpio y bajó la vista, e Inés dijo «Ve tú primero».",
+     "choices": [
+      {
+       "text": "Se va a casa porque ya está cansada",
+       "correct": false
+      },
+      {
+       "text": "Se columpia más rápido porque tiene prisa",
+       "correct": false
+      },
+      {
+       "text": "Le cede el turno porque nota que él quiere subir",
+       "correct": true
+      },
+      {
+       "text": "Llama a su mamá porque Simón llora",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.child.p01.q2",
+     "skill": "reading.g04.m4.s2",
+     "difficulty": 4,
+     "question": "¿Cómo se siente Simón al principio, antes de hablar con Inés?",
+     "why": "Aprieta los labios y baja la vista: parece desanimado.",
+     "choices": [
+      {
+       "text": "Desanimado, porque cree que no le tocará",
+       "correct": true
+      },
+      {
+       "text": "Enojado, porque Inés le grita",
+       "correct": false
+      },
+      {
+       "text": "Orgulloso, porque ganó una carrera",
+       "correct": false
+      },
+      {
+       "text": "Asustado, porque el columpio va muy rápido",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.child.p01.q3",
+     "skill": "reading.g04.m4.s3",
+     "difficulty": 4.3,
+     "question": "¿Por qué suspira Inés antes de ceder su turno?",
+     "why": "Llevaba veinte minutos esperando y ya tenía las manos en las cadenas.",
+     "choices": [
+      {
+       "text": "Porque las cadenas pesaban demasiado",
+       "correct": false
+      },
+      {
+       "text": "Porque no sabía cómo columpiarse",
+       "correct": false
+      },
+      {
+       "text": "Porque había esperado mucho y le costaba decidir",
+       "correct": true
+      },
+      {
+       "text": "Porque Simón le quitó el asiento",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g04.child.p02",
+   "grade": 4,
+   "audience": "child",
+   "title": "Las macetas de la feria",
+   "kind": "doc",
+   "source": "made up",
+   "text": "El grupo de cuarto sembró macetas para repartir en la feria de la escuela. Cada equipo se encargó de una planta distinta y anotó cuántas macetas preparó, cuántas entregó y cuánto tardó la planta en brotar. Antes de la feria, la maestra pidió que revisaran bien la tabla.\nPlanta - Macetas preparadas - Macetas entregadas - Días para brotar\nAlbahaca - 20 - 18 - 7\nCilantro - 15 - 15 - 10\nMenta - 12 - 9 - 14\nGirasol - 18 - 11 - 5\nAl final del día, el equipo del cilantro celebró porque no le quedó ni una maceta. El equipo del girasol se sorprendió: su planta fue la primera en brotar, pero muchas macetas regresaron al salón. Pensaron que quizá eran demasiado altas para llevarlas en la mano.",
+   "questions": [
+    {
+     "id": "es.r.g04.child.p02.q1",
+     "skill": "reading.g04.m3.s1",
+     "difficulty": 3.7,
+     "question": "¿Cuántos días tardó en brotar la menta?",
+     "why": "En la fila de la menta, la columna «Días para brotar» dice 14.",
+     "choices": [
+      {
+       "text": "10",
+       "correct": false
+      },
+      {
+       "text": "7",
+       "correct": false
+      },
+      {
+       "text": "14",
+       "correct": true
+      },
+      {
+       "text": "5",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.child.p02.q2",
+     "skill": "reading.g04.m3.s2",
+     "difficulty": 4,
+     "question": "¿Cuántas macetas más entregó el equipo de albahaca que el de menta?",
+     "why": "La albahaca entregó 18 y la menta 9: la diferencia es 9.",
+     "choices": [
+      {
+       "text": "7",
+       "correct": false
+      },
+      {
+       "text": "9",
+       "correct": true
+      },
+      {
+       "text": "8",
+       "correct": false
+      },
+      {
+       "text": "3",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.child.p02.q3",
+     "skill": "reading.g04.m3.s3",
+     "difficulty": 4.3,
+     "question": "¿Por qué celebró el equipo del cilantro?",
+     "why": "Preparó 15 y entregó 15, así que no le quedó ninguna.",
+     "choices": [
+      {
+       "text": "Porque entregó todas sus macetas",
+       "correct": true
+      },
+      {
+       "text": "Porque su planta brotó primero",
+       "correct": false
+      },
+      {
+       "text": "Porque preparó más macetas que todos",
+       "correct": false
+      },
+      {
+       "text": "Porque sus macetas eran muy altas",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g04.child.p03",
+   "grade": 4,
+   "audience": "child",
+   "title": "Los guardianes de la noche",
+   "kind": "story",
+   "source": "made up",
+   "text": "Cuando casi todos duermen, algunos animales empiezan su día. A estos se les llama nocturnos. El búho, por ejemplo, tiene ojos grandes que aprovechan la poca luz de la luna. También escucha sonidos muy suaves, como los pasos de un ratón entre las hojas. El murciélago usa otro truco: lanza chillidos agudos y escucha el eco que regresa. Así calcula dónde hay un árbol o un insecto. El zorro del desierto tiene orejas enormes que lo ayudan a oír y también a soltar el calor de su cuerpo. Salir de noche tiene ventajas, sobre todo en lugares calurosos. A esa hora el aire es más fresco y el animal gasta menos agua. Cada uno ha encontrado su manera de moverse en la penumbra sin perderse.",
+   "questions": [
+    {
+     "id": "es.r.g04.child.p03.q1",
+     "skill": "reading.g04.m1.s1",
+     "difficulty": 4,
+     "question": "En «se mueven en la penumbra», ¿qué quiere decir «penumbra»?",
+     "why": "El texto habla de la noche y de «la poca luz de la luna».",
+     "choices": [
+      {
+       "text": "Calor muy fuerte al mediodía",
+       "correct": false
+      },
+      {
+       "text": "Poca luz, casi a oscuras",
+       "correct": true
+      },
+      {
+       "text": "Ruido de muchos animales",
+       "correct": false
+      },
+      {
+       "text": "Tierra seca y con piedras",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.child.p03.q2",
+     "skill": "reading.g04.m2.s1",
+     "difficulty": 3.7,
+     "question": "¿De qué trata principalmente el texto?",
+     "why": "Todos los ejemplos muestran cómo se las arreglan los animales nocturnos.",
+     "choices": [
+      {
+       "text": "De cómo algunos animales viven de noche",
+       "correct": true
+      },
+      {
+       "text": "De cómo duermen las personas",
+       "correct": false
+      },
+      {
+       "text": "De por qué el desierto es caluroso",
+       "correct": false
+      },
+      {
+       "text": "De las orejas del zorro solamente",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.child.p03.q3",
+     "skill": "reading.g04.m2.s2",
+     "difficulty": 4,
+     "question": "¿Qué dos detalles apoyan la idea de que estos animales se adaptan a la noche?",
+     "why": "Los ojos del búho y el eco del murciélago sirven para moverse de noche.",
+     "choices": [
+      {
+       "text": "La luna es redonda y las hojas son verdes",
+       "correct": false
+      },
+      {
+       "text": "El búho aprovecha poca luz y el murciélago usa el eco",
+       "correct": true
+      },
+      {
+       "text": "El ratón camina y el insecto vuela",
+       "correct": false
+      },
+      {
+       "text": "El desierto es grande y el árbol es alto",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g04.child.p04",
+   "grade": 4,
+   "audience": "child",
+   "title": "El banco del abuelo",
+   "kind": "story",
+   "source": "made up",
+   "text": "Don Fermín tenía un banco de madera junto a la puerta. No era un banco donde se guarda dinero, sino uno para sentarse a ver pasar la tarde. Con los años, una pata se había aflojado y la pintura se estaba cayendo. Su nieta Paula quiso arreglarlo antes del cumpleaños del abuelo. Primero lijó la superficie hasta que dejó de estar áspera y quedó lisa como la cáscara de un huevo. Luego apretó los tornillos y pintó todo de azul. Trabajó en secreto, en el patio de una vecina. El día de la fiesta, puso el banco en su lugar de siempre. El abuelo se sentó, se meció un poco para probarlo y notó que ya no cojeaba. No dijo nada durante un rato. Solo le hizo espacio a Paula a su lado.",
+   "questions": [
+    {
+     "id": "es.r.g04.child.p04.q1",
+     "skill": "reading.g04.m1.s2",
+     "difficulty": 4,
+     "question": "¿Qué quiere decir «áspera»?",
+     "why": "El texto opone «áspera» a «lisa como la cáscara de un huevo».",
+     "choices": [
+      {
+       "text": "Que raspa al tocarla, lo contrario de lisa",
+       "correct": true
+      },
+      {
+       "text": "Que brilla mucho con el sol",
+       "correct": false
+      },
+      {
+       "text": "Que pesa demasiado para moverla",
+       "correct": false
+      },
+      {
+       "text": "Que está recién pintada de azul",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.child.p04.q2",
+     "skill": "reading.g04.m1.s3",
+     "difficulty": 3.7,
+     "question": "En este cuento, ¿qué significa «banco»?",
+     "why": "El texto dice que es «uno para sentarse a ver pasar la tarde».",
+     "choices": [
+      {
+       "text": "Un lugar donde se guarda dinero",
+       "correct": false
+      },
+      {
+       "text": "Un grupo grande de peces",
+       "correct": false
+      },
+      {
+       "text": "Un montón de arena en el río",
+       "correct": false
+      },
+      {
+       "text": "Un asiento de madera",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.child.p04.q3",
+     "skill": "reading.g04.m2.s3",
+     "difficulty": 4,
+     "question": "¿Cuál es el mejor resumen?",
+     "why": "El resumen junta el problema, el arreglo y el final.",
+     "choices": [
+      {
+       "text": "El abuelo pinta una puerta azul para la fiesta",
+       "correct": false
+      },
+      {
+       "text": "Paula arregla en secreto el banco de su abuelo y él la invita a sentarse",
+       "correct": true
+      },
+      {
+       "text": "Una vecina vende un banco nuevo a la familia",
+       "correct": false
+      },
+      {
+       "text": "Paula aprende a lijar, pero el banco se rompe",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g04.child.p05",
+   "grade": 4,
+   "audience": "child",
+   "title": "El perro que no era suyo",
+   "kind": "story",
+   "source": "made up",
+   "text": "Durante tres días, un perro color miel apareció frente a la casa de Julián. Él le puso agua en un plato hondo y le habló desde los escalones. Al cuarto día, el perro movió la cola apenas lo vio. Julián ya le había escogido un nombre: Canelo. Esa tarde encontró en un poste un cartel con una foto. «Se busca a Toffee», decía, y abajo había un dibujo hecho con crayones. Julián leyó el cartel dos veces. Se quedó quieto, con la correa vieja en la mano. Después arrancó una tira con el número y caminó muy despacio hasta su casa. Pidió a su papá que llamara. Cuando la familia llegó, una niña abrazó al perro y se puso a llorar de alegría. Julián sonrió, aunque se le humedecieron los ojos.",
+   "questions": [
+    {
+     "id": "es.r.g04.child.p05.q1",
+     "skill": "reading.g04.m4.s1",
+     "difficulty": 4,
+     "question": "¿Qué hace Julián después de leer el cartel y por qué?",
+     "why": "El cartel muestra que alguien busca al perro, y él pide a su papá que llame.",
+     "choices": [
+      {
+       "text": "Esconde al perro, porque quiere quedarse con él",
+       "correct": false
+      },
+      {
+       "text": "Pide que llamen, porque el perro tiene familia",
+       "correct": true
+      },
+      {
+       "text": "Quita todos los carteles, porque le molestan",
+       "correct": false
+      },
+      {
+       "text": "Lleva al perro al parque, porque tiene calor",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.child.p05.q2",
+     "skill": "reading.g04.m4.s2",
+     "difficulty": 4,
+     "question": "¿Cómo se siente Julián mientras camina muy despacio a casa?",
+     "why": "Camina despacio y con la correa en la mano: le cuesta dejar ir a Canelo.",
+     "choices": [
+      {
+       "text": "Feliz, porque ya es suyo",
+       "correct": false
+      },
+      {
+       "text": "Furioso, porque el perro huyó",
+       "correct": false
+      },
+      {
+       "text": "Aburrido, porque no pasa nada",
+       "correct": false
+      },
+      {
+       "text": "Triste, porque tendrá que despedirse",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.child.p05.q3",
+     "skill": "reading.g04.m4.s3",
+     "difficulty": 4.3,
+     "question": "¿Por qué decide Julián pedir la llamada, aunque le cuesta?",
+     "why": "El dibujo con crayones le muestra que un niño o una niña lo espera.",
+     "choices": [
+      {
+       "text": "Porque el perro ya no lo quiere",
+       "correct": false
+      },
+      {
+       "text": "Porque sabe que alguien extraña al perro",
+       "correct": true
+      },
+      {
+       "text": "Porque su papá se lo ordena antes de leer",
+       "correct": false
+      },
+      {
+       "text": "Porque no tiene agua para darle",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g04.child.p06",
+   "grade": 4,
+   "audience": "child",
+   "title": "Horario de la biblioteca",
+   "kind": "doc",
+   "source": "made up",
+   "text": "La biblioteca de Río Claro preparó actividades para las vacaciones. La señorita Ávila colgó una tabla en la entrada para que las familias escojan. Los lugares son limitados, así que conviene anotarse temprano. Cada niño puede inscribirse hasta en dos actividades, siempre que no sean el mismo día.\nActividad - Día - Hora - Lugares\nCuentos en voz alta - lunes - 10:00 - 25\nTaller de cómics - martes - 11:00 - 12\nClub de ajedrez - jueves - 10:00 - 16\nTeatro de títeres - viernes - 4:00 - 30\nAna quiere ir al taller de cómics y también al teatro. Su hermano Beto prefiere el ajedrez, pero por las mañanas del jueves tiene clase de natación. La señorita Ávila le sugirió probar los cuentos del lunes, aunque Beto puso cara de duda.",
+   "questions": [
+    {
+     "id": "es.r.g04.child.p06.q1",
+     "skill": "reading.g04.m3.s1",
+     "difficulty": 3.7,
+     "question": "¿Qué día es el taller de cómics?",
+     "why": "En la fila «Taller de cómics», la columna «Día» dice martes.",
+     "choices": [
+      {
+       "text": "Martes",
+       "correct": true
+      },
+      {
+       "text": "Lunes",
+       "correct": false
+      },
+      {
+       "text": "Jueves",
+       "correct": false
+      },
+      {
+       "text": "Viernes",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.child.p06.q2",
+     "skill": "reading.g04.m3.s2",
+     "difficulty": 4,
+     "question": "¿Qué actividad tiene más lugares?",
+     "why": "El teatro tiene 30 lugares, más que las otras filas.",
+     "choices": [
+      {
+       "text": "Cuentos en voz alta",
+       "correct": false
+      },
+      {
+       "text": "Club de ajedrez",
+       "correct": false
+      },
+      {
+       "text": "Taller de cómics",
+       "correct": false
+      },
+      {
+       "text": "Teatro de títeres",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.child.p06.q3",
+     "skill": "reading.g04.m3.s3",
+     "difficulty": 4.3,
+     "question": "¿Por qué Beto no puede ir al club de ajedrez?",
+     "why": "La tabla pone el ajedrez el jueves a las 10:00 y Beto nada esa mañana.",
+     "choices": [
+      {
+       "text": "Porque ya no quedan lugares el lunes",
+       "correct": false
+      },
+      {
+       "text": "Porque el ajedrez es el viernes por la tarde",
+       "correct": false
+      },
+      {
+       "text": "Porque el jueves por la mañana tiene natación",
+       "correct": true
+      },
+      {
+       "text": "Porque Ana ocupó su lugar",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g04.child.p07",
+   "grade": 4,
+   "audience": "child",
+   "title": "Cómo viajan las semillas",
+   "kind": "story",
+   "source": "made up",
+   "text": "Una planta no puede caminar, pero sus semillas sí llegan lejos. Si todas cayeran justo debajo de la planta madre, competirían por la luz y el agua. Por eso tienen formas de dispersarse, es decir, de repartirse por distintos lugares. Algunas, como las del diente de león, llevan pelitos que funcionan como un paracaídas y el viento las arrastra. El coco flota: puede pasar semanas en el mar antes de tocar una playa. Otras semillas tienen ganchos diminutos que se prenden al pelaje de un animal o a los calcetines de un excursionista. También hay frutos sabrosos que las aves se comen. Después, las semillas salen lejos del árbol. Así, la próxima vez que quites una bolita pegajosa de tu suéter, quizá estés ayudando a una planta a viajar.",
+   "questions": [
+    {
+     "id": "es.r.g04.child.p07.q1",
+     "skill": "reading.g04.m1.s1",
+     "difficulty": 4,
+     "question": "¿Qué quiere decir «dispersarse»?",
+     "why": "El texto lo explica: «es decir, de repartirse por distintos lugares».",
+     "choices": [
+      {
+       "text": "Repartirse por distintos lugares",
+       "correct": true
+      },
+      {
+       "text": "Quedarse juntas en un solo sitio",
+       "correct": false
+      },
+      {
+       "text": "Secarse bajo el sol",
+       "correct": false
+      },
+      {
+       "text": "Crecer muy alto",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.child.p07.q2",
+     "skill": "reading.g04.m2.s1",
+     "difficulty": 4,
+     "question": "¿De qué trata principalmente el texto?",
+     "why": "Cada ejemplo muestra una manera en que las semillas llegan lejos.",
+     "choices": [
+      {
+       "text": "De cómo nadar en el mar",
+       "correct": false
+      },
+      {
+       "text": "De qué aves hacen nidos",
+       "correct": false
+      },
+      {
+       "text": "De las formas en que viajan las semillas",
+       "correct": true
+      },
+      {
+       "text": "De cómo lavar un suéter",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.child.p07.q3",
+     "skill": "reading.g04.m2.s2",
+     "difficulty": 3.7,
+     "question": "¿Qué detalles apoyan que las semillas viajan de muchas maneras?",
+     "why": "El diente de león va con el viento y el coco flota: son dos maneras distintas.",
+     "choices": [
+      {
+       "text": "Las plantas tienen hojas y raíces",
+       "correct": false
+      },
+      {
+       "text": "Las playas tienen arena y las aves plumas",
+       "correct": false
+      },
+      {
+       "text": "Los suéteres son suaves y calientes",
+       "correct": false
+      },
+      {
+       "text": "Unas vuelan con el viento y otras flotan en el mar",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g04.child.p08",
+   "grade": 4,
+   "audience": "child",
+   "title": "La carta en la llanta",
+   "kind": "story",
+   "source": "made up",
+   "text": "Camila encontró una botella de plástico con una hoja adentro, atorada en una llanta vieja junto al río. La hoja estaba arrugada, pero todavía se podía leer. «Si encuentras esto, siembra algo», decía. No tenía nombre ni fecha. Camila pensó que era una broma. Sin embargo, esa noche no dejó de darle vueltas. Al día siguiente pidió a su abuela una lata y un puñado de frijoles. Los primeros días la tierra siguió igual: seca, muda, sin señales. Camila estuvo a punto de rendirse. El sexto día apareció una punta verde, diminuta como la uña de su dedo meñique. Entonces copió la frase en otra hoja, la metió en una botella limpia y la dejó sobre una banca del parque, donde alguien pudiera verla. Antes de irse, le puso una piedrita encima.",
+   "questions": [
+    {
+     "id": "es.r.g04.child.p08.q1",
+     "skill": "reading.g04.m1.s2",
+     "difficulty": 4,
+     "question": "En «una punta diminuta», ¿qué quiere decir «diminuta»? Fíjate en el ejemplo.",
+     "why": "El texto la compara con «la uña de su dedo meñique».",
+     "choices": [
+      {
+       "text": "Muy brillante",
+       "correct": false
+      },
+      {
+       "text": "Muy dura",
+       "correct": false
+      },
+      {
+       "text": "Muy ruidosa",
+       "correct": false
+      },
+      {
+       "text": "Muy pequeña",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.child.p08.q2",
+     "skill": "reading.g04.m1.s3",
+     "difficulty": 3.7,
+     "question": "En este cuento, ¿qué significa «hoja»?",
+     "why": "La hoja estaba dentro de la botella y «se podía leer».",
+     "choices": [
+      {
+       "text": "Un pedazo de papel",
+       "correct": true
+      },
+      {
+       "text": "La parte verde de un árbol",
+       "correct": false
+      },
+      {
+       "text": "La parte de metal que corta",
+       "correct": false
+      },
+      {
+       "text": "La parte de una puerta que se abre",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.child.p08.q3",
+     "skill": "reading.g04.m2.s3",
+     "difficulty": 4,
+     "question": "¿Cuál es el mejor resumen?",
+     "why": "El resumen cuenta el mensaje, la siembra y lo que hace al final.",
+     "choices": [
+      {
+       "text": "Camila tira una botella al río y se olvida de ella",
+       "correct": false
+      },
+      {
+       "text": "La abuela de Camila escribe cartas a sus vecinos",
+       "correct": false
+      },
+      {
+       "text": "Camila busca quién dejó una llanta en el parque",
+       "correct": false
+      },
+      {
+       "text": "Camila sigue el mensaje, siembra frijoles y pasa la idea a otra persona",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g04.adult.p01",
+   "grade": 4,
+   "audience": "adult",
+   "title": "El cambio de turno",
+   "kind": "story",
+   "source": "made up",
+   "text": "Amparo trabaja en una panadería industrial y sale a las tres. Ese viernes ya tenía la bolsa al hombro cuando vio a Noé, el muchacho nuevo, frente a la máquina de empacar. Las bolsas salían torcidas y se amontonaban en la banda. Noé miraba a un lado y a otro, con las orejas rojas, sin atreverse a llamar al encargado. Amparo revisó la hora: su autobús pasaba en diez minutos y el siguiente tardaba media hora. Dejó la bolsa en una silla.\n—A mí también se me atoraba —dijo, y le enseñó a ajustar la guía antes de encenderla.\nPracticaron juntos hasta que salieron veinte paquetes parejos. Amparo perdió el autobús. Mientras esperaba el otro, recibió un mensaje de Noé con una sola palabra: «Gracias». Lo leyó dos veces y guardó el teléfono sonriendo.",
+   "questions": [
+    {
+     "id": "es.r.g04.adult.p01.q1",
+     "skill": "reading.g04.m4.s1",
+     "difficulty": 3.7,
+     "question": "¿Qué hace Amparo y por qué?",
+     "why": "Deja la bolsa en una silla cuando ve las bolsas torcidas y a Noé perdido.",
+     "choices": [
+      {
+       "text": "Se va corriendo porque no quiere perder el autobús",
+       "correct": false
+      },
+      {
+       "text": "Se queda a ayudar porque ve que Noé tiene problemas",
+       "correct": true
+      },
+      {
+       "text": "Llama al encargado para quejarse de Noé",
+       "correct": false
+      },
+      {
+       "text": "Apaga todas las máquinas porque es tarde",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.adult.p01.q2",
+     "skill": "reading.g04.m4.s2",
+     "difficulty": 4,
+     "question": "¿Cómo se siente Noé frente a la máquina?",
+     "why": "Tiene las orejas rojas y no se atreve a llamar al encargado.",
+     "choices": [
+      {
+       "text": "Seguro y muy contento",
+       "correct": false
+      },
+      {
+       "text": "Aburrido de esperar su salida",
+       "correct": false
+      },
+      {
+       "text": "Apenado y sin saber qué hacer",
+       "correct": true
+      },
+      {
+       "text": "Orgulloso de su velocidad",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.adult.p01.q3",
+     "skill": "reading.g04.m4.s3",
+     "difficulty": 4.3,
+     "question": "¿Por qué decide Amparo decir «A mí también se me atoraba»?",
+     "why": "Al contar que ella pasó por lo mismo, le quita pena a Noé.",
+     "choices": [
+      {
+       "text": "Para presumir que ella nunca falla",
+       "correct": false
+      },
+      {
+       "text": "Para explicar por qué perdió el autobús",
+       "correct": false
+      },
+      {
+       "text": "Para que Noé no se sienta solo en su error",
+       "correct": true
+      },
+      {
+       "text": "Para pedirle que haga su trabajo",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g04.adult.p02",
+   "grade": 4,
+   "audience": "adult",
+   "title": "Rutas del autobús",
+   "kind": "doc",
+   "source": "made up",
+   "text": "La ciudad de San Telmo cambió algunas rutas de autobús desde este mes. En la parada central pegaron una tabla para que los pasajeros sepan qué autobús les conviene. Los horarios son de lunes a viernes. Los fines de semana todas las rutas pasan cada cuarenta minutos.\nRuta - Primer viaje - Pasa cada - Llega hasta\n12 - 5:30 - 15 minutos - Mercado Norte\n18 - 6:00 - 30 minutos - Hospital Central\n24 - 5:00 - 20 minutos - Parque Industrial\n31 - 6:30 - 10 minutos - Centro\nDoña Lucha entra a trabajar a las seis en el Parque Industrial. Antes tomaba la ruta 12 y luego caminaba un buen rato. Ahora una compañera le avisó que hay un autobús que la deja en la puerta, y decidió probarlo el lunes. También le dijo que saliera con tiempo la primera vez.",
+   "questions": [
+    {
+     "id": "es.r.g04.adult.p02.q1",
+     "skill": "reading.g04.m3.s1",
+     "difficulty": 3.7,
+     "question": "¿A qué hora es el primer viaje de la ruta 18?",
+     "why": "En la fila 18, la columna «Primer viaje» dice 6:00.",
+     "choices": [
+      {
+       "text": "5:30",
+       "correct": false
+      },
+      {
+       "text": "5:00",
+       "correct": false
+      },
+      {
+       "text": "6:30",
+       "correct": false
+      },
+      {
+       "text": "6:00",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.adult.p02.q2",
+     "skill": "reading.g04.m3.s2",
+     "difficulty": 4,
+     "question": "¿Qué ruta pasa con más frecuencia entre semana?",
+     "why": "La 31 pasa cada 10 minutos, el tiempo más corto.",
+     "choices": [
+      {
+       "text": "La 12",
+       "correct": false
+      },
+      {
+       "text": "La 31",
+       "correct": true
+      },
+      {
+       "text": "La 24",
+       "correct": false
+      },
+      {
+       "text": "La 18",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.adult.p02.q3",
+     "skill": "reading.g04.m3.s3",
+     "difficulty": 4.3,
+     "question": "¿Qué ruta le conviene a doña Lucha?",
+     "why": "Trabaja en el Parque Industrial a las 6 y la 24 sale desde las 5:00.",
+     "choices": [
+      {
+       "text": "La 31, porque llega al Centro cada diez minutos",
+       "correct": false
+      },
+      {
+       "text": "La 12, porque llega al Mercado Norte",
+       "correct": false
+      },
+      {
+       "text": "La 24, porque llega al Parque Industrial y empieza temprano",
+       "correct": true
+      },
+      {
+       "text": "La 18, porque llega al Hospital Central",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g04.adult.p03",
+   "grade": 4,
+   "audience": "adult",
+   "title": "El arte de escuchar",
+   "kind": "story",
+   "source": "made up",
+   "text": "Muchas veces creemos que escuchamos, pero en realidad esperamos nuestro turno para hablar. Escuchar con atención pide otra cosa. Primero, dejar a un lado lo que distrae: el aparato en la mano o la televisión encendida. Segundo, mirar a la persona sin interrumpirla, aunque haga una pausa larga. Las pausas sirven para ordenar las ideas. Tercero, repetir con tus palabras lo que entendiste: «Entonces te preocupa llegar tarde». Si te equivocaste, la otra persona podrá corregirte. Por último, preguntar antes de aconsejar. A veces alguien no busca una solución, solo quiere desahogarse, o sea, soltar lo que trae guardado. Quien escucha así evita malentendidos en casa y en el trabajo. No hace falta ser experto. Basta con un poco de paciencia y ganas de comprender.",
+   "questions": [
+    {
+     "id": "es.r.g04.adult.p03.q1",
+     "skill": "reading.g04.m1.s1",
+     "difficulty": 4,
+     "question": "En este texto, ¿qué quiere decir «desahogarse»?",
+     "why": "El texto lo explica: «o sea, soltar lo que trae guardado».",
+     "choices": [
+      {
+       "text": "Salir del agua para respirar",
+       "correct": false
+      },
+      {
+       "text": "Dar consejos a otra persona",
+       "correct": false
+      },
+      {
+       "text": "Cambiar de tema rápidamente",
+       "correct": false
+      },
+      {
+       "text": "Contar lo que se trae guardado",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.adult.p03.q2",
+     "skill": "reading.g04.m2.s1",
+     "difficulty": 3.7,
+     "question": "¿De qué trata principalmente el texto?",
+     "why": "Todos los pasos son para escuchar con atención.",
+     "choices": [
+      {
+       "text": "De cómo hablar en público sin miedo",
+       "correct": false
+      },
+      {
+       "text": "De por qué conviene apagar la televisión",
+       "correct": false
+      },
+      {
+       "text": "De cómo escuchar mejor a otra persona",
+       "correct": true
+      },
+      {
+       "text": "De cómo dar consejos rápidos",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.adult.p03.q3",
+     "skill": "reading.g04.m2.s2",
+     "difficulty": 4,
+     "question": "¿Qué dos detalles apoyan la idea principal?",
+     "why": "El segundo y el tercer paso muestran cómo escuchar bien.",
+     "choices": [
+      {
+       "text": "No interrumpir y repetir lo que entendiste",
+       "correct": true
+      },
+      {
+       "text": "Encender la televisión y mirar el reloj",
+       "correct": false
+      },
+      {
+       "text": "Aconsejar primero y preguntar después",
+       "correct": false
+      },
+      {
+       "text": "Ser experto y hablar mucho",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g04.adult.p04",
+   "grade": 4,
+   "audience": "adult",
+   "title": "La planta de la oficina",
+   "kind": "story",
+   "source": "made up",
+   "text": "Cuando Baltasar llegó a su nuevo puesto, encontró en la ventana una planta casi seca. Nadie sabía de quién era. Algunas hojas estaban marchitas, caídas y sin color, muy distintas de las dos hojas firmes que quedaban arriba. Baltasar trabaja en una planta donde arman muebles, pero la oficina es pequeña y silenciosa. Cada mañana tocaba la tierra con un dedo antes de regar. Cortó las partes secas y movió la maceta lejos del aire frío. Sus compañeros se burlaban con cariño y le preguntaban por su «paciente». Pasaron semanas sin ningún cambio. En marzo salió un brote y luego tres más. Ahora Amelia, que antes ni la miraba, la riega cuando él falta, y hasta discuten sobre cuál es el mejor rincón para ella.",
+   "questions": [
+    {
+     "id": "es.r.g04.adult.p04.q1",
+     "skill": "reading.g04.m1.s2",
+     "difficulty": 4,
+     "question": "¿Qué quiere decir «marchitas»?",
+     "why": "El texto las describe «caídas y sin color», distintas de las hojas firmes.",
+     "choices": [
+      {
+       "text": "Recién nacidas y brillantes",
+       "correct": false
+      },
+      {
+       "text": "Grandes y muy verdes",
+       "correct": false
+      },
+      {
+       "text": "Sin frescura, lo contrario de firmes",
+       "correct": true
+      },
+      {
+       "text": "Mojadas por la lluvia",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.adult.p04.q2",
+     "skill": "reading.g04.m1.s3",
+     "difficulty": 3.7,
+     "question": "En «Baltasar trabaja en una planta donde arman muebles», ¿qué significa «planta»?",
+     "why": "Allí «arman muebles», así que es una fábrica.",
+     "choices": [
+      {
+       "text": "Una fábrica",
+       "correct": true
+      },
+      {
+       "text": "Un ser vivo con hojas",
+       "correct": false
+      },
+      {
+       "text": "La parte de abajo del pie",
+       "correct": false
+      },
+      {
+       "text": "Un dibujo de una casa",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.adult.p04.q3",
+     "skill": "reading.g04.m2.s3",
+     "difficulty": 4,
+     "question": "¿Cuál es el mejor resumen?",
+     "why": "El resumen une el cuidado, los brotes y la ayuda de Amelia.",
+     "choices": [
+      {
+       "text": "Baltasar cuida una planta seca hasta que revive y otros se suman",
+       "correct": true
+      },
+      {
+       "text": "Baltasar compra muebles nuevos para la oficina",
+       "correct": false
+      },
+      {
+       "text": "Amelia cambia de trabajo y deja su maceta",
+       "correct": false
+      },
+      {
+       "text": "Los compañeros se burlan y tiran la planta",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g04.adult.p05",
+   "grade": 4,
+   "audience": "adult",
+   "title": "La receta perdida",
+   "kind": "story",
+   "source": "made up",
+   "text": "Cada diciembre, la tía Remedios preparaba un pan de nuez que todos esperaban. Este año ya no puede estar de pie mucho tiempo, y la receta nunca se escribió. Su sobrino Gilberto decidió intentarlo un sábado. El primer pan salió duro. El segundo se hundió en el centro. Gilberto estuvo a punto de comprar uno hecho. En cambio, puso una silla en la cocina, fue por su tía y le pidió que solo mirara. Remedios no dio medidas. Dijo cosas como «hasta que la masa ya no se pegue» o «cuando huela a tostado». Él anotaba cada frase en el margen de un cuaderno. El tercer pan salió bien. La tía probó un pedazo, cerró los ojos y masticó sin prisa. Luego pidió que le prestara el lápiz y añadió un renglón.",
+   "questions": [
+    {
+     "id": "es.r.g04.adult.p05.q1",
+     "skill": "reading.g04.m4.s1",
+     "difficulty": 4,
+     "question": "¿Qué hace Gilberto después de dos intentos fallidos y por qué?",
+     "why": "En vez de rendirse, pone una silla y pide a Remedios que mire.",
+     "choices": [
+      {
+       "text": "Compra un pan, porque ya no quiere cocinar",
+       "correct": false
+      },
+      {
+       "text": "Cambia de receta, porque no le gusta la nuez",
+       "correct": false
+      },
+      {
+       "text": "Guarda el cuaderno, porque tiene sueño",
+       "correct": false
+      },
+      {
+       "text": "Busca a su tía, porque ella sabe lo que falta",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.adult.p05.q2",
+     "skill": "reading.g04.m4.s2",
+     "difficulty": 4,
+     "question": "¿Cómo se siente la tía al probar el tercer pan?",
+     "why": "Cierra los ojos, mastica sin prisa y añade un renglón.",
+     "choices": [
+      {
+       "text": "Molesta por el sabor",
+       "correct": false
+      },
+      {
+       "text": "Conmovida y satisfecha",
+       "correct": true
+      },
+      {
+       "text": "Asustada por el horno",
+       "correct": false
+      },
+      {
+       "text": "Indiferente y distraída",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.adult.p05.q3",
+     "skill": "reading.g04.m4.s3",
+     "difficulty": 4.3,
+     "question": "¿Por qué anota Gilberto cada frase de su tía?",
+     "why": "La receta nunca se escribió y él quiere guardarla.",
+     "choices": [
+      {
+       "text": "Para corregir su ortografía",
+       "correct": false
+      },
+      {
+       "text": "Para vender el pan en una tienda",
+       "correct": false
+      },
+      {
+       "text": "Para que la receta no se pierda",
+       "correct": true
+      },
+      {
+       "text": "Para que ella no hable tanto",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g04.adult.p06",
+   "grade": 4,
+   "audience": "adult",
+   "title": "Clases en el centro comunitario",
+   "kind": "doc",
+   "source": "made up",
+   "text": "El centro comunitario El Roble publicó su lista de clases para este otoño. Todas son para mayores de dieciocho años y no tienen costo. Para apartar un lugar hay que pasar por la recepción antes del día 10. Si una clase se llena, se hace una lista de espera.\nClase - Días - Horario - Salón\nComputación básica - lunes y miércoles - 9:00 a 11:00 - 2\nConversación en inglés - martes - 6:00 a 8:00 - 4\nCostura - sábado - 10:00 a 1:00 - 1\nCocina sencilla - jueves - 6:00 a 7:30 - 3\nYolanda trabaja de lunes a viernes hasta las cinco. Quiere aprender a arreglar su ropa y también practicar otro idioma después del trabajo. Su amigo Ramiro, que descansa entre semana por las mañanas, piensa anotarse para usar mejor la computadora.",
+   "questions": [
+    {
+     "id": "es.r.g04.adult.p06.q1",
+     "skill": "reading.g04.m3.s1",
+     "difficulty": 3.7,
+     "question": "¿En qué salón es la clase de cocina?",
+     "why": "En la fila «Cocina sencilla», la columna «Salón» dice 3.",
+     "choices": [
+      {
+       "text": "1",
+       "correct": false
+      },
+      {
+       "text": "3",
+       "correct": true
+      },
+      {
+       "text": "2",
+       "correct": false
+      },
+      {
+       "text": "4",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.adult.p06.q2",
+     "skill": "reading.g04.m3.s2",
+     "difficulty": 4,
+     "question": "¿Qué clase se da dos días por semana?",
+     "why": "Solo computación dice «lunes y miércoles».",
+     "choices": [
+      {
+       "text": "Costura",
+       "correct": false
+      },
+      {
+       "text": "Cocina sencilla",
+       "correct": false
+      },
+      {
+       "text": "Conversación en inglés",
+       "correct": false
+      },
+      {
+       "text": "Computación básica",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.adult.p06.q3",
+     "skill": "reading.g04.m3.s3",
+     "difficulty": 4.3,
+     "question": "¿Qué clases le convienen a Yolanda?",
+     "why": "La costura es el sábado y la conversación el martes a las 6:00, cuando ya salió.",
+     "choices": [
+      {
+       "text": "Computación básica y cocina",
+       "correct": false
+      },
+      {
+       "text": "Computación básica y costura",
+       "correct": false
+      },
+      {
+       "text": "Cocina y computación",
+       "correct": false
+      },
+      {
+       "text": "Costura y conversación en inglés",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g04.adult.p07",
+   "grade": 4,
+   "audience": "adult",
+   "title": "Caminar por el barrio",
+   "kind": "story",
+   "source": "made up",
+   "text": "No hace falta equipo caro ni ir muy lejos para salir a caminar. Una vuelta por el barrio permite descubrir detalles que desde el carro pasan inadvertidos, es decir, sin que nadie los note: un mural a medio pintar, una tienda que acaba de abrir o el árbol donde se juntan las aves al atardecer. Quien camina a la misma hora empieza a reconocer caras y a saludar. Con el tiempo, esos saludos se vuelven conversaciones, y las conversaciones ayudan cuando alguien necesita una mano. También se nota lo que anda mal: una lámpara fundida o una acera rota. Los vecinos que lo ven pueden avisar juntos a la ciudad. Para empezar, elige una ruta corta y conocida, usa zapatos cómodos y avisa en casa a qué hora piensas volver.",
+   "questions": [
+    {
+     "id": "es.r.g04.adult.p07.q1",
+     "skill": "reading.g04.m1.s1",
+     "difficulty": 4,
+     "question": "¿Qué quiere decir «inadvertidos»?",
+     "why": "El texto lo explica: «es decir, sin que nadie los note».",
+     "choices": [
+      {
+       "text": "Sin que nadie los note",
+       "correct": true
+      },
+      {
+       "text": "Muy fáciles de ver",
+       "correct": false
+      },
+      {
+       "text": "Prohibidos en la calle",
+       "correct": false
+      },
+      {
+       "text": "Pintados de colores",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.adult.p07.q2",
+     "skill": "reading.g04.m2.s1",
+     "difficulty": 3.7,
+     "question": "¿De qué trata principalmente el texto?",
+     "why": "El texto cuenta lo que se descubre y se logra al caminar.",
+     "choices": [
+      {
+       "text": "De cómo manejar con cuidado",
+       "correct": false
+      },
+      {
+       "text": "De lo que se gana al caminar por el barrio",
+       "correct": true
+      },
+      {
+       "text": "De dónde comprar zapatos",
+       "correct": false
+      },
+      {
+       "text": "De cómo pintar un mural",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.adult.p07.q3",
+     "skill": "reading.g04.m2.s2",
+     "difficulty": 4,
+     "question": "¿Qué detalles apoyan que caminar acerca a los vecinos?",
+     "why": "Los saludos y las conversaciones unen a la gente.",
+     "choices": [
+      {
+       "text": "Hay una lámpara fundida y una acera rota",
+       "correct": false
+      },
+      {
+       "text": "Los zapatos cómodos duran más tiempo",
+       "correct": false
+      },
+      {
+       "text": "Se reconocen caras y los saludos se vuelven conversaciones",
+       "correct": true
+      },
+      {
+       "text": "Las aves se juntan en un árbol al atardecer",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g04.adult.p08",
+   "grade": 4,
+   "audience": "adult",
+   "title": "El toldo",
+   "kind": "story",
+   "source": "made up",
+   "text": "El puesto de flores de Hortensia está junto a una parada. Una tarde empezó a llover de golpe, con un viento que sacudía los letreros. Ella corrió a cubrir las cubetas. Al bajar el toldo, vio a un señor mayor empapado, abrazando una bolsa de papel contra el pecho. El toldo apenas alcanzaba para las flores. Hortensia movió dos cubetas a la lluvia y le hizo una seña para que se acercara. El hombre dijo que en la bolsa llevaba fotos de su familia para mostrárselas a su nieto. No quería que se mojaran. Esperaron juntos casi una hora. Él le contó quién era cada persona de las fotos. Cuando escampó, las flores de las cubetas seguían enteras, incluso más frescas. El señor compró una sola margarita y prometió volver.",
+   "questions": [
+    {
+     "id": "es.r.g04.adult.p08.q1",
+     "skill": "reading.g04.m1.s2",
+     "difficulty": 4,
+     "question": "¿Qué hace Hortensia con dos cubetas y por qué?",
+     "why": "El toldo apenas alcanzaba, así que mueve las cubetas y llama al hombre.",
+     "choices": [
+      {
+       "text": "Las saca a la lluvia para hacer lugar al señor",
+       "correct": true
+      },
+      {
+       "text": "Las guarda para que no se roben las flores",
+       "correct": false
+      },
+      {
+       "text": "Las vacía porque pesan demasiado",
+       "correct": false
+      },
+      {
+       "text": "Las lleva a la parada para venderlas",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.adult.p08.q2",
+     "skill": "reading.g04.m1.s3",
+     "difficulty": 3.7,
+     "question": "¿Cómo se siente el señor por sus fotos al principio?",
+     "why": "Abraza la bolsa contra el pecho y no quiere que se mojen.",
+     "choices": [
+      {
+       "text": "Contento de que se mojen",
+       "correct": false
+      },
+      {
+       "text": "Preocupado de que se arruinen",
+       "correct": true
+      },
+      {
+       "text": "Cansado de llevarlas",
+       "correct": false
+      },
+      {
+       "text": "Avergonzado de mostrarlas",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.adult.p08.q3",
+     "skill": "reading.g04.m2.s3",
+     "difficulty": 4,
+     "question": "¿Por qué compra el señor una flor y promete volver?",
+     "why": "Ella le dio refugio y compañía durante casi una hora.",
+     "choices": [
+      {
+       "text": "Porque las flores se iban a secar",
+       "correct": false
+      },
+      {
+       "text": "Porque Hortensia le exige pagar el toldo",
+       "correct": false
+      },
+      {
+       "text": "Porque olvidó sus fotos en el puesto",
+       "correct": false
+      },
+      {
+       "text": "Porque agradece la ayuda que recibió",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -44,10 +44,79 @@ export const checks = {
   },
 };
 
-export const runCheck = (spec, text) => {
+// ---- Spanish. Same names, Spanish rules: any letter may carry an accent, ñ is a letter, questions and
+// exclamations open with ¿ ¡, days/months/languages stay lower case (only a sentence start is checked).
+const esWords = (t) => t.match(/[\p{L}\p{N}'’-]+/gu) ?? [];
+// Titles that never end a sentence, and short forms that end one only when a capital follows.
+const ES_TITLE = /(^|[^\p{L}])(Sr|Sra|Srta|Dr|Dra|Lic|Prof|p|ej|EE)\.$/u;
+const ES_SHORT = /(\.\.\.|…|(^|[^\p{L}])(etc|aprox|núm|pág|Ud|Uds|a\.\s?m|p\.\s?m|UU)\.)["'”’»)]*$/iu;
+const esSentences = (t) => {
+  const out = [];
+  for (const line of paragraphs(t)) {
+    const parts = line.split(/(?<=[.!?…]["'”’»)]*)\s+/).map((s) => s.trim()).filter(Boolean);
+    const start = out.length;
+    for (const part of parts) {
+      const prev = out.length > start ? out[out.length - 1] : "";
+      const goesOn = /^[^\p{Lu}\p{Ll}\p{N}]*[\p{Ll}\p{N}]/u.test(part);
+      // "—¿Vienes? —preguntó Ana." the narrator's tag after a dash belongs to the line before it.
+      const tag = prev && /^[—–-]\s*\p{Ll}/u.test(part) && /[—–-]/.test(prev);
+      if (prev && (ES_TITLE.test(prev) || tag || (goesOn && ES_SHORT.test(prev)))) out[out.length - 1] = `${prev} ${part}`;
+      else out.push(part);
+    }
+  }
+  return out;
+};
+const ES_CLOSING = /^(atentamente|muy atentamente|saludos|un saludo|un cordial saludo|reciba un cordial saludo|un abrazo|abrazos|un fuerte abrazo|con cariño|cariños|con afecto|afectuosamente|besos|gracias|muchas gracias|mil gracias|cordialmente|sinceramente|hasta pronto|hasta luego|nos vemos|con respeto|respetuosamente|tu amig[oa]|su amig[oa]|quedo atent[oa]|sin otro particular|le saluda)(?![\p{L}])/iu;
+const ES_GREETING = /^(muy\s+)?(querid[oa]s?|estimad[oa]s?|apreciad[oa]s?|hola|buenos días|buenas (tardes|noches)|a quien corresponda|señora?|señorita|sra?\.)(?![\p{L}])[^\n]*[:,]$/iu;
+const esBeforeSignOff = (t) => {
+  const lines = paragraphs(t);
+  const closing = (l) => ES_CLOSING.test(l);
+  const short = (l = "") => (closing(l) ? esWords(l).length <= 8 : esWords(l).length <= 5 && !/[.!?…]["'”’»)]*$/.test(l));
+  const [above = "", last = ""] = lines.slice(-2);
+  let drop = 0;
+  if (short(last) && closing(last) && /[,.]/.test(last)) drop = 1;
+  else if (short(last) && short(above) && (above.endsWith(",") || closing(above))) drop = 2;
+  return drop && lines.length > drop ? lines.slice(0, -drop).join("\n") : t;
+};
+// Accents do not decide whether a linking word was used; ñ stays its own letter.
+const bare = (s) => s.normalize("NFD").replace(/[\u0301\u0308]/g, "").normalize("NFC");
+
+export const spanishChecks = {
+  ...checks,
+  capitals: (t) => {
+    const all = esSentences(t);
+    return all.length > 0 && all.every((s) => /^[¿¡«“"'‘(\[—–\-\s]*[\p{Lu}\p{N}]/u.test(s));
+  },
+  // every ? and ! has its opening ¿ or ¡, and every opening one is closed. ¡Qué dices? is allowed.
+  openmarks: (t) => {
+    let open = 0;
+    for (const [run] of t.replace(/\([?!]\)/g, "").matchAll(/[¿¡]+|[?!]+/g)) {
+      if (/[¿¡]/.test(run)) open++;
+      else if (open-- === 0) return false;
+    }
+    return open === 0;
+  },
+  endmarks: (t) => /[.!?…]["'”’»)]*\s*$/.test(esBeforeSignOff(t)),
+  // only words that are never right twice: "para para", "como como" and "vino vino" can be correct Spanish
+  norepeat: (t) => !/(?<![\p{L}\p{N}])(el|los|las|unos|unas|de|del|al|en|con|por|mi|su|tu|y|o)\s+\1(?![\p{L}\p{N}])/iu.test(t),
+  minwords: (t, n) => esWords(t).length >= +n,
+  minsentences: (t, n) => esSentences(t).length >= +n,
+  maxsentencewords: (t, n) => esSentences(t).every((s) => esWords(s).length <= +n),
+  // quote marks of any style, or a line of dialogue that opens with a dash
+  quote: (t) => /"[^"]+"|“[^”]+”|«[^»]+»|(^|:)\s*[—–-]\s*[¿¡]?\p{L}/mu.test(t),
+  any: (t, list) => list.split(",").some((w) => new RegExp(`(^|[^\\p{L}])${bare(w.replaceAll("_", " "))}([^\\p{L}]|$)`, "iu").test(bare(t))),
+  letterparts: (t) => {
+    const p = paragraphs(t);
+    const closes = (l = "") => ES_CLOSING.test(l) && esWords(l).length <= 8;
+    return p.length >= 3 && ES_GREETING.test(p[0]) && (closes(p[p.length - 2]) || closes(p[p.length - 1]));
+  },
+};
+
+export const runCheck = (spec, text, lang = "en") => {
   const [name, arg] = spec.split(/:(.*)/s);
-  if (!checks[name]) throw new Error(`unknown check ${name}`);
-  return checks[name](text, arg);
+  const set = lang === "es" ? spanishChecks : checks;
+  if (!set[name]) throw new Error(`unknown check ${name}`);
+  return set[name](lang === "es" ? text.normalize("NFC") : text, arg);
 };
 
 // One text that passes and one that fails, for check.mjs --self-test.

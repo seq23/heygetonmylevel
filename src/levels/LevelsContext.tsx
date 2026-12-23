@@ -14,22 +14,30 @@ interface Levels {
 
 const fresh = () => Object.fromEntries(SUBJECTS.map((s) => [s, blank()])) as Records;
 
-const Ctx = createContext<Levels | null>(null);
+type Lang = "en" | "es";
+type All = Record<Lang, Records>;
+
+const Ctx = createContext<{ age: Age | null; setAge: Levels["setAge"]; all: All; change: (lang: Lang, subject: Subject, edit: (rec: Rec) => Rec) => void } | null>(null);
+
+/** English and Spanish keep their own progress: a level in one language says nothing about the other. */
+const clean = (): All => ({ en: fresh(), es: fresh() });
 
 export function LevelsProvider({ children }: { children: ReactNode }) {
   const [age, setAgeState] = useState<Age | null>(null);
-  const [records, setRecords] = useState<Records>(fresh);
-  const update: Levels["update"] = (subject, change) => setRecords((all) => ({ ...all, [subject]: change(all[subject]) }));
+  const [all, setAll] = useState<All>(clean);
+  const change = (lang: Lang, subject: Subject, edit: (rec: Rec) => Rec) =>
+    setAll((now) => ({ ...now, [lang]: { ...now[lang], [subject]: edit(now[lang][subject]) } }));
   // A different learner starts clean.
   const setAge = (next: Age | null) => {
-    if (next !== age) setRecords(fresh());
+    if (next !== age) setAll(clean());
     setAgeState(next);
   };
-  return <Ctx.Provider value={{ age, setAge, records, update }}>{children}</Ctx.Provider>;
+  return <Ctx.Provider value={{ age, setAge, all, change }}>{children}</Ctx.Provider>;
 }
 
-export function useLevels() {
+export function useLevels(lang: Lang = "en"): Levels {
   const value = useContext(Ctx);
   if (!value) throw new Error("useLevels needs LevelsProvider");
-  return value;
+  const { age, setAge, all, change } = value;
+  return { age, setAge, records: all[lang], update: (subject, edit) => change(lang, subject, edit) };
 }

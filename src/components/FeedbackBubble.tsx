@@ -24,7 +24,7 @@ const FeedbackBubble = () => {
   const { t } = useLanguage();
 
   // The front door and the level screens are for children: no free-text box that sends to us there.
-  const levelsScreen = location.pathname === "/" || location.pathname.startsWith("/levels/");
+  const levelsScreen = ["/", "/es"].includes(location.pathname) || /^\/(levels|es)\//.test(location.pathname);
 
   const handleSubmit = async () => {
     if (!message.trim()) {
