@@ -13,7 +13,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -37,13 +37,26 @@ jobs:
         run: node --test scripts/translations.test.mjs scripts/sentence-case.test.mjs
       - name: CodeQL fixes stay fixed (tag stripping, no secret-derived logs, workflow permissions)
         run: node --test scripts/security-hygiene.test.mjs
+      - name: Level content is checked (reading, writing, phonics, math answers, + self-tests)
+        run: |
+          node content/levels/check.mjs && node content/levels/check.mjs --self-test
+          node content/levels/math-gen/run.mjs && node content/levels/math-gen/run.mjs --self-test
+      - name: The level check, question sources and read aloud
+        run: node --test scripts/levels-engine.test.mjs
       # The build prerenders every public route and fails if any renders empty.
       - run: bun run build
       - name: Prerendered pages are not empty
         run: |
-          for f in dist/index.html dist/curriculum/index.html dist/install/index.html dist/privacy/index.html dist/terms/index.html; do
+          for f in dist/index.html dist/reading-practice/index.html dist/levels/reading/index.html dist/levels/writing/index.html dist/levels/math/index.html dist/curriculum/index.html dist/install/index.html dist/privacy/index.html dist/terms/index.html; do
             grep -q '<div id="root"><' "$f" || { echo "empty root in $f"; exit 1; }
           done
+      - name: A real browser walks the front door, the three level doors and the reading start, logging every request
+        run: |
+          npm install --prefix "$RUNNER_TEMP/pw" --no-save --no-audit --no-fund playwright@1.62.1
+          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium
+          bunx vite preview --port 4173 --strictPort > "$RUNNER_TEMP/preview.log" 2>&1 &
+          timeout 60 bash -c 'until curl -fs -o /dev/null http://localhost:4173/; do sleep 1; done' || { cat "$RUNNER_TEMP/preview.log"; exit 1; }
+          PLAYWRIGHT_PATH="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" node scripts/levels-journey.mjs
       - name: No dead address comes back (source, static files and the built site), and a dead host is never a pass
         run: node --test scripts/site-address.test.mjs scripts/no-blank-redirect.test.mjs
       - name: The published Organization node matches entity.json (+ self-test)

@@ -1,0 +1,3503 @@
+{
+ "spanishStatus": "needs a fluent reader before release",
+ "note": "Modules listed under planned are not built and must be labelled planned. Code checks say 'check this', never 'wrong'.",
+ "grades": [
+  {
+   "grade": 1,
+   "sentence": {
+    "module": "writing.g01.m1",
+    "items": [
+     {
+      "id": "w.g01.q01",
+      "skill": "writing.g01.m1.s1",
+      "choices": [
+       {
+        "text": "The ran home dog.",
+        "correct": false
+       },
+       {
+        "text": "Home dog the ran.",
+        "correct": false
+       },
+       {
+        "text": "Ran the home dog.",
+        "correct": false
+       },
+       {
+        "text": "The dog ran home.",
+        "correct": true
+       }
+      ],
+      "question": "Which words are in the right order?",
+      "questionEs": "¿Qué palabras están en el orden correcto?",
+      "why": "It tells who (the dog) and then what it did (ran home).",
+      "whyEs": "Dice quién (the dog) y luego qué hizo (ran home)."
+     },
+     {
+      "id": "w.g01.q02",
+      "skill": "writing.g01.m1.s1",
+      "choices": [
+       {
+        "text": "The bus is late.",
+        "correct": true
+       },
+       {
+        "text": "The is bus late.",
+        "correct": false
+       },
+       {
+        "text": "Bus the is late.",
+        "correct": false
+       },
+       {
+        "text": "Late the is bus.",
+        "correct": false
+       }
+      ],
+      "question": "Put these words in order: \"bus / the / is / late\"",
+      "questionEs": "Pon estas palabras en orden: \"bus / the / is / late\"",
+      "why": "Start with \"The bus\". Then tell about it.",
+      "whyEs": "Empieza con \"The bus\". Luego di algo sobre él."
+     },
+     {
+      "id": "w.g01.q03",
+      "skill": "writing.g01.m1.s2",
+      "choices": [
+       {
+        "text": "Has a cup.",
+        "correct": false
+       },
+       {
+        "text": "A red cup.",
+        "correct": false
+       },
+       {
+        "text": "Ben has a red cup.",
+        "correct": true
+       },
+       {
+        "text": "Ben and the cup.",
+        "correct": false
+       }
+      ],
+      "question": "Which one is a whole sentence?",
+      "questionEs": "¿Cuál es una oración completa?",
+      "why": "It tells who (Ben) and what he has.",
+      "whyEs": "Dice quién (Ben) y qué tiene."
+     },
+     {
+      "id": "w.g01.q04",
+      "skill": "writing.g01.m1.s2",
+      "choices": [
+       {
+        "text": "He has the box.",
+        "correct": false
+       },
+       {
+        "text": "I see a box.",
+        "correct": false
+       },
+       {
+        "text": "The box is big.",
+        "correct": false
+       },
+       {
+        "text": "The big box.",
+        "correct": true
+       }
+      ],
+      "question": "Which one is NOT a whole sentence?",
+      "questionEs": "¿Cuál NO es una oración completa?",
+      "why": "\"The big box\" does not tell what happens.",
+      "whyEs": "\"The big box\" no dice qué pasa."
+     },
+     {
+      "id": "w.g01.q05",
+      "skill": "writing.g01.m1.s2",
+      "choices": [
+       {
+        "text": "We sat.",
+        "correct": true
+       },
+       {
+        "text": "In the sun with Pam.",
+        "correct": false
+       },
+       {
+        "text": "My mom and dad.",
+        "correct": false
+       },
+       {
+        "text": "On the wet grass.",
+        "correct": false
+       }
+      ],
+      "question": "Which one is a whole sentence?",
+      "questionEs": "¿Cuál es una oración completa?",
+      "why": "A sentence can be short. \"We sat\" tells who and what.",
+      "whyEs": "Una oración puede ser corta. \"We sat\" dice quién y qué."
+     },
+     {
+      "id": "w.g01.q06",
+      "skill": "writing.g01.m1.s3",
+      "choices": [
+       {
+        "text": "the",
+        "correct": false
+       },
+       {
+        "text": "bread",
+        "correct": false
+       },
+       {
+        "text": "cut",
+        "correct": false
+       },
+       {
+        "text": "Rosa",
+        "correct": true
+       }
+      ],
+      "question": "Which word tells WHO in \"Rosa cut the bread\"?",
+      "questionEs": "¿Qué palabra dice QUIÉN en \"Rosa cut the bread\"?",
+      "why": "Rosa is the one who did it.",
+      "whyEs": "Rosa es quien lo hizo."
+     },
+     {
+      "id": "w.g01.q07",
+      "skill": "writing.g01.m1.s3",
+      "choices": [
+       {
+        "text": "and the bed",
+        "correct": false
+       },
+       {
+        "text": "the big bed",
+        "correct": false
+       },
+       {
+        "text": "is on the bed",
+        "correct": true
+       },
+       {
+        "text": "on the",
+        "correct": false
+       }
+      ],
+      "question": "Which words finish the sentence? \"The cat ___.\"",
+      "questionEs": "¿Qué palabras completan la oración? \"The cat ___.\"",
+      "why": "Now it tells what the cat does or where it is.",
+      "whyEs": "Ahora dice qué hace el gato o dónde está."
+     },
+     {
+      "id": "w.g01.q08",
+      "skill": "writing.g01.m1.s3",
+      "choices": [
+       {
+        "text": "Hot",
+        "correct": false
+       },
+       {
+        "text": "In",
+        "correct": false
+       },
+       {
+        "text": "Ran",
+        "correct": false
+       },
+       {
+        "text": "Dan",
+        "correct": true
+       }
+      ],
+      "question": "Which word finishes the sentence? \"___ made the soup.\"",
+      "questionEs": "¿Qué palabra completa la oración? \"___ made the soup.\"",
+      "why": "The sentence needs a \"who\". Dan is a who.",
+      "whyEs": "La oración necesita un \"quién\". Dan es un quién."
+     }
+    ]
+   },
+   "composing": {
+    "module": "writing.g01.m4",
+    "checks": [
+     "capitals",
+     "endmarks",
+     "minsentences:2",
+     "minwords:8",
+     "any:first,next,then"
+    ],
+    "prompts": [
+     {
+      "id": "w.g01.p01",
+      "age": "child",
+      "prompt": "You plant a seed. What do you do first? What do you do next?",
+      "promptEs": "Plantas una semilla. ¿Qué haces primero? ¿Qué haces después?"
+     },
+     {
+      "id": "w.g01.p02",
+      "age": "child",
+      "prompt": "A dog gets into the mud. Tell what happens first and next.",
+      "promptEs": "Un perro se mete en el lodo. Cuenta qué pasa primero y qué pasa después."
+     },
+     {
+      "id": "w.g01.p03",
+      "age": "teen",
+      "prompt": "You make a snack. Tell what you do first and next.",
+      "promptEs": "Preparas algo de comer. Cuenta qué haces primero y qué haces después."
+     },
+     {
+      "id": "w.g01.p04",
+      "age": "teen",
+      "prompt": "A ball goes over a fence. Tell what happens first and next.",
+      "promptEs": "Una pelota pasa por encima de una cerca. Cuenta qué pasa primero y qué pasa después."
+     },
+     {
+      "id": "w.g01.p05",
+      "age": "adult",
+      "prompt": "You make a cup of tea or coffee. Tell what you do first and next.",
+      "promptEs": "Preparas una taza de té o café. Cuenta qué haces primero y qué haces después."
+     },
+     {
+      "id": "w.g01.p06",
+      "age": "adult",
+      "prompt": "A light goes out. Tell what you do first and next.",
+      "promptEs": "Se apaga una luz. Cuenta qué haces primero y qué haces después."
+     }
+    ]
+   },
+   "planned": [
+    "writing.g01.m2",
+    "writing.g01.m3"
+   ]
+  },
+  {
+   "grade": 2,
+   "sentence": {
+    "module": "writing.g02.m1",
+    "items": [
+     {
+      "id": "w.g02.q01",
+      "skill": "writing.g02.m1.s1",
+      "choices": [
+       {
+        "text": "Fixed the old door.",
+        "correct": false
+       },
+       {
+        "text": "The man fixed the door.",
+        "correct": true
+       },
+       {
+        "text": "The man at the door.",
+        "correct": false
+       },
+       {
+        "text": "After the man fixed.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence is complete?",
+      "questionEs": "¿Qué oración está completa?",
+      "why": "It tells who (the man) and what he did (fixed the door).",
+      "whyEs": "Dice quién (the man) y qué hizo (fixed the door)."
+     },
+     {
+      "id": "w.g02.q02",
+      "skill": "writing.g02.m1.s1",
+      "choices": [
+       {
+        "text": "The keys on the table.",
+        "correct": true
+       },
+       {
+        "text": "The keys fell.",
+        "correct": false
+       },
+       {
+        "text": "The keys are on the table.",
+        "correct": false
+       },
+       {
+        "text": "She put the keys away.",
+        "correct": false
+       }
+      ],
+      "question": "Which one is NOT a complete sentence?",
+      "questionEs": "¿Cuál NO es una oración completa?",
+      "why": "There is no verb. We do not know what the keys do.",
+      "whyEs": "No hay verbo. No sabemos qué pasa con las llaves."
+     },
+     {
+      "id": "w.g02.q03",
+      "skill": "writing.g02.m1.s2",
+      "choices": [
+       {
+        "text": "what they did",
+        "correct": false
+       },
+       {
+        "text": "an end mark",
+        "correct": false
+       },
+       {
+        "text": "where they went",
+        "correct": false
+       },
+       {
+        "text": "who went",
+        "correct": true
+       }
+      ],
+      "question": "\"Went to the store.\" What is missing?",
+      "questionEs": "\"Went to the store.\" ¿Qué falta?",
+      "why": "The part tells what happened and where, but not who.",
+      "whyEs": "Dice qué pasó y dónde, pero no quién."
+     },
+     {
+      "id": "w.g02.q04",
+      "skill": "writing.g02.m1.s2",
+      "choices": [
+       {
+        "text": "My sister is in the kitchen.",
+        "correct": true
+       },
+       {
+        "text": "My sister and the kitchen.",
+        "correct": false
+       },
+       {
+        "text": "My sister in the big kitchen.",
+        "correct": false
+       },
+       {
+        "text": "In the kitchen my sister.",
+        "correct": false
+       }
+      ],
+      "question": "Which one fixes \"My sister in the kitchen.\"?",
+      "questionEs": "¿Cuál corrige \"My sister in the kitchen.\"?",
+      "why": "It needed a verb. \"Is\" makes it complete.",
+      "whyEs": "Le faltaba un verbo. \"Is\" la completa."
+     },
+     {
+      "id": "w.g02.q05",
+      "skill": "writing.g02.m1.s2",
+      "choices": [
+       {
+        "text": "The tall boy next door.",
+        "correct": false
+       },
+       {
+        "text": "The tall, kind boy.",
+        "correct": false
+       },
+       {
+        "text": "The tall boy waved.",
+        "correct": true
+       },
+       {
+        "text": "The very tall boy.",
+        "correct": false
+       }
+      ],
+      "question": "Which words fix \"The tall boy.\"?",
+      "questionEs": "¿Qué palabras corrigen \"The tall boy.\"?",
+      "why": "\"Waved\" tells what the boy did.",
+      "whyEs": "\"Waved\" dice qué hizo el niño."
+     },
+     {
+      "id": "w.g02.q06",
+      "skill": "writing.g02.m1.s3",
+      "choices": [
+       {
+        "text": "I lost my coat.",
+        "correct": false
+       },
+       {
+        "text": "My coat is here?",
+        "correct": false
+       },
+       {
+        "text": "Where is my coat?",
+        "correct": true
+       },
+       {
+        "text": "Where is my coat.",
+        "correct": false
+       }
+      ],
+      "question": "Which one is an asking sentence with the right end mark?",
+      "questionEs": "¿Cuál es una pregunta con el signo final correcto?",
+      "why": "It asks something, so it ends with a question mark.",
+      "whyEs": "Pregunta algo, así que termina con signo de interrogación."
+     },
+     {
+      "id": "w.g02.q07",
+      "skill": "writing.g02.m1.s3",
+      "choices": [
+       {
+        "text": "Is the shop open?",
+        "correct": false
+       },
+       {
+        "text": "The shop opens at ten.",
+        "correct": true
+       },
+       {
+        "text": "Can we go to the shop?",
+        "correct": false
+       },
+       {
+        "text": "When does the shop open?",
+        "correct": false
+       }
+      ],
+      "question": "Which one is a telling sentence?",
+      "questionEs": "¿Cuál es una oración que dice algo y no pregunta?",
+      "why": "It tells a fact and ends with a period.",
+      "whyEs": "Dice un hecho y termina con punto."
+     },
+     {
+      "id": "w.g02.q08",
+      "skill": "writing.g02.m1.s3",
+      "choices": [
+       {
+        "text": "Can swim he?",
+        "correct": false
+       },
+       {
+        "text": "Can he swim?",
+        "correct": true
+       },
+       {
+        "text": "Swim can he?",
+        "correct": false
+       },
+       {
+        "text": "He can swim.",
+        "correct": false
+       }
+      ],
+      "question": "Change \"He can swim.\" into a question.",
+      "questionEs": "Cambia \"He can swim.\" a una pregunta.",
+      "why": "Move \"can\" to the front and end with a question mark.",
+      "whyEs": "Pon \"can\" al principio y termina con signo de interrogación."
+     }
+    ]
+   },
+   "composing": {
+    "module": "writing.g02.m4",
+    "checks": [
+     "capitals",
+     "endmarks",
+     "norepeat",
+     "minsentences:3",
+     "minwords:18"
+    ],
+    "prompts": [
+     {
+      "id": "w.g02.p01",
+      "age": "child",
+      "prompt": "What can you do with a big empty box? Write three sentences.",
+      "promptEs": "¿Qué puedes hacer con una caja grande y vacía? Escribe tres oraciones."
+     },
+     {
+      "id": "w.g02.p02",
+      "age": "child",
+      "prompt": "Pick an animal. Write three things about it.",
+      "promptEs": "Elige un animal. Escribe tres cosas sobre él."
+     },
+     {
+      "id": "w.g02.p03",
+      "age": "teen",
+      "prompt": "Pick a food. Tell how it looks, smells and tastes.",
+      "promptEs": "Elige una comida. Di cómo se ve, cómo huele y a qué sabe."
+     },
+     {
+      "id": "w.g02.p04",
+      "age": "teen",
+      "prompt": "What makes a good friend? Write three sentences.",
+      "promptEs": "¿Cómo es un buen amigo? Escribe tres oraciones."
+     },
+     {
+      "id": "w.g02.p05",
+      "age": "adult",
+      "prompt": "Pick a job that helps people. Tell three things a person does in that job.",
+      "promptEs": "Elige un trabajo que ayuda a la gente. Di tres cosas que hace una persona en ese trabajo."
+     },
+     {
+      "id": "w.g02.p06",
+      "age": "adult",
+      "prompt": "What makes a room nice to sit in? Write three sentences.",
+      "promptEs": "¿Qué hace que un cuarto sea agradable? Escribe tres oraciones."
+     }
+    ]
+   },
+   "planned": [
+    "writing.g02.m2",
+    "writing.g02.m3"
+   ]
+  },
+  {
+   "grade": 3,
+   "sentence": {
+    "module": "writing.g03.m1",
+    "items": [
+     {
+      "id": "w.g03.q01",
+      "skill": "writing.g03.m1.s1",
+      "choices": [
+       {
+        "text": "gone",
+        "correct": false
+       },
+       {
+        "text": "go",
+        "correct": false
+       },
+       {
+        "text": "goes",
+        "correct": true
+       },
+       {
+        "text": "going",
+        "correct": false
+       }
+      ],
+      "question": "Which verb fits? \"My brother ___ to work on the bus.\"",
+      "questionEs": "¿Qué verbo va bien? \"My brother ___ to work on the bus.\"",
+      "why": "\"My brother\" is one person, so the verb is \"goes\".",
+      "whyEs": "\"My brother\" es una sola persona, por eso el verbo es \"goes\"."
+     },
+     {
+      "id": "w.g03.q02",
+      "skill": "writing.g03.m1.s1",
+      "choices": [
+       {
+        "text": "The baby are crying at night.",
+        "correct": false
+       },
+       {
+        "text": "The baby cries at night.",
+        "correct": true
+       },
+       {
+        "text": "The baby cry at night.",
+        "correct": false
+       },
+       {
+        "text": "The baby crying at night.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence is correct?",
+      "questionEs": "¿Qué oración es correcta?",
+      "why": "One baby cries.",
+      "whyEs": "Un solo bebé: \"cries\"."
+     },
+     {
+      "id": "w.g03.q03",
+      "skill": "writing.g03.m1.s2",
+      "choices": [
+       {
+        "text": "watering",
+        "correct": false
+       },
+       {
+        "text": "water",
+        "correct": true
+       },
+       {
+        "text": "is water",
+        "correct": false
+       },
+       {
+        "text": "waters",
+        "correct": false
+       }
+      ],
+      "question": "Which verb fits? \"The neighbors ___ the garden every day.\"",
+      "questionEs": "¿Qué verbo va bien? \"The neighbors ___ the garden every day.\"",
+      "why": "\"The neighbors\" is more than one, so the verb has no -s.",
+      "whyEs": "\"The neighbors\" son varios, por eso el verbo no lleva -s."
+     },
+     {
+      "id": "w.g03.q04",
+      "skill": "writing.g03.m1.s2",
+      "choices": [
+       {
+        "text": "Tia and Lee sings in a group.",
+        "correct": false
+       },
+       {
+        "text": "Tia and Lee sing in a group.",
+        "correct": true
+       },
+       {
+        "text": "Tia and Lee singing in a group.",
+        "correct": false
+       },
+       {
+        "text": "Tia and Lee is in a group.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence is correct?",
+      "questionEs": "¿Qué oración es correcta?",
+      "why": "Two people make \"they\", and they sing.",
+      "whyEs": "Dos personas son \"they\", y \"they sing\"."
+     },
+     {
+      "id": "w.g03.q05",
+      "skill": "writing.g03.m1.s2",
+      "choices": [
+       {
+        "text": "The boxes on the shelf is heavy.",
+        "correct": false
+       },
+       {
+        "text": "The boxes on the shelf looks heavy.",
+        "correct": false
+       },
+       {
+        "text": "The boxes on the shelf looking heavy.",
+        "correct": false
+       },
+       {
+        "text": "The boxes on the shelf look heavy.",
+        "correct": true
+       }
+      ],
+      "question": "Which sentence is correct?",
+      "questionEs": "¿Qué oración es correcta?",
+      "why": "The verb goes with \"boxes\", not with \"shelf\".",
+      "whyEs": "El verbo va con \"boxes\", no con \"shelf\"."
+     },
+     {
+      "id": "w.g03.q06",
+      "skill": "writing.g03.m1.s3",
+      "choices": [
+       {
+        "text": "is",
+        "correct": false
+       },
+       {
+        "text": "was",
+        "correct": false
+       },
+       {
+        "text": "are",
+        "correct": false
+       },
+       {
+        "text": "were",
+        "correct": true
+       }
+      ],
+      "question": "Which word fits? \"We ___ at home last night.\"",
+      "questionEs": "¿Qué palabra va bien? \"We ___ at home last night.\"",
+      "why": "Last night is past, and \"we\" takes \"were\".",
+      "whyEs": "\"Last night\" es pasado, y con \"we\" se usa \"were\"."
+     },
+     {
+      "id": "w.g03.q07",
+      "skill": "writing.g03.m1.s3",
+      "choices": [
+       {
+        "text": "is",
+        "correct": false
+       },
+       {
+        "text": "was",
+        "correct": false
+       },
+       {
+        "text": "were",
+        "correct": false
+       },
+       {
+        "text": "are",
+        "correct": true
+       }
+      ],
+      "question": "Which word fits? \"The eggs ___ in the bowl right now.\"",
+      "questionEs": "¿Qué palabra va bien? \"The eggs ___ in the bowl right now.\"",
+      "why": "\"Right now\" is present, and \"eggs\" is more than one.",
+      "whyEs": "\"Right now\" es presente, y \"eggs\" son varios."
+     },
+     {
+      "id": "w.g03.q08",
+      "skill": "writing.g03.m1.s3",
+      "choices": [
+       {
+        "text": "They were right about the rain.",
+        "correct": false
+       },
+       {
+        "text": "She was right about the rain.",
+        "correct": false
+       },
+       {
+        "text": "I was right about the rain.",
+        "correct": false
+       },
+       {
+        "text": "You was right about the rain.",
+        "correct": true
+       }
+      ],
+      "question": "Which sentence has a mistake?",
+      "questionEs": "¿Qué oración tiene un error?",
+      "why": "\"You\" takes \"were\": \"You were right.\"",
+      "whyEs": "Con \"you\" se usa \"were\": \"You were right\"."
+     }
+    ]
+   },
+   "composing": {
+    "module": "writing.g03.m3",
+    "checks": [
+     "capitals",
+     "endmarks",
+     "norepeat",
+     "minsentences:5",
+     "minwords:30"
+    ],
+    "prompts": [
+     {
+      "id": "w.g03.p01",
+      "age": "child",
+      "prompt": "Which season is the most fun? Name it, give three details, and end with a closing sentence.",
+      "promptEs": "¿Qué estación del año es la más divertida? Nómbrala, da tres detalles y termina con una oración de cierre."
+     },
+     {
+      "id": "w.g03.p02",
+      "age": "child",
+      "prompt": "Tell about a place where people play. Name it, give three details, and end with a closing sentence.",
+      "promptEs": "Habla de un lugar donde la gente juega. Nómbralo, da tres detalles y termina con una oración de cierre."
+     },
+     {
+      "id": "w.g03.p03",
+      "age": "teen",
+      "prompt": "Tell about a skill that is worth learning. Give three details and a closing sentence.",
+      "promptEs": "Habla de una habilidad que vale la pena aprender. Da tres detalles y una oración de cierre."
+     },
+     {
+      "id": "w.g03.p04",
+      "age": "teen",
+      "prompt": "What makes a team work well? Name your topic, give three details, and close.",
+      "promptEs": "¿Qué hace que un equipo trabaje bien? Nombra tu tema, da tres detalles y cierra."
+     },
+     {
+      "id": "w.g03.p05",
+      "age": "adult",
+      "prompt": "Tell about a tool that is useful to have at home. Give three details and a closing sentence.",
+      "promptEs": "Habla de una herramienta útil para la casa. Da tres detalles y una oración de cierre."
+     },
+     {
+      "id": "w.g03.p06",
+      "age": "adult",
+      "prompt": "What makes a store good to shop in? Name your topic, give three details, and close.",
+      "promptEs": "¿Qué hace que una tienda sea buena para comprar? Nombra tu tema, da tres detalles y cierra."
+     }
+    ]
+   },
+   "planned": [
+    "writing.g03.m2",
+    "writing.g03.m4"
+   ]
+  },
+  {
+   "grade": 4,
+   "sentence": {
+    "module": "writing.g04.m1",
+    "items": [
+     {
+      "id": "w.g04.q01",
+      "skill": "writing.g04.m1.s1",
+      "choices": [
+       {
+        "text": "The bus was late, so we walked to the library.",
+        "correct": false
+       },
+       {
+        "text": "The bus was late. We walked to the library.",
+        "correct": false
+       },
+       {
+        "text": "Because the bus was late, we walked to the library.",
+        "correct": false
+       },
+       {
+        "text": "The bus was late we walked to the library.",
+        "correct": true
+       }
+      ],
+      "question": "Which one is a run-on sentence?",
+      "questionEs": "¿Cuál es una oración corrida (run-on)?",
+      "why": "Two full sentences are pushed together with nothing between them.",
+      "whyEs": "Dos oraciones completas están juntas sin nada en medio."
+     },
+     {
+      "id": "w.g04.q02",
+      "skill": "writing.g04.m1.s2",
+      "choices": [
+       {
+        "text": "The soup is. Hot wait a minute.",
+        "correct": false
+       },
+       {
+        "text": "The soup is hot. wait a minute.",
+        "correct": false
+       },
+       {
+        "text": "The soup is hot wait. A minute.",
+        "correct": false
+       },
+       {
+        "text": "The soup is hot. Wait a minute.",
+        "correct": true
+       }
+      ],
+      "question": "Which one fixes \"The soup is hot wait a minute.\" with a period?",
+      "questionEs": "¿Cuál corrige \"The soup is hot wait a minute.\" con un punto?",
+      "why": "The first sentence ends after \"hot\", and the next one starts with a capital.",
+      "whyEs": "La primera oración termina en \"hot\" y la siguiente empieza con mayúscula."
+     },
+     {
+      "id": "w.g04.q03",
+      "skill": "writing.g04.m1.s3",
+      "choices": [
+       {
+        "text": "I wanted to call my phone was dead.",
+        "correct": false
+       },
+       {
+        "text": "I wanted to call, but my phone was dead.",
+        "correct": true
+       },
+       {
+        "text": "I wanted to call, my phone was dead.",
+        "correct": false
+       },
+       {
+        "text": "I wanted to call but, my phone was dead.",
+        "correct": false
+       }
+      ],
+      "question": "Which one joins the two ideas correctly?",
+      "questionEs": "¿Cuál une bien las dos ideas?",
+      "why": "A comma and a joining word (but) go between two full sentences.",
+      "whyEs": "Entre dos oraciones completas van una coma y una palabra de unión (but)."
+     },
+     {
+      "id": "w.g04.q04",
+      "skill": "writing.g04.m1.s1",
+      "choices": [
+       {
+        "text": "The store on the corner opens at nine on Sundays.",
+        "correct": true
+       },
+       {
+        "text": "Ana likes tea her brother likes juice.",
+        "correct": false
+       },
+       {
+        "text": "It started to rain, we ran inside.",
+        "correct": false
+       },
+       {
+        "text": "The store opens at nine it closes at five.",
+        "correct": false
+       }
+      ],
+      "question": "Which one is NOT a run-on sentence?",
+      "questionEs": "¿Cuál NO es una oración corrida?",
+      "why": "It has one complete idea. The others push two sentences together.",
+      "whyEs": "Tiene una sola idea completa. Las otras juntan dos oraciones."
+     },
+     {
+      "id": "w.g04.q05",
+      "skill": "writing.g04.m1.s2",
+      "choices": [
+       {
+        "text": "after \"then\"",
+        "correct": false
+       },
+       {
+        "text": "after \"cat\"",
+        "correct": true
+       },
+       {
+        "text": "after \"locked\"",
+        "correct": false
+       },
+       {
+        "text": "after \"fed\"",
+        "correct": false
+       }
+      ],
+      "question": "Where should the period go in \"Sam fed the cat then he locked the door\"?",
+      "questionEs": "¿Dónde va el punto en \"Sam fed the cat then he locked the door\"?",
+      "why": "\"Sam fed the cat\" is one full sentence, and \"Then he locked the door\" is the next.",
+      "whyEs": "\"Sam fed the cat\" es una oración completa y lo demás es otra."
+     },
+     {
+      "id": "w.g04.q06",
+      "skill": "writing.g04.m1.s3",
+      "choices": [
+       {
+        "text": "nor",
+        "correct": false
+       },
+       {
+        "text": "or",
+        "correct": false
+       },
+       {
+        "text": "but",
+        "correct": false
+       },
+       {
+        "text": "so",
+        "correct": true
+       }
+      ],
+      "question": "Pick the best joining word: \"We saved for months, ___ we could buy the table.\"",
+      "questionEs": "Elige la mejor palabra de unión: \"We saved for months, ___ we could buy the table.\"",
+      "why": "Saving led to buying, and \"so\" shows a result.",
+      "whyEs": "Ahorrar permitió comprar, y \"so\" muestra un resultado."
+     },
+     {
+      "id": "w.g04.q07",
+      "skill": "writing.g04.m1.s3",
+      "choices": [
+       {
+        "text": "Kim can drive or, she can take the train.",
+        "correct": false
+       },
+       {
+        "text": "Kim can drive, she can take the train.",
+        "correct": false
+       },
+       {
+        "text": "Kim can drive, or she can take the train.",
+        "correct": true
+       },
+       {
+        "text": "Kim can drive, so she can take the train.",
+        "correct": false
+       }
+      ],
+      "question": "Which one joins \"Kim can drive\" and \"Kim can take the train\" as a choice?",
+      "questionEs": "¿Cuál une \"Kim can drive\" y \"Kim can take the train\" como opciones?",
+      "why": "\"Or\" shows a choice, with the comma before it.",
+      "whyEs": "\"Or\" indica una elección, con la coma antes."
+     },
+     {
+      "id": "w.g04.q08",
+      "skill": "writing.g04.m1.s2",
+      "choices": [
+       {
+        "text": "My class starts soon, I need a pencil.",
+        "correct": false
+       },
+       {
+        "text": "My class. Starts soon I need a pencil.",
+        "correct": false
+       },
+       {
+        "text": "My class starts soon. I need a pencil.",
+        "correct": true
+       },
+       {
+        "text": "My class starts soon I. Need a pencil.",
+        "correct": false
+       }
+      ],
+      "question": "Which fix is correct for \"My class starts soon I need a pencil.\"?",
+      "questionEs": "¿Cuál corrección es correcta para \"My class starts soon I need a pencil.\"?",
+      "why": "Each full idea gets its own capital letter and end mark. A comma alone is not enough.",
+      "whyEs": "Cada idea completa lleva mayúscula y punto. Una coma sola no basta."
+     }
+    ]
+   },
+   "composing": {
+    "module": "writing.g04.m3",
+    "checks": [
+     "capitals",
+     "endmarks",
+     "norepeat",
+     "minsentences:4",
+     "minwords:30",
+     "any:because,for_example,for_instance"
+    ],
+    "prompts": [
+     {
+      "id": "w.g04.p01",
+      "age": "child",
+      "prompt": "Should a class have a pet? Give your opinion, one reason and one example.",
+      "promptEs": "¿Debería un salón de clases tener una mascota? Da tu opinión, una razón y un ejemplo."
+     },
+     {
+      "id": "w.g04.p02",
+      "age": "child",
+      "prompt": "What is a good game for a rainy day? Give a reason and an example.",
+      "promptEs": "¿Cuál es un buen juego para un día de lluvia? Da una razón y un ejemplo."
+     },
+     {
+      "id": "w.g04.p03",
+      "age": "teen",
+      "prompt": "Should a library stay open later? Give your opinion, one reason and one example.",
+      "promptEs": "¿Debería una biblioteca cerrar más tarde? Da tu opinión, una razón y un ejemplo."
+     },
+     {
+      "id": "w.g04.p04",
+      "age": "teen",
+      "prompt": "Is it better to practice a skill a little each day or a lot once a week? Give a reason and an example.",
+      "promptEs": "¿Es mejor practicar un poco cada día o mucho una vez por semana? Da una razón y un ejemplo."
+     },
+     {
+      "id": "w.g04.p05",
+      "age": "adult",
+      "prompt": "Is it better to plan meals for a week or decide each day? Give a reason and an example.",
+      "promptEs": "¿Es mejor planear las comidas de la semana o decidir cada día? Da una razón y un ejemplo."
+     },
+     {
+      "id": "w.g04.p06",
+      "age": "adult",
+      "prompt": "Name one change that would make a neighborhood better. Give a reason and an example.",
+      "promptEs": "Nombra un cambio que mejoraría un vecindario. Da una razón y un ejemplo."
+     }
+    ]
+   },
+   "planned": [
+    "writing.g04.m2",
+    "writing.g04.m4"
+   ]
+  },
+  {
+   "grade": 5,
+   "sentence": {
+    "module": "writing.g05.m1",
+    "items": [
+     {
+      "id": "w.g05.q01",
+      "skill": "writing.g05.m1.s1",
+      "choices": [
+       {
+        "text": "Omar was painting the fence.",
+        "correct": false
+       },
+       {
+        "text": "Omar painted the fence on Saturday.",
+        "correct": false
+       },
+       {
+        "text": "Omar paints the fence every year.",
+        "correct": false
+       },
+       {
+        "text": "Omar will paint the fence on Saturday.",
+        "correct": true
+       }
+      ],
+      "question": "Which sentence tells about the future?",
+      "questionEs": "¿Qué oración habla del futuro?",
+      "why": "\"Will paint\" shows it has not happened yet.",
+      "whyEs": "\"Will paint\" indica que todavía no ha pasado."
+     },
+     {
+      "id": "w.g05.q02",
+      "skill": "writing.g05.m1.s1",
+      "choices": [
+       {
+        "text": "arrives",
+        "correct": false
+       },
+       {
+        "text": "arriving",
+        "correct": false
+       },
+       {
+        "text": "arrived",
+        "correct": true
+       },
+       {
+        "text": "will arrive",
+        "correct": false
+       }
+      ],
+      "question": "Which verb fits? \"Yesterday the bus ___ ten minutes late.\"",
+      "questionEs": "¿Qué verbo va bien? \"Yesterday the bus ___ ten minutes late.\"",
+      "why": "\"Yesterday\" tells you to use the past.",
+      "whyEs": "\"Yesterday\" indica que se usa el pasado."
+     },
+     {
+      "id": "w.g05.q03",
+      "skill": "writing.g05.m1.s2",
+      "choices": [
+       {
+        "text": "She opened the letter, reads it twice and smiled.",
+        "correct": false
+       },
+       {
+        "text": "She opened the letter, read it twice and smiled.",
+        "correct": true
+       },
+       {
+        "text": "She opened the letter, read it twice and smiles.",
+        "correct": false
+       },
+       {
+        "text": "She opens the letter, read it twice and smiled.",
+        "correct": false
+       }
+      ],
+      "question": "Which one keeps the same tense all the way through?",
+      "questionEs": "¿Cuál mantiene el mismo tiempo verbal de principio a fin?",
+      "why": "\"Opened\", \"read\" and \"smiled\" are all in the past.",
+      "whyEs": "\"Opened\", \"read\" y \"smiled\" están todos en pasado."
+     },
+     {
+      "id": "w.g05.q04",
+      "skill": "writing.g05.m1.s2",
+      "choices": [
+       {
+        "text": "will untie",
+        "correct": false
+       },
+       {
+        "text": "unties",
+        "correct": false
+       },
+       {
+        "text": "is untying",
+        "correct": false
+       },
+       {
+        "text": "untied",
+        "correct": true
+       }
+      ],
+      "question": "\"We packed lunch and drove to the lake. Then my uncle ___ the boat.\" Which verb keeps the tense?",
+      "questionEs": "\"We packed lunch and drove to the lake. Then my uncle ___ the boat.\" ¿Qué verbo mantiene el tiempo verbal?",
+      "why": "\"Packed\" and \"drove\" are past, so the next verb is past too.",
+      "whyEs": "\"Packed\" y \"drove\" están en pasado, así que el verbo que sigue también."
+     },
+     {
+      "id": "w.g05.q05",
+      "skill": "writing.g05.m1.s2",
+      "choices": [
+       {
+        "text": "Change \"adds\" to \"added\".",
+        "correct": false
+       },
+       {
+        "text": "Change \"washes\" to \"washed\".",
+        "correct": false
+       },
+       {
+        "text": "Change \"covered\" to \"will cover\".",
+        "correct": false
+       },
+       {
+        "text": "Change \"covered\" to \"covers\".",
+        "correct": true
+       }
+      ],
+      "question": "\"The cook washes the rice. She adds water. She covered the pot.\" Which change keeps one tense?",
+      "questionEs": "\"The cook washes the rice. She adds water. She covered the pot.\" ¿Qué cambio mantiene un solo tiempo verbal?",
+      "why": "The other two verbs are present, so \"covers\" matches them.",
+      "whyEs": "Los otros dos verbos están en presente, así que \"covers\" va con ellos."
+     },
+     {
+      "id": "w.g05.q06",
+      "skill": "writing.g05.m1.s3",
+      "choices": [
+       {
+        "text": "Lena broughted soup to her neighbor.",
+        "correct": false
+       },
+       {
+        "text": "Lena brang soup to her neighbor.",
+        "correct": false
+       },
+       {
+        "text": "Lena brought soup to her neighbor.",
+        "correct": true
+       },
+       {
+        "text": "Lena bringed soup to her neighbor.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence is correct?",
+      "questionEs": "¿Qué oración es correcta?",
+      "why": "The past of \"bring\" is \"brought\".",
+      "whyEs": "El pasado de \"bring\" es \"brought\"."
+     },
+     {
+      "id": "w.g05.q07",
+      "skill": "writing.g05.m1.s3",
+      "choices": [
+       {
+        "text": "gone",
+        "correct": false
+       },
+       {
+        "text": "goed",
+        "correct": false
+       },
+       {
+        "text": "goes",
+        "correct": false
+       },
+       {
+        "text": "went",
+        "correct": true
+       }
+      ],
+      "question": "Which verb fits? \"The class ___ to the museum last week.\"",
+      "questionEs": "¿Qué verbo va bien? \"The class ___ to the museum last week.\"",
+      "why": "The past of \"go\" is \"went\". \"Gone\" needs a helper, as in \"has gone\".",
+      "whyEs": "El pasado de \"go\" es \"went\". \"Gone\" necesita un auxiliar, como en \"has gone\"."
+     },
+     {
+      "id": "w.g05.q08",
+      "skill": "writing.g05.m1.s3",
+      "choices": [
+       {
+        "text": "He took the last train home.",
+        "correct": false
+       },
+       {
+        "text": "He catched the last train home.",
+        "correct": true
+       },
+       {
+        "text": "He missed the last train home.",
+        "correct": false
+       },
+       {
+        "text": "He caught the last train home.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence has a mistake?",
+      "questionEs": "¿Qué oración tiene un error?",
+      "why": "The past of \"catch\" is \"caught\".",
+      "whyEs": "El pasado de \"catch\" es \"caught\"."
+     }
+    ]
+   },
+   "composing": {
+    "module": "writing.g05.m4",
+    "checks": [
+     "capitals",
+     "endmarks",
+     "norepeat",
+     "minsentences:5",
+     "minwords:45",
+     "any:because,first,second,also,another"
+    ],
+    "prompts": [
+     {
+      "id": "w.g05.p01",
+      "age": "child",
+      "prompt": "Should recess be longer? Give your opinion, two reasons, and say your point again at the end.",
+      "promptEs": "¿Debería ser más largo el recreo? Da tu opinión y dos razones, y repite tu idea al final."
+     },
+     {
+      "id": "w.g05.p02",
+      "age": "child",
+      "prompt": "Is it better to read a story or to watch it? Give your opinion and two reasons, then restate your point.",
+      "promptEs": "¿Es mejor leer una historia o verla? Da tu opinión y dos razones, y luego repite tu idea."
+     },
+     {
+      "id": "w.g05.p03",
+      "age": "teen",
+      "prompt": "Should students choose some of the books they read in class? Give two reasons and restate your point.",
+      "promptEs": "¿Deberían los estudiantes elegir algunos de los libros que leen en clase? Da dos razones y repite tu idea."
+     },
+     {
+      "id": "w.g05.p04",
+      "age": "teen",
+      "prompt": "Is it better to work alone or with a partner? Give two reasons and restate your point.",
+      "promptEs": "¿Es mejor trabajar solo o con un compañero? Da dos razones y repite tu idea."
+     },
+     {
+      "id": "w.g05.p05",
+      "age": "adult",
+      "prompt": "Is it better to repair an old appliance or buy a new one? Give two reasons and restate your point.",
+      "promptEs": "¿Es mejor reparar un aparato viejo o comprar uno nuevo? Da dos razones y repite tu idea."
+     },
+     {
+      "id": "w.g05.p06",
+      "age": "adult",
+      "prompt": "Should stores close on holidays? Give two reasons and restate your point.",
+      "promptEs": "¿Deberían cerrar las tiendas los días festivos? Da dos razones y repite tu idea."
+     }
+    ]
+   },
+   "planned": [
+    "writing.g05.m2",
+    "writing.g05.m3"
+   ]
+  },
+  {
+   "grade": 6,
+   "sentence": {
+    "module": "writing.g06.m1",
+    "items": [
+     {
+      "id": "w.g06.q01",
+      "skill": "writing.g06.m1.s1",
+      "choices": [
+       {
+        "text": "Dara and I cooked dinner.",
+        "correct": true
+       },
+       {
+        "text": "Me and Dara cooked dinner.",
+        "correct": false
+       },
+       {
+        "text": "Dara and me cooked dinner.",
+        "correct": false
+       },
+       {
+        "text": "Dara and myself cooked dinner.",
+        "correct": false
+       }
+      ],
+      "question": "Which one is correct?",
+      "questionEs": "¿Cuál es correcta?",
+      "why": "Take Dara out: \"I cooked dinner.\" So \"I\" is right.",
+      "whyEs": "Quita a Dara: \"I cooked dinner\". Por eso \"I\" es correcto."
+     },
+     {
+      "id": "w.g06.q02",
+      "skill": "writing.g06.m1.s1",
+      "choices": [
+       {
+        "text": "he",
+        "correct": false
+       },
+       {
+        "text": "me",
+        "correct": true
+       },
+       {
+        "text": "she",
+        "correct": false
+       },
+       {
+        "text": "I",
+        "correct": false
+       }
+      ],
+      "question": "Which word fits? \"The coach gave the forms to Eli and ___.\"",
+      "questionEs": "¿Qué palabra va bien? \"The coach gave the forms to Eli and ___.\"",
+      "why": "Take Eli out: \"gave the forms to me.\"",
+      "whyEs": "Quita a Eli: \"gave the forms to me\"."
+     },
+     {
+      "id": "w.g06.q03",
+      "skill": "writing.g06.m1.s1",
+      "choices": [
+       {
+        "text": "He and her share an office.",
+        "correct": false
+       },
+       {
+        "text": "Him and her share an office.",
+        "correct": false
+       },
+       {
+        "text": "He and she share an office.",
+        "correct": true
+       },
+       {
+        "text": "Him and she share an office.",
+        "correct": false
+       }
+      ],
+      "question": "Which one is correct?",
+      "questionEs": "¿Cuál es correcta?",
+      "why": "Both people do the sharing, so both words are subject words: he, she.",
+      "whyEs": "Las dos personas hacen la acción, por eso las dos palabras son de sujeto: he, she."
+     },
+     {
+      "id": "w.g06.q04",
+      "skill": "writing.g06.m1.s2",
+      "choices": [
+       {
+        "text": "their",
+        "correct": true
+       },
+       {
+        "text": "there",
+        "correct": false
+       },
+       {
+        "text": "its",
+        "correct": false
+       },
+       {
+        "text": "his",
+        "correct": false
+       }
+      ],
+      "question": "Which word fits? \"The dogs wagged ___ tails.\"",
+      "questionEs": "¿Qué palabra va bien? \"The dogs wagged ___ tails.\"",
+      "why": "\"Dogs\" is more than one, so use \"their\".",
+      "whyEs": "\"Dogs\" son varios, por eso se usa \"their\"."
+     },
+     {
+      "id": "w.g06.q05",
+      "skill": "writing.g06.m1.s2",
+      "choices": [
+       {
+        "text": "there",
+        "correct": false
+       },
+       {
+        "text": "it's",
+        "correct": false
+       },
+       {
+        "text": "they're",
+        "correct": false
+       },
+       {
+        "text": "its",
+        "correct": true
+       }
+      ],
+      "question": "Which word fits? \"The company moved ___ office downtown.\"",
+      "questionEs": "¿Qué palabra va bien? \"The company moved ___ office downtown.\"",
+      "why": "A company is one thing, so use \"its\". \"It's\" means \"it is\".",
+      "whyEs": "Una compañía es una sola cosa, por eso se usa \"its\". \"It's\" significa \"it is\"."
+     },
+     {
+      "id": "w.g06.q06",
+      "skill": "writing.g06.m1.s3",
+      "choices": [
+       {
+        "text": "\"She\" could mean Rita or Joan.",
+        "correct": true
+       },
+       {
+        "text": "\"Told\" is in the wrong tense.",
+        "correct": false
+       },
+       {
+        "text": "The sentence has no verb.",
+        "correct": false
+       },
+       {
+        "text": "\"She\" should be \"her\".",
+        "correct": false
+       }
+      ],
+      "question": "\"Rita told Joan that she had won.\" What is the problem?",
+      "questionEs": "\"Rita told Joan that she had won.\" ¿Cuál es el problema?",
+      "why": "The reader cannot tell who won.",
+      "whyEs": "El lector no puede saber quién ganó."
+     },
+     {
+      "id": "w.g06.q07",
+      "skill": "writing.g06.m1.s3",
+      "choices": [
+       {
+        "text": "It hit the plate, and it broke.",
+        "correct": false
+       },
+       {
+        "text": "The glass hit the plate, and the glass broke.",
+        "correct": true
+       },
+       {
+        "text": "The glass hit it, and it broke.",
+        "correct": false
+       },
+       {
+        "text": "The glass hit the plate, and it was broken.",
+        "correct": false
+       }
+      ],
+      "question": "Which one makes it clear that the glass broke? \"The glass hit the plate, and it broke.\"",
+      "questionEs": "¿Cuál deja claro que se rompió el vaso? \"The glass hit the plate, and it broke.\"",
+      "why": "Naming the glass again leaves no doubt.",
+      "whyEs": "Nombrar otra vez el vaso quita la duda."
+     },
+     {
+      "id": "w.g06.q08",
+      "skill": "writing.g06.m1.s3",
+      "choices": [
+       {
+        "text": "Marco was late, so he called Luis.",
+        "correct": true
+       },
+       {
+        "text": "Marco called Luis because he was late.",
+        "correct": false
+       },
+       {
+        "text": "When Marco saw Luis, he was late.",
+        "correct": false
+       },
+       {
+        "text": "Marco told Luis that he was late.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence is clear about who was late?",
+      "questionEs": "¿Qué oración deja claro quién llegó tarde?",
+      "why": "Only Marco has been named before \"he\".",
+      "whyEs": "Solo se ha nombrado a Marco antes de \"he\"."
+     }
+    ]
+   },
+   "composing": {
+    "module": "writing.g06.m3",
+    "checks": [
+     "capitals",
+     "endmarks",
+     "norepeat",
+     "minsentences:6",
+     "minwords:60",
+     "any:because,for_example,for_instance,since"
+    ],
+    "prompts": [
+     {
+      "id": "w.g06.p01",
+      "age": "child",
+      "prompt": "Should every student learn to cook one meal? Make a claim, give two reasons, and back one with a fact or example.",
+      "promptEs": "¿Debería cada estudiante aprender a cocinar un plato? Haz una afirmación, da dos razones y apoya una con un hecho o ejemplo."
+     },
+     {
+      "id": "w.g06.p02",
+      "age": "child",
+      "prompt": "Which is more useful, a map or a clock? Make a claim, give two reasons, and add an example.",
+      "promptEs": "¿Qué es más útil, un mapa o un reloj? Haz una afirmación, da dos razones y añade un ejemplo."
+     },
+     {
+      "id": "w.g06.p03",
+      "age": "teen",
+      "prompt": "Should phones be put away during meals? Make a claim, give two reasons, and back one with an example.",
+      "promptEs": "¿Se deberían guardar los teléfonos durante las comidas? Haz una afirmación, da dos razones y apoya una con un ejemplo."
+     },
+     {
+      "id": "w.g06.p04",
+      "age": "teen",
+      "prompt": "Should a town build a skate park or plant more trees? Make a claim, give two reasons, and back one with an example.",
+      "promptEs": "¿Debería un pueblo construir una pista de patinaje o plantar más árboles? Haz una afirmación, da dos razones y apoya una con un ejemplo."
+     },
+     {
+      "id": "w.g06.p05",
+      "age": "adult",
+      "prompt": "Should workers be able to swap shifts on their own? Make a claim, give two reasons, and back one with an example.",
+      "promptEs": "¿Deberían los trabajadores poder cambiar turnos entre ellos? Haz una afirmación, da dos razones y apoya una con un ejemplo."
+     },
+     {
+      "id": "w.g06.p06",
+      "age": "adult",
+      "prompt": "Is it better to pay with cash or with a card? Make a claim, give two reasons, and back one with an example.",
+      "promptEs": "¿Es mejor pagar en efectivo o con tarjeta? Haz una afirmación, da dos razones y apoya una con un ejemplo."
+     }
+    ]
+   },
+   "planned": [
+    "writing.g06.m2",
+    "writing.g06.m4"
+   ]
+  },
+  {
+   "grade": 7,
+   "sentence": {
+    "module": "writing.g07.m1",
+    "items": [
+     {
+      "id": "w.g07.q01",
+      "skill": "writing.g07.m1.s1",
+      "choices": [
+       {
+        "text": "after the long storm",
+        "correct": false
+       },
+       {
+        "text": "under the old bridge",
+        "correct": false
+       },
+       {
+        "text": "with a broken umbrella",
+        "correct": false
+       },
+       {
+        "text": "when the rain stopped",
+        "correct": true
+       }
+      ],
+      "question": "Which one is a clause (it has a subject and a verb)?",
+      "questionEs": "¿Cuál es una cláusula (tiene sujeto y verbo)?",
+      "why": "\"Rain\" is the subject and \"stopped\" is the verb.",
+      "whyEs": "\"Rain\" es el sujeto y \"stopped\" es el verbo."
+     },
+     {
+      "id": "w.g07.q02",
+      "skill": "writing.g07.m1.s1",
+      "choices": [
+       {
+        "text": "because she was early",
+        "correct": false
+       },
+       {
+        "text": "if they call today",
+        "correct": false
+       },
+       {
+        "text": "before the first meeting",
+        "correct": true
+       },
+       {
+        "text": "before the meeting began",
+        "correct": false
+       }
+      ],
+      "question": "Which one is a phrase, not a clause?",
+      "questionEs": "¿Cuál es una frase y no una cláusula?",
+      "why": "It has no subject doing a verb.",
+      "whyEs": "No tiene un sujeto que haga una acción."
+     },
+     {
+      "id": "w.g07.q03",
+      "skill": "writing.g07.m1.s2",
+      "choices": [
+       {
+        "text": "We stayed.",
+        "correct": false
+       },
+       {
+        "text": "Although the clinic was full, we stayed.",
+        "correct": false
+       },
+       {
+        "text": "The clinic was full.",
+        "correct": false
+       },
+       {
+        "text": "Although the clinic was full.",
+        "correct": true
+       }
+      ],
+      "question": "Which one is a fragment?",
+      "questionEs": "¿Cuál es un fragmento?",
+      "why": "\"Although\" makes the reader wait for the rest of the idea.",
+      "whyEs": "\"Although\" deja al lector esperando el resto de la idea."
+     },
+     {
+      "id": "w.g07.q04",
+      "skill": "writing.g07.m1.s2",
+      "choices": [
+       {
+        "text": "Because of the closed road.",
+        "correct": false
+       },
+       {
+        "text": "Because the road was closed, we took the train.",
+        "correct": true
+       },
+       {
+        "text": "Because the road was closed. We took the train.",
+        "correct": false
+       },
+       {
+        "text": "Because the main road was closed today.",
+        "correct": false
+       }
+      ],
+      "question": "Which one fixes \"Because the road was closed.\"?",
+      "questionEs": "¿Cuál corrige \"Because the road was closed.\"?",
+      "why": "A full sentence now finishes the idea.",
+      "whyEs": "Ahora una oración completa termina la idea."
+     },
+     {
+      "id": "w.g07.q05",
+      "skill": "writing.g07.m1.s2",
+      "choices": [
+       {
+        "text": "Nina kept. Two lists, one for work and one for home.",
+        "correct": false
+       },
+       {
+        "text": "Nina kept two lists. For work and for home.",
+        "correct": false
+       },
+       {
+        "text": "Nina kept two lists: one for work and one for home.",
+        "correct": true
+       },
+       {
+        "text": "Nina kept two lists. One list for work. One for home.",
+        "correct": false
+       }
+      ],
+      "question": "\"Nina kept two lists. One for work and one for home.\" Which fix is best?",
+      "questionEs": "\"Nina kept two lists. One for work and one for home.\" ¿Cuál es la mejor corrección?",
+      "why": "The second part has no verb, so it is joined to the sentence it explains.",
+      "whyEs": "La segunda parte no tiene verbo, por eso se une a la oración que explica."
+     },
+     {
+      "id": "w.g07.q06",
+      "skill": "writing.g07.m1.s3",
+      "choices": [
+       {
+        "text": "He served the soup in the blue pot to his guests.",
+        "correct": true
+       },
+       {
+        "text": "He served his guests in the blue pot the soup.",
+        "correct": false
+       },
+       {
+        "text": "In the blue pot, he served his guests the soup.",
+        "correct": false
+       },
+       {
+        "text": "He served the soup to his guests in the blue pot.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence says that the soup was in the pot?",
+      "questionEs": "¿Qué oración dice que la sopa estaba en la olla?",
+      "why": "\"In the blue pot\" sits right after \"soup\", the word it describes.",
+      "whyEs": "\"In the blue pot\" va justo después de \"soup\", la palabra que describe."
+     },
+     {
+      "id": "w.g07.q07",
+      "skill": "writing.g07.m1.s3",
+      "choices": [
+       {
+        "text": "It needs a question mark.",
+        "correct": false
+       },
+       {
+        "text": "It sounds as if the rain was walking.",
+        "correct": true
+       },
+       {
+        "text": "It mixes past and future.",
+        "correct": false
+       },
+       {
+        "text": "It has no verb.",
+        "correct": false
+       }
+      ],
+      "question": "What is wrong with \"Walking to work, the rain soaked my coat.\"?",
+      "questionEs": "¿Qué está mal en \"Walking to work, the rain soaked my coat.\"?",
+      "why": "The opening phrase describes the next noun, and that noun is \"rain\".",
+      "whyEs": "La frase inicial describe el sustantivo que sigue, y ese sustantivo es \"rain\"."
+     },
+     {
+      "id": "w.g07.q08",
+      "skill": "writing.g07.m1.s3",
+      "choices": [
+       {
+        "text": "Running for the bus, off fell my hat.",
+        "correct": false
+       },
+       {
+        "text": "Running fast for the bus, my hat fell off.",
+        "correct": false
+       },
+       {
+        "text": "As I ran for the bus, my hat fell off.",
+        "correct": true
+       },
+       {
+        "text": "My hat fell off running for the bus.",
+        "correct": false
+       }
+      ],
+      "question": "Which one fixes \"Running for the bus, my hat fell off.\"?",
+      "questionEs": "¿Cuál corrige \"Running for the bus, my hat fell off.\"?",
+      "why": "Now it says who was running.",
+      "whyEs": "Ahora dice quién corría."
+     }
+    ]
+   },
+   "composing": {
+    "module": "writing.g07.m4",
+    "checks": [
+     "capitals",
+     "endmarks",
+     "norepeat",
+     "minsentences:6",
+     "minwords:70",
+     "any:this_shows,this_means,because,for_example"
+    ],
+    "prompts": [
+     {
+      "id": "w.g07.p01",
+      "age": "child",
+      "prompt": "Facts: At one school, 30 of 40 plants by a window grew tall. Only 8 of 40 plants in a closet did. Explain what plants need. Use the facts in your own words.",
+      "promptEs": "Datos: En una escuela, 30 de 40 plantas junto a una ventana crecieron mucho. Solo 8 de 40 plantas en un armario crecieron mucho. Explica qué necesitan las plantas. Usa los datos con tus propias palabras."
+     },
+     {
+      "id": "w.g07.p02",
+      "age": "child",
+      "prompt": "Facts: One library let people keep books for two weeks, and 50 came back late in a month. Then it changed to four weeks, and 20 came back late. Explain what the change did. Use the facts.",
+      "promptEs": "Datos: Una biblioteca prestaba libros por dos semanas, y 50 volvieron tarde en un mes. Luego cambió a cuatro semanas, y 20 volvieron tarde. Explica qué logró el cambio. Usa los datos."
+     },
+     {
+      "id": "w.g07.p03",
+      "age": "teen",
+      "prompt": "Facts: One team slept eight hours a night for a month and made 6 errors a game. Before that, they slept six hours and made 11. Explain what the facts suggest about sleep.",
+      "promptEs": "Datos: Un equipo durmió ocho horas por noche durante un mes y cometió 6 errores por partido. Antes dormía seis horas y cometía 11. Explica qué sugieren los datos sobre el sueño."
+     },
+     {
+      "id": "w.g07.p04",
+      "age": "teen",
+      "prompt": "Facts: One cafe put fruit by the register, and fruit sales went from 15 to 40 a day. The price stayed the same. Explain what the facts show about where things are placed.",
+      "promptEs": "Datos: Una cafetería puso fruta junto a la caja, y las ventas de fruta subieron de 15 a 40 al día. El precio no cambió. Explica qué muestran los datos sobre dónde se colocan las cosas."
+     },
+     {
+      "id": "w.g07.p05",
+      "age": "adult",
+      "prompt": "Facts: One building put in LED bulbs, and the hall lights went from $90 to $25 a month. The bulbs cost $130. Explain whether the change was worth it. Use the facts.",
+      "promptEs": "Datos: Un edificio puso focos LED, y el gasto de luz del pasillo bajó de $90 a $25 al mes. Los focos costaron $130. Explica si el cambio valió la pena. Usa los datos."
+     },
+     {
+      "id": "w.g07.p06",
+      "age": "adult",
+      "prompt": "Facts: One shop added a bench by the door. Before, 12 of 100 visitors stayed over ten minutes. After, 31 of 100 did. Explain what the facts suggest.",
+      "promptEs": "Datos: Una tienda puso una banca junto a la puerta. Antes, 12 de cada 100 visitantes se quedaban más de diez minutos. Después, 31 de cada 100. Explica qué sugieren los datos."
+     }
+    ]
+   },
+   "planned": [
+    "writing.g07.m2",
+    "writing.g07.m3"
+   ]
+  },
+  {
+   "grade": 8,
+   "sentence": {
+    "module": "writing.g08.m1",
+    "items": [
+     {
+      "id": "w.g08.q01",
+      "skill": "writing.g08.m1.s1",
+      "choices": [
+       {
+        "text": "The brakes were checked by the mechanic.",
+        "correct": false
+       },
+       {
+        "text": "The mechanic checked the brakes.",
+        "correct": true
+       },
+       {
+        "text": "The brakes were checked.",
+        "correct": false
+       },
+       {
+        "text": "The brakes had been checked twice.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence is in the active voice?",
+      "questionEs": "¿Qué oración está en voz activa?",
+      "why": "The subject, the mechanic, does the action.",
+      "whyEs": "El sujeto, \"the mechanic\", hace la acción."
+     },
+     {
+      "id": "w.g08.q02",
+      "skill": "writing.g08.m1.s1",
+      "choices": [
+       {
+        "text": "The song was written by two sisters.",
+        "correct": true
+       },
+       {
+        "text": "Two sisters were writing a song.",
+        "correct": false
+       },
+       {
+        "text": "The two sisters were writers.",
+        "correct": false
+       },
+       {
+        "text": "Two sisters wrote the song.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence is in the passive voice?",
+      "questionEs": "¿Qué oración está en voz pasiva?",
+      "why": "The song receives the action. \"Were writing\" is active, because the sisters do it.",
+      "whyEs": "La canción recibe la acción. \"Were writing\" es activa, porque las hermanas la hacen."
+     },
+     {
+      "id": "w.g08.q03",
+      "skill": "writing.g08.m1.s1",
+      "choices": [
+       {
+        "text": "Priya was painting the hallway.",
+        "correct": true
+       },
+       {
+        "text": "The paint was chosen by Priya.",
+        "correct": false
+       },
+       {
+        "text": "The hallway was painted last week.",
+        "correct": false
+       },
+       {
+        "text": "The hallway was painted by Priya.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence is active, even though it uses \"was\"?",
+      "questionEs": "¿Qué oración es activa aunque usa \"was\"?",
+      "why": "Priya does the painting. \"Was\" alone does not make a sentence passive.",
+      "whyEs": "Priya hace la acción. \"Was\" por sí solo no hace pasiva una oración."
+     },
+     {
+      "id": "w.g08.q04",
+      "skill": "writing.g08.m1.s2",
+      "choices": [
+       {
+        "text": "A neighbor signed for the package.",
+        "correct": true
+       },
+       {
+        "text": "The package was signed for.",
+        "correct": false
+       },
+       {
+        "text": "The package had a neighbor's signature.",
+        "correct": false
+       },
+       {
+        "text": "A neighbor was signed for by the package.",
+        "correct": false
+       }
+      ],
+      "question": "Change to active: \"The package was signed for by a neighbor.\"",
+      "questionEs": "Cambia a voz activa: \"The package was signed for by a neighbor.\"",
+      "why": "The neighbor did it, so the neighbor becomes the subject.",
+      "whyEs": "El vecino lo hizo, así que el vecino pasa a ser el sujeto."
+     },
+     {
+      "id": "w.g08.q05",
+      "skill": "writing.g08.m1.s2",
+      "choices": [
+       {
+        "text": "The night crew stocks the shelves.",
+        "correct": true
+       },
+       {
+        "text": "The shelves get stocked by the night crew.",
+        "correct": false
+       },
+       {
+        "text": "The night crew will stock the shelves.",
+        "correct": false
+       },
+       {
+        "text": "The night crew stocked the shelves.",
+        "correct": false
+       }
+      ],
+      "question": "Change to active and keep the tense: \"The shelves are stocked by the night crew.\"",
+      "questionEs": "Cambia a voz activa y mantén el tiempo verbal: \"The shelves are stocked by the night crew.\"",
+      "why": "\"Are stocked\" is present, so the active verb is \"stocks\".",
+      "whyEs": "\"Are stocked\" es presente, así que el verbo activo es \"stocks\"."
+     },
+     {
+      "id": "w.g08.q06",
+      "skill": "writing.g08.m1.s2",
+      "choices": [
+       {
+        "text": "The report was full of mistakes.",
+        "correct": false
+       },
+       {
+        "text": "There were mistakes in our team's report.",
+        "correct": false
+       },
+       {
+        "text": "Mistakes were made by our team in the report.",
+        "correct": false
+       },
+       {
+        "text": "Our team made mistakes in the report.",
+        "correct": true
+       }
+      ],
+      "question": "\"Mistakes were made in the report.\" Which one is active and says who did it?",
+      "questionEs": "\"Mistakes were made in the report.\" ¿Cuál es activa y dice quién lo hizo?",
+      "why": "The team is the subject, and it does the action.",
+      "whyEs": "\"Our team\" es el sujeto y hace la acción."
+     },
+     {
+      "id": "w.g08.q07",
+      "skill": "writing.g08.m1.s3",
+      "choices": [
+       {
+        "text": "when no one knows who did it",
+        "correct": true
+       },
+       {
+        "text": "when the doer matters most",
+        "correct": false
+       },
+       {
+        "text": "when you want to hide a mistake you made",
+        "correct": false
+       },
+       {
+        "text": "when you want to sound longer",
+        "correct": false
+       }
+      ],
+      "question": "When is the passive a good choice?",
+      "questionEs": "¿Cuándo es buena opción la voz pasiva?",
+      "why": "If the doer is unknown or does not matter, the passive puts the focus on what happened.",
+      "whyEs": "Si no se sabe quién lo hizo o no importa, la pasiva pone la atención en lo que pasó."
+     },
+     {
+      "id": "w.g08.q08",
+      "skill": "writing.g08.m1.s3",
+      "choices": [
+       {
+        "text": "The email was read by her at lunch.",
+        "correct": false
+       },
+       {
+        "text": "The ball was kicked by me.",
+        "correct": false
+       },
+       {
+        "text": "My bike was stolen last night.",
+        "correct": true
+       },
+       {
+        "text": "The cake was eaten by us at noon.",
+        "correct": false
+       }
+      ],
+      "question": "Which passive sentence is the best choice as it is?",
+      "questionEs": "¿Qué oración pasiva está bien como está?",
+      "why": "No one knows who took the bike, so the bike is the right subject.",
+      "whyEs": "No se sabe quién se llevó la bicicleta, así que es el sujeto adecuado."
+     }
+    ]
+   },
+   "composing": {
+    "module": "writing.g08.m3",
+    "checks": [
+     "capitals",
+     "endmarks",
+     "norepeat",
+     "minsentences:7",
+     "minwords:90",
+     "any:although,however,even_though,while,on_the_other_hand"
+    ],
+    "prompts": [
+     {
+      "id": "w.g08.p01",
+      "age": "child",
+      "prompt": "Should homework be given on weekends? Give your view, state the other side fairly, and answer it with reasons.",
+      "promptEs": "¿Se debería dejar tarea los fines de semana? Da tu opinión, presenta bien la otra postura y respóndele con razones."
+     },
+     {
+      "id": "w.g08.p02",
+      "age": "child",
+      "prompt": "Should zoos keep large animals? Give your view, state the other side fairly, and answer it with reasons.",
+      "promptEs": "¿Deberían los zoológicos tener animales grandes? Da tu opinión, presenta bien la otra postura y respóndele con razones."
+     },
+     {
+      "id": "w.g08.p03",
+      "age": "teen",
+      "prompt": "Should school start later in the morning? Give your view, state the other side fairly, and answer it.",
+      "promptEs": "¿Debería la escuela empezar más tarde por la mañana? Da tu opinión, presenta bien la otra postura y respóndele."
+     },
+     {
+      "id": "w.g08.p04",
+      "age": "teen",
+      "prompt": "Should students be graded on group projects? Give your view, state the other side fairly, and answer it.",
+      "promptEs": "¿Se deberían calificar los proyectos en grupo? Da tu opinión, presenta bien la otra postura y respóndele."
+     },
+     {
+      "id": "w.g08.p05",
+      "age": "adult",
+      "prompt": "Should a city charge for parking downtown? Give your view, state the other side fairly, and answer it.",
+      "promptEs": "¿Debería una ciudad cobrar por estacionarse en el centro? Da tu opinión, presenta bien la otra postura y respóndele."
+     },
+     {
+      "id": "w.g08.p06",
+      "age": "adult",
+      "prompt": "Should people be allowed to work from home when the job allows it? Give your view, state the other side fairly, and answer it.",
+      "promptEs": "¿Se debería permitir trabajar desde casa cuando el puesto lo permite? Da tu opinión, presenta bien la otra postura y respóndele."
+     }
+    ]
+   },
+   "planned": [
+    "writing.g08.m2",
+    "writing.g08.m4"
+   ]
+  },
+  {
+   "grade": 9,
+   "sentence": {
+    "module": "writing.g09.m1",
+    "items": [
+     {
+      "id": "w.g09.q01",
+      "skill": "writing.g09.m1.s1",
+      "choices": [
+       {
+        "text": "My aunt who, fixes clocks, lives upstairs.",
+        "correct": false
+       },
+       {
+        "text": "My aunt, who fixes clocks lives upstairs.",
+        "correct": false
+       },
+       {
+        "text": "My aunt, who fixes clocks, lives upstairs.",
+        "correct": true
+       },
+       {
+        "text": "My aunt who fixes clocks, lives upstairs.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence uses commas correctly?",
+      "questionEs": "¿Qué oración usa bien las comas?",
+      "why": "The extra information has a comma on each side.",
+      "whyEs": "La información extra lleva una coma a cada lado."
+     },
+     {
+      "id": "w.g09.q02",
+      "skill": "writing.g09.m1.s1",
+      "choices": [
+       {
+        "text": "after \"cleaned\"",
+        "correct": false
+       },
+       {
+        "text": "after \"meeting\"",
+        "correct": false
+       },
+       {
+        "text": "after \"ended\"",
+        "correct": true
+       },
+       {
+        "text": "after \"After\"",
+        "correct": false
+       }
+      ],
+      "question": "Where does the comma go in \"After the meeting ended we cleaned the room\"?",
+      "questionEs": "¿Dónde va la coma en \"After the meeting ended we cleaned the room\"?",
+      "why": "The opener ends at \"ended\", and the main sentence starts at \"we\".",
+      "whyEs": "La parte inicial termina en \"ended\" y la oración principal empieza en \"we\"."
+     },
+     {
+      "id": "w.g09.q03",
+      "skill": "writing.g09.m1.s1",
+      "choices": [
+       {
+        "text": "Dr. Shah who has two dogs works on Fridays.",
+        "correct": false
+       },
+       {
+        "text": "Mr. Lowe our landlord fixed the heat.",
+        "correct": false
+       },
+       {
+        "text": "The people who arrived first got the best seats.",
+        "correct": true
+       },
+       {
+        "text": "On the other hand the price is fair.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence should NOT have commas added?",
+      "questionEs": "¿A qué oración NO se le deben añadir comas?",
+      "why": "\"Who arrived first\" tells which people, so it is needed and takes no commas.",
+      "whyEs": "\"Who arrived first\" indica cuáles personas, así que es necesario y no lleva comas."
+     },
+     {
+      "id": "w.g09.q04",
+      "skill": "writing.g09.m1.s2",
+      "choices": [
+       {
+        "text": "Because the store was closed; we came back.",
+        "correct": false
+       },
+       {
+        "text": "We needed; milk, bread and rice.",
+        "correct": false
+       },
+       {
+        "text": "The store was closed; we came back the next day.",
+        "correct": true
+       },
+       {
+        "text": "The store was closed; and came back the next day.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence uses a semicolon correctly?",
+      "questionEs": "¿Qué oración usa bien el punto y coma?",
+      "why": "There is a full sentence on each side, and the ideas are related.",
+      "whyEs": "Hay una oración completa a cada lado y las ideas se relacionan."
+     },
+     {
+      "id": "w.g09.q05",
+      "skill": "writing.g09.m1.s2",
+      "choices": [
+       {
+        "text": "a colon",
+        "correct": false
+       },
+       {
+        "text": "a comma",
+        "correct": false
+       },
+       {
+        "text": "a semicolon",
+        "correct": true
+       },
+       {
+        "text": "no mark",
+        "correct": false
+       }
+      ],
+      "question": "Which mark fits? \"The first bus was full __ however, the next one was empty.\"",
+      "questionEs": "¿Qué signo va bien? \"The first bus was full __ however, the next one was empty.\"",
+      "why": "\"However\" cannot join two sentences with only a comma.",
+      "whyEs": "\"However\" no puede unir dos oraciones solo con una coma."
+     },
+     {
+      "id": "w.g09.q06",
+      "skill": "writing.g09.m1.s2",
+      "choices": [
+       {
+        "text": "The test was long. Most people used all the time.",
+        "correct": true
+       },
+       {
+        "text": "The test. It was long and hard.",
+        "correct": false
+       },
+       {
+        "text": "Because the test was long. Most people were tired.",
+        "correct": false
+       },
+       {
+        "text": "The test was long. My cousin plays the drums.",
+        "correct": false
+       }
+      ],
+      "question": "Which pair is best joined with a semicolon?",
+      "questionEs": "¿Qué par se une mejor con punto y coma?",
+      "why": "Both are full sentences, and the second follows from the first.",
+      "whyEs": "Las dos son oraciones completas y la segunda se desprende de la primera."
+     },
+     {
+      "id": "w.g09.q07",
+      "skill": "writing.g09.m1.s3",
+      "choices": [
+       {
+        "text": "You should bring things such as: a pen and a form.",
+        "correct": false
+       },
+       {
+        "text": "Bring: a pen, a photo and a form.",
+        "correct": false
+       },
+       {
+        "text": "Bring three things: a pen, a photo and a form.",
+        "correct": true
+       },
+       {
+        "text": "The things you need are: a pen, a photo and a form.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence uses a colon correctly?",
+      "questionEs": "¿Qué oración usa bien los dos puntos?",
+      "why": "A full sentence comes before the colon.",
+      "whyEs": "Antes de los dos puntos hay una oración completa."
+     },
+     {
+      "id": "w.g09.q08",
+      "skill": "writing.g09.m1.s3",
+      "choices": [
+       {
+        "text": "a question mark",
+        "correct": false
+       },
+       {
+        "text": "a colon",
+        "correct": true
+       },
+       {
+        "text": "an apostrophe",
+        "correct": false
+       },
+       {
+        "text": "no mark",
+        "correct": false
+       }
+      ],
+      "question": "Which mark fits? \"She had one rule __ never skip breakfast.\"",
+      "questionEs": "¿Qué signo va bien? \"She had one rule __ never skip breakfast.\"",
+      "why": "The colon points to the rule that was promised.",
+      "whyEs": "Los dos puntos presentan la regla que se anunció."
+     }
+    ]
+   },
+   "composing": {
+    "module": "writing.g09.m4",
+    "checks": [
+     "capitals",
+     "endmarks",
+     "norepeat",
+     "letterparts",
+     "minwords:50",
+     "maxsentencewords:30"
+    ],
+    "prompts": [
+     {
+      "id": "w.g09.p01",
+      "age": "child",
+      "prompt": "Write a polite email to a made-up museum. Ask if a class can visit. Put the request early. Use made-up names.",
+      "promptEs": "Escribe un correo cortés a un museo inventado. Pregunta si una clase puede visitarlo. Pon la petición al principio. Usa nombres inventados."
+     },
+     {
+      "id": "w.g09.p02",
+      "age": "child",
+      "prompt": "Write a polite email to a made-up library. Ask it to order more books on one topic. Use made-up names.",
+      "promptEs": "Escribe un correo cortés a una biblioteca inventada. Pide que compre más libros sobre un tema. Usa nombres inventados."
+     },
+     {
+      "id": "w.g09.p03",
+      "age": "teen",
+      "prompt": "Write an email to a made-up manager. Ask to change one shift and offer a plan. Use made-up names.",
+      "promptEs": "Escribe un correo a un gerente inventado. Pide cambiar un turno y ofrece un plan. Usa nombres inventados."
+     },
+     {
+      "id": "w.g09.p04",
+      "age": "teen",
+      "prompt": "Write an email to a made-up coach. Ask for the team's schedule and say why you need it. Use made-up names.",
+      "promptEs": "Escribe un correo a un entrenador inventado. Pide el calendario del equipo y di por qué lo necesitas. Usa nombres inventados."
+     },
+     {
+      "id": "w.g09.p05",
+      "age": "adult",
+      "prompt": "Write an email to a made-up supervisor. Ask for training on a new system, and say how it will help the work. Use made-up names.",
+      "promptEs": "Escribe un correo a un supervisor inventado. Pide capacitación en un sistema nuevo y di cómo ayudará al trabajo. Usa nombres inventados."
+     },
+     {
+      "id": "w.g09.p06",
+      "age": "adult",
+      "prompt": "Write an email to a made-up supplier. An order came with two boxes missing. Ask for what you want done, and by when. Use made-up names.",
+      "promptEs": "Escribe un correo a un proveedor inventado. Un pedido llegó con dos cajas de menos. Pide lo que quieres que se haga y para cuándo. Usa nombres inventados."
+     }
+    ]
+   },
+   "planned": [
+    "writing.g09.m2",
+    "writing.g09.m3"
+   ]
+  },
+  {
+   "grade": 10,
+   "sentence": {
+    "module": "writing.g10.m1",
+    "items": [
+     {
+      "id": "w.g10.q01",
+      "skill": "writing.g10.m1.s1",
+      "choices": [
+       {
+        "text": "She likes",
+        "correct": false
+       },
+       {
+        "text": "biking",
+        "correct": false
+       },
+       {
+        "text": "hiking",
+        "correct": false
+       },
+       {
+        "text": "to swim",
+        "correct": true
+       }
+      ],
+      "question": "Which part does not match? \"She likes hiking, to swim and biking.\"",
+      "questionEs": "¿Qué parte no coincide? \"She likes hiking, to swim and biking.\"",
+      "why": "\"Hiking\" and \"biking\" end in -ing. \"To swim\" has another form.",
+      "whyEs": "\"Hiking\" y \"biking\" terminan en -ing. \"To swim\" tiene otra forma."
+     },
+     {
+      "id": "w.g10.q02",
+      "skill": "writing.g10.m1.s1",
+      "choices": [
+       {
+        "text": "The job calls for patience, skill and to be on time.",
+        "correct": true
+       },
+       {
+        "text": "The job calls for patience, skill and good timing.",
+        "correct": false
+       },
+       {
+        "text": "The job calls for patience and skill.",
+        "correct": false
+       },
+       {
+        "text": "The job calls for being patient, skilled and on time.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence is NOT parallel?",
+      "questionEs": "¿Qué oración NO es paralela?",
+      "why": "\"Patience\" and \"skill\" are nouns, but \"to be on time\" is a verb phrase.",
+      "whyEs": "\"Patience\" y \"skill\" son sustantivos, pero \"to be on time\" es una frase verbal."
+     },
+     {
+      "id": "w.g10.q03",
+      "skill": "writing.g10.m1.s2",
+      "choices": [
+       {
+        "text": "to be emptying the bins",
+        "correct": false
+       },
+       {
+        "text": "the bins should be emptied",
+        "correct": false
+       },
+       {
+        "text": "empty the bins",
+        "correct": true
+       },
+       {
+        "text": "emptying the bins",
+        "correct": false
+       }
+      ],
+      "question": "Make it parallel: \"We need to sweep the floor, wash the windows and ___.\"",
+      "questionEs": "Hazla paralela: \"We need to sweep the floor, wash the windows and ___.\"",
+      "why": "\"Sweep\", \"wash\" and \"empty\" have the same form.",
+      "whyEs": "\"Sweep\", \"wash\" y \"empty\" tienen la misma forma."
+     },
+     {
+      "id": "w.g10.q04",
+      "skill": "writing.g10.m1.s2",
+      "choices": [
+       {
+        "text": "The room was clean, it was quiet and bright.",
+        "correct": false
+       },
+       {
+        "text": "The room was clean, quiet and bright.",
+        "correct": true
+       },
+       {
+        "text": "The room was clean, quiet and with a lot of light.",
+        "correct": false
+       },
+       {
+        "text": "The room was clean, quiet and brightly.",
+        "correct": false
+       }
+      ],
+      "question": "Which revision is parallel? \"The room was clean, quiet and it had a lot of light.\"",
+      "questionEs": "¿Qué versión es paralela? \"The room was clean, quiet and it had a lot of light.\"",
+      "why": "Three describing words follow \"was\".",
+      "whyEs": "Tres adjetivos siguen a \"was\"."
+     },
+     {
+      "id": "w.g10.q05",
+      "skill": "writing.g10.m1.s2",
+      "choices": [
+       {
+        "text": "Training staff. Ordered supplies. Records.",
+        "correct": false
+       },
+       {
+        "text": "Trained staff. Ordered supplies. Kept records.",
+        "correct": true
+       },
+       {
+        "text": "I trained staff. Ordered supplies. Keeping records.",
+        "correct": false
+       },
+       {
+        "text": "Trained staff. Ordering supplies. Kept records.",
+        "correct": false
+       }
+      ],
+      "question": "Which set of resume lines is parallel?",
+      "questionEs": "¿Qué grupo de líneas de un currículum es paralelo?",
+      "why": "Each line starts with a past verb.",
+      "whyEs": "Cada línea empieza con un verbo en pasado."
+     },
+     {
+      "id": "w.g10.q06",
+      "skill": "writing.g10.m1.s3",
+      "choices": [
+       {
+        "text": "She is both a nurse and sings.",
+        "correct": false
+       },
+       {
+        "text": "She is both a nurse and a singer.",
+        "correct": true
+       },
+       {
+        "text": "She is both a nurse and she is a singer.",
+        "correct": false
+       },
+       {
+        "text": "She both is a nurse and a singer.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence is correct?",
+      "questionEs": "¿Qué oración es correcta?",
+      "why": "The same kind of words follow \"both\" and \"and\".",
+      "whyEs": "Después de \"both\" y de \"and\" va el mismo tipo de palabras."
+     },
+     {
+      "id": "w.g10.q07",
+      "skill": "writing.g10.m1.s3",
+      "choices": [
+       {
+        "text": "or mailing a check",
+        "correct": false
+       },
+       {
+        "text": "or by a check in the mail",
+        "correct": false
+       },
+       {
+        "text": "or a check can be mailed",
+        "correct": false
+       },
+       {
+        "text": "or mail a check",
+        "correct": true
+       }
+      ],
+      "question": "Complete it: \"You can either pay online ___.\"",
+      "questionEs": "Complétala: \"You can either pay online ___.\"",
+      "why": "\"Pay\" and \"mail\" are matching verbs after \"either\" and \"or\".",
+      "whyEs": "\"Pay\" y \"mail\" son verbos con la misma forma después de \"either\" y \"or\"."
+     },
+     {
+      "id": "w.g10.q08",
+      "skill": "writing.g10.m1.s3",
+      "choices": [
+       {
+        "text": "The film not only is long but also dull.",
+        "correct": false
+       },
+       {
+        "text": "The film is not only long but also a dull story.",
+        "correct": false
+       },
+       {
+        "text": "The film is not only long but also dull.",
+        "correct": true
+       },
+       {
+        "text": "The film is not only long but also it is dull.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence is correct?",
+      "questionEs": "¿Qué oración es correcta?",
+      "why": "A describing word follows each half of the pair.",
+      "whyEs": "Un adjetivo sigue a cada mitad del par."
+     }
+    ]
+   },
+   "composing": {
+    "module": "writing.g10.m4",
+    "checks": [
+     "capitals",
+     "endmarks",
+     "norepeat",
+     "minsentences:7",
+     "minwords:80",
+     "any:before,first,make_sure,careful,do_not"
+    ],
+    "prompts": [
+     {
+      "id": "w.g10.p01",
+      "age": "child",
+      "prompt": "Write instructions for planting a small garden bed. List what is needed, give one action per step, and warn before any risky step.",
+      "promptEs": "Escribe instrucciones para sembrar un pequeño jardín. Di qué se necesita, da una acción por paso y avisa antes de un paso riesgoso."
+     },
+     {
+      "id": "w.g10.p02",
+      "age": "child",
+      "prompt": "Write instructions for a simple science demonstration with water. List what is needed, and give one action per step.",
+      "promptEs": "Escribe instrucciones para una demostración sencilla de ciencias con agua. Di qué se necesita y da una acción por paso."
+     },
+     {
+      "id": "w.g10.p03",
+      "age": "teen",
+      "prompt": "Write instructions for fixing a flat bike tire. List what is needed, give one action per step, and put warnings first.",
+      "promptEs": "Escribe instrucciones para reparar una llanta de bicicleta ponchada. Di qué se necesita, da una acción por paso y pon los avisos antes."
+     },
+     {
+      "id": "w.g10.p04",
+      "age": "teen",
+      "prompt": "Write instructions for cooking one simple dish. List what is needed, give one action per step, and warn before hot steps.",
+      "promptEs": "Escribe instrucciones para cocinar un plato sencillo. Di qué se necesita, da una acción por paso y avisa antes de los pasos con calor."
+     },
+     {
+      "id": "w.g10.p05",
+      "age": "adult",
+      "prompt": "Write instructions that a new coworker could use to close a small shop at night. Put any warning before its step.",
+      "promptEs": "Escribe instrucciones para que un compañero nuevo cierre una tienda pequeña por la noche. Pon cada aviso antes de su paso."
+     },
+     {
+      "id": "w.g10.p06",
+      "age": "adult",
+      "prompt": "Write instructions for unclogging a sink without chemicals. List what is needed, and put any warning before its step.",
+      "promptEs": "Escribe instrucciones para destapar un fregadero sin químicos. Di qué se necesita y pon cada aviso antes de su paso."
+     }
+    ]
+   },
+   "planned": [
+    "writing.g10.m2",
+    "writing.g10.m3"
+   ]
+  },
+  {
+   "grade": 11,
+   "sentence": {
+    "module": "writing.g11.m1",
+    "items": [
+     {
+      "id": "w.g11.q01",
+      "skill": "writing.g11.m1.s1",
+      "choices": [
+       {
+        "text": "Sorry, folks, but the event got pushed back to some other day.",
+        "correct": false
+       },
+       {
+        "text": "So the event isn't happening yet.",
+        "correct": false
+       },
+       {
+        "text": "We regret that the event has been postponed.",
+        "correct": true
+       },
+       {
+        "text": "Heads up, new date coming for the event!",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence is the most formal?",
+      "questionEs": "¿Qué oración es la más formal?",
+      "why": "It has no slang, contractions or chatty openers.",
+      "whyEs": "No tiene jerga, contracciones ni frases de plática."
+     },
+     {
+      "id": "w.g11.q02",
+      "skill": "writing.g11.m1.s1",
+      "choices": [
+       {
+        "text": "forty-two complaints",
+        "correct": false
+       },
+       {
+        "text": "a large number of complaints",
+        "correct": false
+       },
+       {
+        "text": "a ton of complaints",
+        "correct": true
+       },
+       {
+        "text": "frequent complaints",
+        "correct": false
+       }
+      ],
+      "question": "Which phrase is too casual for a report to a city council?",
+      "questionEs": "¿Qué frase es demasiado informal para un informe a un consejo municipal?",
+      "why": "\"A ton of\" is everyday talk. A count or \"a large number\" suits a report.",
+      "whyEs": "\"A ton of\" es lenguaje de todos los días. Una cifra o \"a large number\" va mejor en un informe."
+     },
+     {
+      "id": "w.g11.q03",
+      "skill": "writing.g11.m1.s2",
+      "choices": [
+       {
+        "text": "You won't believe the results!",
+        "correct": false
+       },
+       {
+        "text": "The results were, like, a total surprise to everybody.",
+        "correct": false
+       },
+       {
+        "text": "The results were unexpected.",
+        "correct": true
+       },
+       {
+        "text": "The results were nuts.",
+        "correct": false
+       }
+      ],
+      "question": "\"The study followed 200 patients for a year. The results were pretty wild.\" Which revision keeps the tone?",
+      "questionEs": "\"The study followed 200 patients for a year. The results were pretty wild.\" ¿Qué versión mantiene el tono?",
+      "why": "\"Unexpected\" matches the formal first sentence.",
+      "whyEs": "\"Unexpected\" va con la primera oración, que es formal."
+     },
+     {
+      "id": "w.g11.q04",
+      "skill": "writing.g11.m1.s2",
+      "choices": [
+       {
+        "text": "Thank you for your time.",
+        "correct": false
+       },
+       {
+        "text": "Please contact me at your convenience.",
+        "correct": false
+       },
+       {
+        "text": "I look forward to your reply.",
+        "correct": false
+       },
+       {
+        "text": "Anyway, just hit me up whenever.",
+        "correct": true
+       }
+      ],
+      "question": "Which sentence breaks the tone of a formal letter?",
+      "questionEs": "¿Qué oración rompe el tono de una carta formal?",
+      "why": "\"Hit me up\" is slang. The others are polite and formal.",
+      "whyEs": "\"Hit me up\" es jerga. Las otras son corteses y formales."
+     },
+     {
+      "id": "w.g11.q05",
+      "skill": "writing.g11.m1.s2",
+      "choices": [
+       {
+        "text": "I've done stuff like this for ages.",
+        "correct": false
+       },
+       {
+        "text": "I have three years of experience in a similar role.",
+        "correct": true
+       },
+       {
+        "text": "I'd totally crush this job, and everyone I know would say so.",
+        "correct": false
+       },
+       {
+        "text": "Trust me, you want me on your team!",
+        "correct": false
+       }
+      ],
+      "question": "\"Dear Ms. Orr, I am writing about the open position. ___\" Which sentence fits?",
+      "questionEs": "\"Dear Ms. Orr, I am writing about the open position. ___\" ¿Qué oración va bien?",
+      "why": "It gives a fact in the same formal voice.",
+      "whyEs": "Da un dato con la misma voz formal."
+     },
+     {
+      "id": "w.g11.q06",
+      "skill": "writing.g11.m1.s3",
+      "choices": [
+       {
+        "text": "The heater is junk in hot rooms.",
+        "correct": false
+       },
+       {
+        "text": "Excess thermal load was the cause of the unit failure.",
+        "correct": false
+       },
+       {
+        "text": "The heater stopped working when it got too hot.",
+        "correct": true
+       },
+       {
+        "text": "The unit failed at elevated thermal load.",
+        "correct": false
+       }
+      ],
+      "question": "A note for engineers says \"The unit failed at high thermal load.\" Which version suits customers?",
+      "questionEs": "Una nota para ingenieros dice \"The unit failed at high thermal load.\" ¿Qué versión es mejor para los clientes?",
+      "why": "It uses plain words and stays accurate and fair.",
+      "whyEs": "Usa palabras sencillas y sigue siendo exacta y justa."
+     },
+     {
+      "id": "w.g11.q07",
+      "skill": "writing.g11.m1.s3",
+      "choices": [
+       {
+        "text": "Thank you for your help.",
+        "correct": false
+       },
+       {
+        "text": "ugh this tap has been dripping forever",
+        "correct": true
+       },
+       {
+        "text": "I am at home after five on weekdays.",
+        "correct": false
+       },
+       {
+        "text": "Could you send someone to repair it?",
+        "correct": false
+       }
+      ],
+      "question": "You are turning a text to a friend into an email to a landlord. Which line should change to \"The kitchen tap has leaked since Monday\"?",
+      "questionEs": "Conviertes un mensaje a un amigo en un correo al arrendador. ¿Qué línea debe cambiar a \"The kitchen tap has leaked since Monday\"?",
+      "why": "The landlord needs the place and the date, not the complaint \"forever\".",
+      "whyEs": "El arrendador necesita el lugar y la fecha, no la queja \"forever\"."
+     },
+     {
+      "id": "w.g11.q08",
+      "skill": "writing.g11.m1.s3",
+      "choices": [
+       {
+        "text": "Take out every fact about erosion.",
+        "correct": false
+       },
+       {
+        "text": "Write \"erosion\" in capital letters.",
+        "correct": false
+       },
+       {
+        "text": "Replace \"erosion\" with the more exact term \"geomorphic degradation\".",
+        "correct": false
+       },
+       {
+        "text": "Explain \"erosion\" as \"when wind or water wears away land\".",
+        "correct": true
+       }
+      ],
+      "question": "Which change best fits a science article to readers aged ten?",
+      "questionEs": "¿Qué cambio adapta mejor un artículo de ciencias a lectores de diez años?",
+      "why": "It keeps the fact and explains the hard word.",
+      "whyEs": "Conserva el dato y explica la palabra difícil."
+     }
+    ]
+   },
+   "composing": {
+    "module": "writing.g11.m3",
+    "checks": [
+     "capitals",
+     "endmarks",
+     "norepeat",
+     "minparagraphs:3",
+     "minsentences:10",
+     "minwords:150",
+     "any:however,although,some_argue,critics,opponents"
+    ],
+    "prompts": [
+     {
+      "id": "w.g11.p01",
+      "age": "child",
+      "prompt": "Should every town have a free museum? Build your argument in order, answer one objection, and end by saying why it matters.",
+      "promptEs": "¿Debería cada pueblo tener un museo gratuito? Ordena tu argumento, responde a una objeción y termina diciendo por qué importa."
+     },
+     {
+      "id": "w.g11.p02",
+      "age": "child",
+      "prompt": "Should people explore the deep ocean before they explore space? Build your argument in order, answer one objection, and say why it matters.",
+      "promptEs": "¿Se debería explorar el océano profundo antes que el espacio? Ordena tu argumento, responde a una objeción y di por qué importa."
+     },
+     {
+      "id": "w.g11.p03",
+      "age": "teen",
+      "prompt": "Should community service be required to finish high school? Build your argument, answer one objection, and say why it matters.",
+      "promptEs": "¿Debería exigirse servicio comunitario para terminar la preparatoria (high school)? Construye tu argumento, responde a una objeción y di por qué importa."
+     },
+     {
+      "id": "w.g11.p04",
+      "age": "teen",
+      "prompt": "Should cities close some streets to cars on weekends? Build your argument, answer one objection, and say why it matters.",
+      "promptEs": "¿Deberían las ciudades cerrar algunas calles a los autos los fines de semana? Construye tu argumento, responde a una objeción y di por qué importa."
+     },
+     {
+      "id": "w.g11.p05",
+      "age": "adult",
+      "prompt": "Should employers list the pay in every job posting? Build your argument, answer one objection, and say why it matters.",
+      "promptEs": "¿Deberían los empleadores publicar el salario en cada oferta de trabajo? Construye tu argumento, responde a una objeción y di por qué importa."
+     },
+     {
+      "id": "w.g11.p06",
+      "age": "adult",
+      "prompt": "Should public transit be free? Build your argument, answer one objection, and say why it matters.",
+      "promptEs": "¿Debería ser gratuito el transporte público? Construye tu argumento, responde a una objeción y di por qué importa."
+     }
+    ]
+   },
+   "planned": [
+    "writing.g11.m2",
+    "writing.g11.m4"
+   ]
+  },
+  {
+   "grade": 12,
+   "sentence": {
+    "module": "writing.g12.m1",
+    "items": [
+     {
+      "id": "w.g12.q01",
+      "skill": "writing.g12.m1.s1",
+      "choices": [
+       {
+        "text": "Each of the manager's has a key.",
+        "correct": false
+       },
+       {
+        "text": "Each of the managers has a key.",
+        "correct": true
+       },
+       {
+        "text": "Each of the managers have they're key.",
+        "correct": false
+       },
+       {
+        "text": "Each of the managers have a key.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence has no error?",
+      "questionEs": "¿Qué oración no tiene errores?",
+      "why": "\"Each\" is singular, so the verb is \"has\".",
+      "whyEs": "\"Each\" es singular, por eso el verbo es \"has\"."
+     },
+     {
+      "id": "w.g12.q02",
+      "skill": "writing.g12.m1.s1",
+      "choices": [
+       {
+        "text": "\"It\" should be \"its\".",
+        "correct": false
+       },
+       {
+        "text": "A comma alone joins two sentences.",
+        "correct": true
+       },
+       {
+        "text": "The verb tense changes.",
+        "correct": false
+       },
+       {
+        "text": "\"Committee\" needs a capital letter.",
+        "correct": false
+       }
+      ],
+      "question": "What is the error in \"The committee reviewed the plan, it approved the budget.\"?",
+      "questionEs": "¿Cuál es el error en \"The committee reviewed the plan, it approved the budget.\"?",
+      "why": "Use a period, a semicolon, or a comma with \"and\".",
+      "whyEs": "Usa un punto, un punto y coma, o una coma con \"and\"."
+     },
+     {
+      "id": "w.g12.q03",
+      "skill": "writing.g12.m1.s1",
+      "choices": [
+       {
+        "text": "Remove the comma.",
+        "correct": false
+       },
+       {
+        "text": "Change \"you\" to \"your\".",
+        "correct": false
+       },
+       {
+        "text": "Change \"needs\" to \"need\".",
+        "correct": false
+       },
+       {
+        "text": "Change \"I\" to \"me\".",
+        "correct": true
+       }
+      ],
+      "question": "Which correction is right? \"Between you and I, the draft needs work.\"",
+      "questionEs": "¿Qué corrección es la adecuada? \"Between you and I, the draft needs work.\"",
+      "why": "\"Between\" is a preposition, so it takes \"me\".",
+      "whyEs": "\"Between\" es una preposición, por eso va con \"me\"."
+     },
+     {
+      "id": "w.g12.q04",
+      "skill": "writing.g12.m1.s2",
+      "choices": [
+       {
+        "text": "The game was canceled.",
+        "correct": false
+       },
+       {
+        "text": "Due to the fact of rain, the game was canceled.",
+        "correct": false
+       },
+       {
+        "text": "Because of rain, the game was canceled.",
+        "correct": true
+       },
+       {
+        "text": "It was raining, and that is the reason why the game was canceled.",
+        "correct": false
+       }
+      ],
+      "question": "Which version is tightest and keeps the meaning? \"Due to the fact that it was raining, the game was canceled.\"",
+      "questionEs": "¿Qué versión es la más breve y conserva el sentido? \"Due to the fact that it was raining, the game was canceled.\"",
+      "why": "It cuts the filler and keeps the cause.",
+      "whyEs": "Quita el relleno y conserva la causa."
+     },
+     {
+      "id": "w.g12.q05",
+      "skill": "writing.g12.m1.s2",
+      "choices": [
+       {
+        "text": "\"final\" and \"completely\"",
+        "correct": true
+       },
+       {
+        "text": "\"unanimous\" only",
+        "correct": false
+       },
+       {
+        "text": "\"outcome\" and \"was\"",
+        "correct": false
+       },
+       {
+        "text": "\"The\" and \"outcome\"",
+        "correct": false
+       }
+      ],
+      "question": "Which words can be cut from \"The final outcome was completely unanimous\" with no loss?",
+      "questionEs": "¿Qué palabras se pueden quitar de \"The final outcome was completely unanimous\" sin perder nada?",
+      "why": "An outcome is already final, and unanimous is already complete.",
+      "whyEs": "Un \"outcome\" ya es final, y \"unanimous\" ya es total."
+     },
+     {
+      "id": "w.g12.q06",
+      "skill": "writing.g12.m1.s2",
+      "choices": [
+       {
+        "text": "She decided to analyze the data.",
+        "correct": true
+       },
+       {
+        "text": "She was making a decision on the data.",
+        "correct": false
+       },
+       {
+        "text": "She made a decision to analyze data analysis.",
+        "correct": false
+       },
+       {
+        "text": "She conducted a decision about the data.",
+        "correct": false
+       }
+      ],
+      "question": "Tighten \"She made a decision to conduct an analysis of the data.\"",
+      "questionEs": "Acorta \"She made a decision to conduct an analysis of the data.\"",
+      "why": "The strong verbs \"decided\" and \"analyze\" replace the long noun phrases.",
+      "whyEs": "Los verbos \"decided\" y \"analyze\" sustituyen las frases largas con sustantivos."
+     },
+     {
+      "id": "w.g12.q07",
+      "skill": "writing.g12.m1.s3",
+      "choices": [
+       {
+        "text": "Add a fourth term that is clearer.",
+        "correct": false
+       },
+       {
+        "text": "Keep all three for variety.",
+        "correct": false
+       },
+       {
+        "text": "Pick one term and use it every time.",
+        "correct": true
+       },
+       {
+        "text": "Use a new term in each section.",
+        "correct": false
+       }
+      ],
+      "question": "A guide uses \"sign in\", \"log in\" and \"enter the system\" for one action. What should the editor do?",
+      "questionEs": "Una guía usa \"sign in\", \"log in\" y \"enter the system\" para una misma acción. ¿Qué debe hacer el editor?",
+      "why": "In a guide, different words suggest different actions.",
+      "whyEs": "En una guía, palabras distintas hacen pensar en acciones distintas."
+     },
+     {
+      "id": "w.g12.q08",
+      "skill": "writing.g12.m1.s3",
+      "choices": [
+       {
+        "text": "March 3, April 10, May 22",
+        "correct": true
+       },
+       {
+        "text": "March 3, 10 April, 5/22",
+        "correct": false
+       },
+       {
+        "text": "March 3rd, April 10, 22 May",
+        "correct": false
+       },
+       {
+        "text": "3 March, April 10, May 22",
+        "correct": false
+       }
+      ],
+      "question": "Which list has consistent formatting?",
+      "questionEs": "¿Qué lista tiene un formato uniforme?",
+      "why": "Every date is written as month, then day.",
+      "whyEs": "Todas las fechas llevan primero el mes y luego el día."
+     }
+    ]
+   },
+   "composing": {
+    "module": "writing.g12.m3",
+    "checks": [
+     "capitals",
+     "endmarks",
+     "norepeat",
+     "minparagraphs:3",
+     "minsentences:10",
+     "minwords:170",
+     "any:according_to,source_a,source_b,the_survey,the_study"
+    ],
+    "prompts": [
+     {
+      "id": "w.g12.p01",
+      "age": "child",
+      "prompt": "Question: Do school gardens help students eat vegetables? Source A, a made-up survey of 60 students: 40 tried a new vegetable. Source B, a made-up study at one school: lunch waste did not change. Answer the question, credit each source, and state one limit.",
+      "promptEs": "Pregunta: ¿Ayudan los huertos escolares a que los estudiantes coman verduras? Fuente A (Source A), encuesta inventada de 60 estudiantes: 40 probaron una verdura nueva. Fuente B (Source B), estudio inventado en una escuela: el desperdicio del almuerzo no cambió. Responde, da crédito a cada fuente e indica un límite."
+     },
+     {
+      "id": "w.g12.p02",
+      "age": "child",
+      "prompt": "Question: Do bird boxes help birds? Source A, a made-up park count: nests rose from 9 to 21 after boxes went up. Source B, a made-up report: that spring was also warmer than usual. Answer the question, credit each source, and state one limit.",
+      "promptEs": "Pregunta: ¿Ayudan las casitas a los pájaros? Fuente A (Source A), conteo inventado de un parque: los nidos subieron de 9 a 21 tras poner las casitas. Fuente B (Source B), informe inventado: esa primavera fue más cálida de lo normal. Responde, da crédito a cada fuente e indica un límite."
+     },
+     {
+      "id": "w.g12.p03",
+      "age": "teen",
+      "prompt": "Question: Does music help people study? Source A, a made-up study of 80 people: scores were the same with quiet music and with silence. Source B, a made-up survey: 6 in 10 people said music helped them start. Answer, credit each source, and state one limit.",
+      "promptEs": "Pregunta: ¿Ayuda la música a estudiar? Fuente A (Source A), estudio inventado de 80 personas: las notas fueron iguales con música suave y en silencio. Fuente B (Source B), encuesta inventada: 6 de cada 10 personas dijeron que la música las ayudó a empezar. Responde, da crédito a cada fuente e indica un límite."
+     },
+     {
+      "id": "w.g12.p04",
+      "age": "teen",
+      "prompt": "Question: Do bike lanes slow traffic? Source A, a made-up city count: trips took 1 minute longer on one street. Source B, a made-up study of the same street: crashes fell from 14 to 8 in a year. Answer, credit each source, and state one limit.",
+      "promptEs": "Pregunta: ¿Hacen más lento el tráfico los carriles para bicicletas? Fuente A (Source A), conteo inventado de una ciudad: los viajes tardaron 1 minuto más en una calle. Fuente B (Source B), estudio inventado de la misma calle: los choques bajaron de 14 a 8 en un año. Responde, da crédito a cada fuente e indica un límite."
+     },
+     {
+      "id": "w.g12.p05",
+      "age": "adult",
+      "prompt": "Question: Does a four-day work week help a small company? Source A, a made-up study of one firm: output stayed the same for six months. Source B, a made-up survey of its staff: 3 in 10 found the long days harder. Answer, credit each source, and state one limit.",
+      "promptEs": "Pregunta: ¿Ayuda la semana laboral de cuatro días a una empresa pequeña? Fuente A (Source A), estudio inventado de una empresa: la producción siguió igual durante seis meses. Fuente B (Source B), encuesta inventada a su personal: a 3 de cada 10 les costaron más los días largos. Responde, da crédito a cada fuente e indica un límite."
+     },
+     {
+      "id": "w.g12.p06",
+      "age": "adult",
+      "prompt": "Question: Do reminder texts cut missed appointments? Source A, a made-up clinic count: missed visits fell from 18 to 11 in 100. Source B, a made-up report: the clinic also added evening hours that month. Answer, credit each source, and state one limit.",
+      "promptEs": "Pregunta: ¿Reducen los mensajes de recordatorio las citas perdidas? Fuente A (Source A), conteo inventado de una clínica: las citas perdidas bajaron de 18 a 11 de cada 100. Fuente B (Source B), informe inventado: la clínica también añadió horas por la tarde ese mes. Responde, da crédito a cada fuente e indica un límite."
+     }
+    ]
+   },
+   "planned": [
+    "writing.g12.m2",
+    "writing.g12.m4"
+   ]
+  },
+  {
+   "grade": 13,
+   "sentence": {
+    "module": "writing.g13.m1",
+    "items": [
+     {
+      "id": "w.g13.q01",
+      "skill": "writing.g13.m1.s1",
+      "choices": [
+       {
+        "text": "The survey reached fewer rural households than planned.",
+        "correct": true
+       },
+       {
+        "text": "The survey didn't really get to many rural folks.",
+        "correct": false
+       },
+       {
+        "text": "The aforementioned survey was not inconsiderably limited in its reach vis-a-vis rural households.",
+        "correct": false
+       },
+       {
+        "text": "It is a well-known fact that rural surveys are a pain.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence best suits an academic paper?",
+      "questionEs": "¿Qué oración es la más adecuada para un trabajo académico?",
+      "why": "It is formal and clear. The one with \"aforementioned\" is formal but hard to follow.",
+      "whyEs": "Es formal y clara. La que dice \"aforementioned\" es formal pero difícil de seguir."
+     },
+     {
+      "id": "w.g13.q02",
+      "skill": "writing.g13.m1.s1",
+      "choices": [
+       {
+        "text": "The policy was, in the eyes of lots of people, a flop.",
+        "correct": false
+       },
+       {
+        "text": "Tons of observers think the policy flopped.",
+        "correct": false
+       },
+       {
+        "text": "Many observers consider the policy a failure.",
+        "correct": true
+       },
+       {
+        "text": "A plurality of persons hold the policy to have been unsuccessful in its nature.",
+        "correct": false
+       }
+      ],
+      "question": "Which revision is the most formal and clear? \"Lots of people think the policy flopped.\"",
+      "questionEs": "¿Qué versión es la más formal y clara? \"Lots of people think the policy flopped.\"",
+      "why": "It swaps the casual words for exact ones and stays short.",
+      "whyEs": "Cambia las palabras informales por otras exactas y sigue siendo breve."
+     },
+     {
+      "id": "w.g13.q03",
+      "skill": "writing.g13.m1.s2",
+      "choices": [
+       {
+        "text": "Walking cures poor sleep.",
+        "correct": false
+       },
+       {
+        "text": "Walking may be linked to better sleep.",
+        "correct": true
+       },
+       {
+        "text": "Everyone who walks sleeps better.",
+        "correct": false
+       },
+       {
+        "text": "Walking has nothing to do with sleep.",
+        "correct": false
+       }
+      ],
+      "question": "A study of 30 people finds that walkers slept better. Which claim fits the evidence?",
+      "questionEs": "Un estudio de 30 personas halla que quienes caminaban dormían mejor. ¿Qué afirmación concuerda con la evidencia?",
+      "why": "The study is small and shows a link, not a cause, so \"may be linked\" is right.",
+      "whyEs": "El estudio es pequeño y muestra una relación, no una causa, por eso \"may be linked\" es correcto."
+     },
+     {
+      "id": "w.g13.q04",
+      "skill": "writing.g13.m1.s2",
+      "choices": [
+       {
+        "text": "Prices rose in all twelve areas studied.",
+        "correct": false
+       },
+       {
+        "text": "Prices probably rose in most areas.",
+        "correct": false
+       },
+       {
+        "text": "Prices appear to have risen.",
+        "correct": false
+       },
+       {
+        "text": "It might possibly seem that prices could perhaps have risen.",
+        "correct": true
+       }
+      ],
+      "question": "Which sentence hedges too much?",
+      "questionEs": "¿Qué oración es demasiado cautelosa?",
+      "why": "Five hedges on one claim leave the reader with nothing. One is enough.",
+      "whyEs": "Cinco expresiones de duda en una sola idea no le dejan nada al lector. Basta con una."
+     },
+     {
+      "id": "w.g13.q05",
+      "skill": "writing.g13.m1.s2",
+      "choices": [
+       {
+        "text": "No record from that period was ever dated.",
+        "correct": false
+       },
+       {
+        "text": "Some of the records seem to be undated.",
+        "correct": false
+       },
+       {
+        "text": "None of the 500 records is dated.",
+        "correct": true
+       },
+       {
+        "text": "The records may possibly lack dates.",
+        "correct": false
+       }
+      ],
+      "question": "All 500 records in an archive were checked, and none had a date. Which sentence fits?",
+      "questionEs": "Se revisaron los 500 registros de un archivo y ninguno tenía fecha. ¿Qué oración va bien?",
+      "why": "Every record was checked, so no hedge is needed. But the claim must stay with this archive.",
+      "whyEs": "Se revisó cada registro, así que no hace falta dudar. Pero la afirmación debe limitarse a este archivo."
+     },
+     {
+      "id": "w.g13.q06",
+      "skill": "writing.g13.m1.s3",
+      "choices": [
+       {
+        "text": "(Lindqvist 2020, page unknown)",
+        "correct": false
+       },
+       {
+        "text": "[3]",
+        "correct": false
+       },
+       {
+        "text": "(2020, Lindqvist)",
+        "correct": false
+       },
+       {
+        "text": "(Lindqvist, 2020)",
+        "correct": true
+       }
+      ],
+      "question": "A paper cites (Reyes, 2019) and (Okafor, 2021). Which citation matches?",
+      "questionEs": "Un trabajo cita (Reyes, 2019) y (Okafor, 2021). ¿Qué cita coincide con ese estilo?",
+      "why": "It has the same order, comma and brackets as the others.",
+      "whyEs": "Tiene el mismo orden, la misma coma y los mismos paréntesis que las otras."
+     },
+     {
+      "id": "w.g13.q07",
+      "skill": "writing.g13.m1.s3",
+      "choices": [
+       {
+        "text": "This paper has three sections.",
+        "correct": false
+       },
+       {
+        "text": "In my view, the second plan is stronger.",
+        "correct": false
+       },
+       {
+        "text": "A year has twelve months.",
+        "correct": false
+       },
+       {
+        "text": "Rents in the region rose 12 percent in two years.",
+        "correct": true
+       }
+      ],
+      "question": "Which sentence needs a citation?",
+      "questionEs": "¿Qué oración necesita una cita?",
+      "why": "It is a specific figure that came from a source.",
+      "whyEs": "Es una cifra específica que viene de una fuente."
+     },
+     {
+      "id": "w.g13.q08",
+      "skill": "writing.g13.m1.s3",
+      "choices": [
+       {
+        "text": "quotation marks, but no citation",
+        "correct": false
+       },
+       {
+        "text": "both quotation marks and a citation",
+        "correct": false
+       },
+       {
+        "text": "a citation, but no quotation marks",
+        "correct": true
+       },
+       {
+        "text": "neither one",
+        "correct": false
+       }
+      ],
+      "question": "You put a source's idea fully in your own words. What do you need?",
+      "questionEs": "Expresas la idea de una fuente totalmente con tus propias palabras. ¿Qué necesitas?",
+      "why": "The words are yours, but the idea is not.",
+      "whyEs": "Las palabras son tuyas, pero la idea no."
+     }
+    ]
+   },
+   "composing": {
+    "module": "writing.g13.m4",
+    "checks": [
+     "capitals",
+     "endmarks",
+     "norepeat",
+     "minparagraphs:3",
+     "minsentences:10",
+     "minwords:180",
+     "any:recommend,recommends,recommendation"
+    ],
+    "prompts": [
+     {
+      "id": "w.g13.p01",
+      "age": "child",
+      "prompt": "Write a report for a made-up school. Facts: the lunch line takes 18 minutes; a second line would cost $400; a new schedule would cost nothing but shorten one class by 5 minutes. Start with a summary, use headings, and recommend one action with reasons.",
+      "promptEs": "Escribe un informe para una escuela inventada. Datos: la fila del almuerzo tarda 18 minutos; una segunda fila costaría $400; un horario nuevo no costaría nada, pero acortaría una clase 5 minutos. Empieza con un resumen, usa títulos y recomienda una acción con razones."
+     },
+     {
+      "id": "w.g13.p02",
+      "age": "child",
+      "prompt": "Write a report for a made-up park. Facts: 70 of 100 visitors want shade; ten trees cost $900 and take years to grow; two shade sails cost $1,500 and work at once. Start with a summary, use headings, and recommend one action with reasons.",
+      "promptEs": "Escribe un informe para un parque inventado. Datos: 70 de 100 visitantes quieren sombra; diez árboles cuestan $900 y tardan años en crecer; dos toldos cuestan $1,500 y sirven de inmediato. Empieza con un resumen, usa títulos y recomienda una acción con razones."
+     },
+     {
+      "id": "w.g13.p03",
+      "age": "teen",
+      "prompt": "Write a report for a made-up youth center. Facts: 45 members want evening hours; staying open two more hours costs $60 a night; Tuesday is the quietest day. Start with a summary, use headings, and recommend one action with reasons.",
+      "promptEs": "Escribe un informe para un centro juvenil inventado. Datos: 45 miembros quieren horario de noche; abrir dos horas más cuesta $60 por noche; el martes es el día más tranquilo. Empieza con un resumen, usa títulos y recomienda una acción con razones."
+     },
+     {
+      "id": "w.g13.p04",
+      "age": "teen",
+      "prompt": "Write a report for a made-up student paper. Facts: printing costs $220 a month; 3 in 10 students read the paper copy; 6 in 10 read it online. Start with a summary, use headings, and recommend one action with reasons.",
+      "promptEs": "Escribe un informe para un periódico estudiantil inventado. Datos: imprimir cuesta $220 al mes; 3 de cada 10 estudiantes leen la copia en papel; 6 de cada 10 la leen en línea. Empieza con un resumen, usa títulos y recomienda una acción con razones."
+     },
+     {
+      "id": "w.g13.p05",
+      "age": "adult",
+      "prompt": "Write a report for a made-up bakery. Facts: it throws out 25 loaves a day; each costs $2 to make; a nearby shelter would collect bread at 6 p.m. Start with a summary, use headings, and recommend one action with reasons.",
+      "promptEs": "Escribe un informe para una panadería inventada. Datos: tira 25 panes al día; hacer cada uno cuesta $2; un albergue cercano recogería el pan a las 6 p. m. Empieza con un resumen, usa títulos y recomienda una acción con razones."
+     },
+     {
+      "id": "w.g13.p06",
+      "age": "adult",
+      "prompt": "Write a report for a made-up repair company. Facts: 14 of 100 calls need a second visit; most happen because a part is missing; stocking the five most common parts costs $700. Start with a summary, use headings, and recommend one action with reasons.",
+      "promptEs": "Escribe un informe para una empresa de reparaciones inventada. Datos: 14 de cada 100 llamadas necesitan una segunda visita; la mayoría ocurre porque falta una pieza; tener las cinco piezas más comunes cuesta $700. Empieza con un resumen, usa títulos y recomienda una acción con razones."
+     }
+    ]
+   },
+   "planned": [
+    "writing.g13.m2",
+    "writing.g13.m3"
+   ]
+  }
+ ]
+}

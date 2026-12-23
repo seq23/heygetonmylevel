@@ -1,0 +1,1255 @@
+{
+ "spanishStatus": "needs a fluent reader before release",
+ "difficultyNote": "Question difficulty is an author estimate. Passage readability is an estimate from the Flesch-Kincaid grade formula (see check.mjs). Neither has been tried with learners.",
+ "grade": 12,
+ "passages": [
+  {
+   "id": "r.g12.shared.p01",
+   "grade": 12,
+   "audience": "shared",
+   "title": "What the Bank Sign Promises",
+   "kind": "info",
+   "source": "Federal Deposit Insurance Corporation, Understanding Deposit Insurance and Deposit Insurance FAQs, read 23 Dec 2026",
+   "text": "The small sign at a bank teller's window that mentions the FDIC, or Federal Deposit Insurance Corporation, makes a promise that is both stronger and narrower than many customers suppose. If an insured bank should fail, the money that its customers have placed on deposit there is protected up to a limit of $250,000 for each depositor, at each insured bank, and in each category of ownership.\nEvery part of that last phrase carries weight. Because the limit applies to each bank separately, a person who has $200,000 in one insured bank and $200,000 in a second, unrelated insured bank is fully protected at both of them; but because accounts of the same ownership category at the same bank are added together, a person who divides $400,000 between a checking account and a savings account in a single bank, both of them in her name alone, has not thereby doubled her protection. In that case $150,000 of her money would lie beyond the limit.\nThe promise also depends on what the money has been used to buy. Checking accounts, savings accounts, money market deposit accounts and certificates of deposit are covered. Stocks, bonds, mutual funds, annuities, life insurance policies and crypto assets are not, even when they have been bought at an insured bank, from someone who sits at a desk beneath the sign. The contents of a safe deposit box are also left out, however well the box itself may be locked.\nNone of this protection has to be applied for, since it comes automatically with a deposit account at an insured bank. It does not exist at all, however, unless the bank is insured. For that reason the first question to be asked is not how much is covered but whether this particular bank is.",
+   "questions": [
+    {
+     "id": "r.g12.shared.p01.q1",
+     "skill": "reading.g12.m1.s1",
+     "difficulty": 12,
+     "choices": [
+      {
+       "text": "Using two banks can add protection, but using two accounts of one kind at one bank does not.",
+       "textEs": "Usar dos bancos puede dar más protección, pero usar dos cuentas del mismo tipo en un banco no.",
+       "correct": true
+      },
+      {
+       "text": "Using a checking account is a safer choice than using a savings account when a bank has failed.",
+       "textEs": "Una cuenta de cheques es más segura que una de ahorros cuando un banco quiebra.",
+       "correct": false
+      },
+      {
+       "text": "Dividing money between two banks reduces the total amount that will be protected at each of them.",
+       "textEs": "Dividir el dinero entre dos bancos reduce la cantidad protegida en cada uno.",
+       "correct": false
+      },
+      {
+       "text": "Depositors who have more than $250,000 are not permitted to keep all of it at a single bank.",
+       "textEs": "Quien tiene más de $250,000 no puede guardarlo todo en un solo banco.",
+       "correct": false
+      }
+     ],
+     "question": "What is the main statement of the long sentence that begins \"Because the limit applies to each bank separately\"?",
+     "questionEs": "¿Cuál es la idea principal de la oración larga que empieza \"Because the limit applies to each bank separately\"?",
+     "why": "The sentence sets two cases side by side: separate banks count separately, and like accounts are added together.",
+     "whyEs": "La oración compara dos casos: los bancos cuentan por separado y las cuentas iguales se suman."
+    },
+    {
+     "id": "r.g12.shared.p01.q2",
+     "skill": "reading.g12.m1.s2",
+     "difficulty": 12.3,
+     "choices": [
+      {
+       "text": "The bank that holds it is not insured.",
+       "textEs": "El banco que la tiene no está asegurado.",
+       "correct": true
+      },
+      {
+       "text": "The bank also sells stocks and annuities.",
+       "textEs": "El banco también vende acciones y anualidades.",
+       "correct": false
+      },
+      {
+       "text": "The customer never applied for coverage.",
+       "textEs": "El cliente nunca solicitó la cobertura.",
+       "correct": false
+      },
+      {
+       "text": "The customer has an account elsewhere.",
+       "textEs": "El cliente tiene una cuenta en otro lugar.",
+       "correct": false
+      }
+     ],
+     "question": "Under which condition would a savings account of $10,000 have no FDIC protection?",
+     "questionEs": "¿En qué condición una cuenta de ahorros de $10,000 no tendría protección de la FDIC?",
+     "why": "The last paragraph says that protection does not exist \"unless the bank is insured,\" and that no application is needed.",
+     "whyEs": "El último párrafo dice que no hay protección si el banco no está asegurado, y que no hay que solicitarla."
+    },
+    {
+     "id": "r.g12.shared.p01.q3",
+     "skill": "reading.g12.m1.s3",
+     "difficulty": 12,
+     "choices": [
+      {
+       "text": "A bank's employees are not allowed to sell anything but deposits.",
+       "textEs": "Los empleados de un banco solo pueden vender depósitos.",
+       "correct": false
+      },
+      {
+       "text": "A bank must pay for whatever is lost from a safe deposit box.",
+       "textEs": "Un banco debe pagar lo que se pierda de una caja de seguridad.",
+       "correct": false
+      },
+      {
+       "text": "A bank may sell products that its deposit insurance does not cover.",
+       "textEs": "Un banco puede vender productos que su seguro de depósitos no cubre.",
+       "correct": true
+      },
+      {
+       "text": "A bank's insurance covers products that are bought beneath the sign.",
+       "textEs": "El seguro cubre los productos comprados bajo el letrero.",
+       "correct": false
+      }
+     ],
+     "question": "Which sentence best restates the third paragraph?",
+     "questionEs": "¿Qué oración expresa mejor el tercer párrafo?",
+     "why": "Deposits are covered; investments and box contents are not, wherever they were bought.",
+     "whyEs": "Los depósitos están cubiertos; las inversiones y las cajas no, sin importar dónde se compraron."
+    }
+   ]
+  },
+  {
+   "id": "r.g12.shared.p02",
+   "grade": 12,
+   "audience": "shared",
+   "title": "Instructions for the House",
+   "kind": "doc",
+   "source": "made up",
+   "text": "A woman who is moving abroad leaves a letter for the cousin who will be living in her house:\nThe key sticks. Lift the door a little as you turn it, in the way that you would help an elderly person out of a chair, and it will generally cooperate.\nYou will find that the kitchen faces east, which means that for about forty minutes every morning, from the first week of March until some time in October, the whole room fills up with a light so thick and so yellow that you will stand there with the kettle in your hand and forget what you had come in to do, and I would ask you, if you can manage it, not to be in a hurry during those forty minutes, because I was in a hurry for eleven years and I regret it more than anything that I ever broke.\nDo not shout at the boiler. I have shouted at it, and my mother shouted at it before me, and it has outlived her.\nThere is a mark on the frame of the pantry door, at about the height of your hip, and another a little above it, and then another, and so on up to a point that is higher than either of us can reach without a chair, and beside each of the marks there is a date in my father's handwriting, and beside the last of them there is no date, only a line, because by then my brother was taller than he was and had to do it himself, and was laughing. You may paint the rest of the kitchen any color that you like, but paint around that.\nBins go out on Tuesday. The neighbor on the left is kind, and the neighbor on the right is also kind but will take considerably longer to say so, and if the roof should leak, as it does every second winter, it will leak over the stairs.\nI have not said anything about when I am coming back, and I expect that you have noticed.",
+   "questions": [
+    {
+     "id": "r.g12.shared.p02.q1",
+     "skill": "reading.g12.m2.s1",
+     "difficulty": 12,
+     "choices": [
+      {
+       "text": "technical explanations that only a builder could follow",
+       "textEs": "explicaciones técnicas que solo un constructor entendería",
+       "correct": false
+      },
+      {
+       "text": "angry complaints that are softened by a few polite words",
+       "textEs": "quejas de enojo suavizadas con algunas palabras amables",
+       "correct": false
+      },
+      {
+       "text": "very short instructions mixed with long, flowing memories",
+       "textEs": "instrucciones muy cortas mezcladas con recuerdos largos y fluidos",
+       "correct": true
+      },
+      {
+       "text": "formal, numbered directions with no trace of any feeling",
+       "textEs": "indicaciones formales y numeradas, sin ningún sentimiento",
+       "correct": false
+      }
+     ],
+     "question": "Which description best fits the style of this letter?",
+     "questionEs": "¿Qué descripción corresponde mejor al estilo de esta carta?",
+     "why": "Lines such as \"The key sticks\" sit beside sentences that run on for a whole paragraph.",
+     "whyEs": "Frases como \"The key sticks\" están junto a oraciones de un párrafo entero."
+    },
+    {
+     "id": "r.g12.shared.p02.q2",
+     "skill": "reading.g12.m2.s2",
+     "difficulty": 12.3,
+     "choices": [
+      {
+       "text": "It climbs slowly, as the marks do, through years of a family's life.",
+       "textEs": "Sube despacio, como las marcas, por los años de una familia.",
+       "correct": true
+      },
+      {
+       "text": "It confuses the reader, so that the marks appear to be a mistake.",
+       "textEs": "Confunde al lector, y las marcas parecen un error.",
+       "correct": false
+      },
+      {
+       "text": "It sounds like an order, so that the cousin will be afraid to paint.",
+       "textEs": "Suena como una orden, para que dé miedo pintar.",
+       "correct": false
+      },
+      {
+       "text": "It hurries the reader, so that the subject can quickly be changed.",
+       "textEs": "Apura al lector para cambiar pronto de tema.",
+       "correct": false
+      }
+     ],
+     "question": "The sentence about the marks on the door frame keeps adding \"and another,\" \"and beside,\" \"and then.\" What is the effect?",
+     "questionEs": "La oración sobre las marcas de la puerta va añadiendo \"and another\", \"and beside\", \"and then\". ¿Cuál es el efecto?",
+     "why": "The rhythm imitates a child's growth, mark by mark, until the brother is taller than their father.",
+     "whyEs": "El ritmo imita el crecimiento, marca por marca, hasta que el hermano es más alto que el padre."
+    },
+    {
+     "id": "r.g12.shared.p02.q3",
+     "skill": "reading.g12.m2.s3",
+     "difficulty": 12.3,
+     "choices": [
+      {
+       "text": "Practical notes let her confess her love for the house indirectly.",
+       "textEs": "Las notas prácticas le permiten confesar de manera indirecta su amor por la casa.",
+       "correct": true
+      },
+      {
+       "text": "Long sentences let her hide the fact that the house is dangerous.",
+       "textEs": "Las oraciones largas le permiten ocultar que la casa es peligrosa.",
+       "correct": false
+      },
+      {
+       "text": "Long sentences let her warn the cousin that he will soon be asked to leave.",
+       "textEs": "Las oraciones largas le permiten avisar que pronto habrá que irse.",
+       "correct": false
+      },
+      {
+       "text": "Practical notes let her prove that the house is worth more money.",
+       "textEs": "Las notas prácticas le permiten probar que la casa vale más.",
+       "correct": false
+      }
+     ],
+     "question": "How does the writer's style help her to do more than give instructions?",
+     "questionEs": "¿Cómo ayuda el estilo de la autora a hacer algo más que dar instrucciones?",
+     "why": "Each household detail opens into a memory, and the end admits what she has avoided saying.",
+     "whyEs": "Cada detalle de la casa se abre a un recuerdo, y el final admite lo que ha evitado decir."
+    }
+   ]
+  },
+  {
+   "id": "r.g12.shared.p03",
+   "grade": 12,
+   "audience": "shared",
+   "title": "The Breakfast Headline",
+   "kind": "doc",
+   "source": "made up",
+   "text": "From a weekly column in which a statistician examines the news:\n\"Eating breakfast raises grades,\" announced a headline that was forwarded to me by no fewer than nine readers last week, several of whom had already begun setting their alarm clocks. The study behind it, which was carried out in a single suburban school district, is more modest than the headline, and considerably more interesting.\nThe researchers asked 1,140 students between the ages of fourteen and seventeen to report how many days a week they usually ate breakfast, and they then compared the answers with the students' grades. Those who said that they ate breakfast at least five days a week had an average that was about a third of a letter grade higher than that of the students who said that they rarely ate it. That is a real difference, and in a group of that size it is unlikely to be an accident.\nWhat the difference means, however, is another question. No student was assigned to eat breakfast or to go without it; the researchers simply observed what the students were already doing. It is entirely possible that breakfast improves concentration. It is also possible that students who have a regular breakfast tend to live in households in which somebody is at home in the morning, in which there is enough money for groceries, and in which people go to bed at a reasonable hour, and that any of these things, rather than the toast, accounts for the higher grades.\nThe authors themselves say as much on the last page of their report, where they write that their results \"cannot establish a causal effect\" and recommend an experiment. The headline writer, I suspect, did not get as far as the last page. My advice to the nine readers is to eat breakfast if they are hungry, and to be suspicious of any headline that contains a verb as confident as \"raises.\"",
+   "questions": [
+    {
+     "id": "r.g12.shared.p03.q1",
+     "skill": "reading.g12.m3.s1",
+     "difficulty": 12,
+     "choices": [
+      {
+       "text": "Students who got higher grades were given breakfast as a reward.",
+       "textEs": "A quienes tenían mejores notas les daban desayuno como premio.",
+       "correct": false
+      },
+      {
+       "text": "Students who reported eating breakfast often also had higher grades.",
+       "textEs": "Quienes dijeron desayunar seguido también tenían mejores notas.",
+       "correct": true
+      },
+      {
+       "text": "Students who were told to eat breakfast went on to get higher grades.",
+       "textEs": "A quienes se les pidió desayunar luego les subieron las notas.",
+       "correct": false
+      },
+      {
+       "text": "Students who skipped breakfast lost the ability to concentrate.",
+       "textEs": "Quienes no desayunaban perdían la capacidad de concentrarse.",
+       "correct": false
+      }
+     ],
+     "question": "What did the study actually find?",
+     "questionEs": "¿Qué encontró realmente el estudio?",
+     "why": "The researchers observed habits and compared them with grades; nobody was assigned to eat.",
+     "whyEs": "Observaron hábitos y los compararon con las notas; a nadie se le asignó desayunar."
+    },
+    {
+     "id": "r.g12.shared.p03.q2",
+     "skill": "reading.g12.m3.s2",
+     "difficulty": 12.3,
+     "choices": [
+      {
+       "text": "Students with breakfast may have had more money at home as well.",
+       "textEs": "Quienes desayunaban quizá también tenían más dinero en casa.",
+       "correct": false
+      },
+      {
+       "text": "Students were not assigned to eat breakfast or to go without it.",
+       "textEs": "A los estudiantes no se les asignó desayunar o no.",
+       "correct": false
+      },
+      {
+       "text": "The authors could not establish that breakfast caused anything.",
+       "textEs": "Los autores no pudieron establecer que el desayuno causara algo.",
+       "correct": false
+      },
+      {
+       "text": "Students may not have reported their eating habits accurately.",
+       "textEs": "Los estudiantes quizá no informaron bien lo que comían.",
+       "correct": true
+      }
+     ],
+     "question": "Which limit of the study is NOT mentioned in the column but follows from its description?",
+     "questionEs": "¿Qué límite del estudio NO menciona la columna, pero se deduce de su descripción?",
+     "why": "The data came from what students said about themselves; the other three limits are all discussed.",
+     "whyEs": "Los datos vienen de lo que dijeron los estudiantes; los otros tres límites sí se comentan."
+    },
+    {
+     "id": "r.g12.shared.p03.q3",
+     "skill": "reading.g12.m3.s3",
+     "difficulty": 12,
+     "choices": [
+      {
+       "text": "It was copied from the last page of the report itself.",
+       "textEs": "Se copió de la última página del informe.",
+       "correct": false
+      },
+      {
+       "text": "It suggests that the students had been awake too early.",
+       "textEs": "Sugiere que los estudiantes madrugaron demasiado.",
+       "correct": false
+      },
+      {
+       "text": "It makes a large difference in grades sound too small.",
+       "textEs": "Hace que una gran diferencia parezca pequeña.",
+       "correct": false
+      },
+      {
+       "text": "It claims a cause where only a connection was found.",
+       "textEs": "Afirma una causa donde solo se halló una relación.",
+       "correct": true
+      }
+     ],
+     "question": "Why does the writer object to the verb \"raises\"?",
+     "questionEs": "¿Por qué el autor critica el verbo \"raises\"?",
+     "why": "\"Raises\" says that breakfast produced the grades, which the study could not show.",
+     "whyEs": "\"Raises\" dice que el desayuno produjo las notas, y el estudio no podía mostrarlo."
+    }
+   ]
+  },
+  {
+   "id": "r.g12.shared.p04",
+   "grade": 12,
+   "audience": "shared",
+   "title": "The Water at Tamarack Lane",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Two sources of information about private wells on a rural road:\nSource 1. From a county health department notice, dated 6 June\nIn response to inquiries from residents, the department tested the water of twelve private wells on Tamarack Lane between 20 and 24 May. Nitrate, a substance that can enter groundwater from fertilizer and from septic systems, was detected in all twelve of the wells, but in eleven of them the concentration was below the safety limit that is applied to public water supplies. The remaining well, which is the shallowest of the group, exceeded the limit by a small margin, and its owner has been advised not to use the water for preparing infant formula. The department notes that nitrate levels are liable to change with the season, and that a single test describes only the particular day on which the sample was collected.\nSource 2. From a post on a neighborhood message board, dated 19 July\nAfter thirty-one years of living on Tamarack Lane, I am telling you that the water is not what it was, and that ever since the enormous farm across the creek changed hands two years ago, ours has had a flat, metallic taste after every heavy rain, which three other families have independently described to me in precisely the same words. We bought one of those testing kits that they sell at the hardware store, and on the second of July, two days after the storm, the strip turned the color that is supposed to indicate a high reading. I am not a scientist, and I do not pretend to be one, but the county carried out its tests in May, when it had not rained for three weeks, and nobody from the county has been back since.",
+   "questions": [
+    {
+     "id": "r.g12.shared.p04.q1",
+     "skill": "reading.g12.m4.s1",
+     "difficulty": 12.3,
+     "choices": [
+      {
+       "text": "Water from the shallowest of the wells is now the safest on the road.",
+       "textEs": "El agua del pozo menos profundo es ahora la más segura.",
+       "correct": false
+      },
+      {
+       "text": "Water that tested well in dry weather may be worse after heavy rain.",
+       "textEs": "El agua que salió bien en tiempo seco puede empeorar después de lluvias fuertes.",
+       "correct": true
+      },
+      {
+       "text": "The county's tests were carried out by people who had not been trained.",
+       "textEs": "Las pruebas del condado las hizo gente sin preparación.",
+       "correct": false
+      },
+      {
+       "text": "The new owners of the farm have stopped using any kind of fertilizer.",
+       "textEs": "Los nuevos dueños de la granja dejaron de usar fertilizante.",
+       "correct": false
+      }
+     ],
+     "question": "What do the two sources suggest when they are read together?",
+     "questionEs": "¿Qué sugieren las dos fuentes cuando se leen juntas?",
+     "why": "The county warns that levels change; the neighbor's strip and the taste both point to the days after a storm.",
+     "whyEs": "El condado advierte que los niveles cambian; la tira y el sabor señalan los días después de la tormenta."
+    },
+    {
+     "id": "r.g12.shared.p04.q2",
+     "skill": "reading.g12.m4.s2",
+     "difficulty": 12,
+     "choices": [
+      {
+       "text": "When did the farm across the creek come under new owners?",
+       "textEs": "¿Cuándo cambió de dueños la granja al otro lado del arroyo?",
+       "correct": false
+      },
+      {
+       "text": "What do families notice about the water after a storm?",
+       "textEs": "¿Qué notan las familias en el agua después de una tormenta?",
+       "correct": false
+      },
+      {
+       "text": "How much nitrate was in the twelve wells in late May?",
+       "textEs": "¿Cuánto nitrato había en los doce pozos a fines de mayo?",
+       "correct": true
+      },
+      {
+       "text": "How has the taste of the water changed over the years?",
+       "textEs": "¿Cómo ha cambiado el sabor del agua con los años?",
+       "correct": false
+      }
+     ],
+     "question": "For which question is Source 1 clearly the more reliable of the two?",
+     "questionEs": "¿Para qué pregunta es claramente más confiable la Fuente 1?",
+     "why": "The department measured the wells directly; the other questions depend on what residents have observed.",
+     "whyEs": "El departamento midió los pozos; las otras preguntas dependen de lo que han visto los vecinos."
+    },
+    {
+     "id": "r.g12.shared.p04.q3",
+     "skill": "reading.g12.m4.s3",
+     "difficulty": 12.3,
+     "choices": [
+      {
+       "text": "whether the neighbor's own test took place after a storm",
+       "textEs": "si la prueba del vecino fue después de una tormenta",
+       "correct": false
+      },
+      {
+       "text": "whether any of the twelve wells exceeded the limit in May",
+       "textEs": "si alguno de los doce pozos superó el límite en mayo",
+       "correct": false
+      },
+      {
+       "text": "whether the farm is responsible for the change in the water",
+       "textEs": "si la granja es responsable del cambio en el agua",
+       "correct": true
+      },
+      {
+       "text": "whether nitrate levels can be different in other seasons",
+       "textEs": "si los niveles de nitrato pueden variar en otras épocas",
+       "correct": false
+      }
+     ],
+     "question": "What remains unknown after both of the sources have been read?",
+     "questionEs": "¿Qué queda sin saberse después de leer las dos fuentes?",
+     "why": "The timing makes the neighbor suspicious, but no source has traced where the nitrate comes from.",
+     "whyEs": "El momento le causa sospechas, pero ninguna fuente ha averiguado de dónde viene el nitrato."
+    }
+   ]
+  },
+  {
+   "id": "r.g12.shared.p05",
+   "grade": 12,
+   "audience": "shared",
+   "title": "Clause Fourteen",
+   "kind": "doc",
+   "source": "made up",
+   "text": "From an apartment lease, with a note from a tenants' advice office:\n14. Early Termination. The Tenant may end this Lease before the final day of its term only if the Tenant (a) gives the Landlord written notice not less than sixty days before the date on which the Tenant intends to leave, and (b) pays to the Landlord, no later than that date, a fee equal to one month's rent; provided, however, that no fee shall be owed if the Landlord, having made reasonable efforts to do so, enters into a lease with a new tenant that begins within thirty days after the Tenant's departure, in which event any fee that has already been paid shall be returned to the Tenant within fourteen days. Nothing in this clause relieves the Tenant of responsibility for rent that falls due before the date of departure, or for damage to the apartment beyond ordinary wear.\nNote from the advice office:\nClients frequently bring us this clause with a question that begins, \"So can I leave or not?\" The answer is that you can, but that the clause contains two duties which are easily mistaken for alternatives. Giving notice does not excuse you from the fee, and paying the fee does not excuse you from giving notice, because the two are joined by the word \"and.\" What may excuse you from the fee is an event that you do not control, namely the arrival of a new tenant soon enough after you have gone, although there is nothing to prevent you from helping it along by recommending the apartment to somebody you know.\nObserve also that the notice must be written. A conversation on the stairs, however friendly it may have been, is not a notice, and a landlord who nodded pleasantly in March is under no obligation to remember it in May.",
+   "questions": [
+    {
+     "id": "r.g12.shared.p05.q1",
+     "skill": "reading.g12.m1.s1",
+     "difficulty": 12,
+     "choices": [
+      {
+       "text": "A tenant may leave early by giving notice or paying a fee, whichever is more convenient.",
+       "textEs": "El inquilino puede irse antes si avisa o paga un cargo, lo que más le convenga.",
+       "correct": false
+      },
+      {
+       "text": "A landlord may keep the tenant's fee whenever a new tenant has moved into the apartment.",
+       "textEs": "El propietario puede quedarse con el cargo cuando llega un nuevo inquilino.",
+       "correct": false
+      },
+      {
+       "text": "A tenant may leave early by giving notice and paying a fee, which is sometimes returned.",
+       "textEs": "El inquilino puede irse antes si avisa y paga un cargo, que a veces se devuelve.",
+       "correct": true
+      },
+      {
+       "text": "A landlord may end the lease early by giving the tenant sixty days and one month's rent.",
+       "textEs": "El propietario puede terminar el contrato si da sesenta días y un mes de renta.",
+       "correct": false
+      }
+     ],
+     "question": "Stripped of its details, what does the first sentence of Clause 14 say?",
+     "questionEs": "Sin los detalles, ¿qué dice la primera oración de la cláusula 14?",
+     "why": "The core is \"may end this Lease ... only if\" both duties are met, with an exception for the fee.",
+     "whyEs": "Lo central es que puede terminarlo solo si cumple los dos deberes, con una excepción para el cargo."
+    },
+    {
+     "id": "r.g12.shared.p05.q2",
+     "skill": "reading.g12.m1.s2",
+     "difficulty": 12.3,
+     "choices": [
+      {
+       "text": "He must pay rent for the twenty empty days.",
+       "textEs": "Él debe pagar la renta de los veinte días vacíos.",
+       "correct": false
+      },
+      {
+       "text": "He must send a second notice to get the fee.",
+       "textEs": "Él debe enviar otro aviso para recibir el cargo.",
+       "correct": false
+      },
+      {
+       "text": "The landlord may keep the fee he has paid.",
+       "textEs": "El propietario puede quedarse con el cargo.",
+       "correct": false
+      },
+      {
+       "text": "The landlord must return the fee to him.",
+       "textEs": "El propietario debe devolverle el cargo.",
+       "correct": true
+      }
+     ],
+     "question": "Mr. Adeyemi gave written notice seventy days ahead and paid the fee. A new tenant's lease began twenty days after he left. What does the clause require?",
+     "questionEs": "El señor Adeyemi avisó por escrito con setenta días y pagó el cargo. El contrato de un nuevo inquilino empezó veinte días después de que se fue. ¿Qué exige la cláusula?",
+     "why": "The new lease began within thirty days, so no fee is owed and it goes back within fourteen days.",
+     "whyEs": "El nuevo contrato empezó antes de treinta días, así que no debe el cargo y se le devuelve en catorce días."
+    },
+    {
+     "id": "r.g12.shared.p05.q3",
+     "skill": "reading.g12.m1.s3",
+     "difficulty": 12,
+     "choices": [
+      {
+       "text": "A landlord who is friendly in the spring will be less so in summer.",
+       "textEs": "Un propietario amable en primavera lo será menos en verano.",
+       "correct": false
+      },
+      {
+       "text": "Notice that is given in March will expire before the end of May.",
+       "textEs": "Un aviso dado en marzo vence antes de fines de mayo.",
+       "correct": false
+      },
+      {
+       "text": "Telling the landlord in person does not count, so put it in writing.",
+       "textEs": "Decírselo en persona al propietario no cuenta; hay que ponerlo por escrito.",
+       "correct": true
+      },
+      {
+       "text": "A tenant should avoid discussing the lease with other neighbors.",
+       "textEs": "El inquilino no debe hablar del contrato con los vecinos.",
+       "correct": false
+      }
+     ],
+     "question": "Which sentence restates the final paragraph of the note?",
+     "questionEs": "¿Qué oración expresa el último párrafo de la nota?",
+     "why": "The clause demands written notice, and a spoken agreement may simply be forgotten.",
+     "whyEs": "La cláusula exige aviso escrito, y un acuerdo hablado puede olvidarse."
+    }
+   ]
+  },
+  {
+   "id": "r.g12.shared.p06",
+   "grade": 12,
+   "audience": "shared",
+   "title": "For My Uncle, Who Repaired Clocks",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Remarks that were made at a memorial service:\nMy uncle Bernard did not like speeches. He did not like long ones, he did not like short ones, and he particularly did not like the ones that are delivered at funerals, which he said were always about somebody else, and so I will try this morning to tell you about him, and not about somebody else.\nHe repaired clocks. He repaired them for sixty-one years at the same bench, beneath the same lamp, in the same brown coat, and when a customer asked him how long a job was going to take, he would say that it would take until it was right, and when the customer asked him what it was going to cost, he would say that it would cost less than they were afraid of, and so far as I have been able to discover he was never once wrong about either. He was wrong about a good many other things: he was wrong about computers, he was wrong about my first husband, whom he liked, and he was wrong about my second, whom he did not, and who is sitting in the front row this morning wearing Bernard's watch.\nHe could not say that he was fond of you, any more than he could have sung it. What he could do, and what he did, for every person in this room, was to notice that your clock was slow, and he would notice it from the doorway, before he had taken off his hat, and he would say nothing, and at some point in the course of the evening you would look up and he would be standing on a chair with the back of it open, listening.\nOn Thursday, when the family went to the shop, there were forty-three clocks on the wall, and every one of them was right, and we stood there among them in our coats, not knowing what we ought to do. And then it was noon.",
+   "questions": [
+    {
+     "id": "r.g12.shared.p06.q1",
+     "skill": "reading.g12.m2.s1",
+     "difficulty": 12,
+     "choices": [
+      {
+       "text": "She repeats plain phrases, changing a little each time.",
+       "textEs": "Repite frases sencillas y cambia un poco cada vez.",
+       "correct": true
+      },
+      {
+       "text": "She prefers rare words, explaining each as she goes.",
+       "textEs": "Prefiere palabras raras y las explica.",
+       "correct": false
+      },
+      {
+       "text": "She quotes famous authors, naming the book each time.",
+       "textEs": "Cita a autores famosos y nombra cada libro.",
+       "correct": false
+      },
+      {
+       "text": "She asks many questions, answering none of them.",
+       "textEs": "Hace muchas preguntas y no contesta ninguna.",
+       "correct": false
+      }
+     ],
+     "question": "What is most noticeable about the way in which the speaker builds her sentences?",
+     "questionEs": "¿Qué es lo más notable en la manera en que la oradora construye sus oraciones?",
+     "why": "Examples are \"he did not like,\" \"the same\" and \"he was wrong about,\" said again and again.",
+     "whyEs": "Ejemplos: \"he did not like\", \"the same\" y \"he was wrong about\", dichos una y otra vez."
+    },
+    {
+     "id": "r.g12.shared.p06.q2",
+     "skill": "reading.g12.m2.s2",
+     "difficulty": 12.3,
+     "choices": [
+      {
+       "text": "Listeners imagine for themselves all of the clocks striking at once.",
+       "textEs": "Quienes oyen se imaginan todos los relojes sonando a la vez.",
+       "correct": true
+      },
+      {
+       "text": "Listeners are reminded that one of the clocks was not telling the time.",
+       "textEs": "Se les recuerda que uno de los relojes no daba la hora.",
+       "correct": false
+      },
+      {
+       "text": "Listeners understand that the service has gone on for much too long.",
+       "textEs": "Quienes oyen entienden que la ceremonia ha durado demasiado.",
+       "correct": false
+      },
+      {
+       "text": "Listeners are told exactly how the family felt when it heard the news.",
+       "textEs": "Se les dice exactamente lo que sintió la familia con la noticia.",
+       "correct": false
+      }
+     ],
+     "question": "What is the effect of ending the speech with the short sentence \"And then it was noon\"?",
+     "questionEs": "¿Qué efecto tiene terminar el discurso con la oración corta \"And then it was noon\"?",
+     "why": "She stops before the sound, and forty-three correct clocks supply the rest.",
+     "whyEs": "Se detiene antes del sonido, y cuarenta y tres relojes exactos ponen lo demás."
+    },
+    {
+     "id": "r.g12.shared.p06.q3",
+     "skill": "reading.g12.m2.s3",
+     "difficulty": 12.3,
+     "choices": [
+      {
+       "text": "It persuades the audience to bring their clocks to the shop.",
+       "textEs": "Convence al público de llevar sus relojes al taller.",
+       "correct": false
+      },
+      {
+       "text": "It keeps the audience from learning about her uncle's mistakes.",
+       "textEs": "Evita que el público se entere de los errores de su tío.",
+       "correct": false
+      },
+      {
+       "text": "It honors a man who showed his love in acts and not in words.",
+       "textEs": "Honra a un hombre que mostraba su cariño con actos y no con palabras.",
+       "correct": true
+      },
+      {
+       "text": "It shows that she was not well acquainted with her uncle.",
+       "textEs": "Muestra que no conocía bien a su tío.",
+       "correct": false
+      }
+     ],
+     "question": "Why is this plain, restrained style suited to the speaker's purpose?",
+     "questionEs": "¿Por qué este estilo sencillo y contenido conviene al propósito de la oradora?",
+     "why": "He \"could not say that he was fond of you,\" so she lets the details say it for both of them.",
+     "whyEs": "Él no podía decir que te quería, así que ella deja que lo digan los detalles."
+    }
+   ]
+  },
+  {
+   "id": "r.g12.shared.p07",
+   "grade": 12,
+   "audience": "shared",
+   "title": "A Garden a Day",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Summary of a study, with a comment from an independent reviewer:\nSummary\nTo investigate whether gardening lowers blood pressure, researchers recruited sixty-four adults, all of whom were between the ages of fifty and seventy and had slightly raised blood pressure, through a notice in the newsletter of a gardening club. Half of them, chosen by lot, were provided with a small plot and were asked to work in it for thirty minutes a day over a period of eight weeks, while the other half were asked to continue with their ordinary routines. At the end of the eight weeks, the average blood pressure of the gardeners had fallen by six points, and that of the others had fallen by one. The authors conclude that \"daily gardening should be recommended to all adults as a replacement for medication.\"\nReviewer's comment\nThere is a good deal to admire here. Because the participants were divided by lot, the two groups were probably similar at the beginning, and I am willing to believe that something about those thirty minutes was responsible for most of the difference between them. I am less certain that the something was gardening, since the gardeners were also outdoors, were moving, and were perfectly well aware that they were being studied, and an equally long walk might have served just as well.\nMy principal objection is to the final sentence. The participants were volunteers from a gardening club, not one of whom was younger than fifty; nobody in the study was asked to discontinue a medicine; and eight weeks is a very short time in the history of a condition that generally lasts for decades. What the authors have demonstrated is that gardening may help some people while they are doing it, which is certainly worth knowing, and which is a very long way from what they have said.",
+   "questions": [
+    {
+     "id": "r.g12.shared.p07.q1",
+     "skill": "reading.g12.m3.s1",
+     "difficulty": 12.3,
+     "choices": [
+      {
+       "text": "Chance, and not personal choice, decided who would garden.",
+       "textEs": "El azar, y no la elección personal, decidió quién cuidaría un jardín.",
+       "correct": true
+      },
+      {
+       "text": "The researchers measured blood pressure for eight full weeks.",
+       "textEs": "Los investigadores midieron la presión durante ocho semanas.",
+       "correct": false
+      },
+      {
+       "text": "The gardeners were aware that somebody was studying them.",
+       "textEs": "Los jardineros sabían que alguien los estudiaba.",
+       "correct": false
+      },
+      {
+       "text": "Every person in the study was a member of a gardening club.",
+       "textEs": "Todas las personas del estudio eran de un club de jardinería.",
+       "correct": false
+      }
+     ],
+     "question": "Why is this study better able to show cause than a study that merely compared gardeners with people who do not garden?",
+     "questionEs": "¿Por qué este estudio puede mostrar mejor una causa que uno que solo comparara a quienes cuidan un jardín con quienes no?",
+     "why": "Dividing people by lot makes the groups alike, so other differences are less likely to explain the result.",
+     "whyEs": "Dividir al azar hace parecidos a los grupos, y es menos probable que otras diferencias expliquen el resultado."
+    },
+    {
+     "id": "r.g12.shared.p07.q2",
+     "skill": "reading.g12.m3.s2",
+     "difficulty": 12,
+     "choices": [
+      {
+       "text": "They had stopped taking their medicines.",
+       "textEs": "Habían dejado de tomar sus medicinas.",
+       "correct": false
+      },
+      {
+       "text": "They were divided into unequal groups.",
+       "textEs": "Los dividieron en grupos desiguales.",
+       "correct": false
+      },
+      {
+       "text": "They may not represent adults in general.",
+       "textEs": "Quizá no representan a los adultos en general.",
+       "correct": true
+      },
+      {
+       "text": "They did not garden for as long as asked.",
+       "textEs": "No trabajaron en el jardín el tiempo pedido.",
+       "correct": false
+      }
+     ],
+     "question": "Which limit does the reviewer see in the people who were chosen?",
+     "questionEs": "¿Qué límite ve la persona que revisa en quienes participaron?",
+     "why": "They were club volunteers aged fifty to seventy, yet the authors speak of \"all adults.\"",
+     "whyEs": "Eran voluntarios de un club, de cincuenta a setenta años, pero los autores hablan de todos los adultos."
+    },
+    {
+     "id": "r.g12.shared.p07.q3",
+     "skill": "reading.g12.m3.s3",
+     "difficulty": 12.3,
+     "choices": [
+      {
+       "text": "that gardening was followed by lower blood pressure",
+       "textEs": "que después de la jardinería bajó la presión",
+       "correct": false
+      },
+      {
+       "text": "that the gardeners' result differed from the others'",
+       "textEs": "que el resultado de los jardineros fue distinto",
+       "correct": false
+      },
+      {
+       "text": "that gardening can take the place of medication",
+       "textEs": "que la jardinería puede reemplazar los medicamentos",
+       "correct": true
+      },
+      {
+       "text": "that some of the adults had raised blood pressure",
+       "textEs": "que algunos adultos tenían la presión alta",
+       "correct": false
+      }
+     ],
+     "question": "Which part of the authors' conclusion has no support at all in what they did?",
+     "questionEs": "¿Qué parte de la conclusión de los autores no tiene ningún apoyo en lo que hicieron?",
+     "why": "Nobody was asked to stop a medicine, so the study never compared gardening with medication.",
+     "whyEs": "A nadie se le pidió dejar un medicamento, así que nunca se compararon."
+    }
+   ]
+  },
+  {
+   "id": "r.g12.shared.p08",
+   "grade": 12,
+   "audience": "shared",
+   "title": "Shade on Alder Avenue",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Two sources that were given to a city's committee on trees:\nSource 1. From a report by the city's parks department\nIn the spring of last year, one hundred and sixty young maples were planted along the eastern half of Alder Avenue, at a cost of $310 for each tree, including the first year of watering. Temperature sensors were attached to lampposts along the whole length of the avenue. During July and August, the average afternoon reading on the planted half was only 0.4 degrees lower than that on the unplanted half, a difference that is within the margin of error of the sensors. The department wishes to point out that the trees were at that time approximately nine feet tall, that they are expected to reach a height of forty feet in about twenty years, and that nineteen of them have died.\nSource 2. From a study by a university in the same region\nWe compared forty residential streets, all of them similar in width, in traffic and in the age of their buildings, but different in the amount of shade that was provided by mature trees, which we defined as trees of thirty feet or more. On summer afternoons, those streets on which mature trees shaded at least half of the pavement were on average 5 degrees cooler than those with little or no shade. We found no measurable benefit on streets where the trees were numerous but small. Because we did not observe any street over a period of years, we are unable to say how rapidly the benefit appears as young trees grow, or how many of the trees that are planted will survive for long enough to provide it.",
+   "questions": [
+    {
+     "id": "r.g12.shared.p08.q1",
+     "skill": "reading.g12.m4.s1",
+     "difficulty": 12.3,
+     "choices": [
+      {
+       "text": "The trees on Alder Avenue are of a kind that gives little shade.",
+       "textEs": "Los árboles de Alder Avenue son de un tipo que da poca sombra.",
+       "correct": false
+      },
+      {
+       "text": "The buildings on Alder Avenue are much older than on most streets.",
+       "textEs": "Los edificios de Alder Avenue son mucho más antiguos.",
+       "correct": false
+      },
+      {
+       "text": "The sensors on Alder Avenue were placed on the wrong lampposts.",
+       "textEs": "Los sensores de Alder Avenue se pusieron en postes equivocados.",
+       "correct": false
+      },
+      {
+       "text": "The trees on Alder Avenue are still too small to cool a street.",
+       "textEs": "Los árboles de Alder Avenue todavía son muy pequeños para enfriar una calle.",
+       "correct": true
+      }
+     ],
+     "question": "How does Source 2 help to explain the disappointing result in Source 1?",
+     "questionEs": "¿Cómo ayuda la Fuente 2 a explicar el resultado decepcionante de la Fuente 1?",
+     "why": "They were nine feet tall, and Source 2 found no benefit from small trees, however many there were.",
+     "whyEs": "Medían nueve pies, y la Fuente 2 no halló beneficio con árboles pequeños, aunque fueran muchos."
+    },
+    {
+     "id": "r.g12.shared.p08.q2",
+     "skill": "reading.g12.m4.s2",
+     "difficulty": 12,
+     "choices": [
+      {
+       "text": "Are streets with more shade generally cooler?",
+       "textEs": "¿Son más frescas las calles con más sombra?",
+       "correct": false
+      },
+      {
+       "text": "How tall is a tree that is considered mature?",
+       "textEs": "¿Qué altura tiene un árbol considerado maduro?",
+       "correct": false
+      },
+      {
+       "text": "How much can mature trees cool a city street?",
+       "textEs": "¿Cuánto pueden enfriar una calle los árboles maduros?",
+       "correct": false
+      },
+      {
+       "text": "What does it cost to plant one of these trees?",
+       "textEs": "¿Cuánto cuesta plantar uno de estos árboles?",
+       "correct": true
+      }
+     ],
+     "question": "Which question can be answered better with Source 1 than with Source 2?",
+     "questionEs": "¿Qué pregunta se contesta mejor con la Fuente 1 que con la Fuente 2?",
+     "why": "Only the parks department reports a price: $310 for each tree.",
+     "whyEs": "Solo el departamento de parques da un precio: $310 por árbol."
+    },
+    {
+     "id": "r.g12.shared.p08.q3",
+     "skill": "reading.g12.m4.s3",
+     "difficulty": 12.3,
+     "choices": [
+      {
+       "text": "whether any of the maples have died since the time of their planting",
+       "textEs": "si ha muerto alguno de los arces desde que se plantaron",
+       "correct": false
+      },
+      {
+       "text": "whether large trees are connected with cooler streets in the region",
+       "textEs": "si los árboles grandes se relacionan con calles más frescas en la región",
+       "correct": false
+      },
+      {
+       "text": "how many years must pass before the maples make a real difference",
+       "textEs": "cuántos años deben pasar para que los arces hagan una diferencia real",
+       "correct": true
+      },
+      {
+       "text": "how much cooler the planted half of the avenue was during last summer",
+       "textEs": "cuánto más fresca estuvo la mitad plantada el verano pasado",
+       "correct": false
+      }
+     ],
+     "question": "Which matter should the committee treat as still unknown?",
+     "questionEs": "¿Qué asunto debe considerar el comité como todavía desconocido?",
+     "why": "Source 2 says that it cannot tell how rapidly the benefit appears, and Source 1 covers a single summer.",
+     "whyEs": "La Fuente 2 no puede decir qué tan rápido aparece el beneficio, y la Fuente 1 cubre un solo verano."
+    }
+   ]
+  },
+  {
+   "id": "r.g12.shared.p09",
+   "grade": 12,
+   "audience": "shared",
+   "title": "On Keeping a Promise That Has Gone Bad",
+   "kind": "doc",
+   "source": "made up",
+   "text": "From an essay in a collection for general readers:\nIt is commonly supposed that a promise binds us because of the good that will come of our keeping it, so that once the good has disappeared the promise disappears along with it, as the smoke goes when the fire is out. I believe that this is mistaken, although it is mistaken in a way that takes some trouble to see.\nSuppose that I have promised to visit an elderly acquaintance on Sunday, and that by Sunday it has become plain that neither of us would especially enjoy the visit. If promises were nothing more than predictions about what will turn out to be pleasant, I should be free to stay at home. But what I gave my acquaintance on the day that I made the promise was not a forecast; it was a kind of authority over a small piece of my future, which she was thereafter entitled to rely upon in arranging her own, and which only she, and not I, has the power to hand back. That is why it makes perfect sense for me to telephone and to ask whether she would mind, and why it makes no sense for me to release myself and to inform her afterward that the matter has been considered.\nI do not mean that every promise must be kept, whatever the cost. A promise that was obtained by deceiving me never bound me at all, and one that can be kept only by doing a serious wrong to some third person must give way, though even then I shall owe an explanation, and perhaps something more, to the person who was counting on me. What I deny is only that my own inconvenience, or my having thought of something better to do, belongs on that list of exceptions. If it did, there would be nothing left for the word \"promise\" to mean.",
+   "questions": [
+    {
+     "id": "r.g12.shared.p09.q1",
+     "skill": "reading.g12.m1.s1",
+     "difficulty": 12.3,
+     "choices": [
+      {
+       "text": "A promise gives each person an equal power to change the arrangement.",
+       "textEs": "Una promesa da a cada persona el mismo poder de cambiar el acuerdo.",
+       "correct": false
+      },
+      {
+       "text": "A promise about the future cannot be relied upon by anybody at all.",
+       "textEs": "Nadie puede confiar en una promesa sobre el futuro.",
+       "correct": false
+      },
+      {
+       "text": "A promise gives the other person a right that only she can give up.",
+       "textEs": "Una promesa le da a la otra persona un derecho que solo ella puede devolver.",
+       "correct": true
+      },
+      {
+       "text": "A promise is a guess about whether two people will enjoy themselves.",
+       "textEs": "Una promesa es una suposición sobre si dos personas la pasarán bien.",
+       "correct": false
+      }
+     ],
+     "question": "What is the central claim of the sentence that begins \"But what I gave my acquaintance\"?",
+     "questionEs": "¿Cuál es la afirmación central de la oración que empieza \"But what I gave my acquaintance\"?",
+     "why": "The sentence calls it \"a kind of authority\" that \"only she, and not I\" can hand back.",
+     "whyEs": "La oración la llama una autoridad que solo ella puede devolver."
+    },
+    {
+     "id": "r.g12.shared.p09.q2",
+     "skill": "reading.g12.m1.s2",
+     "difficulty": 12.3,
+     "choices": [
+      {
+       "text": "A more enjoyable invitation has arrived since.",
+       "textEs": "Después llegó una invitación más agradable.",
+       "correct": false
+      },
+      {
+       "text": "Neither of the two people is looking forward to it.",
+       "textEs": "Ninguna de las dos personas tiene ganas.",
+       "correct": false
+      },
+      {
+       "text": "Keeping it would seriously harm someone else.",
+       "textEs": "Cumplirla le haría un daño grave a otra persona.",
+       "correct": true
+      },
+      {
+       "text": "Keeping it would be tiring and inconvenient.",
+       "textEs": "Cumplirla sería cansado e incómodo.",
+       "correct": false
+      }
+     ],
+     "question": "According to the last paragraph, in which case would the writer agree that a promise need not be kept?",
+     "questionEs": "Según el último párrafo, ¿en qué caso aceptaría el autor que no hay que cumplir una promesa?",
+     "why": "He allows two exceptions, deceit and serious wrong to a third person, and denies inconvenience.",
+     "whyEs": "Acepta dos excepciones, el engaño y un daño grave a un tercero, y rechaza la incomodidad."
+    },
+    {
+     "id": "r.g12.shared.p09.q3",
+     "skill": "reading.g12.m1.s3",
+     "difficulty": 12,
+     "choices": [
+      {
+       "text": "Many people keep their promises only because they enjoy helping others.",
+       "textEs": "Mucha gente cumple sus promesas solo porque le gusta ayudar.",
+       "correct": false
+      },
+      {
+       "text": "Many think a promise ends once it is no longer useful, but that is wrong.",
+       "textEs": "Muchos creen que una promesa termina cuando ya no es útil, pero es un error.",
+       "correct": true
+      },
+      {
+       "text": "Many think that a promise lasts forever, but it ends when a fire goes out.",
+       "textEs": "Muchos creen que una promesa dura para siempre, pero termina con el fuego.",
+       "correct": false
+      },
+      {
+       "text": "Many people make promises that they do not intend to keep, which is wrong.",
+       "textEs": "Mucha gente hace promesas que no piensa cumplir, y eso está mal.",
+       "correct": false
+      }
+     ],
+     "question": "Which sentence best restates the first paragraph?",
+     "questionEs": "¿Qué oración expresa mejor el primer párrafo?",
+     "why": "The smoke-and-fire comparison describes the common view, and he then says \"this is mistaken.\"",
+     "whyEs": "La comparación con el humo describe la idea común, y luego dice que es un error."
+    }
+   ]
+  },
+  {
+   "id": "r.g12.shared.p10",
+   "grade": 12,
+   "audience": "shared",
+   "title": "Incident Report, North Shaft",
+   "kind": "doc",
+   "source": "made up",
+   "text": "From a novel in the form of documents, set at a coal mine in 1911:\nAt 6:40 on the morning of Tuesday the fourteenth, forty-one men descended the North Shaft. At 9:12 a noise was heard at the surface. At 9:15 the ventilating fan was observed to have stopped. At 9:20 the undersigned was informed.\nIt is the opinion of the undersigned that all of the equipment was in satisfactory condition, although an inspection that had been scheduled for the preceding month was postponed, for reasons of economy, until the spring. A complaint concerning the smell of gas in the lower gallery had been received on the third of the month from one of the men, J. Rhys, and was entered in the book, and on the ninth, the complaint having been repeated, it was entered in the book again. The book is available for examination.\nRescue was attempted at 11:00, at 1:30 and at 4:00, during which time the families were requested to remain behind the rope, and did so without any disturbance, several persons remarking on how quiet it was, considering the number of children. Between 4:00 and midnight seventeen men were brought to the surface, of whom nine are expected to return to work. In accordance with the regulations of the company, wages will be paid to all forty-one men up to and including 9:12.\nThe undersigned wishes to record his appreciation of the conduct of the horses, which were led out by the east tunnel without loss. Lamps are issued to the men by number, and are to be returned by them at the end of each shift; twenty-four lamps have not been returned, and their cost, which would ordinarily be deducted from the wages of the men concerned, has on this occasion, with the approval of the head office, been waived.\nRespectfully submitted by A. Thorne, Superintendent",
+   "questions": [
+    {
+     "id": "r.g12.shared.p10.q1",
+     "skill": "reading.g12.m2.s1",
+     "difficulty": 12,
+     "choices": [
+      {
+       "text": "cold and official, never saying who is to blame",
+       "textEs": "frío y oficial, sin decir quién tiene la culpa",
+       "correct": true
+      },
+      {
+       "text": "warm and personal, with memories of each of the lost men",
+       "textEs": "cálido y personal, con recuerdos de cada hombre",
+       "correct": false
+      },
+      {
+       "text": "humorous and informal, as though he spoke with friends",
+       "textEs": "gracioso e informal, como si hablara con amigos",
+       "correct": false
+      },
+      {
+       "text": "excited and dramatic, with many comparisons to a storm",
+       "textEs": "emocionado y dramático, con comparaciones con una tormenta",
+       "correct": false
+      }
+     ],
+     "question": "How is the superintendent's style best described?",
+     "questionEs": "¿Cómo se describe mejor el estilo del superintendente?",
+     "why": "He writes \"was postponed\" and \"was entered in the book,\" so that no one seems to have acted.",
+     "whyEs": "Escribe \"was postponed\" y \"was entered in the book\", y así nadie parece haber actuado."
+    },
+    {
+     "id": "r.g12.shared.p10.q2",
+     "skill": "reading.g12.m2.s2",
+     "difficulty": 12.3,
+     "choices": [
+      {
+       "text": "It sounds orderly while the reader senses a disaster coming closer.",
+       "textEs": "Suena ordenado mientras el lector siente que se acerca un desastre.",
+       "correct": true
+      },
+      {
+       "text": "It sounds like a song that the miners sang on their way to work.",
+       "textEs": "Suena como una canción que cantaban los mineros.",
+       "correct": false
+      },
+      {
+       "text": "It sounds confused, so the reader cannot tell what happened first.",
+       "textEs": "Suena confuso, y el lector no sabe qué pasó primero.",
+       "correct": false
+      },
+      {
+       "text": "It sounds hopeful, so the reader expects every man to be rescued.",
+       "textEs": "Suena esperanzado, y el lector espera que rescaten a todos.",
+       "correct": false
+      }
+     ],
+     "question": "The report's opening moves through short sentences that each begin with a time. What does this rhythm do?",
+     "questionEs": "El comienzo del informe avanza con oraciones cortas que empiezan con una hora. ¿Qué logra ese ritmo?",
+     "why": "The clock keeps calm, exact time, although the noise and the stopped fan mean something terrible.",
+     "whyEs": "El reloj marca la hora con calma, aunque el ruido y el ventilador detenido anuncian algo terrible."
+    },
+    {
+     "id": "r.g12.shared.p10.q3",
+     "skill": "reading.g12.m2.s3",
+     "difficulty": 12.3,
+     "choices": [
+      {
+       "text": "The reader feels an outrage that the report never expresses.",
+       "textEs": "El lector siente una indignación que el informe nunca expresa.",
+       "correct": true
+      },
+      {
+       "text": "The reader is relieved to find that little of importance was lost.",
+       "textEs": "El lector siente alivio al ver que se perdió poco.",
+       "correct": false
+      },
+      {
+       "text": "The reader is persuaded that the company behaved with generosity.",
+       "textEs": "El lector se convence de que la compañía fue generosa.",
+       "correct": false
+      },
+      {
+       "text": "The reader learns how expensive it was to operate a mine in 1911.",
+       "textEs": "El lector aprende lo caro que era manejar una mina en 1911.",
+       "correct": false
+      }
+     ],
+     "question": "What purpose does the novelist achieve by having the superintendent write about lamps, wages and horses in such a tone?",
+     "questionEs": "¿Qué logra el novelista al hacer que el superintendente escriba en ese tono sobre lámparas, salarios y caballos?",
+     "why": "Twenty-four unreturned lamps are twenty-four men, and he presents the cost of the lamps as a kindness.",
+     "whyEs": "Veinticuatro lámparas sin devolver son veinticuatro hombres, y presenta su costo como un favor."
+    }
+   ]
+  },
+  {
+   "id": "r.g12.shared.p11",
+   "grade": 12,
+   "audience": "shared",
+   "title": "Fluent in Ninety Days?",
+   "kind": "doc",
+   "source": "made up",
+   "text": "A librarian answers a question from a reader:\nYou ask whether you ought to subscribe to Parlo, the language program whose advertisements say that it has been \"scientifically proven to make anyone fluent in ninety days.\" I went and found the study to which the advertisement refers, and which the company, to its credit, has made available to the public in its entirety.\nThe study began with 850 adults who had never studied Spanish, all of whom were invited to use the program for ninety days, and at the end of that period those who were still using it took an examination in basic vocabulary and grammar, on which their average score was 78 out of 100. That sounds impressive, and for the individuals concerned it may well have been. But of the 850 who began, only 212 were still using the program on the ninetieth day, and the report says nothing whatever about the abilities of the 638 who had given up. Nor was there any comparison with a second group that had spent an equal number of hours with a textbook, or in a class, or with a patient grandmother.\nI would also draw your attention to the examination itself, which consisted of choosing the correct word from a list on a screen. It is a perfectly reasonable measure of whether a person recognizes vocabulary, but nobody in the study was ever asked to hold a conversation, which is what I take the majority of people to mean when they use the word \"fluent.\" The study was financed by Parlo, a fact that does not make it false, but that does make me wish that somebody else would repeat it.\nThe program is by no means worthless, for the 212 who persisted plainly learned something, and you are welcome to try it here without charge, since the library subscribes. I would only suggest that you come to the conversation table on Thursday evenings as well.",
+   "questions": [
+    {
+     "id": "r.g12.shared.p11.q1",
+     "skill": "reading.g12.m3.s1",
+     "difficulty": 12.3,
+     "choices": [
+      {
+       "text": "Those who stayed had already studied Spanish for a number of years.",
+       "textEs": "Quienes siguieron ya habían estudiado español varios años.",
+       "correct": false
+      },
+      {
+       "text": "Those who gave up had been given a more difficult form of the test.",
+       "textEs": "A quienes lo dejaron les dieron una prueba más difícil.",
+       "correct": false
+      },
+      {
+       "text": "Those who gave up were shown to have scored higher on the same test.",
+       "textEs": "Se mostró que quienes lo dejaron sacaron mejor nota.",
+       "correct": false
+      },
+      {
+       "text": "Those who stayed may have been the most able or determined learners.",
+       "textEs": "Quienes siguieron quizá eran los más capaces o decididos.",
+       "correct": true
+      }
+     ],
+     "question": "The average score of those who finished was high. Why can the program not be given all of the credit?",
+     "questionEs": "El promedio de quienes terminaron fue alto. ¿Por qué no se le puede dar todo el mérito al programa?",
+     "why": "Only 212 of 850 finished, and a group that has sorted itself in this way is not like the whole.",
+     "whyEs": "Solo 212 de 850 terminaron, y un grupo que se seleccionó así no es como el total."
+    },
+    {
+     "id": "r.g12.shared.p11.q2",
+     "skill": "reading.g12.m3.s2",
+     "difficulty": 12,
+     "choices": [
+      {
+       "text": "There was no way for the public to read the report.",
+       "textEs": "El público no podía leer el informe.",
+       "correct": false
+      },
+      {
+       "text": "There was no test of any kind on the ninetieth day.",
+       "textEs": "No hubo ninguna prueba en el día noventa.",
+       "correct": false
+      },
+      {
+       "text": "There were too few people at the beginning of the study.",
+       "textEs": "Había muy pocas personas al comienzo.",
+       "correct": false
+      },
+      {
+       "text": "There was no second group that learned in another way.",
+       "textEs": "No hubo un segundo grupo que aprendiera de otra manera.",
+       "correct": true
+      }
+     ],
+     "question": "Which weakness in the design does the librarian point out?",
+     "questionEs": "¿Qué debilidad del diseño señala la bibliotecaria?",
+     "why": "She notes that nobody was compared with a class, a textbook or \"a patient grandmother.\"",
+     "whyEs": "Señala que no se comparó con una clase, un libro o una abuela paciente."
+    },
+    {
+     "id": "r.g12.shared.p11.q3",
+     "skill": "reading.g12.m3.s3",
+     "difficulty": 12,
+     "choices": [
+      {
+       "text": "The study was carried out by a different company.",
+       "textEs": "El estudio lo hizo otra compañía.",
+       "correct": false
+      },
+      {
+       "text": "The study lasted for fewer days than was advertised.",
+       "textEs": "El estudio duró menos días de lo anunciado.",
+       "correct": false
+      },
+      {
+       "text": "The test measured recognizing words and not speaking.",
+       "textEs": "La prueba medía reconocer palabras y no hablar.",
+       "correct": true
+      },
+      {
+       "text": "The test was taken by people who had quit early on.",
+       "textEs": "La prueba la hicieron personas que lo habían dejado.",
+       "correct": false
+      }
+     ],
+     "question": "Why does the word \"fluent\" in the advertisement go beyond the evidence?",
+     "questionEs": "¿Por qué la palabra \"fluent\" del anuncio va más allá de las pruebas?",
+     "why": "Choosing a word from a list is not holding a conversation.",
+     "whyEs": "Elegir una palabra de una lista no es mantener una conversación."
+    }
+   ]
+  },
+  {
+   "id": "r.g12.shared.p12",
+   "grade": 12,
+   "audience": "shared",
+   "title": "Did the Orchard Come First?",
+   "kind": "doc",
+   "source": "made up",
+   "text": "A local history society, which is preparing a sign for the oldest orchard in its county, possesses two sources of information about it.\nSource 1. From a history of the county that was published in 1904\nThe celebrated orchard at Pell's Crossing was planted in the year 1798 by Captain Josiah Pell, who is said to have carried the seedlings across the mountains in his own hat, watering them each evening from his drinking cup. The Captain's descendants, by whose generous financial support the publication of this volume has been made possible, still possess the hat, and it is from this humble beginning that the entire apple industry of our county is believed to have arisen.\nSource 2. From the account book of a traveling nurseryman, Amos Tull, for the years 1809 to 1812\nOn the 14th of April, 1811, delivered to the Widow Pell, at the crossing, 60 apple trees of two years' growth, at 6 cents each, for which I received of her $2.00, the remainder to be paid in cider when the trees shall bear. The ground is newly cleared and stony, but well drained, and she has no other fruit of any description upon the property, and asked me a great many sensible questions.\nA forester who recently examined the orchard reports that the oldest of the trees now standing there cannot be dated exactly without injury to them, but that none of them appears to be more than about two hundred years old. He adds that apple trees seldom survive for so long, and that the original trees, whoever may have planted them, might very well have been replaced. Property records confirm that Josiah Pell purchased the land at the crossing in 1797, and that he died there in 1808.",
+   "questions": [
+    {
+     "id": "r.g12.shared.p12.q1",
+     "skill": "reading.g12.m4.s1",
+     "difficulty": 12.3,
+     "choices": [
+      {
+       "text": "The widow planted the orchard and afterward sold the land to Captain Pell.",
+       "textEs": "La viuda plantó el huerto y luego le vendió la tierra al capitán Pell.",
+       "correct": false
+      },
+      {
+       "text": "Captain Pell bought the land, and his widow planted the orchard after he died.",
+       "textEs": "El capitán Pell compró la tierra y su viuda plantó el huerto cuando él murió.",
+       "correct": true
+      },
+      {
+       "text": "Captain Pell planted the orchard and then sold it to Amos Tull before he died.",
+       "textEs": "El capitán Pell plantó el huerto y se lo vendió a Amos Tull antes de morir.",
+       "correct": false
+      },
+      {
+       "text": "The nurseryman planted the orchard before anyone had purchased the land.",
+       "textEs": "El vendedor plantó el huerto antes de que alguien comprara la tierra.",
+       "correct": false
+      }
+     ],
+     "question": "What account of the orchard fits the largest part of the evidence?",
+     "questionEs": "¿Qué relato del huerto encaja con la mayor parte de las pruebas?",
+     "why": "He bought it in 1797 and died in 1808; in 1811 she bought sixty trees and had \"no other fruit.\"",
+     "whyEs": "Él la compró en 1797 y murió en 1808; en 1811 ella compró sesenta árboles y no tenía otra fruta."
+    },
+    {
+     "id": "r.g12.shared.p12.q2",
+     "skill": "reading.g12.m4.s2",
+     "difficulty": 12,
+     "choices": [
+      {
+       "text": "It was written by a relative who had been told the story by the Captain.",
+       "textEs": "Lo escribió un pariente a quien el capitán le contó la historia.",
+       "correct": false
+      },
+      {
+       "text": "It was printed and sold to the public, so that errors could be corrected.",
+       "textEs": "Se imprimió y se vendió, así que se podían corregir los errores.",
+       "correct": false
+      },
+      {
+       "text": "It was written at the time by someone with no reason to praise the family.",
+       "textEs": "Lo escribió en ese momento alguien sin motivo para elogiar a la familia.",
+       "correct": true
+      },
+      {
+       "text": "It was paid for by the family, who would have checked it for mistakes.",
+       "textEs": "Lo pagó la familia, que habría revisado los errores.",
+       "correct": false
+      }
+     ],
+     "question": "Why is the account book more reliable than the county history on the question of who planted the trees?",
+     "questionEs": "¿Por qué el libro de cuentas es más confiable que la historia del condado sobre quién plantó los árboles?",
+     "why": "The history appeared a century later and was paid for by the Captain's descendants.",
+     "whyEs": "La historia apareció un siglo después y la pagaron los descendientes del capitán."
+    },
+    {
+     "id": "r.g12.shared.p12.q3",
+     "skill": "reading.g12.m4.s3",
+     "difficulty": 12.3,
+     "choices": [
+      {
+       "text": "\"An old story says that Captain Pell planted these trees.\"",
+       "textEs": "\"An old story says that Captain Pell planted these trees.\"",
+       "correct": false
+      },
+      {
+       "text": "\"These are the very trees that were planted in 1811.\"",
+       "textEs": "\"These are the very trees that were planted in 1811.\"",
+       "correct": true
+      },
+      {
+       "text": "\"Josiah Pell bought the land at the crossing in 1797.\"",
+       "textEs": "\"Josiah Pell bought the land at the crossing in 1797.\"",
+       "correct": false
+      },
+      {
+       "text": "\"The Widow Pell bought sixty apple trees in 1811.\"",
+       "textEs": "\"The Widow Pell bought sixty apple trees in 1811.\"",
+       "correct": false
+      }
+     ],
+     "question": "Which claim would the society NOT be justified in printing on the sign?",
+     "questionEs": "¿Qué afirmación NO estaría justificada en el letrero?",
+     "why": "The forester says that the original trees may have been replaced, so their age is still unknown.",
+     "whyEs": "El forestal dice que los árboles originales pudieron ser reemplazados, así que su edad no se conoce."
+    }
+   ]
+  }
+ ]
+}

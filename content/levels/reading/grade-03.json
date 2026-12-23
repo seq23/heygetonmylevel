@@ -1,0 +1,2503 @@
+{
+ "spanishStatus": "needs a fluent reader before release",
+ "difficultyNote": "Question difficulty is an author estimate. Passage readability is an estimate from the Flesch-Kincaid grade formula (see check.mjs). Neither has been tried with learners.",
+ "grade": 3,
+ "passages": [
+  {
+   "id": "r.g03.adult.p01",
+   "grade": 3,
+   "audience": "adult",
+   "title": "The Bus Pass",
+   "kind": "info",
+   "source": "made up transit notice",
+   "text": "The city bus office sells three kinds of passes. A day pass works on every route until the last bus stops running at night. A week pass lasts seven days from the first ride. A month pass costs more, but it saves money for people who ride to work and back. Riders who are sixty-five or older pay half price. If a pass is lost, the office can freeze it and move the money to a new card. Bring the receipt with you. Helpful staff are at the window until six.",
+   "questions": [
+    {
+     "id": "r.g03.adult.p01.q1",
+     "skill": "reading.g03.m1.s1",
+     "difficulty": 2.7,
+     "choices": [
+      {
+       "text": "Riding",
+       "textEs": "Riding (viajando)",
+       "correct": false
+      },
+      {
+       "text": "Ridden",
+       "textEs": "Ridden (viajado)",
+       "correct": false
+      },
+      {
+       "text": "Riders",
+       "textEs": "Riders (pasajeros)",
+       "correct": true
+      },
+      {
+       "text": "Rideshare",
+       "textEs": "Rideshare (viaje compartido)",
+       "correct": false
+      }
+     ],
+     "question": "Which word in the text is built on the base word \"ride\"?",
+     "questionEs": "¿Qué palabra del texto se forma con la base \"ride\"?",
+     "why": "The text says \"Riders who are sixty-five or older.\"",
+     "whyEs": "El texto dice \"Riders who are sixty-five or older\"."
+    },
+    {
+     "id": "r.g03.adult.p01.q2",
+     "skill": "reading.g03.m2.s1",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "work",
+       "textEs": "work (trabajo)",
+       "correct": false
+      },
+      {
+       "text": "more",
+       "textEs": "more (más)",
+       "correct": true
+      },
+      {
+       "text": "pass",
+       "textEs": "pass (pase)",
+       "correct": false
+      },
+      {
+       "text": "money",
+       "textEs": "money (dinero)",
+       "correct": false
+      }
+     ],
+     "question": "After which word do you pause at the comma in the sentence that begins \"A month pass\"?",
+     "questionEs": "En la oración que empieza \"A month pass\", ¿después de qué palabra haces pausa en la coma?",
+     "why": "The comma comes right after \"costs more.\"",
+     "whyEs": "La coma está justo después de \"costs more\"."
+    },
+    {
+     "id": "r.g03.adult.p01.q3",
+     "skill": "reading.g03.m3.s1",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "Riders who buy a week pass",
+       "textEs": "Quienes compran pase semanal",
+       "correct": false
+      },
+      {
+       "text": "Riders sixty-five or older",
+       "textEs": "Pasajeros de sesenta y cinco o más",
+       "correct": true
+      },
+      {
+       "text": "People who lost a card",
+       "textEs": "Quienes perdieron la tarjeta",
+       "correct": false
+      },
+      {
+       "text": "People who ride to work",
+       "textEs": "Quienes viajan al trabajo",
+       "correct": false
+      }
+     ],
+     "question": "Who pays half price?",
+     "questionEs": "¿Quién paga la mitad?",
+     "why": "The text gives half price to riders sixty-five or older.",
+     "whyEs": "El texto da media tarifa desde los sesenta y cinco."
+    }
+   ]
+  },
+  {
+   "id": "r.g03.adult.p02",
+   "grade": 3,
+   "audience": "adult",
+   "title": "Two Ways to Work",
+   "kind": "story",
+   "source": "made up",
+   "text": "Part 1. Dee drives to the warehouse. She usually leaves at six o'clock so that she can beat the traffic. The drive takes twenty minutes, and she listens to the news. Parking is free, but gas adds up by Friday.\nPart 2. Luis takes the train to the same warehouse. He leaves at half past five and rides for forty-five minutes. A seat is usually open, so he studies for his forklift test. He used to feel rushed and unhappy behind the wheel. Now he steps off calm. \"Best move I made,\" he tells Dee, smiling.",
+   "questions": [
+    {
+     "id": "r.g03.adult.p02.q1",
+     "skill": "reading.g03.m4.s1",
+     "difficulty": 2.7,
+     "choices": [
+      {
+       "text": "Both travel to the same warehouse",
+       "textEs": "Los dos van al mismo almacén",
+       "correct": true
+      },
+      {
+       "text": "Both leave home at six",
+       "textEs": "Los dos salen a las seis",
+       "correct": false
+      },
+      {
+       "text": "Both pay to park each day",
+       "textEs": "Los dos pagan por estacionar",
+       "correct": false
+      },
+      {
+       "text": "Both study for a forklift test",
+       "textEs": "Los dos estudian para el examen",
+       "correct": false
+      }
+     ],
+     "question": "How are Dee and Luis alike?",
+     "questionEs": "¿En qué se parecen Dee y Luis?",
+     "why": "Part 2 says Luis goes to the same warehouse.",
+     "whyEs": "La parte 2 dice que Luis va al mismo almacén."
+    },
+    {
+     "id": "r.g03.adult.p02.q2",
+     "skill": "reading.g03.m1.s2",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "unhappy",
+       "textEs": "unhappy (descontento)",
+       "correct": true
+      },
+      {
+       "text": "unsafe",
+       "textEs": "unsafe (inseguro)",
+       "correct": false
+      },
+      {
+       "text": "unsure",
+       "textEs": "unsure (indeciso)",
+       "correct": false
+      },
+      {
+       "text": "unfair",
+       "textEs": "unfair (injusto)",
+       "correct": false
+      }
+     ],
+     "question": "Which word in Part 2 means \"not happy\"?",
+     "questionEs": "¿Qué palabra de la parte 2 significa \"no feliz\"?",
+     "why": "Un- means not, so unhappy means not happy.",
+     "whyEs": "Un- significa no: unhappy es no feliz."
+    },
+    {
+     "id": "r.g03.adult.p02.q3",
+     "skill": "reading.g03.m2.s2",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "Dee, cross and loud",
+       "textEs": "Dee, enojada y fuerte",
+       "correct": false
+      },
+      {
+       "text": "Luis, bitter and tired",
+       "textEs": "Luis, amargado y cansado",
+       "correct": false
+      },
+      {
+       "text": "Dee, worried and low",
+       "textEs": "Dee, preocupada y en voz baja",
+       "correct": false
+      },
+      {
+       "text": "Luis, pleased and proud",
+       "textEs": "Luis, contento y orgulloso",
+       "correct": true
+      }
+     ],
+     "question": "Who says \"Best move I made,\" and how would it sound?",
+     "questionEs": "¿Quién dice \"Best move I made\" y cómo sonaría?",
+     "why": "The text says Luis tells Dee this, smiling.",
+     "whyEs": "El texto dice que Luis se lo cuenta a Dee sonriendo."
+    }
+   ]
+  },
+  {
+   "id": "r.g03.adult.p03",
+   "grade": 3,
+   "audience": "adult",
+   "title": "Two Stoves",
+   "kind": "info",
+   "source": "gas stoves burn gas with a flame; electric coil stoves heat a metal coil that stays hot after shutoff; vent a kitchen when cooking with gas",
+   "text": "Part 1. A gas stove cooks with a flame. You can see how high the heat is, and it changes fast when you turn the knob. While you are cooking, a vent or an open window helps to clear the air. If you smell gas and no burner is lit, leave and call for help.\nPart 2. A coil electric stove has no flame. Current runs through a metal coil and makes it hot. The coil warms slowly. It also stays hot after you switch it off, and it may not glow. Move the pan off the coil to stop the cooking. A careless touch can burn your hand.",
+   "questions": [
+    {
+     "id": "r.g03.adult.p03.q1",
+     "skill": "reading.g03.m3.s2",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "Current runs through a metal coil and makes it hot.",
+       "textEs": "La corriente pasa por una resistencia y la calienta.",
+       "correct": false
+      },
+      {
+       "text": "The coil warms slowly.",
+       "textEs": "La resistencia se calienta despacio.",
+       "correct": false
+      },
+      {
+       "text": "Move the pan off the coil to stop the cooking.",
+       "textEs": "Quita la olla para detener la cocción.",
+       "correct": false
+      },
+      {
+       "text": "It also stays hot after you switch it off, and it may not glow.",
+       "textEs": "También sigue caliente al apagarla, y quizá no brille.",
+       "correct": true
+      }
+     ],
+     "question": "Which sentence proves that an electric coil can burn you even after it is off?",
+     "questionEs": "¿Qué oración demuestra que la resistencia puede quemar aun apagada?",
+     "why": "Only this sentence says the coil is still hot when off.",
+     "whyEs": "Solo esa oración dice que sigue caliente apagada."
+    },
+    {
+     "id": "r.g03.adult.p03.q2",
+     "skill": "reading.g03.m4.s2",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "Only the gas stove gets hot enough to cook",
+       "textEs": "Solo la de gas calienta para cocinar",
+       "correct": false
+      },
+      {
+       "text": "Gas heat changes fast; a coil changes slowly",
+       "textEs": "El gas cambia rápido; la resistencia, despacio",
+       "correct": true
+      },
+      {
+       "text": "Only the coil stove has knobs to turn",
+       "textEs": "Solo la eléctrica tiene perillas",
+       "correct": false
+      },
+      {
+       "text": "Gas has no flame; a coil has a small one",
+       "textEs": "El gas no tiene llama; la resistencia sí",
+       "correct": false
+      }
+     ],
+     "question": "How do the two stoves differ?",
+     "questionEs": "¿En qué se diferencian las dos estufas?",
+     "why": "Part 1 says fast; Part 2 says the coil warms slowly.",
+     "whyEs": "La parte 1 dice rápido; la parte 2, despacio."
+    },
+    {
+     "id": "r.g03.adult.p03.q3",
+     "skill": "reading.g03.m1.s3",
+     "difficulty": 2.7,
+     "choices": [
+      {
+       "text": "endless",
+       "textEs": "endless (sin fin)",
+       "correct": false
+      },
+      {
+       "text": "careless",
+       "textEs": "careless (descuidado)",
+       "correct": true
+      },
+      {
+       "text": "useless",
+       "textEs": "useless (inútil)",
+       "correct": false
+      },
+      {
+       "text": "harmless",
+       "textEs": "harmless (inofensivo)",
+       "correct": false
+      }
+     ],
+     "question": "Which word in Part 2 means \"without care\"?",
+     "questionEs": "¿Qué palabra de la parte 2 significa \"sin cuidado\"?",
+     "why": "Care plus -less means without care.",
+     "whyEs": "Care más -less significa sin cuidado."
+    }
+   ]
+  },
+  {
+   "id": "r.g03.adult.p04",
+   "grade": 3,
+   "audience": "adult",
+   "title": "Two First Weeks",
+   "kind": "story",
+   "source": "made up",
+   "text": "Part 1. In her first week at the bakery, Rosa came in at four. She was slow with the dough scale and had to start over twice, so her manager, Adair, patiently showed her once more and then stepped back. By Friday she weighed every batch alone.\nPart 2. In his first week at the print shop, Jamal jammed the big paper cutter guard three times. Instead of giving up, he wrote every step on an index card and taped it near his bench. On Thursday a newer worker asked him for help, and Jamal slid the card across to her.",
+   "questions": [
+    {
+     "id": "r.g03.adult.p04.q1",
+     "skill": "reading.g03.m2.s3",
+     "difficulty": 2.7,
+     "choices": [
+      {
+       "text": "scale",
+       "textEs": "scale (báscula)",
+       "correct": true
+      },
+      {
+       "text": "oven",
+       "textEs": "oven (horno)",
+       "correct": false
+      },
+      {
+       "text": "tray",
+       "textEs": "tray (bandeja)",
+       "correct": false
+      },
+      {
+       "text": "mixer",
+       "textEs": "mixer (batidora)",
+       "correct": false
+      }
+     ],
+     "question": "A reader said, \"She was slow with the dough snail.\" Which word is really there?",
+     "questionEs": "Alguien leyó \"dough snail\". ¿Qué palabra está en el texto?",
+     "why": "Part 1 says \"the dough scale.\"",
+     "whyEs": "La parte 1 dice \"the dough scale\"."
+    },
+    {
+     "id": "r.g03.adult.p04.q2",
+     "skill": "reading.g03.m3.s3",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "He had never made a mistake",
+       "textEs": "Nunca se había equivocado",
+       "correct": false
+      },
+      {
+       "text": "He was the boss of the shop",
+       "textEs": "Era el jefe del taller",
+       "correct": false
+      },
+      {
+       "text": "He owned the paper cutter",
+       "textEs": "La guillotina era suya",
+       "correct": false
+      },
+      {
+       "text": "He seemed to know the steps by then",
+       "textEs": "Ya parecía saber los pasos",
+       "correct": true
+      }
+     ],
+     "question": "Why did the newer worker most likely come to Jamal?",
+     "questionEs": "¿Por qué la nueva trabajadora acudió a Jamal, probablemente?",
+     "why": "He had practiced with his card for days.",
+     "whyEs": "Llevaba días practicando con su tarjeta."
+    },
+    {
+     "id": "r.g03.adult.p04.q3",
+     "skill": "reading.g03.m4.s3",
+     "difficulty": 3.3,
+     "choices": [
+      {
+       "text": "Time and a way to practice the steps",
+       "textEs": "Tiempo y una forma de practicar",
+       "correct": true
+      },
+      {
+       "text": "A boss who did the work for them",
+       "textEs": "Un jefe que les hacía el trabajo",
+       "correct": false
+      },
+      {
+       "text": "Coming in at four each morning",
+       "textEs": "Llegar a las cuatro cada día",
+       "correct": false
+      },
+      {
+       "text": "A card taped beside the bench",
+       "textEs": "Una tarjeta pegada en el banco",
+       "correct": false
+      }
+     ],
+     "question": "Using both parts, what helped each new worker?",
+     "questionEs": "Según las dos partes, ¿qué ayudó a cada uno?",
+     "why": "Rosa was shown again; Jamal wrote a card; both practiced.",
+     "whyEs": "A Rosa le mostraron de nuevo; Jamal hizo su tarjeta; los dos practicaron."
+    }
+   ]
+  },
+  {
+   "id": "r.g03.adult.p05",
+   "grade": 3,
+   "audience": "adult",
+   "title": "The Clinic Form",
+   "kind": "story",
+   "source": "made up",
+   "text": "Mrs. Osei sat in the clinic with a form on a clipboard. The print was small, and some words were long. She could have guessed at the answers, but instead she walked up to the desk. \"Can you go over this part with me?\" she asked quietly. The nurse, a cheerful man named Reed, pulled up a chair. They read the lines together. One box asked about the medicine she takes every day, and she had nearly skipped it. She left with every box filled and a copy to keep.",
+   "questions": [
+    {
+     "id": "r.g03.adult.p05.q1",
+     "skill": "reading.g03.m1.s1",
+     "difficulty": 2.7,
+     "choices": [
+      {
+       "text": "cheered",
+       "textEs": "cheered (animó)",
+       "correct": false
+      },
+      {
+       "text": "cheering",
+       "textEs": "cheering (animando)",
+       "correct": false
+      },
+      {
+       "text": "cheerless",
+       "textEs": "cheerless (triste)",
+       "correct": false
+      },
+      {
+       "text": "cheerful",
+       "textEs": "cheerful (alegre)",
+       "correct": true
+      }
+     ],
+     "question": "Which word in the story is built on the base word \"cheer\"?",
+     "questionEs": "¿Qué palabra del cuento se forma con la base \"cheer\"?",
+     "why": "The story calls Reed \"a cheerful man.\"",
+     "whyEs": "El cuento llama a Reed \"a cheerful man\"."
+    },
+    {
+     "id": "r.g03.adult.p05.q2",
+     "skill": "reading.g03.m2.s1",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "print",
+       "textEs": "print (letra)",
+       "correct": false
+      },
+      {
+       "text": "small",
+       "textEs": "small (pequeña)",
+       "correct": true
+      },
+      {
+       "text": "long",
+       "textEs": "long (largas)",
+       "correct": false
+      },
+      {
+       "text": "words",
+       "textEs": "words (palabras)",
+       "correct": false
+      }
+     ],
+     "question": "After which word do you pause at the comma in the sentence that begins \"The print\"?",
+     "questionEs": "En la oración que empieza \"The print\", ¿después de qué palabra haces pausa en la coma?",
+     "why": "The comma comes right after \"small.\"",
+     "whyEs": "La coma está justo después de \"small\"."
+    },
+    {
+     "id": "r.g03.adult.p05.q3",
+     "skill": "reading.g03.m3.s1",
+     "difficulty": 2.7,
+     "choices": [
+      {
+       "text": "A line for her name",
+       "textEs": "La línea de su nombre",
+       "correct": false
+      },
+      {
+       "text": "A question about work",
+       "textEs": "Una pregunta sobre el trabajo",
+       "correct": false
+      },
+      {
+       "text": "A box about medicine",
+       "textEs": "Una casilla sobre medicinas",
+       "correct": true
+      },
+      {
+       "text": "A copy to take home",
+       "textEs": "Una copia para llevar",
+       "correct": false
+      }
+     ],
+     "question": "What had Mrs. Osei nearly skipped?",
+     "questionEs": "¿Qué casi se saltó la señora Osei?",
+     "why": "The story says she nearly skipped the medicine box.",
+     "whyEs": "El cuento dice que casi se salta la de medicinas."
+    }
+   ]
+  },
+  {
+   "id": "r.g03.adult.p06",
+   "grade": 3,
+   "audience": "adult",
+   "title": "Two Kitchens",
+   "kind": "story",
+   "source": "made up",
+   "text": "Part 1. On Sunday, Nora cooks a big pot of bean soup. It takes two hours, but it feeds her for four days. She freezes what is left in small tubs.\nPart 2. Her brother Pete cooks each night. He likes a hot pan and fresh vegetables, and most dinners take him about fifteen minutes. When his shifts ran late, he started to skip meals and felt unwell. Nora handed him two tubs. \"Heat one up,\" she said gently. \"You can cook again on Friday.\"",
+   "questions": [
+    {
+     "id": "r.g03.adult.p06.q1",
+     "skill": "reading.g03.m4.s1",
+     "difficulty": 2.7,
+     "choices": [
+      {
+       "text": "Both work late shifts",
+       "textEs": "Los dos tienen turnos tarde",
+       "correct": false
+      },
+      {
+       "text": "Both cook only on Sunday",
+       "textEs": "Los dos cocinan solo el domingo",
+       "correct": false
+      },
+      {
+       "text": "Both freeze soup in tubs",
+       "textEs": "Los dos congelan sopa",
+       "correct": false
+      },
+      {
+       "text": "Both make their own meals",
+       "textEs": "Los dos preparan su comida",
+       "correct": true
+      }
+     ],
+     "question": "How are Nora and Pete alike?",
+     "questionEs": "¿En qué se parecen Nora y Pete?",
+     "why": "Each part tells about that person cooking at home.",
+     "whyEs": "Cada parte cuenta que esa persona cocina en casa."
+    },
+    {
+     "id": "r.g03.adult.p06.q2",
+     "skill": "reading.g03.m1.s2",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "uneven",
+       "textEs": "uneven (desigual)",
+       "correct": false
+      },
+      {
+       "text": "unwell",
+       "textEs": "unwell (mal de salud)",
+       "correct": true
+      },
+      {
+       "text": "unkind",
+       "textEs": "unkind (poco amable)",
+       "correct": false
+      },
+      {
+       "text": "untidy",
+       "textEs": "untidy (desordenado)",
+       "correct": false
+      }
+     ],
+     "question": "Which word in Part 2 means \"not well\"?",
+     "questionEs": "¿Qué palabra de la parte 2 significa \"no bien\"?",
+     "why": "Un- means not, so unwell means not well.",
+     "whyEs": "Un- significa no: unwell es no estar bien."
+    },
+    {
+     "id": "r.g03.adult.p06.q3",
+     "skill": "reading.g03.m2.s2",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "Soft and caring",
+       "textEs": "Suave y cariñosa",
+       "correct": true
+      },
+      {
+       "text": "Loud and bossy",
+       "textEs": "Fuerte y mandona",
+       "correct": false
+      },
+      {
+       "text": "Silly and teasing",
+       "textEs": "Burlona",
+       "correct": false
+      },
+      {
+       "text": "Cold and bored",
+       "textEs": "Fría y aburrida",
+       "correct": false
+      }
+     ],
+     "question": "How would Nora sound as she says \"Heat one up\"?",
+     "questionEs": "¿Cómo sonaría Nora al decir \"Heat one up\"?",
+     "why": "The story says she said it gently.",
+     "whyEs": "El cuento dice que lo dijo con suavidad."
+    }
+   ]
+  },
+  {
+   "id": "r.g03.adult.p07",
+   "grade": 3,
+   "audience": "adult",
+   "title": "The Notice on the Door",
+   "kind": "info",
+   "source": "made up building notice",
+   "text": "To all residents: The water will be off on Tuesday from nine until noon. A maintenance crew will replace an old, damaged pipe in the basement. Please fill a few jugs on Monday night for drinking and washing. Do not run the washing machine during that time. When the water returns, it may look cloudy. That is usually just trapped air. Let the cold tap run until it is clear. If it stays brown, call the office. We are thankful for your patience.",
+   "questions": [
+    {
+     "id": "r.g03.adult.p07.q1",
+     "skill": "reading.g03.m3.s2",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "If it stays brown, call the office.",
+       "textEs": "Si sigue marrón, llama a la oficina.",
+       "correct": false
+      },
+      {
+       "text": "That is usually just trapped air.",
+       "textEs": "Normalmente es solo aire atrapado.",
+       "correct": true
+      },
+      {
+       "text": "A maintenance crew will replace an old, damaged pipe in the basement.",
+       "textEs": "Un equipo cambiará un tubo viejo y dañado en el sótano.",
+       "correct": false
+      },
+      {
+       "text": "The water will be off on Tuesday from nine until noon.",
+       "textEs": "No habrá agua el martes de nueve a doce.",
+       "correct": false
+      }
+     ],
+     "question": "Which sentence proves that cloudy water is often not a problem?",
+     "questionEs": "¿Qué oración demuestra que el agua turbia casi nunca es un problema?",
+     "why": "It says the cloudy look comes from air.",
+     "whyEs": "Dice que lo turbio viene del aire."
+    },
+    {
+     "id": "r.g03.adult.p07.q2",
+     "skill": "reading.g03.m4.s2",
+     "difficulty": 2.7,
+     "choices": [
+      {
+       "text": "Brown water is safe to drink",
+       "textEs": "La marrón se puede beber",
+       "correct": false
+      },
+      {
+       "text": "Only brown water that stays needs a call",
+       "textEs": "Solo la marrón que persiste requiere llamar",
+       "correct": true
+      },
+      {
+       "text": "Only cloudy water needs a call",
+       "textEs": "Solo la turbia requiere llamar",
+       "correct": false
+      },
+      {
+       "text": "Cloudy water comes before nine",
+       "textEs": "La turbia llega antes de las nueve",
+       "correct": false
+      }
+     ],
+     "question": "How does cloudy water differ from brown water in the notice?",
+     "questionEs": "Según el aviso, ¿en qué se diferencia el agua turbia del agua marrón?",
+     "why": "Cloudy water clears with running; lasting brown means call.",
+     "whyEs": "La turbia se aclara al dejarla correr; la marrón persistente se avisa."
+    },
+    {
+     "id": "r.g03.adult.p07.q3",
+     "skill": "reading.g03.m1.s3",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "careful",
+       "textEs": "careful (cuidadosos)",
+       "correct": false
+      },
+      {
+       "text": "thankful",
+       "textEs": "thankful (agradecidos)",
+       "correct": true
+      },
+      {
+       "text": "hopeful",
+       "textEs": "hopeful (esperanzados)",
+       "correct": false
+      },
+      {
+       "text": "helpful",
+       "textEs": "helpful (serviciales)",
+       "correct": false
+      }
+     ],
+     "question": "Which word in the text means \"full of thanks\"?",
+     "questionEs": "¿Qué palabra del texto significa \"lleno de gratitud\"?",
+     "why": "Thank plus -ful means full of thanks.",
+     "whyEs": "Thank más -ful significa lleno de gratitud."
+    }
+   ]
+  },
+  {
+   "id": "r.g03.adult.p08",
+   "grade": 3,
+   "audience": "adult",
+   "title": "Two Bills",
+   "kind": "story",
+   "source": "made up",
+   "text": "Part 1. Hector gets his power bill on paper. As soon as it arrives, he sets it beside the coffee maker so he will remember it. He pays at the store counter and keeps the slip in a shoe box.\nPart 2. Joy gets her power bill by email. She arranged for it to be paid automatically on the tenth of every month. One month the charge looked high. She opened the bill and found that a heater had run all week. She unplugged it. Now she reads each bill before the tenth, not after.",
+   "questions": [
+    {
+     "id": "r.g03.adult.p08.q1",
+     "skill": "reading.g03.m2.s3",
+     "difficulty": 2.7,
+     "choices": [
+      {
+       "text": "rack",
+       "textEs": "rack (estante)",
+       "correct": false
+      },
+      {
+       "text": "bag",
+       "textEs": "bag (bolsa)",
+       "correct": false
+      },
+      {
+       "text": "box",
+       "textEs": "box (caja)",
+       "correct": true
+      },
+      {
+       "text": "lace",
+       "textEs": "lace (cordón)",
+       "correct": false
+      }
+     ],
+     "question": "A reader said, \"keeps the slip in a shoe fox.\" Which word is really there?",
+     "questionEs": "Alguien leyó \"a shoe fox\". ¿Qué palabra está en el texto?",
+     "why": "Part 1 says \"a shoe box.\"",
+     "whyEs": "La parte 1 dice \"a shoe box\"."
+    },
+    {
+     "id": "r.g03.adult.p08.q2",
+     "skill": "reading.g03.m3.s3",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "So she can pay at the store",
+       "textEs": "Para pagar en la tienda",
+       "correct": false
+      },
+      {
+       "text": "To save the slips in a box",
+       "textEs": "Para guardar los comprobantes",
+       "correct": false
+      },
+      {
+       "text": "Because her email stopped working",
+       "textEs": "Porque su correo dejó de funcionar",
+       "correct": false
+      },
+      {
+       "text": "To catch a problem before money leaves",
+       "textEs": "Para ver un problema antes del cobro",
+       "correct": true
+      }
+     ],
+     "question": "Why does Joy now read each bill before the tenth?",
+     "questionEs": "¿Por qué Joy ahora lee cada recibo antes del día diez?",
+     "why": "The bill pays itself on the tenth, and one was high.",
+     "whyEs": "Se paga solo el día diez y uno salió alto."
+    },
+    {
+     "id": "r.g03.adult.p08.q3",
+     "skill": "reading.g03.m4.s3",
+     "difficulty": 3.3,
+     "choices": [
+      {
+       "text": "A box full of paper slips",
+       "textEs": "Una caja llena de comprobantes",
+       "correct": false
+      },
+      {
+       "text": "A bill that pays itself each month",
+       "textEs": "Un recibo que se paga solo",
+       "correct": false
+      },
+      {
+       "text": "A heater that ran for a week",
+       "textEs": "Un calentador encendido una semana",
+       "correct": false
+      },
+      {
+       "text": "A habit that helps them handle the bill",
+       "textEs": "Un hábito que les ayuda con el recibo",
+       "correct": true
+      }
+     ],
+     "question": "Using both parts, what do Hector and Joy each have?",
+     "questionEs": "Según las dos partes, ¿qué tienen Hector y Joy?",
+     "why": "He places it where he sees it; she reads before it is paid.",
+     "whyEs": "Él lo pone a la vista; ella lo lee antes del cobro."
+    }
+   ]
+  },
+  {
+   "id": "r.g03.adult.p09",
+   "grade": 3,
+   "audience": "adult",
+   "title": "Tire Pressure",
+   "kind": "info",
+   "source": "the recommended tire pressure is on a sticker inside the driver door; check when tires are cold",
+   "text": "Tires without enough air wear out faster and use more gasoline. Fortunately, checking them is a quick job. Find the sticker inside the driver's door. It shows the right pressure for your car. Check in the morning, when the tires are cold. Unscrew the small cap on the valve. Press a gauge on firmly and read the number. If it is low, add air a little at a time, and test again. Then put the cap back. A cheap gauge is useful to keep in the glove box.",
+   "questions": [
+    {
+     "id": "r.g03.adult.p09.q1",
+     "skill": "reading.g03.m1.s1",
+     "difficulty": 2.7,
+     "choices": [
+      {
+       "text": "Screwdriver",
+       "textEs": "Screwdriver (destornillador)",
+       "correct": false
+      },
+      {
+       "text": "Screwing",
+       "textEs": "Screwing (atornillando)",
+       "correct": false
+      },
+      {
+       "text": "Unscrew",
+       "textEs": "Unscrew (desenroscar)",
+       "correct": true
+      },
+      {
+       "text": "Screwed",
+       "textEs": "Screwed (atornillado)",
+       "correct": false
+      }
+     ],
+     "question": "Which word in the text is built on the base word \"screw\"?",
+     "questionEs": "¿Qué palabra del texto se forma con la base \"screw\"?",
+     "why": "The text says \"Unscrew the small cap.\"",
+     "whyEs": "El texto dice \"Unscrew the small cap\"."
+    },
+    {
+     "id": "r.g03.adult.p09.q2",
+     "skill": "reading.g03.m2.s1",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "cold",
+       "textEs": "cold (frías)",
+       "correct": false
+      },
+      {
+       "text": "Check",
+       "textEs": "Check (revisa)",
+       "correct": false
+      },
+      {
+       "text": "tires",
+       "textEs": "tires (llantas)",
+       "correct": false
+      },
+      {
+       "text": "morning",
+       "textEs": "morning (mañana)",
+       "correct": true
+      }
+     ],
+     "question": "After which word do you pause at the comma in the sentence that begins \"Check in\"?",
+     "questionEs": "En la oración que empieza \"Check in\", ¿después de qué palabra haces pausa en la coma?",
+     "why": "The comma comes right after \"morning.\"",
+     "whyEs": "La coma está justo después de \"morning\"."
+    },
+    {
+     "id": "r.g03.adult.p09.q3",
+     "skill": "reading.g03.m3.s1",
+     "difficulty": 2.7,
+     "choices": [
+      {
+       "text": "Inside the driver's door",
+       "textEs": "Dentro de la puerta del conductor",
+       "correct": true
+      },
+      {
+       "text": "On the side of the tire",
+       "textEs": "Al costado de la llanta",
+       "correct": false
+      },
+      {
+       "text": "In the glove box",
+       "textEs": "En la guantera",
+       "correct": false
+      },
+      {
+       "text": "Under the valve cap",
+       "textEs": "Bajo la tapa de la válvula",
+       "correct": false
+      }
+     ],
+     "question": "Where is the sticker with the right pressure?",
+     "questionEs": "¿Dónde está la etiqueta con la presión correcta?",
+     "why": "The text says to look inside the driver's door.",
+     "whyEs": "El texto dice que mires dentro de la puerta."
+    }
+   ]
+  },
+  {
+   "id": "r.g03.adult.p10",
+   "grade": 3,
+   "audience": "adult",
+   "title": "Two Ways to Learn",
+   "kind": "story",
+   "source": "made up",
+   "text": "Part 1. Ray learned to fix a leaky tap from a free class at the library. A plumber showed the parts on a big table, and Ray took careful notes before he went home to try it.\nPart 2. Bea learned to sew a button from her aunt over the phone. The first try was useless, since the knot slipped. Her aunt asked her to rethread the needle and double the thread. \"You've got it now,\" her aunt said, pleased. Bea wore the coat the next day.",
+   "questions": [
+    {
+     "id": "r.g03.adult.p10.q1",
+     "skill": "reading.g03.m4.s1",
+     "difficulty": 2.7,
+     "choices": [
+      {
+       "text": "Both fixed a leaky tap",
+       "textEs": "Los dos arreglaron una llave",
+       "correct": false
+      },
+      {
+       "text": "Both took a class at the library",
+       "textEs": "Los dos tomaron clase en la biblioteca",
+       "correct": false
+      },
+      {
+       "text": "Both learned a repair from someone",
+       "textEs": "Los dos aprendieron un arreglo de alguien",
+       "correct": true
+      },
+      {
+       "text": "Both learned over the phone",
+       "textEs": "Los dos aprendieron por teléfono",
+       "correct": false
+      }
+     ],
+     "question": "How are Ray and Bea alike?",
+     "questionEs": "¿En qué se parecen Ray y Bea?",
+     "why": "Ray learned from a plumber; Bea learned from her aunt.",
+     "whyEs": "Ray aprendió de un plomero; Bea, de su tía."
+    },
+    {
+     "id": "r.g03.adult.p10.q2",
+     "skill": "reading.g03.m1.s2",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "rethread",
+       "textEs": "rethread (volver a enhebrar)",
+       "correct": true
+      },
+      {
+       "text": "rewind",
+       "textEs": "rewind (rebobinar)",
+       "correct": false
+      },
+      {
+       "text": "reheat",
+       "textEs": "reheat (recalentar)",
+       "correct": false
+      },
+      {
+       "text": "rewrite",
+       "textEs": "rewrite (volver a escribir)",
+       "correct": false
+      }
+     ],
+     "question": "Which word in Part 2 means \"put the thread through again\"?",
+     "questionEs": "¿Qué palabra de la parte 2 significa \"volver a pasar el hilo\"?",
+     "why": "Re- means again, so rethread means thread again.",
+     "whyEs": "Re- significa otra vez: rethread es volver a enhebrar."
+    },
+    {
+     "id": "r.g03.adult.p10.q3",
+     "skill": "reading.g03.m2.s2",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "Scared and shaky",
+       "textEs": "Asustada y temblorosa",
+       "correct": false
+      },
+      {
+       "text": "Sharp and angry",
+       "textEs": "Seca y enojada",
+       "correct": false
+      },
+      {
+       "text": "Tired and flat",
+       "textEs": "Cansada y sin ánimo",
+       "correct": false
+      },
+      {
+       "text": "Happy and warm",
+       "textEs": "Alegre y cariñosa",
+       "correct": true
+      }
+     ],
+     "question": "How would the aunt sound as she says \"You've got it now\"?",
+     "questionEs": "¿Cómo sonaría la tía al decir \"You've got it now\"?",
+     "why": "The story says her aunt was pleased.",
+     "whyEs": "El cuento dice que la tía estaba contenta."
+    }
+   ]
+  },
+  {
+   "id": "r.g03.adult.p11",
+   "grade": 3,
+   "audience": "adult",
+   "title": "The Budget Jar",
+   "kind": "story",
+   "source": "made up",
+   "text": "Andre wanted new work boots, but the price was more than he had. He decided to put a glass jar on the shelf, and each payday he dropped in fifteen dollars. He wrote the total on a strip of tape on the side. One week the car needed a part, and he took some money back out. He did not feel hopeless. He crossed out the old total, wrote the new one and kept going. In eleven weeks he bought the boots.",
+   "questions": [
+    {
+     "id": "r.g03.adult.p11.q1",
+     "skill": "reading.g03.m3.s2",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "Each payday he dropped in fifteen dollars.",
+       "textEs": "Cada pago echaba quince dólares.",
+       "correct": false
+      },
+      {
+       "text": "One week the car needed a part, and he took some money back out.",
+       "textEs": "Una semana el auto necesitó una pieza y sacó dinero.",
+       "correct": false
+      },
+      {
+       "text": "He decided to put a glass jar on the shelf.",
+       "textEs": "Decidió poner un frasco en el estante.",
+       "correct": false
+      },
+      {
+       "text": "He crossed out the old total, wrote the new one and kept going.",
+       "textEs": "Tachó el total, escribió el nuevo y siguió.",
+       "correct": true
+      }
+     ],
+     "question": "Which sentence proves that Andre did not give up after a setback?",
+     "questionEs": "¿Qué oración demuestra que Andre no se rindió tras un tropiezo?",
+     "why": "Only this sentence shows him going on afterward.",
+     "whyEs": "Solo esa oración muestra que siguió después."
+    },
+    {
+     "id": "r.g03.adult.p11.q2",
+     "skill": "reading.g03.m4.s2",
+     "difficulty": 2.7,
+     "choices": [
+      {
+       "text": "He threw the jar away",
+       "textEs": "Tiró el frasco",
+       "correct": false
+      },
+      {
+       "text": "He bought the boots that day",
+       "textEs": "Compró las botas ese día",
+       "correct": false
+      },
+      {
+       "text": "He put in twice as much",
+       "textEs": "Puso el doble",
+       "correct": false
+      },
+      {
+       "text": "Money came out of the jar",
+       "textEs": "Salió dinero del frasco",
+       "correct": true
+      }
+     ],
+     "question": "How did the week with the car part differ from other paydays?",
+     "questionEs": "¿En qué fue distinta la semana de la pieza del auto?",
+     "why": "He took some money back out that week.",
+     "whyEs": "Esa semana sacó algo de dinero."
+    },
+    {
+     "id": "r.g03.adult.p11.q3",
+     "skill": "reading.g03.m1.s3",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "hopeless",
+       "textEs": "hopeless (sin esperanza)",
+       "correct": true
+      },
+      {
+       "text": "helpless",
+       "textEs": "helpless (indefenso)",
+       "correct": false
+      },
+      {
+       "text": "homeless",
+       "textEs": "homeless (sin hogar)",
+       "correct": false
+      },
+      {
+       "text": "useless",
+       "textEs": "useless (inútil)",
+       "correct": false
+      }
+     ],
+     "question": "Which word in the story means \"without hope\"?",
+     "questionEs": "¿Qué palabra del cuento significa \"sin esperanza\"?",
+     "why": "Hope plus -less means without hope.",
+     "whyEs": "Hope más -less significa sin esperanza."
+    }
+   ]
+  },
+  {
+   "id": "r.g03.adult.p12",
+   "grade": 3,
+   "audience": "adult",
+   "title": "Two Gardens on One Street",
+   "kind": "story",
+   "source": "made up",
+   "text": "Part 1. Mrs. Lin grows herbs in pots on her steps. She waters them at dawn before she leaves for her shift. Basil is her pride, and she pinches off the tops so it grows bushy.\nPart 2. Across the street, Omar dug up a strip of grass for squash. He had never grown anything before, but the vines spread over the walk, and soon he had more squash than he could eat. He left a basket by Mrs. Lin's door. The next morning he found a bunch of basil tied with string on his.",
+   "questions": [
+    {
+     "id": "r.g03.adult.p12.q1",
+     "skill": "reading.g03.m2.s3",
+     "difficulty": 2.7,
+     "choices": [
+      {
+       "text": "leaves",
+       "textEs": "leaves (hojas)",
+       "correct": false
+      },
+      {
+       "text": "tops",
+       "textEs": "tops (puntas)",
+       "correct": true
+      },
+      {
+       "text": "buds",
+       "textEs": "buds (brotes)",
+       "correct": false
+      },
+      {
+       "text": "stems",
+       "textEs": "stems (tallos)",
+       "correct": false
+      }
+     ],
+     "question": "A reader said, \"she pinches off the toes.\" Which word is really there?",
+     "questionEs": "Alguien leyó \"off the toes\". ¿Qué palabra está en el texto?",
+     "why": "Part 1 says \"she pinches off the tops.\"",
+     "whyEs": "La parte 1 dice \"she pinches off the tops\"."
+    },
+    {
+     "id": "r.g03.adult.p12.q2",
+     "skill": "reading.g03.m3.s3",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "Omar, who forgot it there",
+       "textEs": "El propio Omar, que la olvidó",
+       "correct": false
+      },
+      {
+       "text": "A stranger who sells herbs",
+       "textEs": "Un desconocido que vende hierbas",
+       "correct": false
+      },
+      {
+       "text": "Mrs. Lin, to thank him for the squash",
+       "textEs": "La señora Lin, para agradecer la calabaza",
+       "correct": true
+      },
+      {
+       "text": "A neighbor who wanted squash",
+       "textEs": "Un vecino que quería calabaza",
+       "correct": false
+      }
+     ],
+     "question": "Who most likely left the basil for Omar?",
+     "questionEs": "¿Quién dejó la albahaca para Omar, probablemente?",
+     "why": "Basil is what she grows, and it came after his basket.",
+     "whyEs": "Ella cultiva albahaca y llegó después de la canasta."
+    },
+    {
+     "id": "r.g03.adult.p12.q3",
+     "skill": "reading.g03.m4.s3",
+     "difficulty": 3.3,
+     "choices": [
+      {
+       "text": "Share what each one grows",
+       "textEs": "Comparten lo que cultivan",
+       "correct": true
+      },
+      {
+       "text": "Sell vegetables together",
+       "textEs": "Venden verduras juntos",
+       "correct": false
+      },
+      {
+       "text": "Dig up each other's grass",
+       "textEs": "Quitan el pasto del otro",
+       "correct": false
+      },
+      {
+       "text": "Water each other's plants",
+       "textEs": "Riegan las plantas del otro",
+       "correct": false
+      }
+     ],
+     "question": "Using both parts, what do the two neighbors do for each other?",
+     "questionEs": "Según las dos partes, ¿qué hacen los vecinos el uno por el otro?",
+     "why": "He gave squash and received basil.",
+     "whyEs": "Él dio calabaza y recibió albahaca."
+    }
+   ]
+  },
+  {
+   "id": "r.g03.child.p01",
+   "grade": 3,
+   "audience": "child",
+   "title": "The Bee That Dances",
+   "kind": "info",
+   "source": "honeybee waggle dance shows direction and distance to food, a well documented fact",
+   "text": "A honeybee cannot talk, but she can still share important news with the other bees. When she finds good flowers, she flies back to the hive. Inside, she does a waggle dance by running in a line while she wiggles her body. Then she circles back and does it again. The other bees crowd close to follow her. The way she points tells them which way to fly. A longer waggle means the flowers are farther away. Soon the helpers head out to find the food.",
+   "questions": [
+    {
+     "id": "r.g03.child.p01.q1",
+     "skill": "reading.g03.m1.s1",
+     "difficulty": 2.7,
+     "choices": [
+      {
+       "text": "helpful",
+       "textEs": "helpful (útil)",
+       "correct": false
+      },
+      {
+       "text": "helping",
+       "textEs": "helping (ayudando)",
+       "correct": false
+      },
+      {
+       "text": "helpers",
+       "textEs": "helpers (ayudantes)",
+       "correct": true
+      },
+      {
+       "text": "helpless",
+       "textEs": "helpless (indefenso)",
+       "correct": false
+      }
+     ],
+     "question": "Which word in the text is built on the base word \"help\"?",
+     "questionEs": "¿Qué palabra del texto se forma con la base \"help\"?",
+     "why": "The last sentence says \"the helpers,\" which is help plus -er.",
+     "whyEs": "La última oración dice \"helpers\", que es help más -er."
+    },
+    {
+     "id": "r.g03.child.p01.q2",
+     "skill": "reading.g03.m2.s1",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "flowers",
+       "textEs": "flowers (flores)",
+       "correct": true
+      },
+      {
+       "text": "finds",
+       "textEs": "finds (halla)",
+       "correct": false
+      },
+      {
+       "text": "good",
+       "textEs": "good (buenas)",
+       "correct": false
+      },
+      {
+       "text": "hive",
+       "textEs": "hive (colmena)",
+       "correct": false
+      }
+     ],
+     "question": "After which word do you pause at the comma in the sentence that begins \"When she finds\"?",
+     "questionEs": "En la oración que empieza \"When she finds\", ¿después de qué palabra haces pausa en la coma?",
+     "why": "The comma comes right after \"flowers.\"",
+     "whyEs": "La coma está justo después de \"flowers\"."
+    },
+    {
+     "id": "r.g03.child.p01.q3",
+     "skill": "reading.g03.m3.s1",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "The bee is ready to sleep",
+       "textEs": "La abeja quiere dormir",
+       "correct": false
+      },
+      {
+       "text": "The hive is getting too full",
+       "textEs": "La colmena está muy llena",
+       "correct": false
+      },
+      {
+       "text": "The flowers are a new color",
+       "textEs": "Las flores son de otro color",
+       "correct": false
+      },
+      {
+       "text": "The flowers are farther away",
+       "textEs": "Las flores están más lejos",
+       "correct": true
+      }
+     ],
+     "question": "What does a longer waggle mean?",
+     "questionEs": "¿Qué significa un meneo más largo?",
+     "why": "The text says a longer waggle means the flowers are farther away.",
+     "whyEs": "El texto dice que un meneo más largo indica flores más lejanas."
+    }
+   ]
+  },
+  {
+   "id": "r.g03.child.p02",
+   "grade": 3,
+   "audience": "child",
+   "title": "Two Gardens",
+   "kind": "story",
+   "source": "made up",
+   "text": "Part 1. Lena planted beans by the back fence. Each morning she filled a heavy watering can and carried it over to them, so by June the vines had climbed past her chin. \"Look how tall!\" she shouted to her dad. She picked a whole bowl of beans for supper.\nPart 2. Marco planted tomatoes in a pot on the porch. He watered them each morning, too, but then a week of hot sun dried the soil, and the leaves drooped. Marco did not give up. He repotted the plant in a bigger tub with fresh soil. By July he had six red tomatoes.",
+   "questions": [
+    {
+     "id": "r.g03.child.p02.q1",
+     "skill": "reading.g03.m4.s1",
+     "difficulty": 2.7,
+     "choices": [
+      {
+       "text": "Both grow their plants in pots",
+       "textEs": "Los dos cultivan en macetas",
+       "correct": false
+      },
+      {
+       "text": "Both pick a bowl of tomatoes",
+       "textEs": "Los dos recogen un tazón de tomates",
+       "correct": false
+      },
+      {
+       "text": "Both plant beans beside a fence",
+       "textEs": "Los dos siembran frijoles junto a una cerca",
+       "correct": false
+      },
+      {
+       "text": "Both water their plants each morning",
+       "textEs": "Los dos riegan cada mañana",
+       "correct": true
+      }
+     ],
+     "question": "How are Lena and Marco alike?",
+     "questionEs": "¿En qué se parecen Lena y Marco?",
+     "why": "Each part says the child watered in the morning.",
+     "whyEs": "Cada parte dice que regaba por la mañana."
+    },
+    {
+     "id": "r.g03.child.p02.q2",
+     "skill": "reading.g03.m1.s2",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "reheated",
+       "textEs": "reheated (recalentó)",
+       "correct": false
+      },
+      {
+       "text": "replayed",
+       "textEs": "replayed (repitió el juego)",
+       "correct": false
+      },
+      {
+       "text": "refilled",
+       "textEs": "refilled (volvió a llenar)",
+       "correct": false
+      },
+      {
+       "text": "repotted",
+       "textEs": "repotted (cambió de maceta)",
+       "correct": true
+      }
+     ],
+     "question": "Which word in Part 2 means \"put into a pot again\"?",
+     "questionEs": "¿Qué palabra de la parte 2 significa \"poner otra vez en maceta\"?",
+     "why": "Re- means again, so repotted means potted again.",
+     "whyEs": "Re- significa otra vez: repotted es volver a poner en maceta."
+    },
+    {
+     "id": "r.g03.child.p02.q3",
+     "skill": "reading.g03.m2.s2",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "Dad, angry and sharp",
+       "textEs": "Papá, enojado y seco",
+       "correct": false
+      },
+      {
+       "text": "Lena, loud and excited",
+       "textEs": "Lena, fuerte y emocionada",
+       "correct": true
+      },
+      {
+       "text": "Lena, soft and sleepy",
+       "textEs": "Lena, bajito y con sueño",
+       "correct": false
+      },
+      {
+       "text": "Marco, sad and slow",
+       "textEs": "Marco, triste y despacio",
+       "correct": false
+      }
+     ],
+     "question": "Who says \"Look how tall!\" and how would it sound?",
+     "questionEs": "¿Quién dice \"Look how tall!\" y cómo sonaría?",
+     "why": "The text says she shouted, and the mark shows excitement.",
+     "whyEs": "El texto dice que gritó y el signo muestra emoción."
+    }
+   ]
+  },
+  {
+   "id": "r.g03.child.p03",
+   "grade": 3,
+   "audience": "child",
+   "title": "Frogs and Toads",
+   "kind": "info",
+   "source": "common differences between frogs and toads; both lay eggs in water",
+   "text": "Part 1. A frog has smooth, damp skin. It also has long, powerful back legs that help it make enormous leaps. Most frogs stay close to ponds or other wet places. A frog lays its eggs in water. The eggs often float in a soft clump.\nPart 2. A toad has drier skin with many bumps. Its back legs are shorter than a frog's legs, so it usually takes small hops. A toad can live farther from water, in gardens and woods. It goes back to water to lay eggs. The eggs often come out in long strings. A toad is harmless to a person who only watches it.",
+   "questions": [
+    {
+     "id": "r.g03.child.p03.q1",
+     "skill": "reading.g03.m3.s2",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "A toad can live farther from water, in gardens and woods.",
+       "textEs": "Un sapo puede vivir más lejos del agua, en jardines y bosques.",
+       "correct": true
+      },
+      {
+       "text": "The eggs often come out in long strings.",
+       "textEs": "Los huevos suelen salir en tiras largas.",
+       "correct": false
+      },
+      {
+       "text": "A toad has drier skin with many bumps.",
+       "textEs": "El sapo tiene la piel más seca y con bultos.",
+       "correct": false
+      },
+      {
+       "text": "It goes back to water to lay eggs.",
+       "textEs": "Vuelve al agua a poner huevos.",
+       "correct": false
+      }
+     ],
+     "question": "Which sentence proves that a toad does not always need to stay by a pond?",
+     "questionEs": "¿Qué oración demuestra que el sapo no siempre necesita estar junto a un estanque?",
+     "why": "Only this sentence says where a toad can live.",
+     "whyEs": "Solo esa oración dice dónde puede vivir un sapo."
+    },
+    {
+     "id": "r.g03.child.p03.q2",
+     "skill": "reading.g03.m4.s2",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "A toad has no back legs",
+       "textEs": "El sapo no tiene patas traseras",
+       "correct": false
+      },
+      {
+       "text": "A frog has bumps on its legs",
+       "textEs": "La rana tiene bultos en las patas",
+       "correct": false
+      },
+      {
+       "text": "A frog's back legs are longer",
+       "textEs": "Las patas traseras de la rana son más largas",
+       "correct": true
+      },
+      {
+       "text": "A toad's back legs are longer",
+       "textEs": "Las patas traseras del sapo son más largas",
+       "correct": false
+      }
+     ],
+     "question": "How are the legs of the two animals different?",
+     "questionEs": "¿En qué se diferencian las patas de los dos animales?",
+     "why": "Part 1 says long legs; Part 2 says shorter legs.",
+     "whyEs": "La parte 1 dice patas largas; la parte 2, más cortas."
+    },
+    {
+     "id": "r.g03.child.p03.q3",
+     "skill": "reading.g03.m1.s3",
+     "difficulty": 2.7,
+     "choices": [
+      {
+       "text": "harmless",
+       "textEs": "harmless (inofensivo)",
+       "correct": true
+      },
+      {
+       "text": "useless",
+       "textEs": "useless (inútil)",
+       "correct": false
+      },
+      {
+       "text": "careless",
+       "textEs": "careless (descuidado)",
+       "correct": false
+      },
+      {
+       "text": "helpless",
+       "textEs": "helpless (indefenso)",
+       "correct": false
+      }
+     ],
+     "question": "Which word in Part 2 means \"will not hurt you\"?",
+     "questionEs": "¿Qué palabra de la parte 2 significa \"que no hace daño\"?",
+     "why": "Harm plus -less means without harm.",
+     "whyEs": "Harm más -less significa sin daño."
+    }
+   ]
+  },
+  {
+   "id": "r.g03.child.p04",
+   "grade": 3,
+   "audience": "child",
+   "title": "Two Snow Days",
+   "kind": "story",
+   "source": "made up",
+   "text": "Part 1. When Theo woke up, snow covered the street. School was closed, so he pulled on two pairs of socks and ran outside. He and his sister rolled three big balls and built a snowman with a paper cup for a hat.\nPart 2. When Nia woke up, the power was off. Snow tapped at the window, and the whole house felt colder every hour. Mom lit a camp lantern. Afterward they wrapped up in quilts and played cards on the floor. Nia made a shadow dog on the wall. When the lights came back, she was almost sorry.",
+   "questions": [
+    {
+     "id": "r.g03.child.p04.q1",
+     "skill": "reading.g03.m2.s3",
+     "difficulty": 2.7,
+     "choices": [
+      {
+       "text": "candle",
+       "textEs": "candle (vela)",
+       "correct": false
+      },
+      {
+       "text": "stove",
+       "textEs": "stove (estufa)",
+       "correct": false
+      },
+      {
+       "text": "light",
+       "textEs": "light (luz)",
+       "correct": false
+      },
+      {
+       "text": "lantern",
+       "textEs": "lantern (farol)",
+       "correct": true
+      }
+     ],
+     "question": "A reader said, \"Mom lit a camp ladder.\" That made no sense. Which word is really there?",
+     "questionEs": "Alguien leyó \"Mom lit a camp ladder\". No tiene sentido. ¿Qué palabra está en el texto?",
+     "why": "Reread Part 2: \"Mom lit a camp lantern.\"",
+     "whyEs": "Relee la parte 2: \"Mom lit a camp lantern\"."
+    },
+    {
+     "id": "r.g03.child.p04.q2",
+     "skill": "reading.g03.m3.s3",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "She was having fun in the dark",
+       "textEs": "Se divertía a oscuras",
+       "correct": true
+      },
+      {
+       "text": "She wanted to stay cold",
+       "textEs": "Quería seguir con frío",
+       "correct": false
+      },
+      {
+       "text": "She was scared of the lamps",
+       "textEs": "Le asustaban las lámparas",
+       "correct": false
+      },
+      {
+       "text": "She had lost the card game",
+       "textEs": "Había perdido a las cartas",
+       "correct": false
+      }
+     ],
+     "question": "Why was Nia almost sorry when the lights came back?",
+     "questionEs": "¿Por qué Nia casi se entristeció cuando volvió la luz?",
+     "why": "Cards, quilts and shadow play show she enjoyed it.",
+     "whyEs": "Las cartas, las mantas y las sombras muestran que lo disfrutaba."
+    },
+    {
+     "id": "r.g03.child.p04.q3",
+     "skill": "reading.g03.m4.s3",
+     "difficulty": 3.3,
+     "choices": [
+      {
+       "text": "Each played with a sister",
+       "textEs": "Cada uno jugó con una hermana",
+       "correct": false
+      },
+      {
+       "text": "Each found fun on a snowy day",
+       "textEs": "Cada uno se divirtió en un día de nieve",
+       "correct": true
+      },
+      {
+       "text": "Each built a snowman outdoors",
+       "textEs": "Cada uno hizo un muñeco afuera",
+       "correct": false
+      },
+      {
+       "text": "Each lost power in the morning",
+       "textEs": "Cada uno se quedó sin luz por la mañana",
+       "correct": false
+      }
+     ],
+     "question": "Using both parts, which is true about the two children?",
+     "questionEs": "Según las dos partes, ¿qué es cierto de los dos niños?",
+     "why": "Theo built outside and Nia played inside, and both had fun.",
+     "whyEs": "Theo jugó afuera y Nia adentro; los dos se divirtieron."
+    }
+   ]
+  },
+  {
+   "id": "r.g03.child.p05",
+   "grade": 3,
+   "audience": "child",
+   "title": "The Library Book",
+   "kind": "story",
+   "source": "made up",
+   "text": "Priya could not find her library book. It was due on Monday. First she looked under her bed, where she found one sock and a marble but no book. Next she checked her backpack and carefully unzipped every single pocket. Still nothing. At last, her little brother walked in, holding the book upside down. \"I was reading to the cat,\" he said. The cat did not seem to care at all. Priya laughed, took the book and packed it for school.",
+   "questions": [
+    {
+     "id": "r.g03.child.p05.q1",
+     "skill": "reading.g03.m1.s1",
+     "difficulty": 2.7,
+     "choices": [
+      {
+       "text": "reader",
+       "textEs": "reader (lector)",
+       "correct": false
+      },
+      {
+       "text": "reread",
+       "textEs": "reread (releyó)",
+       "correct": false
+      },
+      {
+       "text": "readable",
+       "textEs": "readable (legible)",
+       "correct": false
+      },
+      {
+       "text": "reading",
+       "textEs": "reading (leyendo)",
+       "correct": true
+      }
+     ],
+     "question": "Which word in the story is built on the base word \"read\"?",
+     "questionEs": "¿Qué palabra del cuento se forma con la base \"read\"?",
+     "why": "Her brother says, \"I was reading to the cat.\"",
+     "whyEs": "El hermano dice \"I was reading to the cat\"."
+    },
+    {
+     "id": "r.g03.child.p05.q2",
+     "skill": "reading.g03.m2.s1",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "marble",
+       "textEs": "marble (canica)",
+       "correct": false
+      },
+      {
+       "text": "looked",
+       "textEs": "looked (miró)",
+       "correct": false
+      },
+      {
+       "text": "bed",
+       "textEs": "bed (cama)",
+       "correct": true
+      },
+      {
+       "text": "sock",
+       "textEs": "sock (calcetín)",
+       "correct": false
+      }
+     ],
+     "question": "After which word do you pause at the comma in the sentence that begins \"First she looked\"?",
+     "questionEs": "En la oración que empieza \"First she looked\", ¿después de qué palabra haces pausa en la coma?",
+     "why": "The comma comes right after \"under her bed.\"",
+     "whyEs": "La coma está justo después de \"under her bed\"."
+    },
+    {
+     "id": "r.g03.child.p05.q3",
+     "skill": "reading.g03.m3.s1",
+     "difficulty": 2.7,
+     "choices": [
+      {
+       "text": "A sock and a marble",
+       "textEs": "Un calcetín y una canica",
+       "correct": true
+      },
+      {
+       "text": "Her backpack",
+       "textEs": "Su mochila",
+       "correct": false
+      },
+      {
+       "text": "The family cat",
+       "textEs": "El gato de la casa",
+       "correct": false
+      },
+      {
+       "text": "Her library book",
+       "textEs": "Su libro de la biblioteca",
+       "correct": false
+      }
+     ],
+     "question": "What did Priya find under her bed?",
+     "questionEs": "¿Qué encontró Priya debajo de la cama?",
+     "why": "The story says she found one sock and a marble.",
+     "whyEs": "El cuento dice que halló un calcetín y una canica."
+    }
+   ]
+  },
+  {
+   "id": "r.g03.child.p06",
+   "grade": 3,
+   "audience": "child",
+   "title": "Two New Pets",
+   "kind": "story",
+   "source": "made up",
+   "text": "Part 1. Omar brought home a puppy from the shelter. The puppy sniffed every corner of the apartment and chewed one of his shoes. At night it cried, so Omar sat beside its bed until it slept.\nPart 2. June brought home a kitten from the same shelter. At first the kitten was unsure about the new house and hid under a chair. Instead of pulling it out, June sat down on the floor and read a book quietly. After an hour, the kitten crept into her lap. \"There you are,\" June whispered.",
+   "questions": [
+    {
+     "id": "r.g03.child.p06.q1",
+     "skill": "reading.g03.m4.s1",
+     "difficulty": 2.7,
+     "choices": [
+      {
+       "text": "Both cried during the night",
+       "textEs": "Las dos lloraron en la noche",
+       "correct": false
+      },
+      {
+       "text": "Both hid under a chair",
+       "textEs": "Las dos se escondieron bajo una silla",
+       "correct": false
+      },
+      {
+       "text": "Both chewed on an old shoe",
+       "textEs": "Las dos mordieron un zapato",
+       "correct": false
+      },
+      {
+       "text": "Both came from the same shelter",
+       "textEs": "Las dos vinieron del mismo refugio",
+       "correct": true
+      }
+     ],
+     "question": "How are the two pets alike?",
+     "questionEs": "¿En qué se parecen las dos mascotas?",
+     "why": "Part 2 says June's kitten came from the same shelter.",
+     "whyEs": "La parte 2 dice que el gatito vino del mismo refugio."
+    },
+    {
+     "id": "r.g03.child.p06.q2",
+     "skill": "reading.g03.m1.s2",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "unsafe",
+       "textEs": "unsafe (peligroso)",
+       "correct": false
+      },
+      {
+       "text": "unkind",
+       "textEs": "unkind (poco amable)",
+       "correct": false
+      },
+      {
+       "text": "unfair",
+       "textEs": "unfair (injusto)",
+       "correct": false
+      },
+      {
+       "text": "unsure",
+       "textEs": "unsure (inseguro)",
+       "correct": true
+      }
+     ],
+     "question": "Which word in Part 2 means \"not sure\"?",
+     "questionEs": "¿Qué palabra de la parte 2 significa \"no seguro\"?",
+     "why": "Un- means not, so unsure means not sure.",
+     "whyEs": "Un- significa no: unsure es inseguro."
+    },
+    {
+     "id": "r.g03.child.p06.q3",
+     "skill": "reading.g03.m2.s2",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "Omar, in a cross voice",
+       "textEs": "Omar, con enojo",
+       "correct": false
+      },
+      {
+       "text": "Omar, in a silly song",
+       "textEs": "Omar, cantando en broma",
+       "correct": false
+      },
+      {
+       "text": "June, in a loud shout",
+       "textEs": "June, a gritos",
+       "correct": false
+      },
+      {
+       "text": "June, in a soft voice",
+       "textEs": "June, en voz baja",
+       "correct": true
+      }
+     ],
+     "question": "Who says \"There you are,\" and how would it sound?",
+     "questionEs": "¿Quién dice \"There you are\" y cómo sonaría?",
+     "why": "The text says June whispered.",
+     "whyEs": "El texto dice que June susurró."
+    }
+   ]
+  },
+  {
+   "id": "r.g03.child.p07",
+   "grade": 3,
+   "audience": "child",
+   "title": "Day Hunters, Night Hunters",
+   "kind": "info",
+   "source": "hawks hunt mainly by day with sharp sight; most owls hunt at night with soft feather edges",
+   "text": "Part 1. A hawk hunts during the day. It may sit on a tall post and watch the grass for any movement. Its sharp eyes can spot a mouse from far off. Then it swoops down and grabs the mouse with its strong feet.\nPart 2. Many owls hunt after dark. An owl has big eyes that help in dim light. Its ears are so keen that it can hear a mouse move under leaves. Soft edges on its feathers make its flight very quiet. Because of this, a mouse may have absolutely no idea that an owl is nearby. A careful owl waits and listens before it flies.",
+   "questions": [
+    {
+     "id": "r.g03.child.p07.q1",
+     "skill": "reading.g03.m3.s2",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "It can hear a mouse move under leaves.",
+       "textEs": "Puede oír a un ratón moverse bajo las hojas.",
+       "correct": true
+      },
+      {
+       "text": "Many owls hunt after dark.",
+       "textEs": "Muchos búhos cazan de noche.",
+       "correct": false
+      },
+      {
+       "text": "An owl has big eyes.",
+       "textEs": "El búho tiene ojos grandes.",
+       "correct": false
+      },
+      {
+       "text": "A careful owl waits and listens before it flies.",
+       "textEs": "Un búho cuidadoso espera y escucha antes de volar.",
+       "correct": false
+      }
+     ],
+     "question": "Which sentence proves that an owl can find food it cannot see well?",
+     "questionEs": "¿Qué oración demuestra que un búho puede hallar comida que casi no ve?",
+     "why": "Hearing under leaves works without seeing the mouse.",
+     "whyEs": "Oír bajo las hojas sirve sin ver al ratón."
+    },
+    {
+     "id": "r.g03.child.p07.q2",
+     "skill": "reading.g03.m4.s2",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "One eats mice, the other eats grass",
+       "textEs": "Uno come ratones y el otro pasto",
+       "correct": false
+      },
+      {
+       "text": "One flies, the other only walks",
+       "textEs": "Uno vuela y el otro solo camina",
+       "correct": false
+      },
+      {
+       "text": "One has eyes, the other has none",
+       "textEs": "Uno tiene ojos y el otro no",
+       "correct": false
+      },
+      {
+       "text": "One hunts by day, the other at night",
+       "textEs": "Uno caza de día y el otro de noche",
+       "correct": true
+      }
+     ],
+     "question": "How do the hawk and the owl differ?",
+     "questionEs": "¿En qué se diferencian el halcón y el búho?",
+     "why": "Part 1 says day; Part 2 says after dark.",
+     "whyEs": "La parte 1 dice de día; la parte 2, de noche."
+    },
+    {
+     "id": "r.g03.child.p07.q3",
+     "skill": "reading.g03.m1.s3",
+     "difficulty": 2.7,
+     "choices": [
+      {
+       "text": "playful",
+       "textEs": "playful (juguetón)",
+       "correct": false
+      },
+      {
+       "text": "hopeful",
+       "textEs": "hopeful (esperanzado)",
+       "correct": false
+      },
+      {
+       "text": "helpful",
+       "textEs": "helpful (útil)",
+       "correct": false
+      },
+      {
+       "text": "careful",
+       "textEs": "careful (cuidadoso)",
+       "correct": true
+      }
+     ],
+     "question": "Which word in Part 2 means \"full of care\"?",
+     "questionEs": "¿Qué palabra de la parte 2 significa \"lleno de cuidado\"?",
+     "why": "Care plus -ful means full of care.",
+     "whyEs": "Care más -ful significa lleno de cuidado."
+    }
+   ]
+  },
+  {
+   "id": "r.g03.child.p08",
+   "grade": 3,
+   "audience": "child",
+   "title": "Bike or Bus",
+   "kind": "story",
+   "source": "made up",
+   "text": "Part 1. Sam rides his bike to school. He wears a red helmet and stays on the narrow path beside the creek. The ride takes ten minutes, and on the way, he counts the ducks.\nPart 2. Rosa takes the bus to school. She waits at the corner with her grandpa. The ride takes thirty minutes because the bus makes many stops. Rosa does not mind. She uses the extra time to draw animals in her notebook, and her best friend saves her a seat. When it rains, she stays warm and dry. Sam gets wet on those days.",
+   "questions": [
+    {
+     "id": "r.g03.child.p08.q1",
+     "skill": "reading.g03.m2.s3",
+     "difficulty": 2.7,
+     "choices": [
+      {
+       "text": "steps",
+       "textEs": "steps (pasos)",
+       "correct": false
+      },
+      {
+       "text": "ducks",
+       "textEs": "ducks (patos)",
+       "correct": true
+      },
+      {
+       "text": "stops",
+       "textEs": "stops (paradas)",
+       "correct": false
+      },
+      {
+       "text": "bikes",
+       "textEs": "bikes (bicicletas)",
+       "correct": false
+      }
+     ],
+     "question": "A reader said, \"Sam counts the trucks.\" Reread Part 1. What does Sam really count?",
+     "questionEs": "Alguien leyó \"Sam counts the trucks\". Relee la parte 1. ¿Qué cuenta Sam?",
+     "why": "Part 1 ends: \"he counts the ducks.\"",
+     "whyEs": "La parte 1 termina: \"he counts the ducks\"."
+    },
+    {
+     "id": "r.g03.child.p08.q2",
+     "skill": "reading.g03.m3.s3",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "She sleeps the whole way there",
+       "textEs": "Duerme todo el camino",
+       "correct": false
+      },
+      {
+       "text": "She gets to drive the bus",
+       "textEs": "Puede manejar el autobús",
+       "correct": false
+      },
+      {
+       "text": "She has things she likes to do on it",
+       "textEs": "Tiene cosas que le gusta hacer",
+       "correct": true
+      },
+      {
+       "text": "She is the only child on board",
+       "textEs": "Es la única niña a bordo",
+       "correct": false
+      }
+     ],
+     "question": "Why does Rosa not mind the long ride?",
+     "questionEs": "¿Por qué a Rosa no le molesta el viaje largo?",
+     "why": "Drawing and sitting with a friend make the time good.",
+     "whyEs": "Dibujar y sentarse con su amiga hacen grato el viaje."
+    },
+    {
+     "id": "r.g03.child.p08.q3",
+     "skill": "reading.g03.m4.s3",
+     "difficulty": 3.3,
+     "choices": [
+      {
+       "text": "thirty minutes",
+       "textEs": "treinta minutos",
+       "correct": false
+      },
+      {
+       "text": "forty minutes",
+       "textEs": "cuarenta minutos",
+       "correct": false
+      },
+      {
+       "text": "ten minutes",
+       "textEs": "diez minutos",
+       "correct": false
+      },
+      {
+       "text": "twenty minutes",
+       "textEs": "veinte minutos",
+       "correct": true
+      }
+     ],
+     "question": "Using both parts, how much longer is Rosa's ride than Sam's?",
+     "questionEs": "Según las dos partes, ¿cuánto más dura el viaje de Rosa que el de Sam?",
+     "why": "Thirty minutes take away ten minutes is twenty.",
+     "whyEs": "Treinta minutos menos diez son veinte."
+    }
+   ]
+  },
+  {
+   "id": "r.g03.child.p09",
+   "grade": 3,
+   "audience": "child",
+   "title": "Paper Gets Another Turn",
+   "kind": "info",
+   "source": "paper recycling: fibers are soaked into pulp, cleaned, pressed and dried",
+   "text": "Old paper does not have to be trash. First, big trucks collect it from the recycling bins and deliver it to a mill. There, workers remove things that are not paper, such as clips and plastic. Next, the paper is mixed with water in a huge tank. It breaks into a soggy mush called pulp. The pulp is cleaned and spread thin on a screen. Water drips out through the tiny holes. Then heavy rollers press the sheet, and hot rollers dry it. At last the new paper is wound into a giant roll.",
+   "questions": [
+    {
+     "id": "r.g03.child.p09.q1",
+     "skill": "reading.g03.m1.s1",
+     "difficulty": 2.7,
+     "choices": [
+      {
+       "text": "workers",
+       "textEs": "workers (trabajadores)",
+       "correct": true
+      },
+      {
+       "text": "worked",
+       "textEs": "worked (trabajó)",
+       "correct": false
+      },
+      {
+       "text": "workshop",
+       "textEs": "workshop (taller)",
+       "correct": false
+      },
+      {
+       "text": "working",
+       "textEs": "working (trabajando)",
+       "correct": false
+      }
+     ],
+     "question": "Which word in the text is built on the base word \"work\"?",
+     "questionEs": "¿Qué palabra del texto se forma con la base \"work\"?",
+     "why": "Work plus -er names a person; the text says \"workers.\"",
+     "whyEs": "Work más -er nombra a quien trabaja; el texto dice \"workers\"."
+    },
+    {
+     "id": "r.g03.child.p09.q2",
+     "skill": "reading.g03.m2.s1",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "dry",
+       "textEs": "dry (secan)",
+       "correct": false
+      },
+      {
+       "text": "press",
+       "textEs": "press (aprietan)",
+       "correct": false
+      },
+      {
+       "text": "rollers",
+       "textEs": "rollers (rodillos)",
+       "correct": false
+      },
+      {
+       "text": "sheet",
+       "textEs": "sheet (hoja)",
+       "correct": true
+      }
+     ],
+     "question": "After which word do you pause at the comma in the sentence that begins \"Then heavy rollers\"?",
+     "questionEs": "En la oración que empieza \"Then heavy rollers\", ¿después de qué palabra haces pausa en la coma?",
+     "why": "The comma comes after \"press the sheet.\"",
+     "whyEs": "La coma está después de \"press the sheet\"."
+    },
+    {
+     "id": "r.g03.child.p09.q3",
+     "skill": "reading.g03.m3.s1",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "roll",
+       "textEs": "roll (rollo)",
+       "correct": false
+      },
+      {
+       "text": "screen",
+       "textEs": "screen (colador)",
+       "correct": false
+      },
+      {
+       "text": "mill",
+       "textEs": "mill (fábrica)",
+       "correct": false
+      },
+      {
+       "text": "pulp",
+       "textEs": "pulp (pulpa)",
+       "correct": true
+      }
+     ],
+     "question": "What is the soggy mush called?",
+     "questionEs": "¿Cómo se llama la masa mojada?",
+     "why": "The text calls the mush pulp.",
+     "whyEs": "El texto llama pulp a la masa."
+    }
+   ]
+  },
+  {
+   "id": "r.g03.child.p10",
+   "grade": 3,
+   "audience": "child",
+   "title": "Two Lunches",
+   "kind": "story",
+   "source": "made up",
+   "text": "Part 1. Ben accidentally forgot his lunch on the kitchen table, so at noon he sat with nothing to eat. His friend Kai slid half a sandwich across the table. \"Here, take it,\" Kai said with a grin.\nPart 2. Ana forgot her lunch, too. She told the teacher in a small voice, and the teacher walked with her to the office. A helper gave her a tray with soup, bread and an apple. Ana thanked her. That night she refilled her own lunch box before bed and set it by the door.",
+   "questions": [
+    {
+     "id": "r.g03.child.p10.q1",
+     "skill": "reading.g03.m4.s1",
+     "difficulty": 2.7,
+     "choices": [
+      {
+       "text": "Both ate soup and bread",
+       "textEs": "Los dos comieron sopa y pan",
+       "correct": false
+      },
+      {
+       "text": "Both went to the office",
+       "textEs": "Los dos fueron a la oficina",
+       "correct": false
+      },
+      {
+       "text": "Both got half of a sandwich",
+       "textEs": "Los dos recibieron medio sándwich",
+       "correct": false
+      },
+      {
+       "text": "Both forgot to bring lunch",
+       "textEs": "Los dos olvidaron el almuerzo",
+       "correct": true
+      }
+     ],
+     "question": "How are Ben and Ana alike?",
+     "questionEs": "¿En qué se parecen Ben y Ana?",
+     "why": "Part 2 says Ana forgot her lunch, too.",
+     "whyEs": "La parte 2 dice que Ana también lo olvidó."
+    },
+    {
+     "id": "r.g03.child.p10.q2",
+     "skill": "reading.g03.m1.s2",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "refilled",
+       "textEs": "refilled (volvió a llenar)",
+       "correct": true
+      },
+      {
+       "text": "repacked",
+       "textEs": "repacked (empacó otra vez)",
+       "correct": false
+      },
+      {
+       "text": "reopened",
+       "textEs": "reopened (reabrió)",
+       "correct": false
+      },
+      {
+       "text": "rewashed",
+       "textEs": "rewashed (lavó otra vez)",
+       "correct": false
+      }
+     ],
+     "question": "Which word in Part 2 means \"filled again\"?",
+     "questionEs": "¿Qué palabra de la parte 2 significa \"llenó otra vez\"?",
+     "why": "Re- means again, so refilled means filled again.",
+     "whyEs": "Re- significa otra vez: refilled es llenar de nuevo."
+    },
+    {
+     "id": "r.g03.child.p10.q3",
+     "skill": "reading.g03.m2.s2",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "Kai, friendly and warm",
+       "textEs": "Kai, amable y cariñoso",
+       "correct": true
+      },
+      {
+       "text": "The teacher, very stern",
+       "textEs": "La maestra, muy seria",
+       "correct": false
+      },
+      {
+       "text": "Kai, rude and cross",
+       "textEs": "Kai, grosero y enojado",
+       "correct": false
+      },
+      {
+       "text": "Ben, shy and quiet",
+       "textEs": "Ben, tímido y callado",
+       "correct": false
+      }
+     ],
+     "question": "Who says \"Here, take it,\" and how would it sound?",
+     "questionEs": "¿Quién dice \"Here, take it\" y cómo sonaría?",
+     "why": "Kai says it with a grin as he shares.",
+     "whyEs": "Kai lo dice sonriendo mientras comparte."
+    }
+   ]
+  },
+  {
+   "id": "r.g03.child.p11",
+   "grade": 3,
+   "audience": "child",
+   "title": "Sun and Moon",
+   "kind": "info",
+   "source": "the Sun is a star that makes light; the Moon reflects sunlight and has craters",
+   "text": "Part 1. The Sun is a star. It is a gigantic ball of extremely hot gas that makes its own light and heat. Plants on Earth need that light to grow. You should never look straight at the Sun, because it can hurt your eyes.\nPart 2. The Moon is a ball of rock. It does not make light of its own. It shines because sunlight bounces off it. The surface of the Moon has many round holes called craters. It has no flowing water and no air to breathe. To us, the Moon and the Sun look about the same size, but the Sun is far bigger. As far as we know, the Moon is lifeless.",
+   "questions": [
+    {
+     "id": "r.g03.child.p11.q1",
+     "skill": "reading.g03.m3.s2",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "The Sun is a star.",
+       "textEs": "El Sol es una estrella.",
+       "correct": false
+      },
+      {
+       "text": "The Moon has many round holes.",
+       "textEs": "La Luna tiene muchos hoyos redondos.",
+       "correct": false
+      },
+      {
+       "text": "It shines because sunlight bounces off it.",
+       "textEs": "Brilla porque la luz del sol rebota en ella.",
+       "correct": true
+      },
+      {
+       "text": "The Moon is a ball of rock.",
+       "textEs": "La Luna es una bola de roca.",
+       "correct": false
+      }
+     ],
+     "question": "Which sentence proves that moonlight really comes from the Sun?",
+     "questionEs": "¿Qué oración demuestra que la luz de la Luna viene del Sol?",
+     "why": "Only this sentence tells where the Moon's shine comes from.",
+     "whyEs": "Solo esa oración dice de dónde viene el brillo."
+    },
+    {
+     "id": "r.g03.child.p11.q2",
+     "skill": "reading.g03.m4.s2",
+     "difficulty": 2.7,
+     "choices": [
+      {
+       "text": "Only the Moon can be seen from Earth",
+       "textEs": "Solo la Luna se ve desde la Tierra",
+       "correct": false
+      },
+      {
+       "text": "Only the Moon is made of hot gas",
+       "textEs": "Solo la Luna es de gas caliente",
+       "correct": false
+      },
+      {
+       "text": "Only the Sun is shaped like a ball",
+       "textEs": "Solo el Sol tiene forma de bola",
+       "correct": false
+      },
+      {
+       "text": "Only the Sun makes its own light",
+       "textEs": "Solo el Sol produce su luz",
+       "correct": true
+      }
+     ],
+     "question": "How do the Sun and the Moon differ?",
+     "questionEs": "¿En qué se diferencian el Sol y la Luna?",
+     "why": "The Sun makes light; the Moon bounces it.",
+     "whyEs": "El Sol produce luz; la Luna la refleja."
+    },
+    {
+     "id": "r.g03.child.p11.q3",
+     "skill": "reading.g03.m1.s3",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "endless",
+       "textEs": "endless (sin fin)",
+       "correct": false
+      },
+      {
+       "text": "lifeless",
+       "textEs": "lifeless (sin vida)",
+       "correct": true
+      },
+      {
+       "text": "cloudless",
+       "textEs": "cloudless (sin nubes)",
+       "correct": false
+      },
+      {
+       "text": "sunless",
+       "textEs": "sunless (sin sol)",
+       "correct": false
+      }
+     ],
+     "question": "Which word in Part 2 means \"without any living things\"?",
+     "questionEs": "¿Qué palabra de la parte 2 significa \"sin seres vivos\"?",
+     "why": "Life plus -less means without life.",
+     "whyEs": "Life más -less significa sin vida."
+    }
+   ]
+  },
+  {
+   "id": "r.g03.child.p12",
+   "grade": 3,
+   "audience": "child",
+   "title": "Two Gifts",
+   "kind": "story",
+   "source": "made up",
+   "text": "Part 1. For Gran's birthday, Eli saved coins for a month. Finally he bought a beautiful blue mug at the market. He wrapped it in old comic pages and tied it with string. Gran drank her tea from it that same day.\nPart 2. Maya had no coins to spend. She felt hopeless for a while, until she suddenly had a wonderful idea. She drew six cards, and each one was a promise, such as \"I will sweep the porch\" or \"I will read to you.\" Gran read them slowly. She pinned them by the door and used one right away.",
+   "questions": [
+    {
+     "id": "r.g03.child.p12.q1",
+     "skill": "reading.g03.m2.s3",
+     "difficulty": 2.7,
+     "choices": [
+      {
+       "text": "pages",
+       "textEs": "pages (páginas)",
+       "correct": true
+      },
+      {
+       "text": "books",
+       "textEs": "books (libros)",
+       "correct": false
+      },
+      {
+       "text": "bags",
+       "textEs": "bags (bolsas)",
+       "correct": false
+      },
+      {
+       "text": "paper",
+       "textEs": "paper (papel)",
+       "correct": false
+      }
+     ],
+     "question": "A reader said, \"He wrapped it in old comic pigs.\" Which word is really there?",
+     "questionEs": "Alguien leyó \"comic pigs\". ¿Qué palabra está en el texto?",
+     "why": "Part 1 says \"old comic pages.\"",
+     "whyEs": "La parte 1 dice \"old comic pages\"."
+    },
+    {
+     "id": "r.g03.child.p12.q2",
+     "skill": "reading.g03.m3.s3",
+     "difficulty": 3,
+     "choices": [
+      {
+       "text": "She did not understand them",
+       "textEs": "No las entendió",
+       "correct": false
+      },
+      {
+       "text": "She thought they were dull",
+       "textEs": "Le parecieron aburridas",
+       "correct": false
+      },
+      {
+       "text": "She wished for a mug instead",
+       "textEs": "Habría preferido una taza",
+       "correct": false
+      },
+      {
+       "text": "She was glad to have them",
+       "textEs": "Se alegró de tenerlas",
+       "correct": true
+      }
+     ],
+     "question": "How did Gran most likely feel about Maya's cards?",
+     "questionEs": "¿Cómo se sintió la abuela, probablemente, con las tarjetas?",
+     "why": "She pinned them up and used one right away.",
+     "whyEs": "Las colgó y usó una enseguida."
+    },
+    {
+     "id": "r.g03.child.p12.q3",
+     "skill": "reading.g03.m4.s3",
+     "difficulty": 3.3,
+     "choices": [
+      {
+       "text": "A gift is best when it is drawn",
+       "textEs": "El mejor regalo es un dibujo",
+       "correct": false
+      },
+      {
+       "text": "A gift can cost money or take only care",
+       "textEs": "Un regalo puede costar dinero o solo cariño",
+       "correct": true
+      },
+      {
+       "text": "A gift should always be for tea",
+       "textEs": "Un regalo siempre debe ser para el té",
+       "correct": false
+      },
+      {
+       "text": "A gift must be wrapped to be good",
+       "textEs": "Un regalo debe ir envuelto",
+       "correct": false
+      }
+     ],
+     "question": "Using both parts, what do the two gifts show?",
+     "questionEs": "Según las dos partes, ¿qué muestran los dos regalos?",
+     "why": "Eli bought one and Maya made one, and Gran used both kinds.",
+     "whyEs": "Eli compró uno, Maya hizo otro y la abuela usó los dos tipos."
+    }
+   ]
+  }
+ ]
+}

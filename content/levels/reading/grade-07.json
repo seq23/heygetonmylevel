@@ -1,0 +1,2503 @@
+{
+ "spanishStatus": "needs a fluent reader before release",
+ "difficultyNote": "Question difficulty is an author estimate. Passage readability is an estimate from the Flesch-Kincaid grade formula (see check.mjs). Neither has been tried with learners.",
+ "grade": 7,
+ "passages": [
+  {
+   "id": "r.g07.adult.p01",
+   "grade": 7,
+   "audience": "adult",
+   "title": "Two Notes on the Loading Dock",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Note 1, from the safety office: On March 6, a stack of empty pallets fell near Door 4 at about 2:15 in the afternoon. No one was struck, although one worker twisted an ankle while stepping back. The stack was nine feet high, although the posted limit is six, so we will repaint the limit line on the wall and inspect the dock once a week through the end of May.\nNote 2, from the dock lead: I was ten steps from Door 4 when the pallets came down, and I want to explain how the stack got so high. We had four trucks waiting that afternoon and only two people to unload them, because the third was sent to the front of the store at noon. Nobody had time to carry empty pallets out to the yard, so we piled them where we stood. A brighter line on the wall is a fine idea, but everyone on my crew already knew the limit. What we needed was the third person.",
+   "questions": [
+    {
+     "id": "r.g07.adult.p01.q1",
+     "skill": "reading.g07.m4.s1",
+     "difficulty": 6.7,
+     "choices": [
+      {
+       "text": "Four trucks were waiting to be unloaded.",
+       "textEs": "Cuatro camiones esperaban ser descargados.",
+       "correct": false
+      },
+      {
+       "text": "The dock will be inspected once a week.",
+       "textEs": "El muelle se revisará una vez por semana.",
+       "correct": false
+      },
+      {
+       "text": "A worker hurt an ankle at the dock.",
+       "textEs": "Un trabajador se lastimó un tobillo.",
+       "correct": false
+      },
+      {
+       "text": "The stack was too high.",
+       "textEs": "La pila estaba demasiado alta.",
+       "correct": true
+      }
+     ],
+     "question": "Which fact is supported by both notes?",
+     "questionEs": "¿Qué hecho aparece en las dos notas?",
+     "why": "Note 1 gives nine feet against a limit of six. Note 2 explains \"how the stack got so high.\"",
+     "whyEs": "La nota 1 da nueve pies con límite de seis. La nota 2 explica \"how the stack got so high\"."
+    },
+    {
+     "id": "r.g07.adult.p01.q2",
+     "skill": "reading.g07.m4.s2",
+     "difficulty": 7,
+     "choices": [
+      {
+       "text": "Note 1 wants a taller limit, and Note 2 wants a lower one.",
+       "textEs": "La nota 1 quiere un límite más alto y la nota 2 uno más bajo.",
+       "correct": false
+      },
+      {
+       "text": "Note 1 blames the dock lead, and Note 2 blames the drivers.",
+       "textEs": "La nota 1 culpa al encargado y la nota 2 a los choferes.",
+       "correct": false
+      },
+      {
+       "text": "Note 1 looks to the warning line, and Note 2 looks to staffing.",
+       "textEs": "La nota 1 mira la línea de aviso y la nota 2 el personal.",
+       "correct": true
+      },
+      {
+       "text": "Note 1 looks to the trucks, and Note 2 looks to the pallets.",
+       "textEs": "La nota 1 mira los camiones y la nota 2 las tarimas.",
+       "correct": false
+      }
+     ],
+     "question": "How do the two notes differ about what should be fixed?",
+     "questionEs": "¿En qué difieren las dos notas sobre lo que se debe corregir?",
+     "why": "The office will repaint the line. The lead says the crew needed a third person.",
+     "whyEs": "La oficina pintará la línea. El encargado dice que faltaba una tercera persona."
+    },
+    {
+     "id": "r.g07.adult.p01.q3",
+     "skill": "reading.g07.m4.s3",
+     "difficulty": 7.3,
+     "choices": [
+      {
+       "text": "Note 1, because it was written by someone who saw the stack fall",
+       "textEs": "La nota 1, porque la escribió alguien que vio caer la pila",
+       "correct": false
+      },
+      {
+       "text": "Note 2, because it describes the pressure the crew was under",
+       "textEs": "La nota 2, porque describe la presión que tenía el equipo",
+       "correct": true
+      },
+      {
+       "text": "Note 1, because it explains where the third worker had been sent",
+       "textEs": "La nota 1, porque explica adónde enviaron al tercer trabajador",
+       "correct": false
+      },
+      {
+       "text": "Note 2, because it lists the date and exact time of the accident",
+       "textEs": "La nota 2, porque da la fecha y la hora exacta del accidente",
+       "correct": false
+      }
+     ],
+     "question": "A manager wants to know why trained workers broke a rule they knew. Which note answers that better?",
+     "questionEs": "Un gerente quiere saber por qué trabajadores capacitados no siguieron una regla que conocían. ¿Qué nota lo contesta mejor?",
+     "why": "Note 2 tells about four trucks, two people and no time.",
+     "whyEs": "La nota 2 habla de cuatro camiones, dos personas y falta de tiempo."
+    }
+   ]
+  },
+  {
+   "id": "r.g07.adult.p02",
+   "grade": 7,
+   "audience": "adult",
+   "title": "Say No to the Parking Meters",
+   "kind": "doc",
+   "source": "made up",
+   "text": "A flyer taped to shop windows downtown:\nThe city council is planning to squeeze you again. Under a scheme that will be voted on this Monday, greedy new meters would swallow your quarters on every block of Main Street, where parking has been free for as long as anyone can remember.\nWho will suffer? Think of the grandmother who stops in every week for her medicine, and think of the barber whose loyal customers will simply drive to the mall instead. Our friendly little downtown could become a ghost town, and once those shops are gone, no meter in the world will bring them back.\nCity officials say that the money would be used to repair sidewalks, but they have made promises before, and most of us can remember how those turned out.\nDo not let them get away with it. Come to City Hall at 6 p.m. on Monday, fill every seat in that room, and tell the council to keep its hands out of your pockets.\nPaid for by the Main Street Merchants Group",
+   "questions": [
+    {
+     "id": "r.g07.adult.p02.q1",
+     "skill": "reading.g07.m3.s1",
+     "difficulty": 6.7,
+     "choices": [
+      {
+       "text": "6 p.m. on Monday",
+       "textEs": "6 p.m. on Monday",
+       "correct": false
+      },
+      {
+       "text": "greedy new meters",
+       "textEs": "greedy new meters",
+       "correct": true
+      },
+      {
+       "text": "every block of Main Street",
+       "textEs": "every block of Main Street",
+       "correct": false
+      },
+      {
+       "text": "to repair sidewalks",
+       "textEs": "to repair sidewalks",
+       "correct": false
+      }
+     ],
+     "question": "Which phrase uses loaded words to describe the plan?",
+     "questionEs": "¿Qué frase usa palabras cargadas para describir el plan?",
+     "why": "\"Greedy\" accuses the meters, and the people behind them, of taking too much.",
+     "whyEs": "\"Greedy\" acusa a los medidores, y a quienes los proponen, de quitar demasiado."
+    },
+    {
+     "id": "r.g07.adult.p02.q2",
+     "skill": "reading.g07.m3.s2",
+     "difficulty": 7.3,
+     "choices": [
+      {
+       "text": "how much the meters would charge for an hour",
+       "textEs": "cuánto cobrarían los medidores por hora",
+       "correct": true
+      },
+      {
+       "text": "where the council will meet to vote on Monday",
+       "textEs": "dónde se reunirá el concejo para votar el lunes",
+       "correct": false
+      },
+      {
+       "text": "who paid for the flyer to be printed and posted",
+       "textEs": "quién pagó por imprimir y colocar el volante",
+       "correct": false
+      },
+      {
+       "text": "what the city says it would do with the money",
+       "textEs": "qué dice la ciudad que haría con el dinero",
+       "correct": false
+      }
+     ],
+     "question": "Which fact would a fair reader most need that the flyer never gives?",
+     "questionEs": "¿Qué dato que el volante nunca da necesitaría más un lector justo?",
+     "why": "The flyer warns of great harm but leaves out the price. The other facts are all there.",
+     "whyEs": "El volante advierte un gran daño, pero omite el precio. Los otros datos sí están."
+    },
+    {
+     "id": "r.g07.adult.p02.q3",
+     "skill": "reading.g07.m3.s3",
+     "difficulty": 7,
+     "choices": [
+      {
+       "text": "attend the meeting and speak against the plan",
+       "textEs": "ir a la reunión y hablar contra el plan",
+       "correct": true
+      },
+      {
+       "text": "shop at the mall until the meters are removed",
+       "textEs": "comprar en el centro comercial hasta que quiten los medidores",
+       "correct": false
+      },
+      {
+       "text": "elect new members to the council before Monday",
+       "textEs": "elegir nuevos concejales antes del lunes",
+       "correct": false
+      },
+      {
+       "text": "give money to help repair the sidewalks downtown",
+       "textEs": "dar dinero para reparar las aceras del centro",
+       "correct": false
+      }
+     ],
+     "question": "What does the group want people to do?",
+     "questionEs": "¿Qué quiere el grupo que haga la gente?",
+     "why": "The last paragraph asks people to fill City Hall on Monday.",
+     "whyEs": "El último párrafo pide llenar el ayuntamiento el lunes."
+    }
+   ]
+  },
+  {
+   "id": "r.g07.adult.p03",
+   "grade": 7,
+   "audience": "adult",
+   "title": "Freeze or Alert?",
+   "kind": "info",
+   "source": "Federal Trade Commission, credit freezes and fraud alerts page, read 23 Dec 2026",
+   "text": "If a thief gets hold of your personal information, he may try to open a credit card or take out a loan in your name. Two free tools can make that harder, and it helps to know how they differ before you need one.\nA credit freeze is the stronger of the two, because while it is in place, no one can open a new credit account in your name, and that includes you. Anyone may ask for a freeze, but you must contact each of the three credit bureaus yourself. The freeze lasts until you lift it, which you can do at no cost when you want to apply for a loan.\nA fraud alert is lighter, since it does not lock anything but only tells lenders to confirm who you are before they open an account. You need to contact only one bureau, because that bureau must tell the other two. A first alert lasts one year, and a person who has already been a victim of identity theft can ask for one that lasts seven.\nWhich should you choose? A freeze suits someone who does not plan to borrow soon, while an alert suits someone who expects to apply for credit and does not want to stop and unlock a file each time.",
+   "questions": [
+    {
+     "id": "r.g07.adult.p03.q1",
+     "skill": "reading.g07.m2.s1",
+     "difficulty": 7,
+     "choices": [
+      {
+       "text": "They set two tools side by side to show how they differ.",
+       "textEs": "Ponen dos herramientas lado a lado para mostrar en qué difieren.",
+       "correct": true
+      },
+      {
+       "text": "They state a problem and then blame the credit bureaus.",
+       "textEs": "Plantean un problema y culpan a las agencias de crédito.",
+       "correct": false
+      },
+      {
+       "text": "They tell the story of one victim from beginning to end.",
+       "textEs": "Cuentan la historia de una víctima de principio a fin.",
+       "correct": false
+      },
+      {
+       "text": "They list the steps for getting a loan in the right order.",
+       "textEs": "Enumeran en orden los pasos para obtener un préstamo.",
+       "correct": false
+      }
+     ],
+     "question": "How are the second and third paragraphs organized?",
+     "questionEs": "¿Cómo están organizados el segundo y el tercer párrafo?",
+     "why": "Each gives the strength, contact rule and length of one tool.",
+     "whyEs": "Cada uno da la fuerza, a quién llamar y la duración de una herramienta."
+    },
+    {
+     "id": "r.g07.adult.p03.q2",
+     "skill": "reading.g07.m2.s2",
+     "difficulty": 7.3,
+     "choices": [
+      {
+       "text": "to admit that neither of the tools does much to stop thieves",
+       "textEs": "para admitir que ninguna herramienta detiene a los ladrones",
+       "correct": false
+      },
+      {
+       "text": "to turn the comparison into advice for different readers",
+       "textEs": "para convertir la comparación en consejo para distintos lectores",
+       "correct": true
+      },
+      {
+       "text": "to persuade everyone to choose the alert instead of the freeze",
+       "textEs": "para convencer a todos de elegir la alerta",
+       "correct": false
+      },
+      {
+       "text": "to introduce a third tool that works better than the first two",
+       "textEs": "para presentar una tercera herramienta mejor que las dos",
+       "correct": false
+      }
+     ],
+     "question": "Why does the writer end with the paragraph that asks, \"Which should you choose?\"",
+     "questionEs": "¿Por qué termina el autor con el párrafo que pregunta: \"Which should you choose?\"",
+     "why": "It matches each tool to a kind of person.",
+     "whyEs": "Relaciona cada herramienta con un tipo de persona."
+    },
+    {
+     "id": "r.g07.adult.p03.q3",
+     "skill": "reading.g07.m2.s3",
+     "difficulty": 6.7,
+     "choices": [
+      {
+       "text": "It is open to anyone who asks to have it.",
+       "textEs": "Está disponible para cualquiera que lo pida.",
+       "correct": false
+      },
+      {
+       "text": "It is offered by three different bureaus.",
+       "textEs": "Lo ofrecen tres agencias distintas.",
+       "correct": false
+      },
+      {
+       "text": "It stops even you from opening an account.",
+       "textEs": "Impide que incluso tú abras una cuenta.",
+       "correct": true
+      },
+      {
+       "text": "It can be requested without paying a fee.",
+       "textEs": "Se puede pedir sin pagar nada.",
+       "correct": false
+      }
+     ],
+     "question": "Which point about a freeze prepares the reader for the advice at the end?",
+     "questionEs": "¿Qué idea sobre el congelamiento prepara al lector para el consejo final?",
+     "why": "That is why it suits someone who does not plan to borrow soon.",
+     "whyEs": "Por eso conviene a quien no piensa pedir prestado pronto."
+    }
+   ]
+  },
+  {
+   "id": "r.g07.adult.p04",
+   "grade": 7,
+   "audience": "adult",
+   "title": "The New Supervisor",
+   "kind": "story",
+   "source": "made up",
+   "text": "Three weeks after Teresa was promoted, she heard two of her old friends talking on the other side of the lockers.\n\"She's gotten so bossy,\" said Renee.\n\"She's organized,\" said Lou, \"and somebody around here has to be.\"\nTeresa stood very still with her coat half on. For eleven years she had eaten lunch with these women, and although they now stopped talking whenever she sat down, she had told herself that they were only tired.\nThe next morning she looked at the task board that she had been so proud of. Every job was printed in capital letters, and beside every job was the name of a person she had not consulted. She had not asked anyone about any of it, because asking had seemed like a sign that she did not know what she was doing.\nShe took the board down, carried it to the break room, and laid it on the table with a marker.\n\"I got some of this wrong,\" she said, \"so tell me, who should be on the late cleanup, and who would trade?\"\nNobody spoke at first, but then Lou picked up the marker, and Renee, after a stubborn minute, pulled out the chair next to Teresa's.\n\"Not me on Thursdays,\" said Renee. \"You know that I have choir.\"\n\"I did know that,\" said Teresa, \"and I should have remembered.\"",
+   "questions": [
+    {
+     "id": "r.g07.adult.p04.q1",
+     "skill": "reading.g07.m1.s1",
+     "difficulty": 7,
+     "choices": [
+      {
+       "text": "Lou's word says that Teresa was promoted before she was ready.",
+       "textEs": "La palabra de Lou dice que la ascendieron demasiado pronto.",
+       "correct": false
+      },
+      {
+       "text": "Lou's word says that Teresa has forgotten who her friends are.",
+       "textEs": "La palabra de Lou dice que Teresa olvidó a sus amigas.",
+       "correct": false
+      },
+      {
+       "text": "Renee's word says that Teresa is slow to make up her mind.",
+       "textEs": "La palabra de Renee dice que a Teresa le cuesta decidir.",
+       "correct": false
+      },
+      {
+       "text": "Renee's word says that Teresa enjoys giving orders too much.",
+       "textEs": "La palabra de Renee dice que a Teresa le gusta demasiado mandar.",
+       "correct": true
+      }
+     ],
+     "question": "Renee says \"bossy,\" and Lou says \"organized.\" What is the difference?",
+     "questionEs": "Renee dice \"bossy\" y Lou dice \"organized\". ¿Cuál es la diferencia?",
+     "why": "Both describe someone who directs work. \"Bossy\" complains, and \"organized\" approves.",
+     "whyEs": "Las dos describen a quien dirige. \"Bossy\" se queja y \"organized\" aprueba."
+    },
+    {
+     "id": "r.g07.adult.p04.q2",
+     "skill": "reading.g07.m1.s2",
+     "difficulty": 6.7,
+     "choices": [
+      {
+       "text": "She was too weak to move the heavy chair herself.",
+       "textEs": "Estaba demasiado débil para mover la silla.",
+       "correct": false
+      },
+      {
+       "text": "She was not ready to forgive Teresa right away.",
+       "textEs": "No estaba lista para perdonar a Teresa enseguida.",
+       "correct": true
+      },
+      {
+       "text": "She was confused about what Teresa had asked her.",
+       "textEs": "No entendió lo que Teresa le preguntó.",
+       "correct": false
+      },
+      {
+       "text": "She was eager to be the first to pick up the marker.",
+       "textEs": "Quería ser la primera en tomar el marcador.",
+       "correct": false
+      }
+     ],
+     "question": "\"Renee, after a stubborn minute, pulled out the chair.\" What does \"stubborn\" show about her?",
+     "questionEs": "\"Renee, after a stubborn minute, pulled out the chair\". ¿Qué muestra \"stubborn\" sobre ella?",
+     "why": "It is a mildly negative word for holding back, and then she gives in.",
+     "whyEs": "Es una palabra algo negativa para quien se resiste, y luego cede."
+    },
+    {
+     "id": "r.g07.adult.p04.q3",
+     "skill": "reading.g07.m1.s3",
+     "difficulty": 7.3,
+     "choices": [
+      {
+       "text": "sell goods in order to make money",
+       "textEs": "vender cosas para ganar dinero",
+       "correct": false
+      },
+      {
+       "text": "swap a shift with someone else",
+       "textEs": "cambiar un turno con otra persona",
+       "correct": true
+      },
+      {
+       "text": "leave the job for a different one",
+       "textEs": "dejar el trabajo por otro",
+       "correct": false
+      },
+      {
+       "text": "learn a skill such as carpentry",
+       "textEs": "aprender un oficio como la carpintería",
+       "correct": false
+      }
+     ],
+     "question": "In \"who would trade?\" what does \"trade\" mean?",
+     "questionEs": "En \"who would trade?\", ¿qué significa \"trade\"?",
+     "why": "Teresa is asking about who will take the late cleanup.",
+     "whyEs": "Teresa pregunta quién hará la limpieza de la noche."
+    }
+   ]
+  },
+  {
+   "id": "r.g07.adult.p05",
+   "grade": 7,
+   "audience": "adult",
+   "title": "Two Accounts of the Town Meeting",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Account 1, from the official minutes: The meeting opened at 7:00 p.m. with fifty-two residents present. The director of public works reported that the Hale Street bridge had failed its inspection and could no longer carry trucks. Repair would cost $310,000 and take five months, while replacement would cost about three times as much and would last for sixty years. After eleven residents had spoken, the board voted four to one to repair the bridge.\nAccount 2, from a letter sent to a relative: You would not have believed the crowd last night, with people standing all along the back wall. The man from public works showed photographs of the rust under the bridge, and the whole room went quiet, because most of us had driven across it to get there. Old Mr. Tran, who said that patching it again was like putting a new collar on a worn-out shirt, got the loudest applause of the evening. Then the board voted to patch it anyway, four to one, and people walked out shaking their heads.",
+   "questions": [
+    {
+     "id": "r.g07.adult.p05.q1",
+     "skill": "reading.g07.m4.s1",
+     "difficulty": 6.7,
+     "choices": [
+      {
+       "text": "The repair will take five months to finish.",
+       "textEs": "La reparación tardará cinco meses.",
+       "correct": false
+      },
+      {
+       "text": "Most residents were unhappy with the result.",
+       "textEs": "La mayoría de los residentes quedó descontenta.",
+       "correct": false
+      },
+      {
+       "text": "The board wanted to wait for more photographs.",
+       "textEs": "La junta quería esperar más fotografías.",
+       "correct": false
+      },
+      {
+       "text": "The board chose repair by four to one.",
+       "textEs": "La junta eligió la reparación por cuatro a uno.",
+       "correct": true
+      }
+     ],
+     "question": "What do both accounts report about the vote?",
+     "questionEs": "¿Qué dicen los dos relatos sobre la votación?",
+     "why": "The minutes and the letter both give four to one for repairing the bridge.",
+     "whyEs": "El acta y la carta dan cuatro a uno a favor de reparar el puente."
+    },
+    {
+     "id": "r.g07.adult.p05.q2",
+     "skill": "reading.g07.m4.s2",
+     "difficulty": 7,
+     "choices": [
+      {
+       "text": "how much the repair would cost",
+       "textEs": "cuánto costaría la reparación",
+       "correct": false
+      },
+      {
+       "text": "how many residents were in the room",
+       "textEs": "cuántos residentes había en la sala",
+       "correct": false
+      },
+      {
+       "text": "how the people in the room reacted",
+       "textEs": "cómo reaccionó la gente en la sala",
+       "correct": true
+      },
+      {
+       "text": "how long a new bridge would last",
+       "textEs": "cuánto duraría un puente nuevo",
+       "correct": false
+      }
+     ],
+     "question": "What does the letter include that the minutes leave out?",
+     "questionEs": "¿Qué incluye la carta que el acta omite?",
+     "why": "The letter tells of silence, applause and people shaking their heads.",
+     "whyEs": "La carta cuenta el silencio, los aplausos y las cabezas que negaban."
+    },
+    {
+     "id": "r.g07.adult.p05.q3",
+     "skill": "reading.g07.m4.s3",
+     "difficulty": 7.3,
+     "choices": [
+      {
+       "text": "Account 2, because its writer saw the photographs of rust",
+       "textEs": "El relato 2, porque su autor vio las fotos del óxido",
+       "correct": false
+      },
+      {
+       "text": "Account 1, because it gives the cost of both choices",
+       "textEs": "El relato 1, porque da el costo de las dos opciones",
+       "correct": true
+      },
+      {
+       "text": "Account 2, because it tells how the crowd felt about it",
+       "textEs": "El relato 2, porque cuenta cómo se sintió la gente",
+       "correct": false
+      },
+      {
+       "text": "Account 1, because it quotes what Mr. Tran said about it",
+       "textEs": "El relato 1, porque cita lo que dijo el señor Tran",
+       "correct": false
+      }
+     ],
+     "question": "You want to know whether the board picked the cheaper choice. Which account should you use?",
+     "questionEs": "Quieres saber si la junta eligió la opción más barata. ¿Qué relato debes usar?",
+     "why": "Only the minutes compare $310,000 with about three times as much.",
+     "whyEs": "Solo el acta compara $310,000 con cerca del triple."
+    }
+   ]
+  },
+  {
+   "id": "r.g07.adult.p06",
+   "grade": 7,
+   "audience": "adult",
+   "title": "The Mattress of a Lifetime",
+   "kind": "doc",
+   "source": "made up",
+   "text": "A radio advertisement:\nAre you still suffering on that lumpy, worn-out mattress? You deserve better. For one weekend only, Dreamland Bedding is slashing prices on the CloudRest 900, the mattress that smart sleepers everywhere are talking about.\nImagine sinking into pure comfort at the end of a hard day, and then imagine waking up without a single ache. Nine out of ten of our customers say that they would never go back to their old bed. One of them, a nurse who works nights, told us that it changed her life.\nOur rivals will try to sell you a cheap imitation, but you know quality when you feel it. With our easy payment plan, you can take the CloudRest home today for only $39 a month, and we will even haul away that sad old mattress for free.\nThese prices disappear at closing time on Sunday, and they may never return. Hurry in to Dreamland on Route 12 before somebody else goes home with the bed that should have been yours.",
+   "questions": [
+    {
+     "id": "r.g07.adult.p06.q1",
+     "skill": "reading.g07.m3.s1",
+     "difficulty": 6.7,
+     "choices": [
+      {
+       "text": "easy, today",
+       "textEs": "easy, today",
+       "correct": false
+      },
+      {
+       "text": "smart, comfort",
+       "textEs": "smart, comfort",
+       "correct": false
+      },
+      {
+       "text": "weekend, closing",
+       "textEs": "weekend, closing",
+       "correct": false
+      },
+      {
+       "text": "lumpy, worn-out",
+       "textEs": "lumpy, worn-out",
+       "correct": true
+      }
+     ],
+     "question": "Which words does the ad use to make the listener dislike what he already owns?",
+     "questionEs": "¿Qué palabras usa el anuncio para que al oyente le disguste lo que ya tiene?",
+     "why": "\"Lumpy\" and \"worn-out\" describe the old mattress in the worst way.",
+     "whyEs": "\"Lumpy\" y \"worn-out\" describen el viejo colchón de la peor manera."
+    },
+    {
+     "id": "r.g07.adult.p06.q2",
+     "skill": "reading.g07.m3.s2",
+     "difficulty": 7.3,
+     "choices": [
+      {
+       "text": "what day the sale prices come to an end",
+       "textEs": "qué día terminan los precios rebajados",
+       "correct": false
+      },
+      {
+       "text": "what happens to the customer's old mattress",
+       "textEs": "qué pasa con el colchón viejo del cliente",
+       "correct": false
+      },
+      {
+       "text": "how many months the payments will last",
+       "textEs": "cuántos meses durarán los pagos",
+       "correct": true
+      },
+      {
+       "text": "where the store is located on Route 12",
+       "textEs": "dónde está la tienda en la Ruta 12",
+       "correct": false
+      }
+     ],
+     "question": "Before signing up for \"$39 a month,\" what missing fact matters most?",
+     "questionEs": "Antes de aceptar \"$39 a month\", ¿qué dato que falta importa más?",
+     "why": "Without the number of months, no one can figure the full price.",
+     "whyEs": "Sin el número de meses no se puede calcular el precio total."
+    },
+    {
+     "id": "r.g07.adult.p06.q3",
+     "skill": "reading.g07.m3.s3",
+     "difficulty": 7,
+     "choices": [
+      {
+       "text": "to make people buy before they compare other stores",
+       "textEs": "para que la gente compre antes de comparar otras tiendas",
+       "correct": true
+      },
+      {
+       "text": "to warn people that the store will be closing for good",
+       "textEs": "para avisar que la tienda cerrará para siempre",
+       "correct": false
+      },
+      {
+       "text": "to explain why the payment plan has such a low price",
+       "textEs": "para explicar por qué el plan de pago es tan bajo",
+       "correct": false
+      },
+      {
+       "text": "to promise that the mattress will last for a lifetime",
+       "textEs": "para prometer que el colchón durará toda la vida",
+       "correct": false
+      }
+     ],
+     "question": "Why does the ad say that the prices \"may never return\"?",
+     "questionEs": "¿Por qué dice el anuncio que los precios \"may never return\"?",
+     "why": "The deadline creates hurry, which leaves less time to think.",
+     "whyEs": "La fecha límite crea prisa y deja menos tiempo para pensar."
+    }
+   ]
+  },
+  {
+   "id": "r.g07.adult.p07",
+   "grade": 7,
+   "audience": "adult",
+   "title": "The Money Set Aside",
+   "kind": "info",
+   "source": "Consumer Financial Protection Bureau, \"What is an escrow or impound account?\", read 23 Dec 2026",
+   "text": "Many people who buy a home are surprised by their first mortgage bill, because it is larger than the loan payment they had figured. The extra amount often goes into an escrow account.\nAn escrow account is set up by the mortgage lender to pay certain costs of owning the home. Each month, part of your payment goes into the account. When the property tax or the insurance bill arrives, the company that handles your loan pays it for you with that money.\nLenders like this arrangement because unpaid bills can cause serious trouble. If property taxes are not paid, the owner may face fines and can even lose the home. If the insurance lapses, the lender may buy a policy for the house and charge the owner for it, and that policy usually costs more while protecting mainly the lender.\nBecause taxes and insurance prices can change, the monthly payment can change as well, even when the loan itself does not. That is why it makes sense to open every letter about escrow instead of setting it aside.\nSome owners are not required to have an escrow account. They must then save for the large bills on their own, although they may ask the lender to set one up.",
+   "questions": [
+    {
+     "id": "r.g07.adult.p07.q1",
+     "skill": "reading.g07.m2.s1",
+     "difficulty": 7,
+     "choices": [
+      {
+       "text": "The first makes a claim, and the second argues against it.",
+       "textEs": "El primero afirma algo y el segundo lo contradice.",
+       "correct": false
+      },
+      {
+       "text": "The first raises a puzzle, and the second explains it.",
+       "textEs": "El primero plantea un enigma y el segundo lo explica.",
+       "correct": true
+      },
+      {
+       "text": "The first lists steps, and the second puts them in order.",
+       "textEs": "El primero da pasos y el segundo los ordena.",
+       "correct": false
+      },
+      {
+       "text": "The first tells a joke, and the second gives a warning.",
+       "textEs": "El primero cuenta un chiste y el segundo advierte algo.",
+       "correct": false
+      }
+     ],
+     "question": "Which describes the way the first two paragraphs work together?",
+     "questionEs": "¿Cómo funcionan juntos los dos primeros párrafos?",
+     "why": "The bill is larger than expected, and escrow is the reason.",
+     "whyEs": "La cuenta es mayor de lo esperado y la razón es el \"escrow\"."
+    },
+    {
+     "id": "r.g07.adult.p07.q2",
+     "skill": "reading.g07.m2.s2",
+     "difficulty": 7.3,
+     "choices": [
+      {
+       "text": "to show readers how to choose a cheaper insurance policy",
+       "textEs": "para mostrar cómo elegir un seguro más barato",
+       "correct": false
+      },
+      {
+       "text": "to prove that most owners fail to pay their taxes on time",
+       "textEs": "para probar que la mayoría no paga a tiempo sus impuestos",
+       "correct": false
+      },
+      {
+       "text": "to explain why lenders want these bills paid through escrow",
+       "textEs": "para explicar por qué los prestamistas quieren pagar así",
+       "correct": true
+      },
+      {
+       "text": "to suggest that owners should avoid having a mortgage loan",
+       "textEs": "para sugerir que se eviten las hipotecas",
+       "correct": false
+      }
+     ],
+     "question": "Why is the paragraph about unpaid taxes and lapsed insurance included?",
+     "questionEs": "¿Por qué se incluye el párrafo sobre impuestos sin pagar y seguro vencido?",
+     "why": "It begins, \"Lenders like this arrangement because unpaid bills can cause serious trouble.\"",
+     "whyEs": "Empieza: \"Lenders like this arrangement because unpaid bills can cause serious trouble.\""
+    },
+    {
+     "id": "r.g07.adult.p07.q3",
+     "skill": "reading.g07.m2.s3",
+     "difficulty": 6.7,
+     "choices": [
+      {
+       "text": "The lender sets up the escrow account.",
+       "textEs": "El prestamista abre la cuenta de \"escrow\".",
+       "correct": false
+      },
+      {
+       "text": "The first bill is often a surprise.",
+       "textEs": "La primera cuenta suele ser una sorpresa.",
+       "correct": false
+      },
+      {
+       "text": "Owners can ask for an escrow account.",
+       "textEs": "Los dueños pueden pedir una cuenta de \"escrow\".",
+       "correct": false
+      },
+      {
+       "text": "The monthly payment may go up or down.",
+       "textEs": "El pago mensual puede subir o bajar.",
+       "correct": true
+      }
+     ],
+     "question": "The article says that taxes and insurance prices can change. What later idea depends on this?",
+     "questionEs": "El artículo dice que los impuestos y seguros pueden cambiar. ¿Qué idea posterior depende de esto?",
+     "why": "Those bills are paid from the monthly amount, so it changes with them.",
+     "whyEs": "Esas cuentas se pagan con el monto mensual, así que cambia con ellas."
+    }
+   ]
+  },
+  {
+   "id": "r.g07.adult.p08",
+   "grade": 7,
+   "audience": "adult",
+   "title": "The Coat in the Window",
+   "kind": "story",
+   "source": "made up",
+   "text": "Every evening on the walk from the bus, Gerald passed the thrift shop and looked at the coat. It was made of dark green wool, with wooden buttons and a wide collar, and it had been in the window for a month.\n\"It's old,\" his daughter said when he pointed it out.\n\"It's vintage,\" said Gerald, who had learned the word from the sign beside it.\nHe was a careful man, for whom his neighbors would have chosen the word thrifty, and his late wife, on certain days, had said cheap. He had worn the same thin jacket for six winters because the zipper still worked, and he saw no reason to replace a thing that still worked.\nThen, on the first bitter night of December, he found the window empty, and he stood in front of it longer than he would have admitted to anyone. It was foolish to miss a coat that he had never even tried on.\nWhen he got home, his daughter was sitting at the kitchen table with a large paper bag and an expression that she could not keep under control.\n\"Before you say it,\" she told him, \"I know that you already have a jacket.\"\nGerald put on the coat, which was a little long in the sleeves and had one loose button, and he walked up and down the hall in it twice.\n\"Well,\" he said, \"it would be wasteful to take it back.\"",
+   "questions": [
+    {
+     "id": "r.g07.adult.p08.q1",
+     "skill": "reading.g07.m1.s1",
+     "difficulty": 7,
+     "choices": [
+      {
+       "text": "\"Cheap\" respects him for saving money so wisely.",
+       "textEs": "\"Cheap\" lo respeta por ahorrar con prudencia.",
+       "correct": false
+      },
+      {
+       "text": "\"Cheap\" means that he has very little money left.",
+       "textEs": "\"Cheap\" dice que le queda muy poco dinero.",
+       "correct": false
+      },
+      {
+       "text": "\"Cheap\" means that he buys only what is in style.",
+       "textEs": "\"Cheap\" dice que solo compra lo que está de moda.",
+       "correct": false
+      },
+      {
+       "text": "\"Cheap\" finds fault with him for not wanting to spend.",
+       "textEs": "\"Cheap\" lo critica por no querer gastar.",
+       "correct": true
+      }
+     ],
+     "question": "Neighbors would call Gerald \"thrifty,\" but his wife sometimes said \"cheap.\" How are the words different?",
+     "questionEs": "Los vecinos llamarían a Gerald \"thrifty\", pero su esposa a veces decía \"cheap\". ¿En qué se diferencian?",
+     "why": "Both mean careful with money, but only \"thrifty\" is a compliment.",
+     "whyEs": "Las dos hablan de cuidar el dinero, pero solo \"thrifty\" es un elogio."
+    },
+    {
+     "id": "r.g07.adult.p08.q2",
+     "skill": "reading.g07.m1.s2",
+     "difficulty": 6.7,
+     "choices": [
+      {
+       "text": "a positive one, as if its age makes it special",
+       "textEs": "positivo, como si su edad lo hiciera especial",
+       "correct": true
+      },
+      {
+       "text": "a neutral one, as if he has no interest in it",
+       "textEs": "neutral, como si no le interesara",
+       "correct": false
+      },
+      {
+       "text": "a negative one, as if it is too worn to be used",
+       "textEs": "negativo, como si estuviera muy gastado",
+       "correct": false
+      },
+      {
+       "text": "a negative one, as if it costs far too much",
+       "textEs": "negativo, como si costara demasiado",
+       "correct": false
+      }
+     ],
+     "question": "Gerald says \"vintage\" instead of \"old.\" What feeling does \"vintage\" give the coat?",
+     "questionEs": "Gerald dice \"vintage\" y no \"old\". ¿Qué sentimiento da \"vintage\" al abrigo?",
+     "why": "He uses it to answer his daughter, who has just called the coat old.",
+     "whyEs": "Lo usa para responder a su hija, que acaba de llamarlo viejo."
+    },
+    {
+     "id": "r.g07.adult.p08.q3",
+     "skill": "reading.g07.m1.s3",
+     "difficulty": 7.3,
+     "choices": [
+      {
+       "text": "sharp in taste",
+       "textEs": "de sabor fuerte",
+       "correct": false
+      },
+      {
+       "text": "hard to accept",
+       "textEs": "difícil de aceptar",
+       "correct": false
+      },
+      {
+       "text": "painfully cold",
+       "textEs": "de un frío que duele",
+       "correct": true
+      },
+      {
+       "text": "angry and hurt",
+       "textEs": "enojado y dolido",
+       "correct": false
+      }
+     ],
+     "question": "What does \"bitter\" mean in \"the first bitter night of December\"?",
+     "questionEs": "¿Qué significa \"bitter\" en \"the first bitter night of December\"?",
+     "why": "It describes a winter night, when a thin jacket would matter.",
+     "whyEs": "Describe una noche de invierno, cuando importa tener solo una chaqueta delgada."
+    }
+   ]
+  },
+  {
+   "id": "r.g07.adult.p09",
+   "grade": 7,
+   "audience": "adult",
+   "title": "Two Reviews of the Same Repair Shop",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Review 1: I brought in my car because the brakes were grinding. The shop called before starting, told me that the job would cost $385, and charged me exactly that. The waiting room is small and the coffee is terrible, but none of that mattered to me, because I was back on the road in three hours, and the brakes have been quiet for eight months. I would go again.\nReview 2: It took me two phone calls to get anyone to answer, and when I arrived for my nine o'clock appointment, there were already four people ahead of me. I will say that the price matched what I had been told over the phone. The mechanic, who was polite, showed me the worn part so that I could see the problem myself. However, a job that was supposed to take the morning took until four in the afternoon, and I lost a day's pay. If you go, do not make any other plans. My repair was done last week, so I cannot say yet how well it will hold up.",
+   "questions": [
+    {
+     "id": "r.g07.adult.p09.q1",
+     "skill": "reading.g07.m4.s1",
+     "difficulty": 6.7,
+     "choices": [
+      {
+       "text": "The shop should improve its waiting room.",
+       "textEs": "El taller debería mejorar la sala de espera.",
+       "correct": false
+      },
+      {
+       "text": "The shop charged the price it had quoted.",
+       "textEs": "El taller cobró el precio que había dicho.",
+       "correct": true
+      },
+      {
+       "text": "The shop finished the work very quickly.",
+       "textEs": "El taller terminó el trabajo muy rápido.",
+       "correct": false
+      },
+      {
+       "text": "The shop is slow to answer the telephone.",
+       "textEs": "El taller tarda en contestar el teléfono.",
+       "correct": false
+      }
+     ],
+     "question": "What do the two customers agree on?",
+     "questionEs": "¿En qué están de acuerdo los dos clientes?",
+     "why": "Review 1 was charged exactly $385, and Review 2 says the price matched.",
+     "whyEs": "A la reseña 1 le cobraron justo $385 y la 2 dice que el precio coincidió."
+    },
+    {
+     "id": "r.g07.adult.p09.q2",
+     "skill": "reading.g07.m4.s2",
+     "difficulty": 7,
+     "choices": [
+      {
+       "text": "how much the final bill went over the estimate",
+       "textEs": "cuánto pasó la cuenta del presupuesto",
+       "correct": false
+      },
+      {
+       "text": "whether the workers there treated them politely",
+       "textEs": "si los trabajadores los trataron con cortesía",
+       "correct": false
+      },
+      {
+       "text": "how long the repair kept them waiting",
+       "textEs": "cuánto tuvieron que esperar por el arreglo",
+       "correct": true
+      },
+      {
+       "text": "whether they knew the price ahead of time",
+       "textEs": "si sabían el precio de antemano",
+       "correct": false
+      }
+     ],
+     "question": "On which point did their experiences differ most?",
+     "questionEs": "¿En qué punto fueron más distintas sus experiencias?",
+     "why": "One left in three hours. The other lost a whole day.",
+     "whyEs": "Uno salió en tres horas. El otro perdió todo el día."
+    },
+    {
+     "id": "r.g07.adult.p09.q3",
+     "skill": "reading.g07.m4.s3",
+     "difficulty": 7.3,
+     "choices": [
+      {
+       "text": "Review 2, because the job took much longer than was planned",
+       "textEs": "La reseña 2, porque el trabajo tardó más de lo previsto",
+       "correct": false
+      },
+      {
+       "text": "Review 2, because the mechanic showed the customer the part",
+       "textEs": "La reseña 2, porque el mecánico mostró la pieza al cliente",
+       "correct": false
+      },
+      {
+       "text": "Review 1, because eight months have passed since the work",
+       "textEs": "La reseña 1, porque han pasado ocho meses desde el trabajo",
+       "correct": true
+      },
+      {
+       "text": "Review 1, because the shop called before it started the work",
+       "textEs": "La reseña 1, porque llamaron antes de empezar el trabajo",
+       "correct": false
+      }
+     ],
+     "question": "Which review is more useful for judging whether the shop's repairs last?",
+     "questionEs": "¿Qué reseña sirve más para juzgar si los arreglos del taller duran?",
+     "why": "Review 2's repair is a week old, and its writer says he cannot judge yet.",
+     "whyEs": "El arreglo de la 2 tiene una semana y su autor dice que aún no puede juzgar."
+    }
+   ]
+  },
+  {
+   "id": "r.g07.adult.p10",
+   "grade": 7,
+   "audience": "adult",
+   "title": "A Column About Self-Checkout",
+   "kind": "doc",
+   "source": "made up",
+   "text": "From the opinion page of a local paper:\nI refuse to work for a store that does not pay me. Yet that is exactly what the cold, blinking machines at the front of my supermarket now demand. They order me to scan my own milk and bag my own bread, and then they make me wait, helpless, while a light flashes and a voice accuses me of stealing a lemon.\nNot long ago, a cashier named Bea knew every family in line and remembered to ask about your mother's knee. Today two of the five registers are staffed, and the rest of the space belongs to the robots.\nThe company calls this convenience, and I suppose it is convenient for the company, since no machine has ever asked for a raise.\nYou have more power than you think, so the next time you shop, walk past the machines and stand in the line with a human being at the end of it, even if it costs you five extra minutes. If enough of us do the same, the store will have to notice.",
+   "questions": [
+    {
+     "id": "r.g07.adult.p10.q1",
+     "skill": "reading.g07.m3.s1",
+     "difficulty": 6.7,
+     "choices": [
+      {
+       "text": "cold, blinking machines",
+       "textEs": "cold, blinking machines",
+       "correct": true
+      },
+      {
+       "text": "two of the five registers",
+       "textEs": "two of the five registers",
+       "correct": false
+      },
+      {
+       "text": "the front of my supermarket",
+       "textEs": "the front of my supermarket",
+       "correct": false
+      },
+      {
+       "text": "five extra minutes",
+       "textEs": "five extra minutes",
+       "correct": false
+      }
+     ],
+     "question": "Which phrase is meant to make readers dislike the machines?",
+     "questionEs": "¿Qué frase busca que a los lectores les disgusten las máquinas?",
+     "why": "\"Cold\" makes the machines seem unfriendly, in contrast to Bea.",
+     "whyEs": "\"Cold\" hace que las máquinas parezcan poco amables, en contraste con Bea."
+    },
+    {
+     "id": "r.g07.adult.p10.q2",
+     "skill": "reading.g07.m3.s2",
+     "difficulty": 7.3,
+     "choices": [
+      {
+       "text": "that of shoppers who miss talking with a cashier",
+       "textEs": "el de clientes que extrañan hablar con un cajero",
+       "correct": false
+      },
+      {
+       "text": "that of shoppers who find the machines quicker",
+       "textEs": "el de clientes a quienes las máquinas les resultan más rápidas",
+       "correct": true
+      },
+      {
+       "text": "that of people who dislike doing the store's work",
+       "textEs": "el de gente que no quiere hacer el trabajo de la tienda",
+       "correct": false
+      },
+      {
+       "text": "that of a company that saves money on its workers",
+       "textEs": "el de una empresa que ahorra en trabajadores",
+       "correct": false
+      }
+     ],
+     "question": "Which view does the column leave out?",
+     "questionEs": "¿Qué punto de vista omite la columna?",
+     "why": "The writer never mentions that some customers may prefer the machines.",
+     "whyEs": "El autor nunca dice que algunos clientes pueden preferir las máquinas."
+    },
+    {
+     "id": "r.g07.adult.p10.q3",
+     "skill": "reading.g07.m3.s3",
+     "difficulty": 7,
+     "choices": [
+      {
+       "text": "use the lines that have cashiers",
+       "textEs": "usar las filas que tienen cajeros",
+       "correct": true
+      },
+      {
+       "text": "stop shopping at supermarkets",
+       "textEs": "dejar de comprar en supermercados",
+       "correct": false
+      },
+      {
+       "text": "ask the cashiers to seek a raise",
+       "textEs": "pedir a los cajeros que busquen un aumento",
+       "correct": false
+      },
+      {
+       "text": "learn how to use the machines faster",
+       "textEs": "aprender a usar más rápido las máquinas",
+       "correct": false
+      }
+     ],
+     "question": "What action does the writer hope readers will take?",
+     "questionEs": "¿Qué acción espera el autor de los lectores?",
+     "why": "The last paragraph tells readers to walk past the machines.",
+     "whyEs": "El último párrafo pide pasar de largo las máquinas."
+    }
+   ]
+  },
+  {
+   "id": "r.g07.adult.p11",
+   "grade": 7,
+   "audience": "adult",
+   "title": "Why the Stars Are Disappearing",
+   "kind": "info",
+   "source": "National Park Service, light pollution page, read 23 Dec 2026",
+   "text": "On a clear night far from any town, the sky can look crowded with stars. From the middle of a large city, however, a person may be able to count them. The stars have not gone anywhere, but they are hidden behind our own light.\nLight pollution is artificial light that is excessive or that shines where it is not needed. One form is glare, the harsh brightness that makes you squint, and another is light trespass, which is what happens when a neighbor's lamp shines through your bedroom window. The third is skyglow, the pale dome that hangs over a city at night.\nSkyglow travels surprisingly far. When light escapes upward, bits of dust and moisture in the air scatter it in every direction, and the National Park Service has recorded the glow of cities from more than 200 miles away. This is why even a remote park can lose part of its night sky.\nThe harm goes beyond a spoiled view. Too much light at night can disturb the daily rhythms of people and wildlife, and it wastes energy.\nUnlike many kinds of pollution, this one can be reduced at once. Cities such as Flagstaff and Tucson in Arizona have passed lighting rules that slowed its growth.",
+   "questions": [
+    {
+     "id": "r.g07.adult.p11.q1",
+     "skill": "reading.g07.m2.s1",
+     "difficulty": 7,
+     "choices": [
+      {
+       "text": "an event followed by its results",
+       "textEs": "un suceso seguido de sus resultados",
+       "correct": false
+      },
+      {
+       "text": "a problem followed by its solution",
+       "textEs": "un problema seguido de su solución",
+       "correct": false
+      },
+      {
+       "text": "a definition followed by three types",
+       "textEs": "una definición seguida de tres tipos",
+       "correct": true
+      },
+      {
+       "text": "a claim followed by an objection",
+       "textEs": "una afirmación seguida de una objeción",
+       "correct": false
+      }
+     ],
+     "question": "What is the pattern of the second paragraph?",
+     "questionEs": "¿Cuál es el patrón del segundo párrafo?",
+     "why": "It defines light pollution and then names glare, trespass and skyglow.",
+     "whyEs": "Define la contaminación lumínica y nombra tres formas."
+    },
+    {
+     "id": "r.g07.adult.p11.q2",
+     "skill": "reading.g07.m2.s2",
+     "difficulty": 7.3,
+     "choices": [
+      {
+       "text": "to explain where artificial light comes from",
+       "textEs": "explicar de dónde viene la luz artificial",
+       "correct": false
+      },
+      {
+       "text": "to compare the night skies of two cities",
+       "textEs": "comparar el cielo nocturno de dos ciudades",
+       "correct": false
+      },
+      {
+       "text": "to show that the problem can be managed",
+       "textEs": "mostrar que el problema se puede controlar",
+       "correct": true
+      },
+      {
+       "text": "to prove that parks have lost all their stars",
+       "textEs": "probar que los parques perdieron todas sus estrellas",
+       "correct": false
+      }
+     ],
+     "question": "What is the purpose of the last paragraph?",
+     "questionEs": "¿Cuál es el propósito del último párrafo?",
+     "why": "It gives cities whose rules slowed the growth of light pollution.",
+     "whyEs": "Da ciudades cuyas reglas frenaron el aumento de esta contaminación."
+    },
+    {
+     "id": "r.g07.adult.p11.q3",
+     "skill": "reading.g07.m2.s3",
+     "difficulty": 6.7,
+     "choices": [
+      {
+       "text": "It describes how skyglow can harm wild animals.",
+       "textEs": "Describe cómo el brillo daña a los animales.",
+       "correct": false
+      },
+      {
+       "text": "It explains how the glow spreads to distant places.",
+       "textEs": "Explica cómo llega el brillo a lugares lejanos.",
+       "correct": true
+      },
+      {
+       "text": "It tells which cities have the brightest skyglow.",
+       "textEs": "Dice qué ciudades tienen el mayor brillo.",
+       "correct": false
+      },
+      {
+       "text": "It argues that skyglow is less serious than glare.",
+       "textEs": "Sostiene que el brillo es menos grave que el deslumbramiento.",
+       "correct": false
+      }
+     ],
+     "question": "How does the third paragraph develop the idea of skyglow?",
+     "questionEs": "¿Cómo desarrolla el tercer párrafo la idea de \"skyglow\"?",
+     "why": "Dust and moisture scatter the light, so it is seen over 200 miles away.",
+     "whyEs": "El polvo y la humedad dispersan la luz y se ve a más de 200 millas."
+    }
+   ]
+  },
+  {
+   "id": "r.g07.adult.p12",
+   "grade": 7,
+   "audience": "adult",
+   "title": "The Interview Shoes",
+   "kind": "story",
+   "source": "made up",
+   "text": "Marcus had polished his shoes three times that morning, and they still looked like exactly what they were, which was eight years old and nearly worn through.\n\"They look distinguished,\" said his brother Theo from the couch.\n\"They look ancient,\" said Marcus, turning one of them toward the light from the window.\nThe interview was for a position at the front desk of a hotel, the kind of place with a fountain in the lobby. Marcus had spent most of his working life in restaurant kitchens, where nobody ever looked at your feet, and all the way there on the train he kept his shoes tucked under the seat.\nThe manager, a tall woman named Mrs. Quill, asked sharp questions and wrote down the answers without smiling. What would he do, she wanted to know, if an unhappy guest shouted at him, or if two of them shouted at once?\n\"In a kitchen, somebody is always shouting,\" Marcus said, \"so you find out what's burning, and you deal with that first.\"\nHer pen stopped moving, and he was certain that he had said something wrong.\n\"My father was a cook,\" she said finally, \"and he used to say that you can judge a person by how he takes care of his tools.\" She glanced down at his shoes, at the careful shine and the new laces, and then she closed her notebook.\n\"Can you start on Monday?\" she asked.",
+   "questions": [
+    {
+     "id": "r.g07.adult.p12.q1",
+     "skill": "reading.g07.m1.s1",
+     "difficulty": 7,
+     "choices": [
+      {
+       "text": "Marcus's word shows that he is proud of how they look.",
+       "textEs": "La palabra de Marcus muestra que está orgulloso de ellos.",
+       "correct": false
+      },
+      {
+       "text": "Theo's word treats the shoes' age as something to respect.",
+       "textEs": "La palabra de Theo trata la edad de los zapatos con respeto.",
+       "correct": true
+      },
+      {
+       "text": "Marcus's word says that the shoes were made for a museum.",
+       "textEs": "La palabra de Marcus dice que los hicieron para un museo.",
+       "correct": false
+      },
+      {
+       "text": "Theo's word hints that the shoes belong to someone else.",
+       "textEs": "La palabra de Theo insinúa que los zapatos son de otro.",
+       "correct": false
+      }
+     ],
+     "question": "Theo says \"distinguished,\" and Marcus says \"ancient.\" How do the two words differ?",
+     "questionEs": "Theo dice \"distinguished\" y Marcus \"ancient\". ¿En qué se diferencian?",
+     "why": "Both admit the shoes are old. Marcus's word makes it sound like a fault.",
+     "whyEs": "Las dos admiten que son viejos. La de Marcus lo hace sonar como un defecto."
+    },
+    {
+     "id": "r.g07.adult.p12.q2",
+     "skill": "reading.g07.m1.s2",
+     "difficulty": 6.7,
+     "choices": [
+      {
+       "text": "negative, because it shows that Marcus was afraid to be hired",
+       "textEs": "negativa, porque muestra que temía ser contratado",
+       "correct": false
+      },
+      {
+       "text": "negative, because it shows that the shoes were poorly made",
+       "textEs": "negativa, porque muestra que los zapatos eran malos",
+       "correct": false
+      },
+      {
+       "text": "neutral, because it only tells the color of the polish",
+       "textEs": "neutral, porque solo dice el color del betún",
+       "correct": false
+      },
+      {
+       "text": "positive, because it shows that Marcus respects his things",
+       "textEs": "positiva, porque muestra que Marcus respeta sus cosas",
+       "correct": true
+      }
+     ],
+     "question": "Is the word \"careful\" in \"the careful shine and the new laces\" positive or negative?",
+     "questionEs": "¿Es positiva o negativa la palabra \"careful\" en \"the careful shine and the new laces\"?",
+     "why": "She has just said that people are judged by how they care for their tools.",
+     "whyEs": "Ella acaba de decir que se juzga a la gente por cómo cuida sus herramientas."
+    },
+    {
+     "id": "r.g07.adult.p12.q3",
+     "skill": "reading.g07.m1.s3",
+     "difficulty": 7.3,
+     "choices": [
+      {
+       "text": "stylish and well dressed",
+       "textEs": "elegantes y a la moda",
+       "correct": false
+      },
+      {
+       "text": "direct and hard to dodge",
+       "textEs": "directas y difíciles de evadir",
+       "correct": true
+      },
+      {
+       "text": "pointed enough to cut",
+       "textEs": "con filo para cortar",
+       "correct": false
+      },
+      {
+       "text": "unfair and full of tricks",
+       "textEs": "injustas y llenas de trampas",
+       "correct": false
+      }
+     ],
+     "question": "What does \"sharp\" mean in \"asked sharp questions\"?",
+     "questionEs": "¿Qué significa \"sharp\" en \"asked sharp questions\"?",
+     "why": "She asks plainly how he would handle shouting guests.",
+     "whyEs": "Pregunta sin rodeos qué haría con huéspedes que gritan."
+    }
+   ]
+  },
+  {
+   "id": "r.g07.teen.p01",
+   "grade": 7,
+   "audience": "teen",
+   "title": "Two Reports on the Skate Park",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Report A, from the city parks office: The Dunmore Skate Park opened in April with room for about sixty skaters at a time. City counters recorded an average of forty visitors each weekday and more than ninety on Saturdays. Building the park cost less than planned because a local company gave the concrete. Two injuries were reported during the first three months, and both were minor.\nReport B, from a neighbor who writes a weekly newsletter: I have lived across from the new skate park since it opened, and Saturdays have changed completely. By noon the crowd is so large that younger children give up and wait on the grass. The noise fades after dark, since the lights shut off at nine. I have met teenagers there who used to spend every weekend alone, and several of them now teach beginners for free. Still, the city never added a restroom, so skaters keep knocking on the door of the corner store. The owner has been patient, but she told me that her patience is running out.",
+   "questions": [
+    {
+     "id": "r.g07.teen.p01.q1",
+     "skill": "reading.g07.m4.s1",
+     "difficulty": 6.7,
+     "choices": [
+      {
+       "text": "The park needs a public restroom.",
+       "textEs": "El parque necesita un baño público.",
+       "correct": false
+      },
+      {
+       "text": "Injuries there have been minor.",
+       "textEs": "Las lesiones han sido leves.",
+       "correct": false
+      },
+      {
+       "text": "Saturday brings large crowds.",
+       "textEs": "El sábado llega mucha gente.",
+       "correct": true
+      },
+      {
+       "text": "Donated concrete lowered the cost.",
+       "textEs": "El concreto donado redujo el costo.",
+       "correct": false
+      }
+     ],
+     "question": "Which point do both reports make about the park?",
+     "questionEs": "¿Qué idea aparece en los dos informes sobre el parque?",
+     "why": "A counts more than ninety on Saturdays, and B describes the noon crowd.",
+     "whyEs": "A cuenta más de noventa los sábados y B describe la multitud del mediodía."
+    },
+    {
+     "id": "r.g07.teen.p01.q2",
+     "skill": "reading.g07.m4.s2",
+     "difficulty": 7,
+     "choices": [
+      {
+       "text": "It argues that the park should be closed at noon.",
+       "textEs": "Sostiene que el parque debe cerrar al mediodía.",
+       "correct": false
+      },
+      {
+       "text": "It explains why the project came in under budget.",
+       "textEs": "Explica por qué el proyecto costó menos.",
+       "correct": false
+      },
+      {
+       "text": "It gives an exact count of visitors for each weekday.",
+       "textEs": "Da un conteo exacto de visitantes de cada día.",
+       "correct": false
+      },
+      {
+       "text": "It describes how the park affects people nearby.",
+       "textEs": "Describe cómo afecta el parque a la gente cercana.",
+       "correct": true
+      }
+     ],
+     "question": "How does Report B differ from Report A?",
+     "questionEs": "¿En qué se diferencia el informe B del informe A?",
+     "why": "B tells about children, teenagers and the store owner. A gives counts and costs.",
+     "whyEs": "B habla de niños, jóvenes y la dueña de la tienda. A da conteos y costos."
+    },
+    {
+     "id": "r.g07.teen.p01.q3",
+     "skill": "reading.g07.m4.s3",
+     "difficulty": 7.3,
+     "choices": [
+      {
+       "text": "Report A, because it gives both the capacity and a Saturday count",
+       "textEs": "El informe A, porque da la capacidad y el conteo del sábado",
+       "correct": true
+      },
+      {
+       "text": "Report B, because it lists how many people were hurt when it was crowded",
+       "textEs": "El informe B, porque dice cuántos se lastimaron cuando estaba lleno",
+       "correct": false
+      },
+      {
+       "text": "Report A, because it was written by someone who skates there every day",
+       "textEs": "El informe A, porque lo escribió alguien que patina allí a diario",
+       "correct": false
+      },
+      {
+       "text": "Report B, because it measures how many children waited on the grass",
+       "textEs": "El informe B, porque mide cuántos niños esperaron en el césped",
+       "correct": false
+      }
+     ],
+     "question": "A student asks, \"Is the park large enough for its busiest day?\" Which source answers better, and why?",
+     "questionEs": "Un estudiante pregunta: \"¿Es el parque bastante grande para su día más lleno?\" ¿Qué fuente responde mejor y por qué?",
+     "why": "A gives room for sixty and more than ninety visitors, so the numbers can be compared.",
+     "whyEs": "A da espacio para sesenta y más de noventa visitantes; se pueden comparar."
+    }
+   ]
+  },
+  {
+   "id": "r.g07.teen.p02",
+   "grade": 7,
+   "audience": "teen",
+   "title": "Bring Back the Morning Bell",
+   "kind": "doc",
+   "source": "made up",
+   "text": "An editorial from a school newspaper:\nLast month our principal silenced the morning bell, and the result has been chaos. Students now drift through the halls like lost sheep while first period begins without them, and anyone who cares about learning can see that this reckless experiment has failed.\nThe bell was never a burden. For thirty years its cheerful ring told everyone in the building, in a single second, that the day had begun. Now we are expected to check our phones, the same phones that we are ordered to hide in our lockers once class begins.\nSupporters of the change claim that a quiet building is a calmer building. Perhaps it is calmer for people who already have an office and a clock on the wall, but for the rest of us, silence simply means confusion.\nA petition is waiting on the table outside the library, and it takes only ten seconds to sign. The student council votes on Thursday. If you believe that our time matters as much as anyone else's, you know what to do before then.",
+   "questions": [
+    {
+     "id": "r.g07.teen.p02.q1",
+     "skill": "reading.g07.m3.s1",
+     "difficulty": 6.7,
+     "choices": [
+      {
+       "text": "chaos, reckless",
+       "textEs": "chaos, reckless",
+       "correct": true
+      },
+      {
+       "text": "principal, office",
+       "textEs": "principal, office",
+       "correct": false
+      },
+      {
+       "text": "library, table",
+       "textEs": "library, table",
+       "correct": false
+      },
+      {
+       "text": "morning, period",
+       "textEs": "morning, period",
+       "correct": false
+      }
+     ],
+     "question": "Which pair of words from the editorial is loaded to make the change sound bad?",
+     "questionEs": "¿Qué par de palabras del editorial está cargado para que el cambio suene mal?",
+     "why": "\"Chaos\" and \"reckless\" judge the change. The other words only name things.",
+     "whyEs": "\"Chaos\" y \"reckless\" juzgan el cambio. Las otras solo nombran cosas."
+    },
+    {
+     "id": "r.g07.teen.p02.q2",
+     "skill": "reading.g07.m3.s2",
+     "difficulty": 7.3,
+     "choices": [
+      {
+       "text": "the number of late students before and after the bell stopped",
+       "textEs": "el número de alumnos tarde antes y después de quitar el timbre",
+       "correct": true
+      },
+      {
+       "text": "the number of seconds that the old bell rang each morning",
+       "textEs": "los segundos que sonaba el viejo timbre cada mañana",
+       "correct": false
+      },
+      {
+       "text": "the name of the company that first installed the bell system",
+       "textEs": "el nombre de la compañía que instaló el timbre",
+       "correct": false
+      },
+      {
+       "text": "the place where students may sign the petition about the bell",
+       "textEs": "el lugar donde los alumnos pueden firmar la petición",
+       "correct": false
+      }
+     ],
+     "question": "Which missing fact would most help a reader judge whether the change \"has failed\"?",
+     "questionEs": "¿Qué dato que falta ayudaría más a juzgar si el cambio \"ha fracasado\"?",
+     "why": "The writer says students are late but gives no counts to prove it.",
+     "whyEs": "El autor dice que llegan tarde, pero no da conteos que lo prueben."
+    },
+    {
+     "id": "r.g07.teen.p02.q3",
+     "skill": "reading.g07.m3.s3",
+     "difficulty": 7,
+     "choices": [
+      {
+       "text": "ask the principal for a clock in every classroom",
+       "textEs": "pedir a la directora un reloj en cada salón",
+       "correct": false
+      },
+      {
+       "text": "turn their phones off for the whole school day",
+       "textEs": "apagar el teléfono durante todo el día escolar",
+       "correct": false
+      },
+      {
+       "text": "add their names to the petition before Thursday",
+       "textEs": "agregar su nombre a la petición antes del jueves",
+       "correct": true
+      },
+      {
+       "text": "run for a seat on the student council this week",
+       "textEs": "postularse al consejo estudiantil esta semana",
+       "correct": false
+      }
+     ],
+     "question": "What does the writer want readers to do?",
+     "questionEs": "¿Qué quiere el autor que hagan los lectores?",
+     "why": "The last paragraph points to the petition and gives the deadline.",
+     "whyEs": "El último párrafo señala la petición y da la fecha límite."
+    }
+   ]
+  },
+  {
+   "id": "r.g07.teen.p03",
+   "grade": 7,
+   "audience": "teen",
+   "title": "When Coral Turns White",
+   "kind": "info",
+   "source": "NOAA National Ocean Service, \"What is coral bleaching?\", read 23 Dec 2026",
+   "text": "A healthy coral reef is full of color, but much of that color does not belong to the coral itself. It comes from tiny algae that live inside the coral's tissue. The two depend on each other, because the coral gives the algae shelter while the algae give the coral much of its food.\nThat partnership can break down when conditions change. If the water grows too warm, the stressed coral pushes the algae out, and without them its tissue turns pale or completely white. Scientists then say that the coral has bleached.\nA bleached coral is not dead. When the stress is mild and brief, the coral can recover, but when the stress continues for a long time, the weakened coral may die.\nAlthough warm water is the leading cause of bleaching, it is not the only one. Pollution, strong sunlight and very low tides can also cause it, and so can cold. In January 2010, a sudden cold spell in the Florida Keys bleached corals there and killed some of them.\nHeat, though, can do damage on an enormous scale. In 2005, the United States lost half of its coral reefs in the Caribbean in a single year, largely because of unusually warm water.",
+   "questions": [
+    {
+     "id": "r.g07.teen.p03.q1",
+     "skill": "reading.g07.m2.s1",
+     "difficulty": 7,
+     "choices": [
+      {
+       "text": "by a question and several opinions",
+       "textEs": "por una pregunta y varias opiniones",
+       "correct": false
+      },
+      {
+       "text": "by causes and their effects",
+       "textEs": "por causas y sus efectos",
+       "correct": true
+      },
+      {
+       "text": "by the steps of an experiment",
+       "textEs": "por los pasos de un experimento",
+       "correct": false
+      },
+      {
+       "text": "by the order of events in one day",
+       "textEs": "por el orden de los hechos de un día",
+       "correct": false
+      }
+     ],
+     "question": "How is most of this article organized?",
+     "questionEs": "¿Cómo está organizada la mayor parte de este artículo?",
+     "why": "It tells what stresses coral and what happens to the coral as a result.",
+     "whyEs": "Dice qué estresa al coral y qué le pasa como resultado."
+    },
+    {
+     "id": "r.g07.teen.p03.q2",
+     "skill": "reading.g07.m2.s2",
+     "difficulty": 7.3,
+     "choices": [
+      {
+       "text": "to explain how algae return to a coral after it has turned white",
+       "textEs": "para explicar cómo vuelven las algas a un coral blanco",
+       "correct": false
+      },
+      {
+       "text": "to prove that cold water harms more reefs than warm water does",
+       "textEs": "para probar que el agua fría daña más arrecifes que la caliente",
+       "correct": false
+      },
+      {
+       "text": "to suggest that Florida's corals are now safe from warm water",
+       "textEs": "para sugerir que los corales de Florida ya están a salvo del calor",
+       "correct": false
+      },
+      {
+       "text": "to show that heat is not the only stress that bleaches coral",
+       "textEs": "para mostrar que el calor no es lo único que blanquea el coral",
+       "correct": true
+      }
+     ],
+     "question": "Why does the writer include the cold spell of January 2010?",
+     "questionEs": "¿Por qué incluye el autor la ola de frío de enero de 2010?",
+     "why": "It follows the statement that warm water is not the only cause.",
+     "whyEs": "Sigue a la oración que dice que el calor no es la única causa."
+    },
+    {
+     "id": "r.g07.teen.p03.q3",
+     "skill": "reading.g07.m2.s3",
+     "difficulty": 6.7,
+     "choices": [
+      {
+       "text": "Some corals in the Florida Keys died in the cold.",
+       "textEs": "Algunos corales de los Cayos de Florida murieron de frío.",
+       "correct": false
+      },
+      {
+       "text": "Coral gets its color from algae living inside it.",
+       "textEs": "El coral recibe su color de algas que viven en él.",
+       "correct": true
+      },
+      {
+       "text": "Very low tides can place coral under heavy stress.",
+       "textEs": "Las mareas muy bajas pueden estresar mucho al coral.",
+       "correct": false
+      },
+      {
+       "text": "Reefs in the Caribbean shrank by half in one year.",
+       "textEs": "Los arrecifes del Caribe se redujeron a la mitad en un año.",
+       "correct": false
+      }
+     ],
+     "question": "Which idea must a reader understand first for the word \"bleached\" to make sense?",
+     "questionEs": "¿Qué idea debe entenderse primero para comprender la palabra \"blanqueado\"?",
+     "why": "Coral turns white because the colorful algae leave.",
+     "whyEs": "El coral se vuelve blanco porque las algas de color se van."
+    }
+   ]
+  },
+  {
+   "id": "r.g07.teen.p04",
+   "grade": 7,
+   "audience": "teen",
+   "title": "The Second Trumpet",
+   "kind": "story",
+   "source": "made up",
+   "text": "Imani had practiced the solo for so many weeks that her little brother could hum it from beginning to end. When the list finally went up on the band room door, her name was there, but it was beside the words \"second trumpet.\" The solo had gone to Curtis.\n\"You have to admit that he's confident,\" her friend Paola said as they walked away together.\n\"He's cocky,\" Imani answered, \"and there's a difference.\"\nShe was not wrong about the difference, but all week she watched Curtis more closely than she meant to, and she noticed that he came in early and stayed late. On Wednesday she found him alone in the hall, playing the same four notes over and over, his face stiff with worry.\n\"I keep missing the jump at the end, and you never do,\" he said without looking up from his music.\nImani could have walked on, for the concert was only two days away and a small, sour part of her wanted to hear him crack that note in front of everybody, but instead she set down her case and opened it.\n\"You're squeezing, so try to breathe before the jump and not during it,\" she said.\nHe tried again, and this time the note rang out clean.\nOn Friday, Curtis played the whole solo without a slip, and when the applause came, he turned around and pointed his trumpet at the second row.",
+   "questions": [
+    {
+     "id": "r.g07.teen.p04.q1",
+     "skill": "reading.g07.m1.s1",
+     "difficulty": 7,
+     "choices": [
+      {
+       "text": "\"Cocky\" says that he plays much too quietly.",
+       "textEs": "\"Cocky\" dice que toca demasiado bajo.",
+       "correct": false
+      },
+      {
+       "text": "\"Cocky\" says that he is worried about the concert.",
+       "textEs": "\"Cocky\" dice que le preocupa el concierto.",
+       "correct": false
+      },
+      {
+       "text": "\"Cocky\" says that he thinks too highly of himself.",
+       "textEs": "\"Cocky\" dice que se cree demasiado.",
+       "correct": true
+      },
+      {
+       "text": "\"Cocky\" says that he is sure of himself in a good way.",
+       "textEs": "\"Cocky\" dice que está seguro de sí de buena manera.",
+       "correct": false
+      }
+     ],
+     "question": "How is Imani's word \"cocky\" different from Paola's word \"confident\"?",
+     "questionEs": "¿En qué se diferencia la palabra \"cocky\" de Imani de la palabra \"confident\" de Paola?",
+     "why": "Both words mean sure of oneself, but \"cocky\" is a criticism.",
+     "whyEs": "Las dos indican seguridad, pero \"cocky\" es una crítica."
+    },
+    {
+     "id": "r.g07.teen.p04.q2",
+     "skill": "reading.g07.m1.s2",
+     "difficulty": 6.7,
+     "choices": [
+      {
+       "text": "neutral, because it only describes something she tasted",
+       "textEs": "neutral, porque solo describe un sabor",
+       "correct": false
+      },
+      {
+       "text": "positive, because she is proud of how well she plays",
+       "textEs": "positivo, porque está orgullosa de cómo toca",
+       "correct": false
+      },
+      {
+       "text": "negative, because she is bitter about losing the solo",
+       "textEs": "negativo, porque le amarga haber perdido el solo",
+       "correct": true
+      },
+      {
+       "text": "positive, because she is excited to hear Curtis perform",
+       "textEs": "positivo, porque le emociona oír a Curtis",
+       "correct": false
+      }
+     ],
+     "question": "The story mentions a \"small, sour part\" of Imani. What feeling does \"sour\" give?",
+     "questionEs": "El cuento menciona una parte \"small, sour\" de Imani. ¿Qué sentimiento da \"sour\"?",
+     "why": "That part of her wants him to fail, which is an unkind wish.",
+     "whyEs": "Esa parte quiere que él falle, y ese es un deseo poco amable."
+    },
+    {
+     "id": "r.g07.teen.p04.q3",
+     "skill": "reading.g07.m1.s3",
+     "difficulty": 7.3,
+     "choices": [
+      {
+       "text": "figure it out like a secret code",
+       "textEs": "descifrarla como un código secreto",
+       "correct": false
+      },
+      {
+       "text": "play it badly so that it breaks",
+       "textEs": "tocarla mal, de modo que se quiebre",
+       "correct": true
+      },
+      {
+       "text": "make a joke about it onstage",
+       "textEs": "hacer un chiste sobre ella en escena",
+       "correct": false
+      },
+      {
+       "text": "open it slightly, like a window",
+       "textEs": "abrirla un poco, como una ventana",
+       "correct": false
+      }
+     ],
+     "question": "What does \"crack\" mean in \"hear him crack that note\"?",
+     "questionEs": "¿Qué significa \"crack\" en \"hear him crack that note\"?",
+     "why": "She imagines him missing the hard note in front of the crowd.",
+     "whyEs": "Ella lo imagina fallando la nota difícil ante el público."
+    }
+   ]
+  },
+  {
+   "id": "r.g07.teen.p05",
+   "grade": 7,
+   "audience": "teen",
+   "title": "The Night the Lights Failed",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Source 1, a news brief: A power failure darkened the east side of Harlow on Tuesday at 7:42 p.m. According to the electric company, a falling branch struck a line on Mercer Road and cut off service to about 1,100 homes. Crews restored the power by 10:15 p.m., and no injuries were reported. The company plans to trim the trees along Mercer Road next month.\nSource 2, a diary entry by a student named Oren: We were halfway through dinner when everything went black. Dad found the flashlight, which was dead, of course, so we ate by the light of my sister's birthday candles. After a while people began to drift outside, and somebody said that a branch had knocked down a wire. Mr. Abara carried his grill to the sidewalk because the food in his freezer was going to thaw, and suddenly the whole block was having a cookout in the dark. I talked to kids I have ridden the bus with for two years and never spoken to. When the streetlights came back on, a little after ten, I expected people to cheer, but everybody groaned instead.",
+   "questions": [
+    {
+     "id": "r.g07.teen.p05.q1",
+     "skill": "reading.g07.m4.s1",
+     "difficulty": 6.7,
+     "choices": [
+      {
+       "text": "a worker who was trimming the trees",
+       "textEs": "un trabajador que podaba los árboles",
+       "correct": false
+      },
+      {
+       "text": "a tree branch that hit a power line",
+       "textEs": "una rama que golpeó un cable eléctrico",
+       "correct": true
+      },
+      {
+       "text": "too many homes using power at dinner",
+       "textEs": "demasiadas casas usando luz en la cena",
+       "correct": false
+      },
+      {
+       "text": "a grill that was used on the sidewalk",
+       "textEs": "una parrilla usada en la acera",
+       "correct": false
+      }
+     ],
+     "question": "What cause of the blackout appears in both sources?",
+     "questionEs": "¿Qué causa del apagón aparece en las dos fuentes?",
+     "why": "Source 1 names a falling branch, and Oren heard the same thing outside.",
+     "whyEs": "La fuente 1 nombra una rama, y Oren oyó lo mismo afuera."
+    },
+    {
+     "id": "r.g07.teen.p05.q2",
+     "skill": "reading.g07.m4.s2",
+     "difficulty": 7,
+     "choices": [
+      {
+       "text": "about how long the power stayed off that night",
+       "textEs": "más o menos cuánto duró el apagón esa noche",
+       "correct": false
+      },
+      {
+       "text": "what the company will do to prevent another one",
+       "textEs": "qué hará la compañía para evitar otro",
+       "correct": false
+      },
+      {
+       "text": "how many homes in the area were left in the dark",
+       "textEs": "cuántas casas de la zona quedaron a oscuras",
+       "correct": false
+      },
+      {
+       "text": "how the blackout brought neighbors together",
+       "textEs": "cómo el apagón unió a los vecinos",
+       "correct": true
+      }
+     ],
+     "question": "What does the diary show that the news brief does not?",
+     "questionEs": "¿Qué muestra el diario que no muestra la noticia?",
+     "why": "Only Oren describes the cookout and the new conversations.",
+     "whyEs": "Solo Oren describe la comida en la calle y las charlas nuevas."
+    },
+    {
+     "id": "r.g07.teen.p05.q3",
+     "skill": "reading.g07.m4.s3",
+     "difficulty": 7.3,
+     "choices": [
+      {
+       "text": "How did one family manage to finish dinner?",
+       "textEs": "¿Cómo logró una familia terminar de cenar?",
+       "correct": false
+      },
+      {
+       "text": "Why did a neighbor decide to cook outside?",
+       "textEs": "¿Por qué decidió un vecino cocinar afuera?",
+       "correct": false
+      },
+      {
+       "text": "How widespread was the power failure?",
+       "textEs": "¿Qué tan extenso fue el apagón?",
+       "correct": true
+      },
+      {
+       "text": "Did people enjoy the time without lights?",
+       "textEs": "¿Disfrutó la gente el tiempo sin luz?",
+       "correct": false
+      }
+     ],
+     "question": "Which question could only the news brief help you answer?",
+     "questionEs": "¿Qué pregunta se puede contestar solo con la noticia?",
+     "why": "Source 1 says about 1,100 homes lost power. The diary covers one block.",
+     "whyEs": "La fuente 1 dice que unas 1,100 casas quedaron sin luz. El diario habla de una cuadra."
+    }
+   ]
+  },
+  {
+   "id": "r.g07.teen.p06",
+   "grade": 7,
+   "audience": "teen",
+   "title": "The Drink That Does It All",
+   "kind": "doc",
+   "source": "made up",
+   "text": "An advertisement in a sports magazine:\nChampions never settle for less than the best, so why would you? While ordinary players reach for plain, boring water, winners reach for VoltRush, the only drink that wakes up your game from the opening whistle to the final minute.\nOur secret blend of five powerful minerals goes to work the moment it touches your lips. Coach Dale Renner has handed it to his team all season long, and that team has won nine of its last ten games. \"The kids love it,\" he says, \"and in twenty years of coaching I have never seen energy like this.\"\nVoltRush comes in three explosive flavors, and every bottle is made with real fruit juice. It is light enough to drink before practice and strong enough to carry you through the toughest part of the season.\nYour rivals may already be drinking it. Can you really afford to be the last one on the field without it? Look for the silver bottle at the checkout counter of your favorite store, and feel the difference today.",
+   "questions": [
+    {
+     "id": "r.g07.teen.p06.q1",
+     "skill": "reading.g07.m3.s1",
+     "difficulty": 6.7,
+     "choices": [
+      {
+       "text": "real fruit juice",
+       "textEs": "real fruit juice",
+       "correct": false
+      },
+      {
+       "text": "nine of its last ten games",
+       "textEs": "nine of its last ten games",
+       "correct": false
+      },
+      {
+       "text": "the checkout counter",
+       "textEs": "the checkout counter",
+       "correct": false
+      },
+      {
+       "text": "plain, boring water",
+       "textEs": "plain, boring water",
+       "correct": true
+      }
+     ],
+     "question": "Which phrase uses loaded words to make the other choice sound weak?",
+     "questionEs": "¿Qué frase usa palabras cargadas para que la otra opción suene débil?",
+     "why": "\"Boring\" is a judgment meant to push readers away from water.",
+     "whyEs": "\"Boring\" es un juicio para alejar a los lectores del agua."
+    },
+    {
+     "id": "r.g07.teen.p06.q2",
+     "skill": "reading.g07.m3.s2",
+     "difficulty": 7.3,
+     "choices": [
+      {
+       "text": "how many of its recent games the team has won",
+       "textEs": "cuántos partidos recientes ha ganado el equipo",
+       "correct": false
+      },
+      {
+       "text": "how the players feel about the taste of the drink",
+       "textEs": "qué piensan los jugadores del sabor de la bebida",
+       "correct": false
+      },
+      {
+       "text": "how the team played before it began using the drink",
+       "textEs": "cómo jugaba el equipo antes de usar la bebida",
+       "correct": true
+      },
+      {
+       "text": "how long the coach has given the drink to players",
+       "textEs": "desde cuándo les da la bebida el entrenador",
+       "correct": false
+      }
+     ],
+     "question": "What does the ad leave out about Coach Renner's team?",
+     "questionEs": "¿Qué omite el anuncio sobre el equipo del entrenador Renner?",
+     "why": "Without the earlier record, no one can tell if the drink changed anything.",
+     "whyEs": "Sin los resultados de antes, no se sabe si la bebida cambió algo."
+    },
+    {
+     "id": "r.g07.teen.p06.q3",
+     "skill": "reading.g07.m3.s3",
+     "difficulty": 7,
+     "choices": [
+      {
+       "text": "that other players will have an advantage over them",
+       "textEs": "que otros jugadores tendrán ventaja sobre ellos",
+       "correct": true
+      },
+      {
+       "text": "that their coach will be angry if they do not drink it",
+       "textEs": "que su entrenador se enojará si no la beben",
+       "correct": false
+      },
+      {
+       "text": "that plain water may make them ill during a game",
+       "textEs": "que el agua sola puede enfermarlos en un partido",
+       "correct": false
+      },
+      {
+       "text": "that the drink will sell out before they can get it",
+       "textEs": "que la bebida se acabará antes de que la consigan",
+       "correct": false
+      }
+     ],
+     "question": "What worry does the ad try to create so that readers will buy?",
+     "questionEs": "¿Qué preocupación intenta crear el anuncio para que la gente compre?",
+     "why": "The ad says rivals may already have it and asks about being last.",
+     "whyEs": "El anuncio dice que los rivales quizá ya la tienen y habla de ser el último."
+    }
+   ]
+  },
+  {
+   "id": "r.g07.teen.p07",
+   "grade": 7,
+   "audience": "teen",
+   "title": "How a River Gets Its Water",
+   "kind": "info",
+   "source": "US Geological Survey Water Science School, watersheds page, read 23 Dec 2026",
+   "text": "Where does a river come from? Most people picture a spring on a mountain, but a river is really the product of all the land around it.\nThe area of land that drains to one stream, lake or bay is called a watershed. When rain falls anywhere inside that area, gravity pulls the water downhill toward the same outlet, whether the drop landed beside the river or on a hill many miles away.\nHow much of the rain actually reaches the river? The answer depends first on how much falls, and next on what it lands on. Sandy soil soaks up water quickly, while clay and solid rock absorb it slowly and let more of it run off the surface. If the ground is already full from an earlier storm, it can hold very little more.\nPeople change the answer, too. Roofs, roads and parking lots send rain rushing into streams before it can soak into the soil. Farms, factories and homes take water out of the river, although some of it later flows back.\nA river, then, is like a report on its watershed, because what happens on a distant hill or parking lot will show up, sooner or later, in the water downstream.",
+   "questions": [
+    {
+     "id": "r.g07.teen.p07.q1",
+     "skill": "reading.g07.m2.s1",
+     "difficulty": 7,
+     "choices": [
+      {
+       "text": "asking questions and then answering them",
+       "textEs": "hacer preguntas y luego contestarlas",
+       "correct": true
+      },
+      {
+       "text": "telling the history of a river year by year",
+       "textEs": "contar la historia de un río año por año",
+       "correct": false
+      },
+      {
+       "text": "listing the tools that scientists use on rivers",
+       "textEs": "enumerar las herramientas que se usan en los ríos",
+       "correct": false
+      },
+      {
+       "text": "comparing two rivers in different countries",
+       "textEs": "comparar dos ríos de distintos países",
+       "correct": false
+      }
+     ],
+     "question": "What pattern does the writer use to move the article forward?",
+     "questionEs": "¿Qué patrón usa el autor para hacer avanzar el artículo?",
+     "why": "The first and third paragraphs open with questions the text then answers.",
+     "whyEs": "El primer y el tercer párrafo abren con preguntas que el texto contesta."
+    },
+    {
+     "id": "r.g07.teen.p07.q2",
+     "skill": "reading.g07.m2.s2",
+     "difficulty": 7.3,
+     "choices": [
+      {
+       "text": "It warns that rivers near cities will soon run dry.",
+       "textEs": "Advierte que los ríos cerca de ciudades pronto se secarán.",
+       "correct": false
+      },
+      {
+       "text": "It proves that natural soil has no effect on rivers.",
+       "textEs": "Prueba que el suelo natural no afecta a los ríos.",
+       "correct": false
+      },
+      {
+       "text": "It defines the word \"watershed\" for the first time.",
+       "textEs": "Define por primera vez la palabra \"watershed\".",
+       "correct": false
+      },
+      {
+       "text": "It shows that human activity also affects a river.",
+       "textEs": "Muestra que la actividad humana también afecta al río.",
+       "correct": true
+      }
+     ],
+     "question": "What does the paragraph about roofs and farms add to the article?",
+     "questionEs": "¿Qué agrega al artículo el párrafo sobre techos y granjas?",
+     "why": "The paragraph before it covers nature. This one begins, \"People change the answer, too.\"",
+     "whyEs": "El párrafo anterior trata de la naturaleza. Este empieza: \"People change the answer, too.\""
+    },
+    {
+     "id": "r.g07.teen.p07.q3",
+     "skill": "reading.g07.m2.s3",
+     "difficulty": 6.7,
+     "choices": [
+      {
+       "text": "It is defined, then explained by what changes the flow.",
+       "textEs": "Se define y luego se explica qué cambia el caudal.",
+       "correct": true
+      },
+      {
+       "text": "It is described as a myth, then replaced with a new idea.",
+       "textEs": "Se describe como un mito y luego se reemplaza.",
+       "correct": false
+      },
+      {
+       "text": "It is mentioned last, after a list of famous rivers.",
+       "textEs": "Se menciona al final, tras una lista de ríos famosos.",
+       "correct": false
+      },
+      {
+       "text": "It is defended, then rejected because of parking lots.",
+       "textEs": "Se defiende y luego se rechaza por los estacionamientos.",
+       "correct": false
+      }
+     ],
+     "question": "How does the idea of a watershed build through the article?",
+     "questionEs": "¿Cómo se desarrolla la idea de la cuenca en el artículo?",
+     "why": "Paragraph two defines it. Paragraphs three and four tell what affects it.",
+     "whyEs": "El párrafo dos la define. El tres y el cuatro dicen qué la afecta."
+    }
+   ]
+  },
+  {
+   "id": "r.g07.teen.p08",
+   "grade": 7,
+   "audience": "teen",
+   "title": "The House on Pell Street",
+   "kind": "story",
+   "source": "made up",
+   "text": "Everyone on the block called it the old Fenwick place, although no one named Fenwick had lived there in years. Its paint hung in strips, and its porch leaned as if it were listening for something in the street.\n\"It's a dump,\" said Dev, kicking a stone at the gate.\n\"It's a fixer-upper,\" said his mother, who had just signed the papers to buy it.\nAll through June they scraped and hauled and swept, and Dev complained every single day. The attic was the worst of it, crammed with crates that smelled of dust and mice. Yet in the third crate he found bundles of letters tied with string, and he forgot to complain for almost an hour.\nThey were from a young man named Walter, who had written home every week from a ship, and he asked about the porch in nearly every one. Was the swing still up, he wanted to know, and did the third step still squeak?\nDev went down and tried the third step. It gave a long, stubborn squeak.\nIn July, his mother handed him a hammer and a box of nails and told him that the loose steps needed to be tightened before somebody got hurt.\nDev fixed the first step, then the second, but when he came to the third, he pressed on it to be sure that it was safe and then put the hammer down.\n\"That one's fine,\" he said.",
+   "questions": [
+    {
+     "id": "r.g07.teen.p08.q1",
+     "skill": "reading.g07.m1.s1",
+     "difficulty": 7,
+     "choices": [
+      {
+       "text": "His mother's word means the house is already repaired.",
+       "textEs": "La palabra de la madre dice que la casa ya está arreglada.",
+       "correct": false
+      },
+      {
+       "text": "Dev's word shows that he admires how old the house is.",
+       "textEs": "La palabra de Dev muestra que admira lo vieja que es.",
+       "correct": false
+      },
+      {
+       "text": "Dev's word means the house is smaller than he expected.",
+       "textEs": "La palabra de Dev dice que la casa es más pequeña.",
+       "correct": false
+      },
+      {
+       "text": "His mother's word suggests that the house has a future.",
+       "textEs": "La palabra de la madre sugiere que la casa tiene futuro.",
+       "correct": true
+      }
+     ],
+     "question": "Dev says \"dump\" and his mother says \"fixer-upper.\" How do the two words differ?",
+     "questionEs": "Dev dice \"dump\" y su madre \"fixer-upper\". ¿En qué se diferencian?",
+     "why": "Both admit it is in bad shape, but \"fixer-upper\" means it can be repaired.",
+     "whyEs": "Las dos admiten que está mal, pero \"fixer-upper\" dice que se puede arreglar."
+    },
+    {
+     "id": "r.g07.teen.p08.q2",
+     "skill": "reading.g07.m1.s2",
+     "difficulty": 6.7,
+     "choices": [
+      {
+       "text": "tightened",
+       "textEs": "tightened",
+       "correct": false
+      },
+      {
+       "text": "bundles",
+       "textEs": "bundles",
+       "correct": false
+      },
+      {
+       "text": "crammed",
+       "textEs": "crammed",
+       "correct": true
+      },
+      {
+       "text": "signed",
+       "textEs": "signed",
+       "correct": false
+      }
+     ],
+     "question": "Which word in the story gives the attic an unpleasant feeling?",
+     "questionEs": "¿Qué palabra del cuento da una sensación desagradable al ático?",
+     "why": "\"Crammed\" suggests a space stuffed too full.",
+     "whyEs": "\"Crammed\" sugiere un espacio demasiado lleno."
+    },
+    {
+     "id": "r.g07.teen.p08.q3",
+     "skill": "reading.g07.m1.s3",
+     "difficulty": 7.3,
+     "choices": [
+      {
+       "text": "It was built more recently than the others.",
+       "textEs": "Se construyó después que los otros.",
+       "correct": false
+      },
+      {
+       "text": "It argues with Dev the way his mother does.",
+       "textEs": "Discute con Dev como lo hace su madre.",
+       "correct": false
+      },
+      {
+       "text": "It has kept its sound through all the years.",
+       "textEs": "Ha conservado su sonido todos estos años.",
+       "correct": true
+      },
+      {
+       "text": "It is too dangerous for anyone to stand on.",
+       "textEs": "Es demasiado peligroso para pisarlo.",
+       "correct": false
+      }
+     ],
+     "question": "In \"It gave a long, stubborn squeak,\" what does \"stubborn\" suggest about the step?",
+     "questionEs": "En \"It gave a long, stubborn squeak\", ¿qué sugiere \"stubborn\" sobre el escalón?",
+     "why": "Walter asked about the same squeak long ago, and it is still there.",
+     "whyEs": "Walter preguntó por ese mismo ruido hace mucho, y ahí sigue."
+    }
+   ]
+  },
+  {
+   "id": "r.g07.teen.p09",
+   "grade": 7,
+   "audience": "teen",
+   "title": "Should the Pool Open Early?",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Letter 1, from a swim coach: I urge the board to open the community pool at six in the morning instead of nine. Our team now practices at night, when most of its members still have homework to finish, and lap swimmers have asked for early hours as well. The change would cost about $140 a week for a second lifeguard, but the team has offered to raise half of that amount. An empty pool helps no one.\nLetter 2, from a parent on the budget committee: I admire the swim team, and I agree that a second lifeguard would cost about $140 a week. What worries me is the rest of the bill, because the water would have to be heated three hours sooner and nobody has worked out that price. We should also remember that last summer, when the pool tried early hours, only six swimmers a day came. Before we promise anything, let us run a two-week trial and count how many people actually arrive. If the swimmers come, I will vote yes gladly.",
+   "questions": [
+    {
+     "id": "r.g07.teen.p09.q1",
+     "skill": "reading.g07.m4.s1",
+     "difficulty": 6.7,
+     "choices": [
+      {
+       "text": "how much it would cost to heat the pool earlier",
+       "textEs": "lo que costaría calentar la piscina más temprano",
+       "correct": false
+      },
+      {
+       "text": "what a second lifeguard would cost each week",
+       "textEs": "lo que costaría cada semana un segundo salvavidas",
+       "correct": true
+      },
+      {
+       "text": "how many swimmers came early in the last summer",
+       "textEs": "cuántos nadadores llegaron temprano el verano pasado",
+       "correct": false
+      },
+      {
+       "text": "how much money the swim team would have to raise",
+       "textEs": "cuánto dinero tendría que reunir el equipo",
+       "correct": false
+      }
+     ],
+     "question": "On which detail do the coach and the parent agree?",
+     "questionEs": "¿En qué dato están de acuerdo el entrenador y el padre?",
+     "why": "Both letters give the figure of about $140 a week.",
+     "whyEs": "Las dos cartas dan la cifra de unos $140 por semana."
+    },
+    {
+     "id": "r.g07.teen.p09.q2",
+     "skill": "reading.g07.m4.s2",
+     "difficulty": 7,
+     "choices": [
+      {
+       "text": "One wants the change now, and the other wants a test first.",
+       "textEs": "Uno quiere el cambio ya y el otro quiere una prueba primero.",
+       "correct": true
+      },
+      {
+       "text": "One wants free swimming, and the other wants to charge a fee.",
+       "textEs": "Uno quiere natación gratis y el otro quiere cobrar.",
+       "correct": false
+      },
+      {
+       "text": "One wants night practice, and the other wants morning practice.",
+       "textEs": "Uno quiere práctica nocturna y el otro por la mañana.",
+       "correct": false
+      },
+      {
+       "text": "One wants longer hours, and the other wants the pool closed.",
+       "textEs": "Uno quiere más horas y el otro quiere cerrar la piscina.",
+       "correct": false
+      }
+     ],
+     "question": "What is the main difference between what the two writers want?",
+     "questionEs": "¿Cuál es la diferencia principal entre lo que quieren los dos autores?",
+     "why": "The parent would vote yes if a two-week trial brings swimmers.",
+     "whyEs": "El padre votaría que sí si la prueba de dos semanas atrae nadadores."
+    },
+    {
+     "id": "r.g07.teen.p09.q3",
+     "skill": "reading.g07.m4.s3",
+     "difficulty": 7.3,
+     "choices": [
+      {
+       "text": "Letter 1, because it shows the results of a two-week trial",
+       "textEs": "La carta 1, porque muestra los resultados de una prueba",
+       "correct": false
+      },
+      {
+       "text": "Letter 2, because it reports how many came last summer",
+       "textEs": "La carta 2, porque dice cuántos llegaron el verano pasado",
+       "correct": true
+      },
+      {
+       "text": "Letter 1, because it counts the members of the swim team",
+       "textEs": "La carta 1, porque cuenta a los miembros del equipo",
+       "correct": false
+      },
+      {
+       "text": "Letter 2, because it gives the full price of the heated water",
+       "textEs": "La carta 2, porque da el precio total del agua caliente",
+       "correct": false
+      }
+     ],
+     "question": "Which letter better helps the board guess how many people would come early, and why?",
+     "questionEs": "¿Qué carta ayuda más a calcular cuánta gente llegaría temprano, y por qué?",
+     "why": "Letter 2 says six swimmers a day. Letter 1 gives no number of swimmers.",
+     "whyEs": "La carta 2 dice seis nadadores al día. La carta 1 no da ningún número."
+    }
+   ]
+  },
+  {
+   "id": "r.g07.teen.p10",
+   "grade": 7,
+   "audience": "teen",
+   "title": "A Review of Robot Summer",
+   "kind": "doc",
+   "source": "made up",
+   "text": "A movie review from a student website:\nIf you enjoy sitting in the dark while your brain slowly melts, then Robot Summer is the film for you. This noisy, bloated mess follows a girl named Tess who finds a robot in a junkyard and hides it from her uncle for what feels like nine years.\nThe robot is the worst part. It beeps, it stumbles, and it delivers tired jokes that a kindergartner would reject. The so-called surprise ending will surprise only those viewers who fell asleep, and by that point in the evening I envied them.\nI will admit that the music was fine, but fine music cannot rescue a story this lazy, no matter how many explosions are poured on top of it.\nSome people in my theater were laughing, though I cannot imagine why. Do yourself a favor and spend the twelve dollars on lunch instead, because a sandwich, at least, has something in the middle. If your friends insist on going, tell them that you have a headache, which will be true by the time they get home and describe the plot.",
+   "questions": [
+    {
+     "id": "r.g07.teen.p10.q1",
+     "skill": "reading.g07.m3.s1",
+     "difficulty": 6.7,
+     "choices": [
+      {
+       "text": "noisy, bloated mess",
+       "textEs": "noisy, bloated mess",
+       "correct": true
+      },
+      {
+       "text": "the music was fine",
+       "textEs": "the music was fine",
+       "correct": false
+      },
+      {
+       "text": "finds a robot in a junkyard",
+       "textEs": "finds a robot in a junkyard",
+       "correct": false
+      },
+      {
+       "text": "hides it from her uncle",
+       "textEs": "hides it from her uncle",
+       "correct": false
+      }
+     ],
+     "question": "Which words from the review are chosen to insult the film?",
+     "questionEs": "¿Qué palabras de la reseña se eligieron para insultar la película?",
+     "why": "These words judge the film. The others report the plot or give mild praise.",
+     "whyEs": "Estas palabras juzgan la película. Las otras cuentan la trama o la elogian un poco."
+    },
+    {
+     "id": "r.g07.teen.p10.q2",
+     "skill": "reading.g07.m3.s2",
+     "difficulty": 7.3,
+     "choices": [
+      {
+       "text": "Other people in the audience were laughing.",
+       "textEs": "Otras personas del público se reían.",
+       "correct": true
+      },
+      {
+       "text": "The film has a large number of explosions.",
+       "textEs": "La película tiene muchas explosiones.",
+       "correct": false
+      },
+      {
+       "text": "The girl keeps the robot hidden from her uncle.",
+       "textEs": "La niña esconde el robot de su tío.",
+       "correct": false
+      },
+      {
+       "text": "A movie ticket at the theater cost twelve dollars.",
+       "textEs": "El boleto del cine costó doce dólares.",
+       "correct": false
+      }
+     ],
+     "question": "The review barely mentions one fact that works against its own opinion. Which fact?",
+     "questionEs": "La reseña apenas menciona un hecho que va contra su propia opinión. ¿Cuál?",
+     "why": "If others laughed, some viewers liked it. The writer brushes this aside.",
+     "whyEs": "Si otros se reían, a algunos les gustó. El autor le resta importancia."
+    },
+    {
+     "id": "r.g07.teen.p10.q3",
+     "skill": "reading.g07.m3.s3",
+     "difficulty": 7,
+     "choices": [
+      {
+       "text": "to skip the film",
+       "textEs": "no ver la película",
+       "correct": true
+      },
+      {
+       "text": "to buy the music from the film",
+       "textEs": "comprar la música de la película",
+       "correct": false
+      },
+      {
+       "text": "to see the film for its jokes",
+       "textEs": "ver la película por sus chistes",
+       "correct": false
+      },
+      {
+       "text": "to bring lunch to the theater",
+       "textEs": "llevar el almuerzo al cine",
+       "correct": false
+      }
+     ],
+     "question": "What does the reviewer want readers to decide?",
+     "questionEs": "¿Qué quiere el autor de la reseña que decidan los lectores?",
+     "why": "The last paragraph tells readers to spend the money on lunch instead.",
+     "whyEs": "El último párrafo dice que gasten el dinero en almorzar."
+    }
+   ]
+  },
+  {
+   "id": "r.g07.teen.p11",
+   "grade": 7,
+   "audience": "teen",
+   "title": "Loud Enough to Hurt",
+   "kind": "info",
+   "source": "NIH National Institute on Deafness, noise-induced hearing loss page, read 23 Dec 2026",
+   "text": "The problem begins deep inside the ear, where tiny hair cells help turn sound into signals for the brain. Loud noise can damage these cells or kill them, and once they are gone, they are gone for good, because human hair cells do not grow back.\nDamage happens in two ways. A single violent sound, such as an explosion close to the ear, can cause it in an instant. More often it arrives slowly, through loud noise that is repeated for months or years, and many people fail to notice until conversation becomes hard to follow.\nHow loud is too loud? Sound is measured in decibels, and ordinary talk falls between 60 and 70, a level that is unlikely to cause harm even after a long time. Long or repeated exposure at 85 or higher can cause hearing loss, and concerts and sports events often reach 94 to 110.\nThe good news is that this kind of hearing loss can be prevented completely. You can turn the sound down, move away from its source, or wear earplugs when you can do neither. None of these habits means giving up music, and all of them make it more likely that you will still enjoy it at sixty.",
+   "questions": [
+    {
+     "id": "r.g07.teen.p11.q1",
+     "skill": "reading.g07.m2.s1",
+     "difficulty": 7,
+     "choices": [
+      {
+       "text": "two kinds of music are compared, and one is chosen",
+       "textEs": "se comparan dos tipos de música y se elige uno",
+       "correct": false
+      },
+      {
+       "text": "an opinion is stated, and then an opponent answers it",
+       "textEs": "se da una opinión y luego un oponente contesta",
+       "correct": false
+      },
+      {
+       "text": "events are told in the order in which they happened",
+       "textEs": "se cuentan los hechos en el orden en que ocurrieron",
+       "correct": false
+      },
+      {
+       "text": "a problem is explained, and then solutions are given",
+       "textEs": "se explica un problema y luego se dan soluciones",
+       "correct": true
+      }
+     ],
+     "question": "Which plan best describes the whole article?",
+     "questionEs": "¿Qué plan describe mejor todo el artículo?",
+     "why": "It opens with the damage and ends with three ways to prevent it.",
+     "whyEs": "Empieza con el daño y termina con tres maneras de evitarlo."
+    },
+    {
+     "id": "r.g07.teen.p11.q2",
+     "skill": "reading.g07.m2.s2",
+     "difficulty": 7.3,
+     "choices": [
+      {
+       "text": "It explains how hair cells send their signals to the brain.",
+       "textEs": "Explica cómo las células ciliadas envían señales al cerebro.",
+       "correct": false
+      },
+      {
+       "text": "It argues that concerts and sports events should be banned.",
+       "textEs": "Sostiene que se deben prohibir los conciertos.",
+       "correct": false
+      },
+      {
+       "text": "It describes how a person's hearing can be repaired later.",
+       "textEs": "Describe cómo se puede reparar después el oído.",
+       "correct": false
+      },
+      {
+       "text": "It gives readers a way to judge which sounds are risky.",
+       "textEs": "Da a los lectores una forma de juzgar qué sonidos son peligrosos.",
+       "correct": true
+      }
+     ],
+     "question": "What job does the paragraph about decibels do?",
+     "questionEs": "¿Qué función cumple el párrafo sobre los decibeles?",
+     "why": "It compares common sounds with the levels that cause harm.",
+     "whyEs": "Compara sonidos comunes con los niveles que causan daño."
+    },
+    {
+     "id": "r.g07.teen.p11.q3",
+     "skill": "reading.g07.m2.s3",
+     "difficulty": 6.7,
+     "choices": [
+      {
+       "text": "It shows that one loud sound is safer than many quiet ones.",
+       "textEs": "Muestra que un ruido fuerte es más seguro que muchos suaves.",
+       "correct": false
+      },
+      {
+       "text": "It prepares readers to see why prevention is so important.",
+       "textEs": "Prepara al lector para ver por qué es tan importante prevenir.",
+       "correct": true
+      },
+      {
+       "text": "It explains why ordinary talk is measured in decibels.",
+       "textEs": "Explica por qué se mide en decibeles la charla normal.",
+       "correct": false
+      },
+      {
+       "text": "It proves that every person will lose some hearing by sixty.",
+       "textEs": "Prueba que todos perderán algo de oído a los sesenta.",
+       "correct": false
+      }
+     ],
+     "question": "Why does it matter that the first paragraph says hair cells do not grow back?",
+     "questionEs": "¿Por qué importa que el primer párrafo diga que esas células no vuelven a crecer?",
+     "why": "If damage is permanent, stopping it early is the only answer the article can offer.",
+     "whyEs": "Si el daño es permanente, evitarlo es la única solución que ofrece el artículo."
+    }
+   ]
+  },
+  {
+   "id": "r.g07.teen.p12",
+   "grade": 7,
+   "audience": "teen",
+   "title": "The Quiet Vote",
+   "kind": "story",
+   "source": "made up",
+   "text": "The debate club had to choose a captain by Friday, and by Tuesday everyone assumed that it would be Lena. She was clever, she was quick, and she had never lost an argument, a fact that she mentioned often.\n\"She's determined,\" said Mr. Okafor, their coach.\n\"She's pushy,\" whispered Ravi, who had been interrupted by her four times that afternoon.\nThen there was Soo-ah, who hardly spoke at meetings, although new members drifted toward her anyway. She showed them how to build an outline and lent out her notes, and when a first-timer froze at the podium, it was Soo-ah who mouthed the next word from the front row.\nOn Friday they voted on slips of paper, and Mr. Okafor counted them twice, his eyebrows climbing, before he announced that Soo-ah had won by nine.\nSoo-ah turned pink and stared at the table while Lena's face went perfectly still, and for a moment the only sound in the room was the clock.\nThen Lena reached across the table, offered her hand and said, \"You never told anyone that you wanted it.\"\n\"I didn't know that I did,\" said Soo-ah.\n\"Well, talk louder at the state meet,\" said Lena, \"or I'll have to do it for you.\"\nIt was hard to tell whether that was a threat or a promise, but Soo-ah decided to take it as a promise.",
+   "questions": [
+    {
+     "id": "r.g07.teen.p12.q1",
+     "skill": "reading.g07.m1.s1",
+     "difficulty": 7,
+     "choices": [
+      {
+       "text": "\"Pushy\" means that she gives up when others disagree.",
+       "textEs": "\"Pushy\" dice que se rinde si otros no están de acuerdo.",
+       "correct": false
+      },
+      {
+       "text": "\"Pushy\" blames her for forcing her way over others.",
+       "textEs": "\"Pushy\" la culpa de imponerse a los demás.",
+       "correct": true
+      },
+      {
+       "text": "\"Pushy\" praises her for helping the newer members.",
+       "textEs": "\"Pushy\" la elogia por ayudar a los nuevos.",
+       "correct": false
+      },
+      {
+       "text": "\"Pushy\" means that she is too shy to speak in public.",
+       "textEs": "\"Pushy\" dice que es tímida para hablar en público.",
+       "correct": false
+      }
+     ],
+     "question": "What is the difference between calling Lena \"determined\" and calling her \"pushy\"?",
+     "questionEs": "¿Qué diferencia hay entre llamar a Lena \"determined\" y llamarla \"pushy\"?",
+     "why": "Both describe drive, but Ravi's word is a complaint about being interrupted.",
+     "whyEs": "Las dos describen empuje, pero la de Ravi es una queja por las interrupciones."
+    },
+    {
+     "id": "r.g07.teen.p12.q2",
+     "skill": "reading.g07.m1.s2",
+     "difficulty": 6.7,
+     "choices": [
+      {
+       "text": "negative, because it says that she argues unfairly",
+       "textEs": "negativa, porque dice que discute de forma injusta",
+       "correct": false
+      },
+      {
+       "text": "neutral, because it only tells how old she is",
+       "textEs": "neutral, porque solo dice su edad",
+       "correct": false
+      },
+      {
+       "text": "negative, because he wants someone else to be captain",
+       "textEs": "negativa, porque él quiere otro capitán",
+       "correct": false
+      },
+      {
+       "text": "positive, because it praises her for not giving up",
+       "textEs": "positiva, porque la elogia por no rendirse",
+       "correct": true
+      }
+     ],
+     "question": "Mr. Okafor calls Lena \"determined.\" Is that word positive or negative here?",
+     "questionEs": "El señor Okafor llama a Lena \"determined\". ¿Es positiva o negativa la palabra aquí?",
+     "why": "The coach's word is set against Ravi's unkind one.",
+     "whyEs": "La palabra del entrenador contrasta con la poco amable de Ravi."
+    },
+    {
+     "id": "r.g07.teen.p12.q3",
+     "skill": "reading.g07.m1.s3",
+     "difficulty": 7.3,
+     "choices": [
+      {
+       "text": "refused to follow the rules of the debate",
+       "textEs": "se negó a seguir las reglas del debate",
+       "correct": false
+      },
+      {
+       "text": "became too nervous to go on speaking",
+       "textEs": "se puso tan nervioso que no pudo seguir",
+       "correct": true
+      },
+      {
+       "text": "stopped the clock so that no time was lost",
+       "textEs": "detuvo el reloj para no perder tiempo",
+       "correct": false
+      },
+      {
+       "text": "began to shiver because the room was cold",
+       "textEs": "empezó a temblar porque hacía frío",
+       "correct": false
+      }
+     ],
+     "question": "What does \"froze\" mean in \"when a first-timer froze at the podium\"?",
+     "questionEs": "¿Qué significa \"froze\" en \"when a first-timer froze at the podium\"?",
+     "why": "Soo-ah mouths the next word, so the speaker had stopped talking.",
+     "whyEs": "Soo-ah le dice sin voz la palabra siguiente, así que había dejado de hablar."
+    }
+   ]
+  }
+ ]
+}

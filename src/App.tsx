@@ -23,6 +23,9 @@ import About from "./pages/About";
 import Admin from "./pages/Admin";
 import NotFound from "./pages/NotFound";
 import FeedbackBubble from "./components/FeedbackBubble";
+import FrontDoor from "./levels/FrontDoor";
+import SubjectDoor from "./levels/SubjectDoor";
+import { LevelsProvider } from "./levels/LevelsContext";
 
 
 /**
@@ -38,8 +41,14 @@ const App = ({ Router, queryClient = new QueryClient() }: { Router: ComponentTyp
           <Sonner />
           <Router>
             <SkipNav />
+            {/* Ages and levels live here, in memory only, so moving between doors keeps them. */}
+            <LevelsProvider>
             <Routes>
-              <Route path="/" element={<Index />} />
+              <Route path="/" element={<FrontDoor />} />
+              <Route path="/reading-practice" element={<Index />} />
+              <Route path="/levels/reading" element={<SubjectDoor key="reading" subject="reading" />} />
+              <Route path="/levels/writing" element={<SubjectDoor key="writing" subject="writing" />} />
+              <Route path="/levels/math" element={<SubjectDoor key="math" subject="math" />} />
               <Route path="/select-level" element={<SelectLevel />} />
               <Route path="/assessment" element={<Assessment />} />
               <Route path="/dashboard" element={<Dashboard />} />
@@ -55,6 +64,7 @@ const App = ({ Router, queryClient = new QueryClient() }: { Router: ComponentTyp
               <Route path="/admin" element={<Admin />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
+            </LevelsProvider>
             <FeedbackBubble />
           </Router>
         </SessionProvider>

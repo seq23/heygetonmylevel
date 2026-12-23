@@ -68,7 +68,7 @@ const Session = () => {
 
   useEffect(() => {
     if (!session || !session.readingLevel) {
-      navigate("/");
+      navigate("/reading-practice");
       return;
     }
     
@@ -318,7 +318,7 @@ const Session = () => {
         <div className="container max-w-7xl py-4 flex items-center gap-4 px-4">
           <div className="flex items-center gap-1">
             <button
-              onClick={() => navigate("/")}
+              onClick={() => navigate("/reading-practice")}
               className="p-2 rounded-xl hover:bg-muted transition-colors"
               aria-label={t("session.goHome")}
               title={t("session.home")}

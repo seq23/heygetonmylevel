@@ -1,0 +1,1255 @@
+{
+ "spanishStatus": "needs a fluent reader before release",
+ "difficultyNote": "Question difficulty is an author estimate. Passage readability is an estimate from the Flesch-Kincaid grade formula (see check.mjs). Neither has been tried with learners.",
+ "grade": 11,
+ "passages": [
+  {
+   "id": "r.g11.shared.p01",
+   "grade": 11,
+   "audience": "shared",
+   "title": "The Interpreter's Three Seconds",
+   "kind": "story",
+   "source": "made up",
+   "text": "There is a space of about three seconds between the moment when a witness stops speaking and the moment when the judge begins to look at the interpreter, and in nineteen years of working in the county courthouse Lidia Barrow had come to think of those three seconds as the room in which she lived.\nOn the morning in question, a young man named Anselmo was explaining how a neighbor's bicycle had come to be found in his garage. He had used a verb that could be carried into English in at least three ways, and none of the three was innocent of consequences: he had taken the bicycle, or he had borrowed it, or he had simply picked it up, as one picks up a glove that somebody has dropped on the stairs. \"Taken\" would lean toward the prosecutor, and \"borrowed\" would lean toward the defense. Neither of those was her employer.\nWhat she owed the court was fidelity, a word that her first teacher had been at pains to rescue from its reputation. Fidelity did not mean replacing each word with its nearest neighbor, as a machine might, because that could be done without understanding anything; nor did it mean improving on a frightened man, however much one might be tempted to. It meant, her teacher had said, that if the witness was vague then the English must be vague in the same place and to the same degree.\n\"I picked it up,\" said Lidia, in the first person, as the rules required, \"and I put it in the garage.\"\nThe prosecutor, who had evidently been hoping for something less equivocal, a word that could not be turned to face in two directions, asked him what precisely he meant by that. It was, Lidia considered, an excellent question, and it was one that belonged to the prosecutor and not to her. She turned to Anselmo and asked it, with every bit of its impatience intact.",
+   "questions": [
+    {
+     "id": "r.g11.shared.p01.q1",
+     "skill": "reading.g11.m1.s1",
+     "difficulty": 11,
+     "choices": [
+      {
+       "text": "It would suggest guilt that the witness had not stated.",
+       "textEs": "Sugeriría una culpa que el testigo no había expresado.",
+       "correct": true
+      },
+      {
+       "text": "It would be difficult for the young man to understand.",
+       "textEs": "Sería difícil de entender para el joven.",
+       "correct": false
+      },
+      {
+       "text": "It would describe a glove more exactly than a bicycle.",
+       "textEs": "Describiría un guante mejor que una bicicleta.",
+       "correct": false
+      },
+      {
+       "text": "It would sound too informal for use in a county court.",
+       "textEs": "Sonaría demasiado informal para un tribunal.",
+       "correct": false
+      }
+     ],
+     "question": "Why does Lidia reject the word \"taken\"?",
+     "questionEs": "¿Por qué rechaza Lidia la palabra \"taken\"?",
+     "why": "The passage says that \"taken\" leans toward the prosecutor, so it adds a judgment.",
+     "whyEs": "El texto dice que \"taken\" favorece al fiscal, así que añade un juicio."
+    },
+    {
+     "id": "r.g11.shared.p01.q2",
+     "skill": "reading.g11.m1.s2",
+     "difficulty": 11.3,
+     "choices": [
+      {
+       "text": "It is helping a nervous witness to express himself well.",
+       "textEs": "Es ayudar a un testigo nervioso a expresarse bien.",
+       "correct": false
+      },
+      {
+       "text": "It is matching how clear or unclear the speaker was.",
+       "textEs": "Es igualar lo claro o lo vago que fue quien habló.",
+       "correct": true
+      },
+      {
+       "text": "It is staying loyal to the side that pays for the work.",
+       "textEs": "Es ser leal a la parte que paga el trabajo.",
+       "correct": false
+      },
+      {
+       "text": "It is replacing each word with the closest equivalent.",
+       "textEs": "Es cambiar cada palabra por la más cercana.",
+       "correct": false
+      }
+     ],
+     "question": "How does the teacher refine the meaning of \"fidelity\"?",
+     "questionEs": "¿Cómo precisa la maestra el significado de \"fidelity\"?",
+     "why": "She rejects the machine's way and the helper's way, and then requires equal vagueness \"to the same degree.\"",
+     "whyEs": "Rechaza la manera de la máquina y la de quien ayuda, y pide la misma vaguedad."
+    },
+    {
+     "id": "r.g11.shared.p01.q3",
+     "skill": "reading.g11.m1.s3",
+     "difficulty": 11,
+     "choices": [
+      {
+       "text": "plainly and certainly false",
+       "textEs": "clara y seguramente falso",
+       "correct": false
+      },
+      {
+       "text": "spoken in an angry manner",
+       "textEs": "dicho con enojo",
+       "correct": false
+      },
+      {
+       "text": "open to more than one meaning",
+       "textEs": "que admite más de un significado",
+       "correct": true
+      },
+      {
+       "text": "impossible to translate at all",
+       "textEs": "imposible de traducir",
+       "correct": false
+      }
+     ],
+     "question": "What does \"equivocal\" mean in the last paragraph?",
+     "questionEs": "¿Qué significa \"equivocal\" en el último párrafo?",
+     "why": "The sentence explains it: the prosecutor wants a word that cannot \"face in two directions.\"",
+     "whyEs": "La oración lo explica: el fiscal quiere una palabra que no mire en dos direcciones."
+    }
+   ]
+  },
+  {
+   "id": "r.g11.shared.p02",
+   "grade": 11,
+   "audience": "shared",
+   "title": "When in the Course of Human Events",
+   "kind": "doc",
+   "source": "National Archives, Declaration of Independence: A Transcription, read 23 Dec 2026",
+   "text": "In July of 1776, representatives of thirteen British colonies in North America approved a document that explained why they were separating from Great Britain. This is part of its second paragraph.\n\"We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness. That to secure these rights, Governments are instituted among Men, deriving their just powers from the consent of the governed, That whenever any Form of Government becomes destructive of these ends, it is the Right of the People to alter or to abolish it, and to institute new Government.\"\nThe writers then turned to a question that a cautious reader might well have asked:\n\"Prudence, indeed, will dictate that Governments long established should not be changed for light and transient causes; and accordingly all experience hath shewn, that mankind are more disposed to suffer, while evils are sufferable, than to right themselves by abolishing the forms to which they are accustomed. But when a long train of abuses and usurpations, pursuing invariably the same Object evinces a design to reduce them under absolute Despotism, it is their right, it is their duty, to throw off such Government, and to provide new Guards for their future security.\"\nNotes: To \"institute\" is to set up. \"Transient\" means passing quickly. A \"usurpation\" is the taking of a power that one has no right to. \"Evinces\" means shows clearly. \"Despotism\" is rule by one person whose power has no limits.",
+   "questions": [
+    {
+     "id": "r.g11.shared.p02.q1",
+     "skill": "reading.g11.m2.s1",
+     "difficulty": 11,
+     "choices": [
+      {
+       "text": "People are rarely able to tell the difference between good rulers and evil.",
+       "textEs": "La gente rara vez distingue a los buenos gobernantes de los malos.",
+       "correct": false
+      },
+      {
+       "text": "People tend to cause suffering in others when they are in need themselves.",
+       "textEs": "La gente suele hacer sufrir a otros cuando pasa necesidad.",
+       "correct": false
+      },
+      {
+       "text": "People tend to put up with bad conditions for as long as they can bear them.",
+       "textEs": "La gente suele aguantar las malas condiciones mientras puede soportarlas.",
+       "correct": true
+      },
+      {
+       "text": "People usually change their government as soon as any problem has appeared.",
+       "textEs": "La gente suele cambiar de gobierno en cuanto aparece un problema.",
+       "correct": false
+      }
+     ],
+     "question": "Which sentence best restates \"mankind are more disposed to suffer, while evils are sufferable, than to right themselves\"?",
+     "questionEs": "¿Qué oración expresa mejor \"mankind are more disposed to suffer, while evils are sufferable, than to right themselves\"?",
+     "why": "\"Disposed to suffer\" means inclined to endure; \"to right themselves\" is to fix the wrong.",
+     "whyEs": "\"Disposed to suffer\" es inclinarse a aguantar; \"to right themselves\" es corregir el mal."
+    },
+    {
+     "id": "r.g11.shared.p02.q2",
+     "skill": "reading.g11.m2.s2",
+     "difficulty": 11,
+     "choices": [
+      {
+       "text": "from the wisdom of those who first set it up",
+       "textEs": "de la sabiduría de quienes lo fundaron",
+       "correct": false
+      },
+      {
+       "text": "from the many years that it has been in place",
+       "textEs": "de los muchos años que lleva existiendo",
+       "correct": false
+      },
+      {
+       "text": "from the agreement of the people it governs",
+       "textEs": "del acuerdo del pueblo al que gobierna",
+       "correct": true
+      },
+      {
+       "text": "from the strength of its army and its laws",
+       "textEs": "de la fuerza de su ejército y sus leyes",
+       "correct": false
+      }
+     ],
+     "question": "According to the document, where does a government's rightful power come from?",
+     "questionEs": "Según el documento, ¿de dónde viene el poder legítimo de un gobierno?",
+     "why": "It says that governments derive \"their just powers from the consent of the governed.\"",
+     "whyEs": "Dice que los gobiernos obtienen su poder justo del consentimiento de los gobernados."
+    },
+    {
+     "id": "r.g11.shared.p02.q3",
+     "skill": "reading.g11.m2.s3",
+     "difficulty": 11.3,
+     "choices": [
+      {
+       "text": "It admits that the colonies had been wrong to complain about the king.",
+       "textEs": "Admite que las colonias se equivocaron al quejarse del rey.",
+       "correct": false
+      },
+      {
+       "text": "It warns the people that a new government would not last for very long.",
+       "textEs": "Advierte que un nuevo gobierno no duraría mucho.",
+       "correct": false
+      },
+      {
+       "text": "It asks the king for more time so that the complaints can be settled.",
+       "textEs": "Le pide al rey más tiempo para resolver las quejas.",
+       "correct": false
+      },
+      {
+       "text": "It shows that the colonies were not acting on a small or sudden complaint.",
+       "textEs": "Muestra que las colonias no actuaban por una queja pequeña o repentina.",
+       "correct": true
+      }
+     ],
+     "question": "How does the part about \"light and transient causes\" serve the purpose of the document?",
+     "questionEs": "¿Cómo sirve al propósito del documento la parte sobre \"light and transient causes\"?",
+     "why": "By agreeing that governments should not be changed lightly, the writers make their own reasons appear serious.",
+     "whyEs": "Al aceptar que no se cambia un gobierno a la ligera, hacen ver serias sus razones."
+    }
+   ]
+  },
+  {
+   "id": "r.g11.shared.p03",
+   "grade": 11,
+   "audience": "shared",
+   "title": "Why Millbrook Should Buy the Cameras",
+   "kind": "doc",
+   "source": "made up",
+   "text": "From a newsletter written by a member of the Millbrook town council:\nMany residents have asked me why I intend to vote for the purchase of forty security cameras for the downtown district, and I believe that the case can be made in a few paragraphs.\nTwo years ago the neighboring town of Fairhaven installed a system of the same kind, at a cost of three hundred thousand dollars, and in the twelve months that followed, reports of theft from downtown shops fell by thirty percent. Those are not my figures but those of the Fairhaven police department, which has published them on its website for anyone to examine. If cameras have made Fairhaven's downtown so much safer, then they will do the same for ours, and every month that we delay is a month in which our shopkeepers continue to pay the price.\nIt has been objected that the money might be better spent on street lighting, or on the evening foot patrols that were cut from the budget three years ago. I have nothing against either of them. But a camera does not call in sick, it does not take a vacation, and it does not need to be hired again each January, and I cannot see why we should pay every year for something that we could buy once.\nFinally, a few people have raised the matter of privacy. I would simply point out that nobody who is doing nothing wrong has any reason to object to being seen on a public street, and that those who have come to me with this complaint have not been able to name a single person in Fairhaven who has been harmed.",
+   "questions": [
+    {
+     "id": "r.g11.shared.p03.q1",
+     "skill": "reading.g11.m3.s1",
+     "difficulty": 11.3,
+     "choices": [
+      {
+       "text": "that Fairhaven will be willing to sell its old cameras",
+       "textEs": "que Fairhaven querrá vender sus cámaras viejas",
+       "correct": false
+      },
+      {
+       "text": "that the shopkeepers will agree to pay for the cameras",
+       "textEs": "que los comerciantes aceptarán pagar las cámaras",
+       "correct": false
+      },
+      {
+       "text": "that the foot patrols did not prevent any of the thefts",
+       "textEs": "que las patrullas no evitaron ningún robo",
+       "correct": false
+      },
+      {
+       "text": "that running and repairing the cameras will cost little",
+       "textEs": "que usar y reparar las cámaras costará poco",
+       "correct": true
+      }
+     ],
+     "question": "The writer says that a camera is something \"we could buy once.\" What does this assume without saying so?",
+     "questionEs": "El autor dice que una cámara es algo que \"we could buy once\". ¿Qué supone sin decirlo?",
+     "why": "Equipment has to be watched, repaired and replaced; the writer passes over those yearly costs.",
+     "whyEs": "El equipo hay que vigilarlo, repararlo y cambiarlo; el autor no menciona esos costos."
+    },
+    {
+     "id": "r.g11.shared.p03.q2",
+     "skill": "reading.g11.m3.s2",
+     "difficulty": 11,
+     "choices": [
+      {
+       "text": "It does not show that the cameras caused the drop.",
+       "textEs": "No muestra que las cámaras causaran la baja.",
+       "correct": true
+      },
+      {
+       "text": "It does not explain what kind of crime was counted.",
+       "textEs": "No explica qué delito se contó.",
+       "correct": false
+      },
+      {
+       "text": "It does not tell how much Fairhaven's system cost.",
+       "textEs": "No dice cuánto costó el sistema de Fairhaven.",
+       "correct": false
+      },
+      {
+       "text": "It does not say where the figures were published.",
+       "textEs": "No dice dónde se publicaron las cifras.",
+       "correct": false
+      }
+     ],
+     "question": "What is the gap in the argument about Fairhaven's thirty percent?",
+     "questionEs": "¿Cuál es la falla en el argumento sobre el treinta por ciento de Fairhaven?",
+     "why": "Theft fell after the cameras came, but something else might have lowered it. The other facts are given.",
+     "whyEs": "El robo bajó después de las cámaras, pero otra cosa pudo causarlo. Los demás datos sí aparecen."
+    },
+    {
+     "id": "r.g11.shared.p03.q3",
+     "skill": "reading.g11.m3.s3",
+     "difficulty": 11.3,
+     "choices": [
+      {
+       "text": "Several shopkeepers in Fairhaven had asked for cameras for years.",
+       "textEs": "Varios comerciantes de Fairhaven pedían cámaras desde hacía años.",
+       "correct": false
+      },
+      {
+       "text": "Theft fell by the same amount in nearby towns that had no cameras.",
+       "textEs": "El robo bajó lo mismo en pueblos cercanos sin cámaras.",
+       "correct": true
+      },
+      {
+       "text": "Millbrook's downtown has slightly fewer shops than Fairhaven has.",
+       "textEs": "El centro de Millbrook tiene un poco menos de tiendas que Fairhaven.",
+       "correct": false
+      },
+      {
+       "text": "The cameras in Fairhaven were made by a well-known manufacturer.",
+       "textEs": "Las cámaras de Fairhaven eran de un fabricante conocido.",
+       "correct": false
+      }
+     ],
+     "question": "Which fact, if it were true, would most weaken the writer's main argument?",
+     "questionEs": "¿Qué hecho, si fuera cierto, debilitaría más el argumento principal del autor?",
+     "why": "If towns without cameras improved just as much, the cameras probably were not the reason.",
+     "whyEs": "Si los pueblos sin cámaras mejoraron igual, las cámaras probablemente no fueron la razón."
+    }
+   ]
+  },
+  {
+   "id": "r.g11.shared.p04",
+   "grade": 11,
+   "audience": "shared",
+   "title": "The Night the Bell Did Not Ring",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Two accounts of a flood in the river town of Corran, which happened on the night of 9 April 1932:\nAccount 1. From the report of the mayor, written one week afterward\nAt a quarter past ten on the evening of the ninth, having been informed that the river was rising, I gave instructions to the night watchman, Mr. Pell, that the church bell was to be rung if the water should reach the lower step of the mill, and I then retired to my house. The bell was never rung, and in consequence the residents of Water Street, eleven of whom had to be taken from their roofs by boat, received no warning whatever. I regret to say that Mr. Pell had abandoned his post, and that I have accordingly been obliged to dismiss him.\nAccount 2. From an interview with the watchman's daughter, recorded in 1978\nI was nine years old, and I can still see my father coming in at the kitchen door with the water running out of his boots, saying that he had gone to ring the bell and found the church locked, and that he had hammered on the mayor's door for the key until his hand bled, and that nobody had come down. After that, according to what he told my mother while she was bandaging the hand and I was holding the lamp for her, he had gone the whole length of Water Street on foot, beating on the shutters with a stick. He never worked for the town again, and he never spoke about it either, except that whenever he happened to pass the mayor on the street he would take off his hat to him, very slowly, with that same hand.\nChurch records show that in 1932 there were only two keys to the bell tower, one of which was held by the minister, who was away that week, and the other by the mayor.",
+   "questions": [
+    {
+     "id": "r.g11.shared.p04.q1",
+     "skill": "reading.g11.m4.s1",
+     "difficulty": 11,
+     "choices": [
+      {
+       "text": "whether the watchman tried to warn the town",
+       "textEs": "si el vigilante intentó avisar al pueblo",
+       "correct": true
+      },
+      {
+       "text": "whether the bell was rung during the flood",
+       "textEs": "si la campana sonó durante la inundación",
+       "correct": false
+      },
+      {
+       "text": "whether the watchman lost his job afterward",
+       "textEs": "si el vigilante perdió su trabajo después",
+       "correct": false
+      },
+      {
+       "text": "whether there was a flood on Water Street",
+       "textEs": "si hubo una inundación en Water Street",
+       "correct": false
+      }
+     ],
+     "question": "On exactly what point do the two accounts conflict?",
+     "questionEs": "¿En qué punto exacto se contradicen los dos relatos?",
+     "why": "Both agree that the bell was silent and that he lost his job; only his effort is disputed.",
+     "whyEs": "Ambos dicen que la campana no sonó y que perdió el trabajo; solo se discute su esfuerzo."
+    },
+    {
+     "id": "r.g11.shared.p04.q2",
+     "skill": "reading.g11.m4.s2",
+     "difficulty": 11.3,
+     "choices": [
+      {
+       "text": "to give the credit for the rescue to the watchman",
+       "textEs": "para darle al vigilante el mérito del rescate",
+       "correct": false
+      },
+      {
+       "text": "to get more boats for the residents of Water Street",
+       "textEs": "para conseguir más botes para los vecinos",
+       "correct": false
+      },
+      {
+       "text": "to protect the minister, who had been out of town",
+       "textEs": "para proteger al ministro, que estaba fuera",
+       "correct": false
+      },
+      {
+       "text": "to turn attention away from the key that he held",
+       "textEs": "para desviar la atención de la llave que él tenía",
+       "correct": true
+      }
+     ],
+     "question": "Which reason might the mayor have had for telling the story as he did?",
+     "questionEs": "¿Qué razón pudo tener el alcalde para contar la historia así?",
+     "why": "He says nothing about a locked tower, although he held one of the only two keys.",
+     "whyEs": "No menciona la torre cerrada, aunque tenía una de las dos llaves."
+    },
+    {
+     "id": "r.g11.shared.p04.q3",
+     "skill": "reading.g11.m4.s3",
+     "difficulty": 11.3,
+     "choices": [
+      {
+       "text": "The daughter's story is possible, but it has not been proved.",
+       "textEs": "El relato de la hija es posible, pero no está probado.",
+       "correct": true
+      },
+      {
+       "text": "The daughter was too young to remember that night at all.",
+       "textEs": "La hija era demasiado pequeña para recordar esa noche.",
+       "correct": false
+      },
+      {
+       "text": "The mayor heard the knocking and decided not to come down.",
+       "textEs": "El alcalde oyó los golpes y decidió no bajar.",
+       "correct": false
+      },
+      {
+       "text": "The watchman was asleep when the river reached the mill.",
+       "textEs": "El vigilante dormía cuando el río llegó al molino.",
+       "correct": false
+      }
+     ],
+     "question": "What can fairly be concluded from all of the evidence?",
+     "questionEs": "¿Qué se puede concluir con justicia de todas las pruebas?",
+     "why": "The key record fits her account, but it cannot show what her father actually did.",
+     "whyEs": "El registro de llaves encaja con su relato, pero no demuestra lo que hizo su padre."
+    }
+   ]
+  },
+  {
+   "id": "r.g11.shared.p05",
+   "grade": 11,
+   "audience": "shared",
+   "title": "On Being Called Resilient",
+   "kind": "doc",
+   "source": "made up",
+   "text": "From an essay by a home health aide:\nMy supervisor informed me, at my yearly review, that I was one of the most resilient people whom she had ever had the pleasure of employing, and I thanked her, and it was only on the bus going home that I began to wonder what I had been thanked for.\nI looked the word up. Engineers were using it long before supervisors were, and what they meant by it was the ability of a material to be bent or pressed and then to spring back into its original shape. A good mattress is resilient. It is an admirable quality, certainly, but I notice that nobody ever asks the mattress how it feels about the person who is lying on it.\nIn the year for which I was being praised, two of my patients had died, my hours had been changed four times, and I had driven one hundred and ninety miles a week in my own car, for which I was reimbursed at a rate that had last been adjusted when gasoline cost half as much. I had not sprung back from any of it. I had been altered, as people are: I had become quicker to sit down beside a bed and slower to look at my watch, and I had also become a person who sometimes cried in parking lots. If that is resilience, then it is not the mattress's kind. It is more like what happens to a path, which is made by being walked on, and which is not the same ground afterward.\nSo I would like to propose a trade. I will go on accepting the compliment, provided that it is not used as a palliative, something that eases the pain while leaving the cause exactly where it was. When an employer finds herself admiring how much weight a person can bear, she might also inquire, while she is at it, who keeps adding to the load.",
+   "questions": [
+    {
+     "id": "r.g11.shared.p05.q1",
+     "skill": "reading.g11.m1.s1",
+     "difficulty": 11.3,
+     "choices": [
+      {
+       "text": "It hints that she returned to exactly who she had been.",
+       "textEs": "Insinúa que volvió a ser exactamente quien era.",
+       "correct": false
+      },
+      {
+       "text": "It allows for change that was both good and painful.",
+       "textEs": "Permite un cambio que fue bueno y doloroso a la vez.",
+       "correct": true
+      },
+      {
+       "text": "It suggests that she no longer remembers the patients.",
+       "textEs": "Sugiere que ya no recuerda a los pacientes.",
+       "correct": false
+      },
+      {
+       "text": "It blames her supervisor for each thing that happened.",
+       "textEs": "Culpa a su supervisora de todo lo que pasó.",
+       "correct": false
+      }
+     ],
+     "question": "What is the effect of the writer's saying that she had been \"altered\" rather than \"damaged\"?",
+     "questionEs": "¿Qué efecto tiene que la autora diga \"altered\" y no \"damaged\"?",
+     "why": "She is kinder at the bedside and she also cries in parking lots; \"altered\" covers both.",
+     "whyEs": "Es más atenta con los pacientes y también llora en estacionamientos; \"altered\" incluye ambas cosas."
+    },
+    {
+     "id": "r.g11.shared.p05.q2",
+     "skill": "reading.g11.m1.s2",
+     "difficulty": 11.3,
+     "choices": [
+      {
+       "text": "from returning to an old shape to being reshaped by use",
+       "textEs": "de volver a la forma anterior a cambiar de forma por el uso",
+       "correct": true
+      },
+      {
+       "text": "from being reshaped by use to refusing to be used at all",
+       "textEs": "de cambiar de forma por el uso a negarse a ser usado",
+       "correct": false
+      },
+      {
+       "text": "from a kind of praise for objects to an insult for workers",
+       "textEs": "de un elogio para objetos a un insulto para trabajadores",
+       "correct": false
+      },
+      {
+       "text": "from a private feeling to a rule that employers must follow",
+       "textEs": "de un sentimiento privado a una regla para empleadores",
+       "correct": false
+      }
+     ],
+     "question": "How does the meaning of \"resilient\" develop over the essay?",
+     "questionEs": "¿Cómo se desarrolla el significado de \"resilient\" a lo largo del ensayo?",
+     "why": "She begins with the mattress, which springs back, and arrives at the path, which does not.",
+     "whyEs": "Empieza con el colchón, que vuelve a su forma, y llega al sendero, que no."
+    },
+    {
+     "id": "r.g11.shared.p05.q3",
+     "skill": "reading.g11.m1.s3",
+     "difficulty": 11,
+     "choices": [
+      {
+       "text": "something that soothes without curing",
+       "textEs": "algo que alivia sin curar",
+       "correct": true
+      },
+      {
+       "text": "something that is owed to an employee",
+       "textEs": "algo que se le debe a un empleado",
+       "correct": false
+      },
+      {
+       "text": "something that adds to a heavy load",
+       "textEs": "algo que aumenta una carga",
+       "correct": false
+      },
+      {
+       "text": "something that is given as a reward",
+       "textEs": "algo que se da como premio",
+       "correct": false
+      }
+     ],
+     "question": "Using the whole last paragraph, what is a \"palliative\"?",
+     "questionEs": "Según todo el último párrafo, ¿qué es un \"palliative\"?",
+     "why": "It \"eases the pain while leaving the cause exactly where it was.\"",
+     "whyEs": "Alivia el dolor y deja la causa donde estaba."
+    }
+   ]
+  },
+  {
+   "id": "r.g11.shared.p06",
+   "grade": 11,
+   "audience": "shared",
+   "title": "If Men Were Angels",
+   "kind": "doc",
+   "source": "Avalon Project, Yale Law School, The Federalist Papers No. 51, read 23 Dec 2026",
+   "text": "In 1788, while the states were deciding whether to approve the new Constitution of the United States, a series of newspaper essays argued in its favor. This passage comes from the fifty-first of them, which explains why the powers of government were to be divided among separate departments, or branches.\n\"But the great security against a gradual concentration of the several powers in the same department, consists in giving to those who administer each department the necessary constitutional means and personal motives to resist encroachments of the others. The provision for defense must in this, as in all other cases, be made commensurate to the danger of attack. Ambition must be made to counteract ambition. The interest of the man must be connected with the constitutional rights of the place.\n\"It may be a reflection on human nature, that such devices should be necessary to control the abuses of government. But what is government itself, but the greatest of all reflections on human nature? If men were angels, no government would be necessary. If angels were to govern men, neither external nor internal controls on government would be necessary. In framing a government which is to be administered by men over men, the great difficulty lies in this: you must first enable the government to control the governed; and in the next place oblige it to control itself. A dependence on the people is, no doubt, the primary control on the government; but experience has taught mankind the necessity of auxiliary precautions.\"\nNotes: An \"encroachment\" is a gradual taking of what belongs to another. \"Commensurate to\" means equal in size to. \"Auxiliary\" means additional, or serving as a support.",
+   "questions": [
+    {
+     "id": "r.g11.shared.p06.q1",
+     "skill": "reading.g11.m2.s1",
+     "difficulty": 11,
+     "choices": [
+      {
+       "text": "Each leader should work harder than the one who came before.",
+       "textEs": "Cada líder debe trabajar más que el anterior.",
+       "correct": false
+      },
+      {
+       "text": "Leaders ought to be taught that ambition is morally wrong.",
+       "textEs": "Hay que enseñar a los líderes que la ambición es mala.",
+       "correct": false
+      },
+      {
+       "text": "Leaders should be chosen because they have no wish for power.",
+       "textEs": "Se debe elegir a líderes que no deseen el poder.",
+       "correct": false
+      },
+      {
+       "text": "Each leader's desire for power should hold back the others'.",
+       "textEs": "El deseo de poder de cada líder debe frenar el de los demás.",
+       "correct": true
+      }
+     ],
+     "question": "Which sentence restates \"Ambition must be made to counteract ambition\"?",
+     "questionEs": "¿Qué oración expresa \"Ambition must be made to counteract ambition\"?",
+     "why": "To counteract is to push against; the desire is used, not removed.",
+     "whyEs": "\"Counteract\" es empujar en contra; el deseo se usa, no se elimina."
+    },
+    {
+     "id": "r.g11.shared.p06.q2",
+     "skill": "reading.g11.m2.s2",
+     "difficulty": 11,
+     "choices": [
+      {
+       "text": "Power should be held by those whose characters are the finest.",
+       "textEs": "El poder debe estar en manos de quienes tengan mejor carácter.",
+       "correct": false
+      },
+      {
+       "text": "Power should be given to whichever branch the people prefer.",
+       "textEs": "El poder debe darse a la rama que el pueblo prefiera.",
+       "correct": false
+      },
+      {
+       "text": "Power should be divided so that each part can check the rest.",
+       "textEs": "El poder debe dividirse para que cada parte limite a las demás.",
+       "correct": true
+      },
+      {
+       "text": "Power should be kept by the states and not by the government.",
+       "textEs": "El poder debe quedar en los estados y no en el gobierno.",
+       "correct": false
+      }
+     ],
+     "question": "Which principle of government does this passage defend?",
+     "questionEs": "¿Qué principio de gobierno defiende este pasaje?",
+     "why": "It gives each department the means and the motives to resist the others.",
+     "whyEs": "Da a cada departamento los medios y los motivos para resistir a los demás."
+    },
+    {
+     "id": "r.g11.shared.p06.q3",
+     "skill": "reading.g11.m2.s3",
+     "difficulty": 11.3,
+     "choices": [
+      {
+       "text": "It makes limits on leaders seem sensible and not insulting.",
+       "textEs": "Hace que limitar a los líderes parezca sensato y no ofensivo.",
+       "correct": true
+      },
+      {
+       "text": "It proves that a nation can manage without any government.",
+       "textEs": "Prueba que una nación puede vivir sin gobierno.",
+       "correct": false
+      },
+      {
+       "text": "It persuades readers that religion should guide the courts.",
+       "textEs": "Persuade de que la religión debe guiar a los tribunales.",
+       "correct": false
+      },
+      {
+       "text": "It assures readers that the new leaders will be like angels.",
+       "textEs": "Asegura que los nuevos líderes serán como ángeles.",
+       "correct": false
+      }
+     ],
+     "question": "The passage was written to win support for the Constitution. How does the remark about angels help?",
+     "questionEs": "El pasaje se escribió para ganar apoyo a la Constitución. ¿Cómo ayuda lo que dice de los ángeles?",
+     "why": "Nobody is an angel, neither citizens nor rulers, so a careful plan must control both.",
+     "whyEs": "Nadie es un ángel, ni ciudadanos ni gobernantes, así que un buen plan controla a ambos."
+    }
+   ]
+  },
+  {
+   "id": "r.g11.shared.p07",
+   "grade": 11,
+   "audience": "shared",
+   "title": "The Case Against Homework, Reconsidered",
+   "kind": "doc",
+   "source": "made up",
+   "text": "From a column in a parents' magazine:\nWhen the Larkspur School announced last autumn that it would no longer assign homework to students below the ninth grade, the decision was greeted by a number of parents, of whom I was one, with something close to celebration. A year later the school has released its results, and they seem to me to settle the question.\nTest scores at Larkspur did not fall. On the contrary, the average score in mathematics rose by four points, and the average in reading rose by three, which demonstrates that homework had been doing the children no good and had very possibly been doing them harm. Students also reported, on a questionnaire that was completed by those who wished to take part in it, that they were sleeping longer and that they were enjoying school more than they had the year before.\nI am aware that Larkspur also reduced the size of its classes in the same year, from twenty-eight students to nineteen, and I mention it because I wish to be fair. It is a fine thing to have done. But a child who is exhausted by ten o'clock at night will learn very little the next morning, no matter how many empty desks there are around her.\nThere remain those who insist that homework teaches responsibility. My own daughter, who has had no homework for a year, feeds two dogs and a grandfather without being reminded, and I invite the defenders of the worksheet to explain to me where she learned it.",
+   "questions": [
+    {
+     "id": "r.g11.shared.p07.q1",
+     "skill": "reading.g11.m3.s1",
+     "difficulty": 11.3,
+     "choices": [
+      {
+       "text": "that the teachers had read all of the answers before the parents did",
+       "textEs": "que los maestros leyeron las respuestas antes que los padres",
+       "correct": false
+      },
+      {
+       "text": "that the parents had been asked to complete a questionnaire as well",
+       "textEs": "que también se pidió a los padres contestar uno",
+       "correct": false
+      },
+      {
+       "text": "that the students were able to finish the questions before bedtime",
+       "textEs": "que los estudiantes pudieron terminar antes de dormir",
+       "correct": false
+      },
+      {
+       "text": "that the students who chose to answer were like those who did not",
+       "textEs": "que quienes decidieron contestar eran como quienes no lo hicieron",
+       "correct": true
+      }
+     ],
+     "question": "What must the writer be assuming when she uses the questionnaire as evidence?",
+     "questionEs": "¿Qué debe suponer la autora al usar el cuestionario como prueba?",
+     "why": "Only those who wished to take part answered, and they may have been the happiest ones.",
+     "whyEs": "Solo contestaron quienes quisieron, y quizá eran los más contentos."
+    },
+    {
+     "id": "r.g11.shared.p07.q2",
+     "skill": "reading.g11.m3.s2",
+     "difficulty": 11,
+     "choices": [
+      {
+       "text": "She credits the end of homework, though class size changed as well.",
+       "textEs": "Atribuye la mejora al fin de las tareas, aunque también cambió el tamaño de las clases.",
+       "correct": true
+      },
+      {
+       "text": "She reports the mathematics scores, though reading scores rose less.",
+       "textEs": "Informa las notas de matemáticas, aunque las de lectura subieron menos.",
+       "correct": false
+      },
+      {
+       "text": "She praises the smaller classes, though she has never visited one.",
+       "textEs": "Elogia las clases pequeñas, aunque nunca visitó una.",
+       "correct": false
+      },
+      {
+       "text": "She admits that she celebrated, though the results were not yet known.",
+       "textEs": "Admite que celebró, aunque no se conocían los resultados.",
+       "correct": false
+      }
+     ],
+     "question": "Where does the writer's reasoning make its largest leap?",
+     "questionEs": "¿Dónde da el mayor salto el razonamiento de la autora?",
+     "why": "Two things changed in one year, so the scores cannot be tied to one of them.",
+     "whyEs": "Cambiaron dos cosas en un año, así que las notas no se pueden atribuir a una sola."
+    },
+    {
+     "id": "r.g11.shared.p07.q3",
+     "skill": "reading.g11.m3.s3",
+     "difficulty": 11.3,
+     "choices": [
+      {
+       "text": "A school that cut class size but kept homework gained just as much.",
+       "textEs": "Una escuela que redujo las clases pero mantuvo tareas mejoró igual.",
+       "correct": true
+      },
+      {
+       "text": "A child in the writer's own family began to have trouble sleeping.",
+       "textEs": "Un niño de la familia de la autora empezó a dormir mal.",
+       "correct": false
+      },
+      {
+       "text": "A second questionnaire found that students liked their teachers.",
+       "textEs": "Otro cuestionario halló que a los estudiantes les gustan sus maestros.",
+       "correct": false
+      },
+      {
+       "text": "A few of Larkspur's parents went on giving worksheets at home.",
+       "textEs": "Algunos padres de Larkspur siguieron dando hojas de ejercicios.",
+       "correct": false
+      }
+     ],
+     "question": "Which finding would do the most to weaken the claim that dropping homework raised the scores?",
+     "questionEs": "¿Qué hallazgo debilitaría más la afirmación de que quitar las tareas subió las notas?",
+     "why": "That would point to smaller classes, and not to homework, as the likely cause.",
+     "whyEs": "Eso señalaría a las clases más pequeñas, y no a las tareas, como la causa probable."
+    }
+   ]
+  },
+  {
+   "id": "r.g11.shared.p08",
+   "grade": 11,
+   "audience": "shared",
+   "title": "Who Painted the Harbor?",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Two statements were collected by a small museum that owns a large unsigned painting of a harbor, dated 1951:\nStatement 1. From the son of the painter Ernest Hale\nThere has never been any doubt in our family that the harbor picture is my father's work, since it was painted in his studio during the winter that I turned six, and I can distinctly remember the smell of it and the blue on his sleeves. Miss Crewe was a student who came on Tuesdays and Thursdays to wash the brushes and to prepare the canvases, and she was, by every account, an extremely capable assistant. If she had been responsible for the picture itself, I think that somebody would have mentioned the fact before my father's paintings began to sell for what they are selling for now.\nStatement 2. From a letter by Honor Crewe to her sister, dated 3 February 1951\nThe harbor is finished at last, and I believe that it is good. E. did the sky in a single afternoon and then went off to the city for three weeks, leaving me with everything beneath it, the boats and the buildings and the whole of the water, and when he returned he walked up and down in front of it without a word for so long that I began to put on my coat. Then he said that he would not touch it. He has not suggested that I sign it, and I have not asked him, because I cannot afford to lose the Tuesdays and Thursdays, but you will know whose it is as soon as you see it, for I have put our green rowboat in the corner.\nThe museum has confirmed that there is a small green rowboat in the lower left corner of the painting. A photograph that belongs to the Crewe family, taken in about 1935, shows two girls sitting in a rowboat, although the photograph is not in color.",
+   "questions": [
+    {
+     "id": "r.g11.shared.p08.q1",
+     "skill": "reading.g11.m4.s1",
+     "difficulty": 11,
+     "choices": [
+      {
+       "text": "the studio in which the picture was produced",
+       "textEs": "el estudio en el que se hizo el cuadro",
+       "correct": false
+      },
+      {
+       "text": "the year in which the picture was completed",
+       "textEs": "el año en que se terminó el cuadro",
+       "correct": false
+      },
+      {
+       "text": "how much of the picture Honor Crewe painted",
+       "textEs": "cuánto del cuadro pintó Honor Crewe",
+       "correct": true
+      },
+      {
+       "text": "whether Honor Crewe worked in Hale's studio",
+       "textEs": "si Honor Crewe trabajaba en el estudio de Hale",
+       "correct": false
+      }
+     ],
+     "question": "What precisely do the two statements disagree about?",
+     "questionEs": "¿En qué no coinciden exactamente las dos declaraciones?",
+     "why": "The son says that she only prepared materials; she says that she painted everything beneath the sky.",
+     "whyEs": "El hijo dice que solo preparaba materiales; ella dice que pintó todo lo que está bajo el cielo."
+    },
+    {
+     "id": "r.g11.shared.p08.q2",
+     "skill": "reading.g11.m4.s2",
+     "difficulty": 11,
+     "choices": [
+      {
+       "text": "He had been told by Miss Crewe that the work was hers.",
+       "textEs": "La señorita Crewe le dijo que la obra era suya.",
+       "correct": false
+      },
+      {
+       "text": "He was in the city with his father for all of that winter.",
+       "textEs": "Estuvo en la ciudad con su padre todo ese invierno.",
+       "correct": false
+      },
+      {
+       "text": "He had read the letter before he made his own statement.",
+       "textEs": "Había leído la carta antes de declarar.",
+       "correct": false
+      },
+      {
+       "text": "He was a small child who saw only part of what went on.",
+       "textEs": "Era un niño pequeño que vio solo una parte.",
+       "correct": true
+      }
+     ],
+     "question": "What might explain why the son's account differs from the letter, even if he is being honest?",
+     "questionEs": "¿Qué podría explicar que el relato del hijo sea distinto, aunque sea sincero?",
+     "why": "He was six, and seeing blue on his father's sleeves does not tell him who painted the water.",
+     "whyEs": "Tenía seis años, y ver azul en las mangas no le dice quién pintó el agua."
+    },
+    {
+     "id": "r.g11.shared.p08.q3",
+     "skill": "reading.g11.m4.s3",
+     "difficulty": 11.3,
+     "choices": [
+      {
+       "text": "The photograph proves that the rowboat of the Crewe family had been green.",
+       "textEs": "La fotografía prueba que el bote de la familia Crewe era verde.",
+       "correct": false
+      },
+      {
+       "text": "The rowboat supports the letter but does not settle who painted the harbor.",
+       "textEs": "El bote apoya la carta, pero no resuelve quién pintó el puerto.",
+       "correct": true
+      },
+      {
+       "text": "The high prices prove that the Hale family has always known the real story.",
+       "textEs": "Los precios altos prueban que la familia Hale siempre supo la verdad.",
+       "correct": false
+      },
+      {
+       "text": "The rowboat proves that Ernest Hale painted no part of the picture himself.",
+       "textEs": "El bote prueba que Ernest Hale no pintó ninguna parte.",
+       "correct": false
+      }
+     ],
+     "question": "Which statement goes no further than the evidence allows?",
+     "questionEs": "¿Qué afirmación no va más allá de lo que permiten las pruebas?",
+     "why": "The detail fits her claim, but Hale could have painted a boat too, and the photograph has no color.",
+     "whyEs": "El detalle encaja, pero Hale también pudo pintar un bote, y la foto no tiene color."
+    }
+   ]
+  },
+  {
+   "id": "r.g11.shared.p09",
+   "grade": 11,
+   "audience": "shared",
+   "title": "What the Beekeeper Would Not Call It",
+   "kind": "story",
+   "source": "made up",
+   "text": "When the third hive failed in as many weeks, the young man from the university drove out to Marrow Hill with a clipboard and a sympathetic expression, and he asked Mrs. Dunmore how long she had been experiencing the losses.\nShe did not care for \"losses,\" because a loss, in her opinion, was what happened to an umbrella. She had opened the hive on Monday to find it not full of dead bees, which she could have understood, but simply vacated, with the honey still in the comb and the young still sealed in their cells, as though eleven thousand workers had been called away in the middle of a sentence. In thirty years of keeping bees she had never seen a house left in such a condition by anyone who had meant to go.\n\"I have been writing it down as a desertion,\" she told him, \"but I am not satisfied with that either, because it makes it sound as though they had done something wrong.\"\nThe young man, whose name was Farid, said that the scientific literature generally used the word \"collapse,\" and then, seeming to hear how it must sound to a person who was standing there in a veil, he added that collapse was only what one called a thing when one could describe the end of it and not the cause.\nMrs. Dunmore, who was a taciturn woman, and who had been known to let an entire church supper go by on nine or ten words, considered this for so long that Farid had begun to suppose that the interview was over. Then she took the clipboard gently out of his hands, and beneath the heading \"Reported losses,\" in a small upright script, she wrote the number three, and after it, where no space had been provided for any such thing, \"unexplained, and still being looked into.\"\n\"That one,\" she said, returning it to him, \"leaves the door open.\"",
+   "questions": [
+    {
+     "id": "r.g11.shared.p09.q1",
+     "skill": "reading.g11.m1.s1",
+     "difficulty": 11.3,
+     "choices": [
+      {
+       "text": "\"Vacated\" suggests that the honey had been removed by somebody at night.",
+       "textEs": "\"Vacated\" sugiere que alguien se llevó la miel de noche.",
+       "correct": false
+      },
+      {
+       "text": "\"Vacated\" suggests that the hive had never been used by any bees at all.",
+       "textEs": "\"Vacated\" sugiere que ninguna abeja había usado la colmena.",
+       "correct": false
+      },
+      {
+       "text": "\"Vacated\" suggests that the bees left suddenly, as people leave a home.",
+       "textEs": "\"Vacated\" sugiere que las abejas se fueron de pronto, como quien deja una casa.",
+       "correct": true
+      },
+      {
+       "text": "\"Vacated\" suggests that the bees had died of an illness in the winter.",
+       "textEs": "\"Vacated\" sugiere que las abejas murieron de una enfermedad en invierno.",
+       "correct": false
+      }
+     ],
+     "question": "Why does the narrator say that the hive was \"vacated\" and not \"empty\"?",
+     "questionEs": "¿Por qué quien narra dice que la colmena estaba \"vacated\" y no \"empty\"?",
+     "why": "The honey and the young are still there, and she thinks of the hive as a house.",
+     "whyEs": "La miel y las crías siguen ahí, y ella piensa en la colmena como una casa."
+    },
+    {
+     "id": "r.g11.shared.p09.q2",
+     "skill": "reading.g11.m1.s2",
+     "difficulty": 11,
+     "choices": [
+      {
+       "text": "It names a failure that was caused by a careless keeper.",
+       "textEs": "Nombra un fracaso causado por un apicultor descuidado.",
+       "correct": false
+      },
+      {
+       "text": "It names how something ended when the reason is unknown.",
+       "textEs": "Nombra cómo terminó algo cuando no se sabe la razón.",
+       "correct": true
+      },
+      {
+       "text": "It names the final week in which honey can be gathered.",
+       "textEs": "Nombra la última semana en que se junta miel.",
+       "correct": false
+      },
+      {
+       "text": "It names a building or a hive that has fallen to pieces.",
+       "textEs": "Nombra un edificio o una colmena que se cayó a pedazos.",
+       "correct": false
+      }
+     ],
+     "question": "How does Farid refine what scientists mean by \"collapse\"?",
+     "questionEs": "¿Cómo precisa Farid lo que los científicos quieren decir con \"collapse\"?",
+     "why": "He says that it is used when one can describe \"the end of it and not the cause.\"",
+     "whyEs": "Dice que se usa cuando se puede describir el final y no la causa."
+    },
+    {
+     "id": "r.g11.shared.p09.q3",
+     "skill": "reading.g11.m1.s3",
+     "difficulty": 11,
+     "choices": [
+      {
+       "text": "one who trusts nobody",
+       "textEs": "que no confía en nadie",
+       "correct": false
+      },
+      {
+       "text": "one who says little",
+       "textEs": "que habla poco",
+       "correct": true
+      },
+      {
+       "text": "one who forgets things",
+       "textEs": "que olvida las cosas",
+       "correct": false
+      },
+      {
+       "text": "one who is often late",
+       "textEs": "que suele llegar tarde",
+       "correct": false
+      }
+     ],
+     "question": "What kind of person is a \"taciturn\" one?",
+     "questionEs": "¿Cómo es una persona \"taciturn\"?",
+     "why": "She could get through a whole church supper \"on nine or ten words.\"",
+     "whyEs": "Podía pasar toda una cena de la iglesia con nueve o diez palabras."
+    }
+   ]
+  },
+  {
+   "id": "r.g11.shared.p10",
+   "grade": 11,
+   "audience": "shared",
+   "title": "All Men and Women",
+   "kind": "doc",
+   "source": "National Park Service, Women's Rights National Historical Park, Declaration of Sentiments and The First Women's Rights Convention; National Archives, 19th Amendment (ratified 1920), read 23 Dec 2026",
+   "text": "In the summer of 1848, about three hundred people gathered at Seneca Falls, New York, to discuss the position of women in American society. The statement that they produced, much of which was written by Elizabeth Cady Stanton, followed the pattern of a much older document that every one of its readers would have recognized. These are parts of it.\n\"We hold these truths to be self-evident; that all men and women are created equal; that they are endowed by their Creator with certain inalienable rights; that among these are life, liberty, and the pursuit of happiness; that to secure these rights governments are instituted, deriving their just powers from the consent of the governed.\"\nWhere the older document had listed the wrongs committed by a king, this one listed the wrongs committed by \"man\" against \"woman\":\n\"He has never permitted her to exercise her inalienable right to the elective franchise. He has compelled her to submit to laws, in the formation of which she had no voice.\n\"He has made her, if married, in the eye of the law, civilly dead. He has taken from her all right in property, even to the wages she earns.\n\"In the covenant of marriage, she is compelled to promise obedience to her husband, he becoming, to all intents and purposes, her master.\"\nNotes: \"Inalienable\" describes something that cannot be taken or given away. The \"elective franchise\" is the right to vote. A \"covenant\" is a solemn promise or agreement. It would be seventy-two years before the Constitution of the United States was amended so that the right to vote could no longer be denied because of a person's sex.",
+   "questions": [
+    {
+     "id": "r.g11.shared.p10.q1",
+     "skill": "reading.g11.m2.s1",
+     "difficulty": 11.3,
+     "choices": [
+      {
+       "text": "The law treated her as though she had no rights of her own.",
+       "textEs": "La ley la trataba como si no tuviera derechos propios.",
+       "correct": true
+      },
+      {
+       "text": "The law ignored her until after her husband had died.",
+       "textEs": "La ley la ignoraba hasta que moría su esposo.",
+       "correct": false
+      },
+      {
+       "text": "The law treated her more politely than it treated a man.",
+       "textEs": "La ley la trataba con más cortesía que a un hombre.",
+       "correct": false
+      },
+      {
+       "text": "The law punished her with death if she left her husband.",
+       "textEs": "La ley la castigaba con la muerte si dejaba a su esposo.",
+       "correct": false
+      }
+     ],
+     "question": "What does the document mean by saying that a married woman was \"civilly dead\"?",
+     "questionEs": "¿Qué quiere decir el documento con que una mujer casada estaba \"civilly dead\"?",
+     "why": "The phrase is followed by an example: she could not keep even the wages that she earned.",
+     "whyEs": "Sigue un ejemplo: no podía conservar ni el salario que ganaba."
+    },
+    {
+     "id": "r.g11.shared.p10.q2",
+     "skill": "reading.g11.m2.s2",
+     "difficulty": 11,
+     "choices": [
+      {
+       "text": "People should obey a law only when they agree with all of it.",
+       "textEs": "La gente debe obedecer una ley solo si está de acuerdo.",
+       "correct": false
+      },
+      {
+       "text": "Laws should be written by those who own the most property.",
+       "textEs": "Las leyes deben escribirlas quienes tienen más propiedades.",
+       "correct": false
+      },
+      {
+       "text": "Laws should be read aloud so that everyone will hear them.",
+       "textEs": "Las leyes deben leerse en voz alta para que todos las oigan.",
+       "correct": false
+      },
+      {
+       "text": "People should share in making the laws that they must obey.",
+       "textEs": "La gente debe participar en hacer las leyes que debe obedecer.",
+       "correct": true
+      }
+     ],
+     "question": "Which principle lies beneath the complaint that women had \"no voice\" in making the laws?",
+     "questionEs": "¿Qué principio está detrás de la queja de que las mujeres no tenían \"voice\" al hacer las leyes?",
+     "why": "It is the idea of \"the consent of the governed,\" applied to women.",
+     "whyEs": "Es la idea del consentimiento de los gobernados, aplicada a las mujeres."
+    },
+    {
+     "id": "r.g11.shared.p10.q3",
+     "skill": "reading.g11.m2.s3",
+     "difficulty": 11.3,
+     "choices": [
+      {
+       "text": "to suggest that the United States ought to be ruled by a king once more",
+       "textEs": "para sugerir que Estados Unidos debía volver a tener un rey",
+       "correct": false
+      },
+      {
+       "text": "to show that the older declaration had been written by women in secret",
+       "textEs": "para mostrar que mujeres escribieron en secreto la declaración anterior",
+       "correct": false
+      },
+      {
+       "text": "to suggest that life, liberty and happiness mattered less than property",
+       "textEs": "para sugerir que la vida, la libertad y la felicidad importaban menos que la propiedad",
+       "correct": false
+      },
+      {
+       "text": "to show that the nation's own principles already supported their cause",
+       "textEs": "para mostrar que los principios de la nación ya apoyaban su causa",
+       "correct": true
+      }
+     ],
+     "question": "Why did the writers follow the wording of the older declaration so closely?",
+     "questionEs": "¿Por qué siguieron tan de cerca las palabras de la declaración anterior?",
+     "why": "Readers who honored the first document would find it hard to reject the same reasoning here.",
+     "whyEs": "A quien honraba el primer documento le costaría rechazar aquí el mismo razonamiento."
+    }
+   ]
+  },
+  {
+   "id": "r.g11.shared.p11",
+   "grade": 11,
+   "audience": "shared",
+   "title": "A Letter About the Self-Checkout",
+   "kind": "doc",
+   "source": "made up",
+   "text": "To the members of the Greenway Food Cooperative:\nAs you will have noticed, eight self-checkout machines were installed at the front of the store in March, and as your general manager I have been asked to explain at the annual meeting whether they have been a success. I am pleased to report that they have.\nIn the six months since the machines arrived, our labor costs have fallen by nine percent, and the average time that a customer spends waiting in line has dropped from six minutes to under four. Moreover, two-thirds of all purchases are now made at the machines, which shows how strongly our members prefer them to the staffed registers, of which there are now two where there used to be seven.\nA small number of members have written to say that they miss speaking with the cashiers. I sympathize, but a business cannot be run on nostalgia, and those members are always free to use the registers that remain. Others have pointed out that our losses from missing goods have increased by roughly eleven thousand dollars in the same period. This is regrettable, but grocery stores everywhere have reported higher losses this year, and there is no reason to connect ours with the machines.\nSince the arrangement has saved money and pleased the membership, I shall be recommending in January that we replace the last two registers as well. The savings, I should add, will be returned to you in the form of lower prices, just as soon as the machines have been paid for.",
+   "questions": [
+    {
+     "id": "r.g11.shared.p11.q1",
+     "skill": "reading.g11.m3.s1",
+     "difficulty": 11.3,
+     "choices": [
+      {
+       "text": "that members had a real choice about where to pay",
+       "textEs": "que los socios podían elegir de verdad dónde pagar",
+       "correct": true
+      },
+      {
+       "text": "that members knew what each of the machines cost",
+       "textEs": "que los socios sabían lo que costaba cada máquina",
+       "correct": false
+      },
+      {
+       "text": "that members had asked for the machines in March",
+       "textEs": "que los socios habían pedido las máquinas en marzo",
+       "correct": false
+      },
+      {
+       "text": "that members shop more often than they did before",
+       "textEs": "que los socios compran más seguido que antes",
+       "correct": false
+      }
+     ],
+     "question": "What unstated assumption lies behind the claim that members \"prefer\" the machines?",
+     "questionEs": "¿Qué suposición no expresada hay detrás de que los socios \"prefer\" las máquinas?",
+     "why": "Five of seven registers were removed, so many people may use the machines only because they must.",
+     "whyEs": "Quitaron cinco de siete cajas, así que muchos quizá usan las máquinas por obligación."
+    },
+    {
+     "id": "r.g11.shared.p11.q2",
+     "skill": "reading.g11.m3.s2",
+     "difficulty": 11,
+     "choices": [
+      {
+       "text": "reporting that customers now spend less time in the lines",
+       "textEs": "informar que los clientes esperan menos en la fila",
+       "correct": false
+      },
+      {
+       "text": "reporting that the labor costs of the store have declined",
+       "textEs": "informar que bajaron los costos de personal",
+       "correct": false
+      },
+      {
+       "text": "dismissing the idea that the machines increased the losses",
+       "textEs": "descartar que las máquinas aumentaran las pérdidas",
+       "correct": true
+      },
+      {
+       "text": "stating that some members miss talking with the cashiers",
+       "textEs": "decir que algunos socios extrañan a los cajeros",
+       "correct": false
+      }
+     ],
+     "question": "Which step in the manager's letter is not supported by any evidence?",
+     "questionEs": "¿Qué paso de la carta del gerente no tiene ninguna prueba que lo apoye?",
+     "why": "Losses rose in the same six months; he says there is \"no reason\" to connect them but does not check.",
+     "whyEs": "Las pérdidas subieron en esos seis meses; dice que no hay razón para relacionarlas, pero no lo revisa."
+    },
+    {
+     "id": "r.g11.shared.p11.q3",
+     "skill": "reading.g11.m3.s3",
+     "difficulty": 11.3,
+     "choices": [
+      {
+       "text": "Many members now shop elsewhere because the machines are hard for them to use.",
+       "textEs": "Muchos socios ahora compran en otro lugar porque les cuesta usar las máquinas.",
+       "correct": true
+      },
+      {
+       "text": "Many members were not aware that the cooperative would hold an annual meeting.",
+       "textEs": "Muchos socios no sabían que habría una reunión anual.",
+       "correct": false
+      },
+      {
+       "text": "The company that makes the machines also sells them to several larger businesses.",
+       "textEs": "La compañía que hace las máquinas también las vende a negocios más grandes.",
+       "correct": false
+      },
+      {
+       "text": "The machines were delivered to the store two weeks later than had been promised.",
+       "textEs": "Las máquinas llegaron dos semanas más tarde de lo prometido.",
+       "correct": false
+      }
+     ],
+     "question": "Which discovery would most weaken the case for removing the last two registers?",
+     "questionEs": "¿Qué descubrimiento debilitaría más la idea de quitar las dos últimas cajas?",
+     "why": "It would show that the membership has not been pleased, and that sales are being lost.",
+     "whyEs": "Mostraría que los socios no están contentos y que se pierden ventas."
+    }
+   ]
+  },
+  {
+   "id": "r.g11.shared.p12",
+   "grade": 11,
+   "audience": "shared",
+   "title": "What Was Said at the Pump House",
+   "kind": "doc",
+   "source": "made up",
+   "text": "In August of 1967, workers at a fruit-packing plant met in an old pump house to decide whether to go on strike. Two people who were present described the meeting many years later.\nAccount 1. Raymond Ott, plant foreman, in a memoir printed for his family\nI had been invited as a courtesy, and I stood at the back, where I can testify that the meeting was perfectly orderly until a woman named Celia Marsh got up on a crate and began to shout, after which nobody else was able to get a word in. She called for a vote before the older men had been given any opportunity to speak, and she carried it by sheer noise. I have always believed that if there had been a secret ballot, that strike would never have taken place, and that a great many families would have been spared six very hungry weeks.\nAccount 2. Celia Marsh, plant worker, in an interview for a university collection\nPeople say that I shouted, and I suppose that I did, because it was a pump house and there was a pump running. I got up on the crate so that they could see me, since I am only five feet tall, and all that I did up there was to read out what each job paid, first the men's column and then the women's column, which nobody had ever read out in the same room before. We voted by raising our hands, and I will grant you that a person might think twice about raising a hand while the foreman was standing at the back and writing in a little book, but they raised them all the same, a hundred and four to thirty-one.\nThe union's record of the meeting gives the vote as 104 to 31, and it states that seven other people spoke after Miss Marsh and before the vote was called, although it does not give their names.",
+   "questions": [
+    {
+     "id": "r.g11.shared.p12.q1",
+     "skill": "reading.g11.m4.s1",
+     "difficulty": 11.3,
+     "choices": [
+      {
+       "text": "that the vote was not a secret one",
+       "textEs": "que la votación no fue secreta",
+       "correct": false
+      },
+      {
+       "text": "that the strike went on for six weeks",
+       "textEs": "que la huelga duró seis semanas",
+       "correct": false
+      },
+      {
+       "text": "that he was present for the meeting",
+       "textEs": "que él estuvo presente en la reunión",
+       "correct": false
+      },
+      {
+       "text": "that no one else got a chance to speak",
+       "textEs": "que nadie más tuvo oportunidad de hablar",
+       "correct": true
+      }
+     ],
+     "question": "Which claim made by Raymond Ott is directly contradicted by the union's record?",
+     "questionEs": "¿Qué afirmación de Raymond Ott contradice directamente el registro del sindicato?",
+     "why": "The record states that seven others spoke after her and before the vote.",
+     "whyEs": "El registro dice que otras siete personas hablaron después de ella y antes de votar."
+    },
+    {
+     "id": "r.g11.shared.p12.q2",
+     "skill": "reading.g11.m4.s2",
+     "difficulty": 11,
+     "choices": [
+      {
+       "text": "One of them had already forgotten that there had ever been a strike.",
+       "textEs": "Uno de ellos había olvidado que hubo una huelga.",
+       "correct": false
+      },
+      {
+       "text": "Each of them wanted to explain the vote in a way that suited their side.",
+       "textEs": "Cada uno quería explicar el voto de un modo que favoreciera a su lado.",
+       "correct": true
+      },
+      {
+       "text": "Each of them was describing a different meeting at a different plant.",
+       "textEs": "Cada uno describía una reunión distinta en otra planta.",
+       "correct": false
+      },
+      {
+       "text": "One of them had been standing outside and could not hear the pump.",
+       "textEs": "Uno de ellos estaba afuera y no oía la bomba.",
+       "correct": false
+      }
+     ],
+     "question": "Why might the two accounts describe Celia Marsh's voice so differently?",
+     "questionEs": "¿Por qué describirían los dos relatos de manera tan distinta la voz de Celia Marsh?",
+     "why": "To the foreman, noise explains the result; to her, the pump explains the noise.",
+     "whyEs": "Para el capataz, el ruido explica el resultado; para ella, la bomba explica el ruido."
+    },
+    {
+     "id": "r.g11.shared.p12.q3",
+     "skill": "reading.g11.m4.s3",
+     "difficulty": 11.3,
+     "choices": [
+      {
+       "text": "how the vote would have gone if it had been secret",
+       "textEs": "cómo habría salido el voto si hubiera sido secreto",
+       "correct": true
+      },
+      {
+       "text": "how many workers voted in favor of going on strike",
+       "textEs": "cuántos trabajadores votaron a favor de la huelga",
+       "correct": false
+      },
+      {
+       "text": "whether the foreman was in the room for the vote",
+       "textEs": "si el capataz estaba en la sala durante el voto",
+       "correct": false
+      },
+      {
+       "text": "where the workers met to decide about the strike",
+       "textEs": "dónde se reunieron para decidir la huelga",
+       "correct": false
+      }
+     ],
+     "question": "What do the accounts and the record leave uncertain?",
+     "questionEs": "¿Qué dejan sin resolver los relatos y el registro?",
+     "why": "Ott believes it would have failed and Marsh hints that some were afraid to vote yes, but nobody can know.",
+     "whyEs": "Ott cree que habría fracasado y Marsh insinúa que algunos temían votar sí, pero nadie puede saberlo."
+    }
+   ]
+  }
+ ]
+}

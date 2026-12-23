@@ -1,0 +1,1255 @@
+{
+ "spanishStatus": "needs a fluent reader before release",
+ "difficultyNote": "Question difficulty is an author estimate. Passage readability is an estimate from the Flesch-Kincaid grade formula (see check.mjs). Neither has been tried with learners.",
+ "grade": 10,
+ "passages": [
+  {
+   "id": "r.g10.shared.p01",
+   "grade": 10,
+   "audience": "shared",
+   "title": "My Father's Telephone Voice",
+   "kind": "story",
+   "source": "made up",
+   "text": "My father owned two voices. The one that he used at the kitchen table was a comfortable old coat, loose at the elbows and missing a button or two, and he put it on for us without thinking. The other he kept for the telephone. Whenever a bank or an office called, he would stand up, although nobody on the line could see him, and out would come a voice so pressed and polished that my brother and I would stare at each other over our cereal.\nAs children we found this hilarious, and we performed the telephone voice for our cousins until they begged for mercy. It did not occur to us to wonder who had taught it to him, or what had happened on the occasions when he answered in the other one.\nThe year that I turned seventeen, I accompanied him to dispute a charge at the electric company, where a clerk kept us waiting for an hour and forty minutes in a hallway without chairs. \"They have been extremely attentive,\" my father remarked to me in the kitchen voice, studying the ceiling. Then the door opened, and I watched him button himself up, one word at a time, until there was not a loose thread anywhere on him.\nHe won, as it happens, and was refunded eleven dollars. In the car he turned on the radio and sang along with it badly, and I sat beside him and practiced, silently, saying good afternoon.",
+   "questions": [
+    {
+     "id": "r.g10.shared.p01.q1",
+     "skill": "reading.g10.m1.s1",
+     "difficulty": 10,
+     "choices": [
+      {
+       "text": "It was worn out, and he hoped to replace it with something better.",
+       "textEs": "Estaba gastada y él esperaba cambiarla por algo mejor.",
+       "correct": false
+      },
+      {
+       "text": "It was so warm and loud that the children could not ignore it.",
+       "textEs": "Era tan cálida y fuerte que los niños no podían ignorarla.",
+       "correct": false
+      },
+      {
+       "text": "It was relaxed and imperfect, and he used it with people he trusted.",
+       "textEs": "Era relajada e imperfecta, y la usaba con gente de confianza.",
+       "correct": true
+      },
+      {
+       "text": "It was a disguise that he put on so that no one would know him.",
+       "textEs": "Era un disfraz que se ponía para que nadie lo reconociera.",
+       "correct": false
+      }
+     ],
+     "question": "What does the narrator mean by calling the kitchen voice \"a comfortable old coat\"?",
+     "questionEs": "¿Qué quiere decir quien narra al llamar a la voz de la cocina \"a comfortable old coat\"?",
+     "why": "The coat is \"loose at the elbows,\" and he puts it on \"without thinking,\" at home.",
+     "whyEs": "El abrigo queda flojo y él se lo pone sin pensar, en casa."
+    },
+    {
+     "id": "r.g10.shared.p01.q2",
+     "skill": "reading.g10.m1.s2",
+     "difficulty": 10.3,
+     "choices": [
+      {
+       "text": "It makes the hallway seem dangerous for anyone who has to wait there.",
+       "textEs": "Hace que el pasillo parezca peligroso para quien espera.",
+       "correct": false
+      },
+      {
+       "text": "It turns a childhood joke into something more serious and respectful.",
+       "textEs": "Convierte una broma de la infancia en algo más serio y respetuoso.",
+       "correct": true
+      },
+      {
+       "text": "It turns a serious visit into a scene that is mostly there for laughs.",
+       "textEs": "Convierte una visita seria en una escena que busca sobre todo risas.",
+       "correct": false
+      },
+      {
+       "text": "It makes the father appear cold toward the child who is beside him.",
+       "textEs": "Hace que el padre parezca frío con quien está a su lado.",
+       "correct": false
+      }
+     ],
+     "question": "How does the image of the father \"buttoning himself up, one word at a time\" affect the tone?",
+     "questionEs": "¿Cómo afecta al tono la imagen del padre que se abotona \"one word at a time\"?",
+     "why": "The narrator once laughed at the voice; now the narrator sees the effort and care behind it.",
+     "whyEs": "Antes se reía de la voz; ahora ve el esfuerzo y el cuidado que hay detrás."
+    },
+    {
+     "id": "r.g10.shared.p01.q3",
+     "skill": "reading.g10.m1.s3",
+     "difficulty": 10,
+     "choices": [
+      {
+       "text": "The office has ignored them for a very long time.",
+       "textEs": "La oficina los ha ignorado durante mucho tiempo.",
+       "correct": true
+      },
+      {
+       "text": "The hallway is more comfortable than it appears.",
+       "textEs": "El pasillo es más cómodo de lo que parece.",
+       "correct": false
+      },
+      {
+       "text": "The company has treated them better than expected.",
+       "textEs": "La empresa los ha tratado mejor de lo esperado.",
+       "correct": false
+      },
+      {
+       "text": "The clerk has been watching them from the door.",
+       "textEs": "El empleado los ha estado mirando desde la puerta.",
+       "correct": false
+      }
+     ],
+     "question": "\"They have been extremely attentive,\" says the father. What does he actually mean?",
+     "questionEs": "\"They have been extremely attentive\", dice el padre. ¿Qué quiere decir en realidad?",
+     "why": "They have waited an hour and forty minutes with no chairs, so his praise is ironic.",
+     "whyEs": "Esperaron una hora y cuarenta minutos sin sillas; su elogio es irónico."
+    }
+   ]
+  },
+  {
+   "id": "r.g10.shared.p02",
+   "grade": 10,
+   "audience": "shared",
+   "title": "The Offer from Tulsa",
+   "kind": "story",
+   "source": "made up",
+   "text": "The letter from Tulsa had been in Imani's apron since Tuesday, and by Friday, when it had taken on the shape of her hip, she still had not mentioned it to the one person who was entitled to hear about it first. It offered her the management of an entire hotel kitchen, at nearly twice the salary that her uncle Reuben was able to pay her, and it politely requested an answer by the end of the week.\n\"You've salted this twice,\" said Reuben, setting down his spoon, \"which generally means that you were thinking about something else when you did it.\"\nShe had wanted, for eleven years, to be asked to run something, and for at least ten of those years she had wanted it to be this restaurant, with its two unreliable ovens and its one good window. Reuben, who was seventy-one, had never actually said that the place would be hers, although he had once remarked, over a Christmas dinner, that a person could do considerably worse, and she had been living on that sentence ever since.\n\"I might need Sunday off,\" she said carefully, \"because there is a telephone call that I ought to make.\"\nReuben wiped the counter, which was already clean, and observed that the ovens would not survive another winter, that no sensible person would accept them even as a gift, and that hotels, from what he understood, replaced theirs every five years. He addressed all of these remarks to the counter.\n\"So you've read it,\" said Imani, when it became obvious that he had finished.\n\"It fell out of your apron, and I read enough of it to see that they had spelled your name correctly.\" He folded the cloth into quarters, and then, because he could find nothing else to do with it, into eighths. \"Take Sunday,\" he said, \"and take Monday as well, if they want to have a conversation about money.\"",
+   "questions": [
+    {
+     "id": "r.g10.shared.p02.q1",
+     "skill": "reading.g10.m2.s1",
+     "difficulty": 10,
+     "choices": [
+      {
+       "text": "to repair the old ovens and to have her Sundays free",
+       "textEs": "arreglar los hornos viejos y tener libres los domingos",
+       "correct": false
+      },
+      {
+       "text": "to earn a higher salary and to stop cooking altogether",
+       "textEs": "ganar más dinero y dejar de cocinar por completo",
+       "correct": false
+      },
+      {
+       "text": "to move away to Tulsa and to spend Christmas at home",
+       "textEs": "mudarse a Tulsa y pasar la Navidad en casa",
+       "correct": false
+      },
+      {
+       "text": "to run a kitchen of her own and to be given her uncle's",
+       "textEs": "dirigir una cocina propia y recibir la de su tío",
+       "correct": true
+      }
+     ],
+     "question": "Which two desires pull Imani in different directions?",
+     "questionEs": "¿Qué dos deseos llevan a Imani en direcciones distintas?",
+     "why": "The offer meets her wish to be in charge, but for ten years she has hoped to be in charge here.",
+     "whyEs": "La oferta cumple su deseo de mandar, pero por diez años ha querido hacerlo aquí."
+    },
+    {
+     "id": "r.g10.shared.p02.q2",
+     "skill": "reading.g10.m2.s2",
+     "difficulty": 10.3,
+     "choices": [
+      {
+       "text": "He moves from finding fault with her to helping her leave.",
+       "textEs": "Pasa de criticarla a ayudarla a irse.",
+       "correct": true
+      },
+      {
+       "text": "He moves from trusting her to believing that she stole.",
+       "textEs": "Pasa de confiar en ella a creer que robó.",
+       "correct": false
+      },
+      {
+       "text": "He moves from praising her work to doubting her talent.",
+       "textEs": "Pasa de elogiar su trabajo a dudar de su talento.",
+       "correct": false
+      },
+      {
+       "text": "He moves from ignoring the ovens to promising new ones.",
+       "textEs": "Pasa de ignorar los hornos a prometer unos nuevos.",
+       "correct": false
+      }
+     ],
+     "question": "How does Reuben change during the conversation?",
+     "questionEs": "¿Cómo cambia Reuben durante la conversación?",
+     "why": "He starts by complaining about the salt, and he ends by offering an extra day for the call.",
+     "whyEs": "Empieza quejándose de la sal y termina ofreciendo un día más para la llamada."
+    },
+    {
+     "id": "r.g10.shared.p02.q3",
+     "skill": "reading.g10.m2.s3",
+     "difficulty": 10.3,
+     "choices": [
+      {
+       "text": "They have both been planning in secret to close the kitchen.",
+       "textEs": "Los dos han planeado en secreto cerrar la cocina.",
+       "correct": false
+      },
+      {
+       "text": "They are business partners who share little besides the work.",
+       "textEs": "Son socios que comparten poco además del trabajo.",
+       "correct": false
+      },
+      {
+       "text": "They care for each other but approach painful subjects sideways.",
+       "textEs": "Se quieren, pero hablan de lo doloroso de manera indirecta.",
+       "correct": true
+      },
+      {
+       "text": "They disagree so often that they can discuss only equipment.",
+       "textEs": "Discuten tanto que solo pueden hablar de aparatos.",
+       "correct": false
+      }
+     ],
+     "question": "What does Reuben's talk about ovens reveal about the two of them?",
+     "questionEs": "¿Qué revela sobre los dos lo que Reuben dice de los hornos?",
+     "why": "He is really telling her that she may go, but he says it \"to the counter.\"",
+     "whyEs": "En realidad le dice que puede irse, pero se lo dice al mostrador."
+    }
+   ]
+  },
+  {
+   "id": "r.g10.shared.p03",
+   "grade": 10,
+   "audience": "shared",
+   "title": "The Only Thing We Have to Fear",
+   "kind": "doc",
+   "source": "Avalon Project, Yale Law School, First Inaugural Address of Franklin D. Roosevelt, read 23 Dec 2026",
+   "text": "In the winter of 1933, when Franklin D. Roosevelt became president, a great many Americans had lost their jobs, their savings or both. This is part of the speech that he gave on his first day in office.\n\"This is preeminently the time to speak the truth, the whole truth, frankly and boldly. Nor need we shrink from honestly facing conditions in our country today. This great Nation will endure as it has endured, will revive and will prosper. So, first of all, let me assert my firm belief that the only thing we have to fear is fear itself, nameless, unreasoning, unjustified terror which paralyzes needed efforts to convert retreat into advance.\"\nA little later he described the situation:\n\"Values have shrunken to fantastic levels; taxes have risen; our ability to pay has fallen; government of all kinds is faced by serious curtailment of income; the means of exchange are frozen in the currents of trade; the withered leaves of industrial enterprise lie on every side; farmers find no markets for their produce; the savings of many years in thousands of families are gone.\n\"More important, a host of unemployed citizens face the grim problem of existence, and an equally great number toil with little return. Only a foolish optimist can deny the dark realities of the moment.\n\"Yet our distress comes from no failure of substance. We are stricken by no plague of locusts. Compared with the perils which our forefathers conquered because they believed and were not afraid, we have still much to be thankful for.\"",
+   "questions": [
+    {
+     "id": "r.g10.shared.p03.q1",
+     "skill": "reading.g10.m3.s1",
+     "difficulty": 10,
+     "choices": [
+      {
+       "text": "by listing the high offices that he has held before",
+       "textEs": "enumerando los altos cargos que tuvo antes",
+       "correct": false
+      },
+      {
+       "text": "by comparing himself to the forefathers of the nation",
+       "textEs": "comparándose con los antepasados de la nación",
+       "correct": false
+      },
+      {
+       "text": "by blaming ordinary families for losing their money",
+       "textEs": "culpando a las familias comunes de perder su dinero",
+       "correct": false
+      },
+      {
+       "text": "by promising to speak plainly about what is wrong",
+       "textEs": "prometiendo hablar con claridad de lo que está mal",
+       "correct": true
+      }
+     ],
+     "question": "How does Roosevelt try to win the trust of his listeners at the beginning?",
+     "questionEs": "¿Cómo intenta Roosevelt ganarse la confianza de sus oyentes al principio?",
+     "why": "He says that it is time to speak \"the whole truth, frankly and boldly.\"",
+     "whyEs": "Dice que es hora de decir toda la verdad, con franqueza y valor."
+    },
+    {
+     "id": "r.g10.shared.p03.q2",
+     "skill": "reading.g10.m3.s2",
+     "difficulty": 10,
+     "choices": [
+      {
+       "text": "The listener is led to believe that each has been repaired.",
+       "textEs": "Quien oye cree que cada uno ya fue reparado.",
+       "correct": false
+      },
+      {
+       "text": "The listener is encouraged to choose the most serious one.",
+       "textEs": "Se anima a quien oye a elegir el más grave.",
+       "correct": false
+      },
+      {
+       "text": "The troubles sound so small that they can be easily solved.",
+       "textEs": "Los problemas suenan tan pequeños que se resuelven fácil.",
+       "correct": false
+      },
+      {
+       "text": "The troubles pile up until the listener feels their weight.",
+       "textEs": "Los problemas se acumulan hasta que quien oye siente su peso.",
+       "correct": true
+      }
+     ],
+     "question": "What is the effect of placing so many short statements one after another in the third part?",
+     "questionEs": "¿Qué efecto tiene poner tantas afirmaciones cortas una tras otra en la tercera parte?",
+     "why": "Taxes, trade, farms and savings follow one another without a pause for comfort.",
+     "whyEs": "Impuestos, comercio, granjas y ahorros se siguen sin una pausa de consuelo."
+    },
+    {
+     "id": "r.g10.shared.p03.q3",
+     "skill": "reading.g10.m3.s3",
+     "difficulty": 10.3,
+     "choices": [
+      {
+       "text": "Listeners would forget the bad news once they had heard about locusts.",
+       "textEs": "Quienes oyen olvidarían las malas noticias al oír de las langostas.",
+       "correct": false
+      },
+      {
+       "text": "Listeners who are suffering would not believe hope that ignored the facts.",
+       "textEs": "Quienes sufren no creerían en una esperanza que ignorara los hechos.",
+       "correct": true
+      },
+      {
+       "text": "Listeners who are frightened are easier for a new president to command.",
+       "textEs": "Quienes tienen miedo son más fáciles de mandar para un presidente nuevo.",
+       "correct": false
+      },
+      {
+       "text": "Listeners would learn from the speech that their fears had been correct.",
+       "textEs": "Quienes oyen aprenderían del discurso que tenían razón en temer.",
+       "correct": false
+      }
+     ],
+     "question": "Roosevelt admits that conditions are dark before he offers hope. Why does this strengthen his message?",
+     "questionEs": "Roosevelt admite que la situación es oscura antes de ofrecer esperanza. ¿Por qué fortalece su mensaje?",
+     "why": "He says that only \"a foolish optimist\" would deny the facts, so his own hope does not sound foolish.",
+     "whyEs": "Dice que solo un optimista tonto negaría los hechos, así que su esperanza no suena tonta."
+    }
+   ]
+  },
+  {
+   "id": "r.g10.shared.p04",
+   "grade": 10,
+   "audience": "shared",
+   "title": "Two Agencies Look at Soap",
+   "kind": "info",
+   "source": "US Food and Drug Administration, Antibacterial Soap consumer update, and Centers for Disease Control and Prevention, Handwashing Facts, both read 23 Dec 2026",
+   "text": "Text 1. Based on information from the Food and Drug Administration\nShoppers often assume that a soap labeled \"antibacterial\" must be better at preventing illness. The Food and Drug Administration, which regulates such products, says that there is not enough evidence to support that belief. In 2016 the agency ruled that nineteen ingredients, among them triclosan, could no longer be used in antibacterial washes sold to consumers without a prescription, because manufacturers had not demonstrated that the ingredients were safe for daily use over a long period, or that they worked better than plain soap and water. The rule applies only to consumer soaps and body washes. It does not cover hand sanitizers, or the soaps that are used in hospitals and nursing homes.\nText 2. Based on information from the Centers for Disease Control and Prevention\nWhat makes soap work is not that it kills germs but that it removes them. Substances in soap called surfactants lift soil and microbes away from the skin, and running water then carries them off. People also tend to scrub more thoroughly when they use soap than when they use water alone. Time matters as well, since washing for about fifteen to thirty seconds removes more germs than washing for a shorter period. The results can be measured in whole communities: where people are taught to wash their hands, 23 to 40 percent fewer of them become sick with diarrhea, and respiratory illnesses such as colds fall by 16 to 21 percent.",
+   "questions": [
+    {
+     "id": "r.g10.shared.p04.q1",
+     "skill": "reading.g10.m4.s1",
+     "difficulty": 10,
+     "choices": [
+      {
+       "text": "People scrub longer with triclosan, so it seems to work better.",
+       "textEs": "La gente se talla más con triclosán, así que parece funcionar mejor.",
+       "correct": false
+      },
+      {
+       "text": "Running water kills most germs, so any soap at all is wasted.",
+       "textEs": "El agua corriente mata los gérmenes, así que el jabón se desperdicia.",
+       "correct": false
+      },
+      {
+       "text": "Soap lifts germs away, so a germ killer may not be needed.",
+       "textEs": "El jabón arrastra los gérmenes, así que quizá no haga falta algo que los mate.",
+       "correct": true
+      },
+      {
+       "text": "Soap works only in hospitals, so shoppers gain little from it.",
+       "textEs": "El jabón solo funciona en hospitales, así que sirve poco en casa.",
+       "correct": false
+      }
+     ],
+     "question": "How does Text 2 help to explain the finding in Text 1?",
+     "questionEs": "¿Cómo ayuda el Texto 2 a explicar lo que dice el Texto 1?",
+     "why": "Text 2 says how plain soap works, which is why plain soap can do as well.",
+     "whyEs": "El Texto 2 dice cómo funciona el jabón común, y por eso puede bastar."
+    },
+    {
+     "id": "r.g10.shared.p04.q2",
+     "skill": "reading.g10.m4.s2",
+     "difficulty": 10,
+     "choices": [
+      {
+       "text": "Text 1 stresses the price of soap; Text 2 stresses the cost of an illness.",
+       "textEs": "El Texto 1 destaca el precio del jabón; el Texto 2, el costo de enfermarse.",
+       "correct": false
+      },
+      {
+       "text": "Text 1 stresses how to wash hands; Text 2 stresses which laws were passed.",
+       "textEs": "El Texto 1 destaca cómo lavarse; el Texto 2, qué leyes se aprobaron.",
+       "correct": false
+      },
+      {
+       "text": "Text 1 stresses hospital safety; Text 2 stresses safety in public schools.",
+       "textEs": "El Texto 1 destaca los hospitales; el Texto 2, las escuelas.",
+       "correct": false
+      },
+      {
+       "text": "Text 1 stresses what is in the product; Text 2 stresses how washing works.",
+       "textEs": "El Texto 1 destaca lo que contiene el producto; el Texto 2, cómo funciona el lavado.",
+       "correct": true
+      }
+     ],
+     "question": "How do the two texts differ in emphasis?",
+     "questionEs": "¿En qué se diferencia el énfasis de los dos textos?",
+     "why": "The first is about ingredients and a rule, and the second is about removing germs.",
+     "whyEs": "El primero trata de ingredientes y una regla; el segundo, de quitar gérmenes."
+    },
+    {
+     "id": "r.g10.shared.p04.q3",
+     "skill": "reading.g10.m4.s3",
+     "difficulty": 10.3,
+     "choices": [
+      {
+       "text": "A family gains more from careful washing than from paying for \"antibacterial.\"",
+       "textEs": "Una familia gana más lavándose bien que pagando por \"antibacterial\".",
+       "correct": true
+      },
+      {
+       "text": "Teaching people to wash their hands lowers the number of colds in a town.",
+       "textEs": "Enseñar a lavarse las manos reduce los resfriados en un pueblo.",
+       "correct": false
+      },
+      {
+       "text": "Nineteen ingredients were removed from the washes that consumers can buy.",
+       "textEs": "Se quitaron diecinueve ingredientes de los productos para consumidores.",
+       "correct": false
+      },
+      {
+       "text": "Washing for twenty seconds removes more germs than washing for ten seconds.",
+       "textEs": "Lavarse veinte segundos quita más gérmenes que lavarse diez.",
+       "correct": false
+      }
+     ],
+     "question": "Which conclusion needs information from both texts?",
+     "questionEs": "¿Qué conclusión necesita información de los dos textos?",
+     "why": "Text 1 gives no proof of extra benefit; Text 2 shows the benefit of washing well.",
+     "whyEs": "El Texto 1 no halla beneficio extra; el Texto 2 muestra el de lavarse bien."
+    }
+   ]
+  },
+  {
+   "id": "r.g10.shared.p05",
+   "grade": 10,
+   "audience": "shared",
+   "title": "Notes on Learning to Swim at Forty",
+   "kind": "doc",
+   "source": "made up",
+   "text": "From a magazine column:\nThe instructor at the city pool is twenty years old and has the patience of a glacier, and I say this as someone who has personally tested it. On my first evening I informed her that I would be keeping one hand on the wall for the entire hour, and she replied that the wall would be glad of the company.\nI should explain that I grew up four streets from the ocean. When people learn this they assume that there is a dramatic story, a wave or a rescue, but there is only a boy who said that he had an earache one summer, and then the next summer, until not being able to swim had become a piece of furniture that everybody in the family walked around without looking at.\nThe other beginners are seven years old. They hurl themselves into the deep end like laundry down a chute, and they come up shouting, while I lower myself down the ladder one rung at a time, wearing the expression of a man who is reading a contract. I am told that my floating has improved. In my third week I was not, strictly speaking, sinking.\nThen, last Thursday, somewhere in the middle of the pool, I noticed that the wall was a considerable distance behind me and that I had not been thinking about it. The water held me up as calmly as a hand beneath a sleeping head. It had been prepared to do so, I suppose, for forty years.",
+   "questions": [
+    {
+     "id": "r.g10.shared.p05.q1",
+     "skill": "reading.g10.m1.s1",
+     "difficulty": 10,
+     "choices": [
+      {
+       "text": "The family had offered several times to help him remove it.",
+       "textEs": "La familia le ofreció varias veces ayuda para superarlo.",
+       "correct": false
+      },
+      {
+       "text": "The family had grown so used to it that no one mentioned it.",
+       "textEs": "La familia se había acostumbrado tanto que nadie lo mencionaba.",
+       "correct": true
+      },
+      {
+       "text": "The secret was valuable, and he was proud to show it to guests.",
+       "textEs": "El secreto era valioso y le gustaba mostrarlo a las visitas.",
+       "correct": false
+      },
+      {
+       "text": "The secret gave him a comfortable place to rest each summer.",
+       "textEs": "El secreto le daba un lugar cómodo para descansar cada verano.",
+       "correct": false
+      }
+     ],
+     "question": "What does the writer mean by comparing his secret to \"a piece of furniture\"?",
+     "questionEs": "¿Qué quiere decir el autor al comparar su secreto con \"a piece of furniture\"?",
+     "why": "Everybody \"walked around\" it \"without looking at\" it, as people do with a familiar table.",
+     "whyEs": "Todos pasaban a su lado sin mirarlo, como se hace con una mesa conocida."
+    },
+    {
+     "id": "r.g10.shared.p05.q2",
+     "skill": "reading.g10.m1.s2",
+     "difficulty": 10.3,
+     "choices": [
+      {
+       "text": "from joking to tender",
+       "textEs": "de bromista a tierno",
+       "correct": true
+      },
+      {
+       "text": "from tender to bitter",
+       "textEs": "de tierno a amargo",
+       "correct": false
+      },
+      {
+       "text": "from proud to ashamed",
+       "textEs": "de orgulloso a avergonzado",
+       "correct": false
+      },
+      {
+       "text": "from calm to alarmed",
+       "textEs": "de tranquilo a alarmado",
+       "correct": false
+      }
+     ],
+     "question": "How does the comparison \"as calmly as a hand beneath a sleeping head\" change the tone?",
+     "questionEs": "¿Cómo cambia el tono la comparación \"as calmly as a hand beneath a sleeping head\"?",
+     "why": "Earlier comparisons are funny: laundry, a contract. This one is gentle and quiet.",
+     "whyEs": "Las comparaciones anteriores son graciosas: ropa, un contrato. Esta es suave y tranquila."
+    },
+    {
+     "id": "r.g10.shared.p05.q3",
+     "skill": "reading.g10.m1.s3",
+     "difficulty": 10,
+     "choices": [
+      {
+       "text": "\"The instructor at the city pool is twenty.\"",
+       "textEs": "\"The instructor at the city pool is twenty.\"",
+       "correct": false
+      },
+      {
+       "text": "\"The other beginners are seven years old.\"",
+       "textEs": "\"The other beginners are seven years old.\"",
+       "correct": false
+      },
+      {
+       "text": "\"I was not, strictly speaking, sinking.\"",
+       "textEs": "\"I was not, strictly speaking, sinking.\"",
+       "correct": true
+      },
+      {
+       "text": "\"I grew up four streets from the ocean.\"",
+       "textEs": "\"I grew up four streets from the ocean.\"",
+       "correct": false
+      }
+     ],
+     "question": "Which statement from the column is an understatement?",
+     "questionEs": "¿Qué oración de la columna dice menos de lo que quiere decir?",
+     "why": "He makes his small progress sound even smaller, for comic effect. The others are plain facts.",
+     "whyEs": "Hace que su pequeño avance suene menor aún, por humor. Las otras son hechos simples."
+    }
+   ]
+  },
+  {
+   "id": "r.g10.shared.p06",
+   "grade": 10,
+   "audience": "shared",
+   "title": "The Referee",
+   "kind": "story",
+   "source": "made up",
+   "text": "Nobody else had volunteered, and so on Saturday mornings Dominic Vale, who had been thrown out of more games than any other parent in the history of the county league, put on the striped shirt and became the law.\nHe told his wife that he was doing it for the exercise, and he told the league that he was doing it for the children, which was somewhat closer to the truth. What he did not tell anybody was that his son, who was twenty-four and living in another state, had once mentioned in passing that he could still hear his father's voice from the sidelines whenever he made a mistake at work.\nIn the final match of the season, a boy with untied shoes ran in the wrong direction with the ball, and a man in a green jacket came down to the edge of the field and began shouting that the boy was asleep, that he never listened, and that he had been told a hundred times. Dominic knew every word before it arrived, in the way that a person knows the words of a hymn that he has been singing since childhood.\nHe could have sent the man away, for he had both the whistle and the authority to use it, and if he was honest he had been looking forward all season to doing precisely that to somebody. Instead he stopped the clock, walked over to the sideline, and stood beside the green jacket in such a way that both of them were facing the field.\n\"Which one is yours,\" he asked, \"and what does he like to be called?\"\n\"Peter,\" said the man, after a moment, in a different voice.\nDominic remarked that Peter was the fastest player he had seen that morning, and the two of them watched in silence as the boy knelt down in the wet grass and tied his shoes, first one and then the other, taking his time about it.",
+   "questions": [
+    {
+     "id": "r.g10.shared.p06.q1",
+     "skill": "reading.g10.m2.s1",
+     "difficulty": 10,
+     "choices": [
+      {
+       "text": "He wants to punish the man, yet he recognizes himself in him.",
+       "textEs": "Quiere castigarlo, pero se reconoce en él.",
+       "correct": true
+      },
+      {
+       "text": "He wants to leave the field, yet he needs to get more exercise.",
+       "textEs": "Quiere irse del campo, pero necesita hacer ejercicio.",
+       "correct": false
+      },
+      {
+       "text": "He wants to stop the match, yet he hopes that Peter will win.",
+       "textEs": "Quiere parar el partido, pero espera que Peter gane.",
+       "correct": false
+      },
+      {
+       "text": "He wants to agree with the man, yet he does not know the rules.",
+       "textEs": "Quiere darle la razón, pero no conoce las reglas.",
+       "correct": false
+      }
+     ],
+     "question": "What conflict does Dominic feel when the man in the green jacket begins to shout?",
+     "questionEs": "¿Qué conflicto siente Dominic cuando el hombre de la chaqueta verde empieza a gritar?",
+     "why": "He has looked forward to sending someone off, but he knows \"every word before it arrived.\"",
+     "whyEs": "Tenía ganas de expulsar a alguien, pero conoce cada palabra antes de oírla."
+    },
+    {
+     "id": "r.g10.shared.p06.q2",
+     "skill": "reading.g10.m2.s2",
+     "difficulty": 10,
+     "choices": [
+      {
+       "text": "being asked by his wife to get some exercise",
+       "textEs": "que su esposa le pidiera hacer ejercicio",
+       "correct": false
+      },
+      {
+       "text": "learning that his son still hears his shouting",
+       "textEs": "saber que su hijo todavía oye sus gritos",
+       "correct": true
+      },
+      {
+       "text": "being thrown out of so many games in the past",
+       "textEs": "haber sido expulsado de tantos partidos",
+       "correct": false
+      },
+      {
+       "text": "finding that nobody else would do the work",
+       "textEs": "ver que nadie más haría el trabajo",
+       "correct": false
+      }
+     ],
+     "question": "What most likely caused Dominic to change from the man he used to be?",
+     "questionEs": "¿Qué hizo probablemente que Dominic dejara de ser el hombre que era?",
+     "why": "It is the one reason that he tells nobody, and it matches what he does for Peter.",
+     "whyEs": "Es la única razón que no le cuenta a nadie y coincide con lo que hace por Peter."
+    },
+    {
+     "id": "r.g10.shared.p06.q3",
+     "skill": "reading.g10.m2.s3",
+     "difficulty": 10.3,
+     "choices": [
+      {
+       "text": "They stop being opponents and simply watch a boy together.",
+       "textEs": "Dejan de ser rivales y miran juntos a un niño.",
+       "correct": true
+      },
+      {
+       "text": "They grow angrier because neither one will leave the sidelines.",
+       "textEs": "Se enojan más porque ninguno quiere irse de la orilla.",
+       "correct": false
+      },
+      {
+       "text": "They discover that they were on the same team many years before.",
+       "textEs": "Descubren que hace años jugaron en el mismo equipo.",
+       "correct": false
+      },
+      {
+       "text": "They agree that the boy should be taken out of the final match.",
+       "textEs": "Acuerdan que el niño debe salir del último partido.",
+       "correct": false
+      }
+     ],
+     "question": "How does the short exchange about Peter's name change things between the two men?",
+     "questionEs": "¿Cómo cambia la relación entre los dos hombres la breve conversación sobre el nombre de Peter?",
+     "why": "They stand side by side facing the field, and the man answers \"in a different voice.\"",
+     "whyEs": "Están lado a lado mirando el campo y el hombre responde con otra voz."
+    }
+   ]
+  },
+  {
+   "id": "r.g10.shared.p07",
+   "grade": 10,
+   "audience": "shared",
+   "title": "Remarks on the Closing of Station Nine",
+   "kind": "doc",
+   "source": "made up",
+   "text": "A retired firefighter speaks at a city council meeting:\nMembers of the council, my name is engraved on a brass plate in the hallway of Station Nine, and I would like to say something to you before you decide where that plate is going to hang.\nI worked in that building for twenty-six years, and I have read all ninety pages of the consultant's report, whose arithmetic I do not doubt. If you close the station, the city will save eight hundred thousand dollars a year, and the average response time in the east end will rise from five minutes to nine, which the report describes as an acceptable change.\nIn twenty-six years, however, I never once carried an average down a flight of stairs. I carried a man named Mr. Tolliver, who weighed two hundred and sixty pounds and who apologized for it the entire way to the ambulance. In five minutes, a kitchen fire is still only a kitchen fire. In nine minutes it is the whole house, and in nine minutes, if there is any wind, it is also the house next door, where nobody has yet been awakened.\nNow, I understand that the money must come from somewhere, and I would not ask you to pretend otherwise. The same report shows, on page seventy-one, that sharing a single ladder truck between Stations Four and Six would save six hundred thousand dollars a year while adding less than a minute to anybody's wait, and that is three-quarters of what you need without closing a single door.\nI am told that the brass plate can easily be moved to another building, but I would rather that you left it exactly where it is, with somebody underneath it who is putting on his boots.",
+   "questions": [
+    {
+     "id": "r.g10.shared.p07.q1",
+     "skill": "reading.g10.m3.s1",
+     "difficulty": 10,
+     "choices": [
+      {
+       "text": "the picture of a man putting on his boots",
+       "textEs": "la imagen de un hombre que se pone las botas",
+       "correct": false
+      },
+      {
+       "text": "the memory of carrying Mr. Tolliver out",
+       "textEs": "el recuerdo de sacar cargando al señor Tolliver",
+       "correct": false
+      },
+      {
+       "text": "the brass plate that hangs in the hallway",
+       "textEs": "la placa de bronce que cuelga en el pasillo",
+       "correct": false
+      },
+      {
+       "text": "the savings from sharing a ladder truck",
+       "textEs": "el ahorro de compartir un camión de escalera",
+       "correct": true
+      }
+     ],
+     "question": "Which part of the speech appeals mainly to logic?",
+     "questionEs": "¿Qué parte del discurso apela principalmente a la lógica?",
+     "why": "It compares costs and waiting times taken from the report; the others stir feeling or trust.",
+     "whyEs": "Compara costos y tiempos del informe; las demás despiertan emoción o confianza."
+    },
+    {
+     "id": "r.g10.shared.p07.q2",
+     "skill": "reading.g10.m3.s2",
+     "difficulty": 10,
+     "choices": [
+      {
+       "text": "It reminds the council how long the speech has lasted.",
+       "textEs": "Recuerda al consejo cuánto ha durado el discurso.",
+       "correct": false
+      },
+      {
+       "text": "It shows that the speaker is not certain of the number.",
+       "textEs": "Muestra que el orador no está seguro del número.",
+       "correct": false
+      },
+      {
+       "text": "It proves that most fires last for exactly nine minutes.",
+       "textEs": "Prueba que casi todos los incendios duran nueve minutos.",
+       "correct": false
+      },
+      {
+       "text": "It makes the listener watch the fire grow as time passes.",
+       "textEs": "Hace que quien oye vea crecer el fuego con el tiempo.",
+       "correct": true
+      }
+     ],
+     "question": "What is the effect of repeating \"in nine minutes\"?",
+     "questionEs": "¿Qué efecto tiene repetir \"in nine minutes\"?",
+     "why": "Each time, more has burned: first the house, and then the one next door.",
+     "whyEs": "Cada vez se ha quemado más: primero la casa y luego la de al lado."
+    },
+    {
+     "id": "r.g10.shared.p07.q3",
+     "skill": "reading.g10.m3.s3",
+     "difficulty": 10.3,
+     "choices": [
+      {
+       "text": "It helps, because the council will see that he wrote part of the report.",
+       "textEs": "Ayuda, porque el consejo verá que escribió parte del informe.",
+       "correct": false
+      },
+      {
+       "text": "It hurts, because the savings that he later names are not in the report.",
+       "textEs": "Perjudica, porque los ahorros que menciona no están en el informe.",
+       "correct": false
+      },
+      {
+       "text": "It hurts, because he has admitted that the station ought to be closed.",
+       "textEs": "Perjudica, porque admitió que la estación debe cerrarse.",
+       "correct": false
+      },
+      {
+       "text": "It helps, because he seems fair and can use the report himself.",
+       "textEs": "Ayuda, porque parece justo y puede usar él mismo el informe.",
+       "correct": true
+      }
+     ],
+     "question": "The speaker says that he does not doubt the report's arithmetic. How does this affect his argument?",
+     "questionEs": "El orador dice que no duda de las cuentas del informe. ¿Cómo afecta esto a su argumento?",
+     "why": "He accepts the numbers, then uses page seventy-one of the same report to offer another plan.",
+     "whyEs": "Acepta los números y luego usa la página setenta y uno para ofrecer otro plan."
+    }
+   ]
+  },
+  {
+   "id": "r.g10.shared.p08",
+   "grade": 10,
+   "audience": "shared",
+   "title": "The Mill and the River: Two Letters",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Two letters to the editor of a small-town newspaper:\nLetter 1\nMy grandmother, my mother and I have all been employed at the Easton paper mill, and between the three of us we have given it seventy-four years. Those who want the old dam removed talk beautifully about the salmon, but they seldom mention the hundred and ten people whose machines are powered by the water behind it. The owners have explained that without the dam they would have to buy electricity from outside, at a cost of four hundred thousand dollars a year, and that in those circumstances they could not promise to stay. I am fond of fish, but I am also fond of the school, the clinic and the hardware store, none of which would survive here for very long if the mill were gone.\nLetter 2\nWhen the dam was built in 1911, nobody consulted the families who fished below it, mine among them, and within ten years there was nothing left for them to catch. I do not want to see the mill close, for I have cousins who depend on it, but I would like people to understand that the dam itself is failing. The state inspector reported last spring that it will require six million dollars in repairs within five years, and the owners have not said who is going to pay for them. The choice that we are constantly being offered, between the fish and the jobs, supposes that the dam can go on forever exactly as it is, and it cannot. We are going to spend a great deal of money on this river, one way or another, and we should decide together what we want to have when it is spent.",
+   "questions": [
+    {
+     "id": "r.g10.shared.p08.q1",
+     "skill": "reading.g10.m4.s1",
+     "difficulty": 10,
+     "choices": [
+      {
+       "text": "The owners have explained who will pay for the repairs.",
+       "textEs": "Los dueños han explicado quién pagará las reparaciones.",
+       "correct": false
+      },
+      {
+       "text": "The people who work at the mill matter to the town.",
+       "textEs": "Las personas que trabajan en la fábrica importan al pueblo.",
+       "correct": true
+      },
+      {
+       "text": "The families who fished were treated fairly in 1911.",
+       "textEs": "Las familias de pescadores recibieron un trato justo en 1911.",
+       "correct": false
+      },
+      {
+       "text": "The dam should be removed before the next inspection.",
+       "textEs": "La presa debe quitarse antes de la próxima inspección.",
+       "correct": false
+      }
+     ],
+     "question": "On which point do the two writers agree?",
+     "questionEs": "¿En qué punto están de acuerdo los dos autores?",
+     "why": "The first writer works there; the second has cousins there and does not want it to close.",
+     "whyEs": "La primera trabaja allí; la segunda persona tiene primos allí y no quiere que cierre."
+    },
+    {
+     "id": "r.g10.shared.p08.q2",
+     "skill": "reading.g10.m4.s2",
+     "difficulty": 10,
+     "choices": [
+      {
+       "text": "Letter 2 stresses that the dam cannot stay as it is.",
+       "textEs": "La Carta 2 destaca que la presa no puede seguir como está.",
+       "correct": true
+      },
+      {
+       "text": "Letter 2 stresses that the salmon have now returned.",
+       "textEs": "La Carta 2 destaca que los salmones ya regresaron.",
+       "correct": false
+      },
+      {
+       "text": "Letter 2 stresses that the mill has very few workers.",
+       "textEs": "La Carta 2 destaca que la fábrica tiene muy pocos trabajadores.",
+       "correct": false
+      },
+      {
+       "text": "Letter 2 stresses that electricity is getting cheaper.",
+       "textEs": "La Carta 2 destaca que la electricidad es más barata.",
+       "correct": false
+      }
+     ],
+     "question": "How does the emphasis of Letter 2 differ from that of Letter 1?",
+     "questionEs": "¿En qué se diferencia el énfasis de la Carta 2 del de la Carta 1?",
+     "why": "Letter 1 is about what would be lost with the dam; Letter 2 is about its failing condition.",
+     "whyEs": "La Carta 1 habla de lo que se perdería sin la presa; la Carta 2, de su mal estado."
+    },
+    {
+     "id": "r.g10.shared.p08.q3",
+     "skill": "reading.g10.m4.s3",
+     "difficulty": 10.3,
+     "choices": [
+      {
+       "text": "The families who lived below the dam lost their fishing in ten years.",
+       "textEs": "Las familias que vivían bajo la presa perdieron la pesca en diez años.",
+       "correct": false
+      },
+      {
+       "text": "Six million in repairs equals fifteen years of buying the mill's electricity.",
+       "textEs": "Seis millones en reparaciones equivalen a quince años de comprar la electricidad.",
+       "correct": true
+      },
+      {
+       "text": "The inspector believes that repairs will be needed within five years.",
+       "textEs": "El inspector cree que harán falta reparaciones en cinco años.",
+       "correct": false
+      },
+      {
+       "text": "A hundred and ten people are employed at the mill in Easton at present.",
+       "textEs": "Ciento diez personas trabajan ahora en la fábrica de Easton.",
+       "correct": false
+      }
+     ],
+     "question": "Which conclusion can be reached only by combining the letters?",
+     "questionEs": "¿A qué conclusión se llega solo al combinar las cartas?",
+     "why": "The repair cost is in Letter 2 and the yearly power cost is in Letter 1: 6,000,000 ÷ 400,000 = 15.",
+     "whyEs": "El costo de reparar está en la Carta 2 y el de la electricidad en la Carta 1: 6,000,000 ÷ 400,000 = 15."
+    }
+   ]
+  },
+  {
+   "id": "r.g10.shared.p09",
+   "grade": 10,
+   "audience": "shared",
+   "title": "Night Kitchen",
+   "kind": "story",
+   "source": "made up",
+   "text": "At four in the morning the bakery on Alder Street is a ship, and the rest of the city is the dark sea that it sails through. The ovens are its engines, and the light that spills from its one round window lies across the wet street, where the few people who are out at that hour steer by it, although they might not say so if you asked them.\nI took the job because it was the only one that anybody had offered me, and for the first month I understood nothing except that I was tired. The dough had moods that I could not predict: on damp nights it sulked and refused to rise, and on warm nights it went galloping over the edges of its pans, while Mr. Osei, who had been the baker there for thirty years, looked on with the weary affection of a man whose dog has once again gotten into the neighbor's garden.\n\"It is only flour,\" he would say to me, whenever I had ruined another forty loaves, \"and the world has a little more of it somewhere.\"\nThis, I came to learn, was about as angry as he ever became. In December, when I managed to burn an entire wedding order, Mr. Osei regarded the row of black shapes on the tray for some considerable time, and then he remarked that the couple would certainly remember the day.\nBy the spring I could tell, simply by laying my palm against the dough, what kind of night it was going to be, and I had stopped thinking of the hours before sunrise as something that was being taken away from me. We would unlock the door at six, the first customer would come in blinking from the darkness, and I would feel, each time, that we had brought her safely to land.",
+   "questions": [
+    {
+     "id": "r.g10.shared.p09.q1",
+     "skill": "reading.g10.m1.s1",
+     "difficulty": 10,
+     "choices": [
+      {
+       "text": "It is an old building that is in danger of falling to pieces.",
+       "textEs": "Es un edificio viejo que corre peligro de derrumbarse.",
+       "correct": false
+      },
+      {
+       "text": "It is a cold and lonely place that workers are eager to leave.",
+       "textEs": "Es un lugar frío y solitario que los trabajadores quieren dejar.",
+       "correct": false
+      },
+      {
+       "text": "It is a business that moves its goods to many distant places.",
+       "textEs": "Es un negocio que lleva sus productos a muchos lugares lejanos.",
+       "correct": false
+      },
+      {
+       "text": "It is a small, bright, working place in the middle of darkness.",
+       "textEs": "Es un lugar pequeño, iluminado y activo en medio de la oscuridad.",
+       "correct": true
+      }
+     ],
+     "question": "What idea does the comparison of the bakery to a ship express?",
+     "questionEs": "¿Qué idea expresa la comparación de la panadería con un barco?",
+     "why": "The city is dark like the sea, the ovens are engines, and people steer by the window's light.",
+     "whyEs": "La ciudad es oscura como el mar, los hornos son motores y la gente se guía por la luz."
+    },
+    {
+     "id": "r.g10.shared.p09.q2",
+     "skill": "reading.g10.m1.s2",
+     "difficulty": 10,
+     "choices": [
+      {
+       "text": "fearful",
+       "textEs": "temeroso",
+       "correct": false
+      },
+      {
+       "text": "scornful",
+       "textEs": "despectivo",
+       "correct": false
+      },
+      {
+       "text": "playful",
+       "textEs": "juguetón",
+       "correct": true
+      },
+      {
+       "text": "mournful",
+       "textEs": "triste",
+       "correct": false
+      }
+     ],
+     "question": "Describing the dough as \"sulking\" and \"galloping\" gives that part of the story what tone?",
+     "questionEs": "Describir la masa con \"sulked\" y \"galloping\" le da a esa parte del cuento ¿qué tono?",
+     "why": "The dough is treated like a moody child or an excited animal, which is affectionate and funny.",
+     "whyEs": "La masa se trata como un niño de mal humor o un animal inquieto; es cariñoso y gracioso."
+    },
+    {
+     "id": "r.g10.shared.p09.q3",
+     "skill": "reading.g10.m1.s3",
+     "difficulty": 10.3,
+     "choices": [
+      {
+       "text": "He believes that the couple will be pleased by the change.",
+       "textEs": "Cree que a la pareja le gustará el cambio.",
+       "correct": false
+      },
+      {
+       "text": "He repeats exactly what the couple had said about it.",
+       "textEs": "Repite exactamente lo que la pareja dijo.",
+       "correct": false
+      },
+      {
+       "text": "He exaggerates how badly the entire order was burned.",
+       "textEs": "Exagera lo mucho que se quemó el pedido.",
+       "correct": false
+      },
+      {
+       "text": "He speaks mildly about what is really a disaster for them.",
+       "textEs": "Habla con suavidad de algo que es un desastre para ellos.",
+       "correct": true
+      }
+     ],
+     "question": "What makes Mr. Osei's remark about the wedding couple an example of understatement?",
+     "questionEs": "¿Por qué lo que dice el señor Osei sobre los novios dice menos de lo que quiere decir?",
+     "why": "The whole order is ruined, and he says only that they \"would certainly remember the day.\"",
+     "whyEs": "Todo el pedido se arruinó y él solo dice que recordarán el día."
+    }
+   ]
+  },
+  {
+   "id": "r.g10.shared.p10",
+   "grade": 10,
+   "audience": "shared",
+   "title": "The Last Lesson of the Term",
+   "kind": "story",
+   "source": "made up",
+   "text": "In forty-four years of teaching piano, Mrs. Lindqvist had told only two students that they were gifted, both of whom had promptly stopped practicing, and she was therefore careful with the word. When Theo came to the end of the Schubert, she said only that he had rushed the final page, as he invariably did.\nTheo, who was fifteen, did not put his music away as he usually would have done, but went on sitting there with his hands in his lap. \"My mother says that this has to be the last one,\" he said at length, \"and it isn't because of anything that you did, it's only that the garage has cut her hours.\"\nMrs. Lindqvist did not accept charity herself, and she did not particularly care for the people who offered it, since in her experience they generally expected to be thanked. She had an electric bill lying unopened on the hall table. She also had, for the first time in nineteen years, a student whose playing made her put down her knitting.\n\"The Hendersons have been asking me for somebody to turn pages at their daughter's wedding,\" she said, which was not true, \"and the church requires a person to play for the children on Sundays, which is dreadful work that nobody wants,\" which was. \"It pays a little, and I would expect you here every Wednesday, naturally, because I will not have my name connected with careless playing.\"\nTheo considered this for a while, looking not at her but at the keys, and then he asked her how much, in that case, the lessons would be.\n\"They would be long,\" said Mrs. Lindqvist, taking up her knitting again. \"Now play me the last page once more, and this time try to behave as if you had somewhere pleasant to stay instead of a train to catch.\"",
+   "questions": [
+    {
+     "id": "r.g10.shared.p10.q1",
+     "skill": "reading.g10.m2.s1",
+     "difficulty": 10.3,
+     "choices": [
+      {
+       "text": "her need for income and dislike of charity against her wish to keep a rare student",
+       "textEs": "su necesidad de dinero y su rechazo a la caridad contra su deseo de conservar a un alumno excepcional",
+       "correct": true
+      },
+      {
+       "text": "her love of knitting and quiet afternoons against her duty to play for the church",
+       "textEs": "su gusto por tejer y las tardes tranquilas contra su deber de tocar para la iglesia",
+       "correct": false
+      },
+      {
+       "text": "her pride in her two gifted students against her anger that they had both given up",
+       "textEs": "su orgullo por dos alumnos dotados contra su enojo porque lo dejaron",
+       "correct": false
+      },
+      {
+       "text": "her loyalty to the Henderson family against her fear that Theo would play badly there",
+       "textEs": "su lealtad a los Henderson contra su temor de que Theo tocara mal allí",
+       "correct": false
+      }
+     ],
+     "question": "Which motives are in conflict within Mrs. Lindqvist?",
+     "questionEs": "¿Qué motivos están en conflicto en la señora Lindqvist?",
+     "why": "She has an unpaid bill and distrusts charity, but Theo is the first in years to make her put down her knitting.",
+     "whyEs": "Tiene una cuenta por pagar y desconfía de la caridad, pero Theo es el primero en años que la hace dejar el tejido."
+    },
+    {
+     "id": "r.g10.shared.p10.q2",
+     "skill": "reading.g10.m2.s2",
+     "difficulty": 10,
+     "choices": [
+      {
+       "text": "She raises her price, while claiming that lessons are long.",
+       "textEs": "Sube el precio diciendo que las clases son largas.",
+       "correct": false
+      },
+      {
+       "text": "She accepts a gift, while promising to return it one day.",
+       "textEs": "Acepta un regalo y promete devolverlo algún día.",
+       "correct": false
+      },
+      {
+       "text": "She praises a student, while admitting that he is gifted.",
+       "textEs": "Elogia a un alumno y admite que tiene talento.",
+       "correct": false
+      },
+      {
+       "text": "She offers help, while pretending that it is a job.",
+       "textEs": "Ofrece ayuda mientras finge que es un trabajo.",
+       "correct": true
+      }
+     ],
+     "question": "What does Mrs. Lindqvist do by the end that goes against her usual habits?",
+     "questionEs": "¿Qué hace al final la señora Lindqvist que va contra sus costumbres?",
+     "why": "She dislikes people who offer charity, so she hides her offer behind a job and strict words.",
+     "whyEs": "No le gusta la caridad, así que esconde su oferta tras un trabajo y palabras estrictas."
+    },
+    {
+     "id": "r.g10.shared.p10.q3",
+     "skill": "reading.g10.m2.s3",
+     "difficulty": 10.3,
+     "choices": [
+      {
+       "text": "She did not hear him, because she is thinking about the bill.",
+       "textEs": "No lo oyó porque está pensando en la cuenta.",
+       "correct": false
+      },
+      {
+       "text": "She will not charge him, and she trusts him to understand it.",
+       "textEs": "No le cobrará y confía en que él lo entienda.",
+       "correct": true
+      },
+      {
+       "text": "She wants him to pay more, since the lessons will be longer.",
+       "textEs": "Quiere que pague más porque las clases serán más largas.",
+       "correct": false
+      },
+      {
+       "text": "She is offended, because a student should not discuss money.",
+       "textEs": "Está ofendida porque un alumno no debe hablar de dinero.",
+       "correct": false
+      }
+     ],
+     "question": "Theo asks how much the lessons would be, and she answers, \"They would be long.\" What does this reveal?",
+     "questionEs": "Theo pregunta cuánto costarían las clases y ella responde \"They would be long\". ¿Qué revela esto?",
+     "why": "By answering a different question, she tells him the price without making him feel pitied.",
+     "whyEs": "Al responder otra cosa, le dice el precio sin hacerlo sentir compadecido."
+    }
+   ]
+  },
+  {
+   "id": "r.g10.shared.p11",
+   "grade": 10,
+   "audience": "shared",
+   "title": "Give the Night Riders Their Bus",
+   "kind": "doc",
+   "source": "made up",
+   "text": "An opinion column:\nAt a quarter to two in the morning, when the restaurants have been mopped and the hospital shift has changed, about three hundred people in this city begin to walk home, because the last bus left at midnight. The transit board, which will vote on the matter this Thursday, has described a later bus as \"a luxury that we cannot presently justify.\"\nSince I have been driving a bus for this city for fourteen years, permit me to describe the luxury. It has a heater that operates on one side only, and it has hard blue seats that were installed before some of my passengers were born. It has, or it would have if the board allowed it, a woman named Bernadette, who cleans offices until one in the morning and who would very much like to sit on one of them.\nThe board says that a late bus would lose money, and it is perfectly correct, but so does the noon bus, and so do the snowplow, the library and the streetlight on the corner of your block, which nobody proposes to switch off until it begins to turn a profit. According to the city's own budget, two late buses would cost four hundred and ten thousand dollars a year, which is less than one-half of one percent of what we already spend on transportation.\nSome of my fellow supporters have suggested that anyone who opposes the late bus must never have worked for a living, and I wish that they would stop saying so. Several of the people who oppose it are friends of mine, who are worried, quite reasonably, about their property taxes, and who are not going to be persuaded by being insulted.\nThey might, however, be persuaded by a walk, and so I will be at the Fifth Street stop on Wednesday at a quarter to two, on foot, where I would be glad of the company.",
+   "questions": [
+    {
+     "id": "r.g10.shared.p11.q1",
+     "skill": "reading.g10.m3.s1",
+     "difficulty": 10,
+     "choices": [
+      {
+       "text": "He mentions that the transit board votes on Thursday.",
+       "textEs": "Menciona que la junta de transporte vota el jueves.",
+       "correct": false
+      },
+      {
+       "text": "He mentions that he has driven a bus for fourteen years.",
+       "textEs": "Menciona que ha manejado un autobús por catorce años.",
+       "correct": true
+      },
+      {
+       "text": "He mentions that three hundred people are walking home.",
+       "textEs": "Menciona que trescientas personas caminan a casa.",
+       "correct": false
+      },
+      {
+       "text": "He mentions that the noon bus also loses some money.",
+       "textEs": "Menciona que el autobús del mediodía también pierde dinero.",
+       "correct": false
+      }
+     ],
+     "question": "How does the writer build trust in his own knowledge?",
+     "questionEs": "¿Cómo genera el autor confianza en lo que sabe?",
+     "why": "His experience is a reason to believe his description of the bus and its riders.",
+     "whyEs": "Su experiencia es una razón para creer lo que describe."
+    },
+    {
+     "id": "r.g10.shared.p11.q2",
+     "skill": "reading.g10.m3.s2",
+     "difficulty": 10,
+     "choices": [
+      {
+       "text": "It makes the bus sound more comfortable than the riders deserve.",
+       "textEs": "Hace que el autobús suene más cómodo de lo que merecen.",
+       "correct": false
+      },
+      {
+       "text": "It makes the reader doubt that the writer has ever been aboard.",
+       "textEs": "Hace que el lector dude de que el autor haya subido.",
+       "correct": false
+      },
+      {
+       "text": "It makes the board's position seem more generous than before.",
+       "textEs": "Hace que la postura de la junta parezca más generosa.",
+       "correct": false
+      },
+      {
+       "text": "It makes the word \"luxury\" seem absurd, one plain detail at a time.",
+       "textEs": "Hace que la palabra \"luxury\" parezca absurda, un detalle sencillo a la vez.",
+       "correct": true
+      }
+     ],
+     "question": "What effect does the repeated \"It has\" create in the second paragraph?",
+     "questionEs": "¿Qué efecto crea la repetición de \"It has\" en el segundo párrafo?",
+     "why": "A half-working heater and hard seats are the opposite of what \"luxury\" suggests.",
+     "whyEs": "Una calefacción a medias y asientos duros son lo contrario de un lujo."
+    },
+    {
+     "id": "r.g10.shared.p11.q3",
+     "skill": "reading.g10.m3.s3",
+     "difficulty": 10.3,
+     "choices": [
+      {
+       "text": "Readers who dislike insults will decide that the bus costs too much.",
+       "textEs": "Los lectores que rechazan insultos decidirán que el autobús es caro.",
+       "correct": false
+      },
+      {
+       "text": "Readers who worry about taxes can listen without feeling attacked.",
+       "textEs": "Los lectores preocupados por los impuestos pueden escuchar sin sentirse atacados.",
+       "correct": true
+      },
+      {
+       "text": "Readers who know the members will vote for them on Thursday night.",
+       "textEs": "Los lectores que conocen a los miembros votarán por ellos el jueves.",
+       "correct": false
+      },
+      {
+       "text": "Readers who take the bus will learn that he agrees with the board.",
+       "textEs": "Los lectores que usan el autobús sabrán que apoya a la junta.",
+       "correct": false
+      }
+     ],
+     "question": "Why does it help the argument when the writer criticizes people on his own side?",
+     "questionEs": "¿Por qué ayuda al argumento que el autor critique a personas de su propio lado?",
+     "why": "He calls their worry reasonable, which makes doubtful readers more willing to hear him.",
+     "whyEs": "Llama razonable su preocupación, y así los que dudan lo oyen mejor."
+    }
+   ]
+  },
+  {
+   "id": "r.g10.shared.p12",
+   "grade": 10,
+   "audience": "shared",
+   "title": "Two Reports on the Four-Day Week",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Report 1. From the office manager\nDuring the spring, when our company closed on Fridays while keeping every salary the same, I was asked to measure what happened. The number of orders that we completed each week barely changed, falling from an average of 212 to an average of 209, while the number of sick days dropped by almost a third. Not one person resigned, whereas in the previous spring we had lost four experienced employees, each of whom costs us roughly nine thousand dollars to replace. Judging by these figures, and by an electric bill that was noticeably lower as well, I recommend that we continue the arrangement.\nReport 2. From the head of customer service\nI should like to describe the same spring as it appeared from the telephones, because our customers, unlike ourselves, do not close on Fridays. They called, reached a recording, and called again on Monday, which became so crowded that the average wait grew from two minutes to eleven, and complaints doubled between March and May. My own staff enjoyed the long weekends, which I would not willingly take away from them, but several people told me privately that they had begun to dread Mondays. I do not believe that the shorter week has failed. I believe, rather, that we have only moved Friday's work to a day that was already full, and that nobody upstairs was in a position to notice, since an order that is completed late is still counted as completed.",
+   "questions": [
+    {
+     "id": "r.g10.shared.p12.q1",
+     "skill": "reading.g10.m4.s1",
+     "difficulty": 10.3,
+     "choices": [
+      {
+       "text": "It shows that the count of orders hides how late some of them were.",
+       "textEs": "Muestra que la cuenta de pedidos oculta lo tarde que salieron algunos.",
+       "correct": true
+      },
+      {
+       "text": "It shows that most of the orders were placed on Friday mornings.",
+       "textEs": "Muestra que casi todos los pedidos se hacían los viernes.",
+       "correct": false
+      },
+      {
+       "text": "It shows that customers ordered less because prices were higher.",
+       "textEs": "Muestra que los clientes pidieron menos por los precios.",
+       "correct": false
+      },
+      {
+       "text": "It shows that the office manager recorded the number incorrectly.",
+       "textEs": "Muestra que la gerente anotó mal el número.",
+       "correct": false
+      }
+     ],
+     "question": "How does Report 2 help the reader understand the order figures in Report 1?",
+     "questionEs": "¿Cómo ayuda el Informe 2 a entender las cifras de pedidos del Informe 1?",
+     "why": "Report 2 explains that a late order \"is still counted as completed.\"",
+     "whyEs": "El Informe 2 explica que un pedido tardío igual se cuenta como completo."
+    },
+    {
+     "id": "r.g10.shared.p12.q2",
+     "skill": "reading.g10.m4.s2",
+     "difficulty": 10,
+     "choices": [
+      {
+       "text": "One looks at higher salaries, and the other at lower ones.",
+       "textEs": "Una mira salarios más altos; la otra, más bajos.",
+       "correct": false
+      },
+      {
+       "text": "One looks at savings and output, and the other at service.",
+       "textEs": "Una mira ahorros y producción; la otra, el servicio.",
+       "correct": true
+      },
+      {
+       "text": "One looks at angry workers, and the other at happy ones.",
+       "textEs": "Una mira a trabajadores enojados; la otra, a contentos.",
+       "correct": false
+      },
+      {
+       "text": "One looks at the past year, and the other at the future.",
+       "textEs": "Una mira el año pasado; la otra, el futuro.",
+       "correct": false
+      }
+     ],
+     "question": "Which statement best describes the difference in what the writers emphasize?",
+     "questionEs": "¿Qué oración describe mejor la diferencia en lo que destacan los autores?",
+     "why": "The first counts orders, sick days and costs; the second counts waiting time and complaints.",
+     "whyEs": "La primera cuenta pedidos, ausencias y costos; la segunda, espera y quejas."
+    },
+    {
+     "id": "r.g10.shared.p12.q3",
+     "skill": "reading.g10.m4.s3",
+     "difficulty": 10.3,
+     "choices": [
+      {
+       "text": "Keep the shorter week, but have a few people take turns on Fridays.",
+       "textEs": "Mantener la semana corta, pero con turnos de pocas personas los viernes.",
+       "correct": true
+      },
+      {
+       "text": "Close on Mondays instead, because fewer people call on that day.",
+       "textEs": "Cerrar los lunes, porque ese día llaman menos personas.",
+       "correct": false
+      },
+      {
+       "text": "Return to five days, because the number of orders fell sharply.",
+       "textEs": "Volver a cinco días, porque los pedidos bajaron mucho.",
+       "correct": false
+      },
+      {
+       "text": "Keep the shorter week as it is, because the customers prefer it.",
+       "textEs": "Mantener la semana corta igual, porque los clientes la prefieren.",
+       "correct": false
+      }
+     ],
+     "question": "Which plan is best supported by the two reports together?",
+     "questionEs": "¿Qué plan apoyan mejor los dos informes juntos?",
+     "why": "It keeps the gains in Report 1 and deals with the unanswered Friday calls in Report 2.",
+     "whyEs": "Conserva las ventajas del Informe 1 y atiende las llamadas del viernes del Informe 2."
+    }
+   ]
+  }
+ ]
+}

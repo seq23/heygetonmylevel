@@ -1,0 +1,2503 @@
+{
+ "spanishStatus": "needs a fluent reader before release",
+ "difficultyNote": "Question difficulty is an author estimate. Passage readability is an estimate from the Flesch-Kincaid grade formula (see check.mjs). Neither has been tried with learners.",
+ "grade": 2,
+ "passages": [
+  {
+   "id": "r.g02.adult.p01",
+   "grade": 2,
+   "audience": "adult",
+   "title": "Clean Hands",
+   "kind": "info",
+   "source": "CDC handwashing guidance: scrub with soap for about 20 seconds",
+   "text": "Washing your hands is a safe way to stop germs from spreading. Wet your hands with clean water and add soap. Rub the backs, the palms and under the nails. Keep scrubbing for about twenty seconds. Then rinse and dry them with a clean towel. Do this before you cook and after you use the restroom. A handwashing sign by the sink can help people remember.",
+   "questions": [
+    {
+     "id": "r.g02.adult.p01.q1",
+     "skill": "reading.g02.m1.s1",
+     "difficulty": 1.7,
+     "choices": [
+      {
+       "text": "sale",
+       "textEs": "sale (rebaja)",
+       "correct": false
+      },
+      {
+       "text": "save",
+       "textEs": "save (ahorrar)",
+       "correct": false
+      },
+      {
+       "text": "safe",
+       "textEs": "safe (segura)",
+       "correct": true
+      },
+      {
+       "text": "same",
+       "textEs": "same (igual)",
+       "correct": false
+      }
+     ],
+     "question": "Which silent e word fits? \"Washing your hands is a ___ way to stop germs.\"",
+     "questionEs": "¿Qué palabra con e muda completa la primera oración?",
+     "why": "The first sentence calls washing a safe way to stop germs.",
+     "whyEs": "La primera oración dice que lavarse es una manera segura."
+    },
+    {
+     "id": "r.g02.adult.p01.q2",
+     "skill": "reading.g02.m2.s1",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "nightstand",
+       "textEs": "nightstand (mesa de noche)",
+       "correct": false
+      },
+      {
+       "text": "handwashing",
+       "textEs": "handwashing (lavado de manos)",
+       "correct": true
+      },
+      {
+       "text": "doorstop",
+       "textEs": "doorstop (tope de puerta)",
+       "correct": false
+      },
+      {
+       "text": "toothpaste",
+       "textEs": "toothpaste (pasta dental)",
+       "correct": false
+      }
+     ],
+     "question": "Which two-word word in the text names a kind of sign?",
+     "questionEs": "¿Qué palabra de dos partes en el texto nombra un tipo de letrero?",
+     "why": "Hand and washing join to make handwashing.",
+     "whyEs": "Hand y washing forman handwashing."
+    },
+    {
+     "id": "r.g02.adult.p01.q3",
+     "skill": "reading.g02.m3.s1",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "How soap is made in shops",
+       "textEs": "Cómo se hace el jabón",
+       "correct": false
+      },
+      {
+       "text": "How to wash your hands well",
+       "textEs": "Cómo lavarse bien las manos",
+       "correct": true
+      },
+      {
+       "text": "How to cook a safe dinner",
+       "textEs": "Cómo cocinar una cena segura",
+       "correct": false
+      },
+      {
+       "text": "How to fold clean towels",
+       "textEs": "Cómo doblar toallas limpias",
+       "correct": false
+      }
+     ],
+     "question": "What is this text mostly about?",
+     "questionEs": "¿De qué trata sobre todo este texto?",
+     "why": "Almost every sentence is a step for washing hands.",
+     "whyEs": "Casi cada oración es un paso para lavarse las manos."
+    }
+   ]
+  },
+  {
+   "id": "r.g02.adult.p02",
+   "grade": 2,
+   "audience": "adult",
+   "title": "The Late Rent",
+   "kind": "story",
+   "source": "made up",
+   "text": "Marcus saw that the rent was due on Friday. His pay would not come until Monday. He felt his stomach drop. Then he took a breath and called the landlord. He explained the dates and asked for three more days. She agreed and asked him to put it in writing. Marcus sent a short note that night and paid on Monday morning.",
+   "questions": [
+    {
+     "id": "r.g02.adult.p02.q1",
+     "skill": "reading.g02.m4.s1",
+     "difficulty": 1.7,
+     "choices": [
+      {
+       "text": "He explains and asks for time",
+       "textEs": "Explica y pide más tiempo",
+       "correct": true
+      },
+      {
+       "text": "He sees when rent is due",
+       "textEs": "Ve cuándo vence la renta",
+       "correct": false
+      },
+      {
+       "text": "He pays the rent in full",
+       "textEs": "Paga toda la renta",
+       "correct": false
+      },
+      {
+       "text": "He sends her a short note",
+       "textEs": "Le envía una nota corta",
+       "correct": false
+      }
+     ],
+     "question": "What happens right after Marcus calls the landlord?",
+     "questionEs": "¿Qué pasa justo después de que Marcus llama?",
+     "why": "The story says he explained the dates and asked for three more days.",
+     "whyEs": "El cuento dice que explicó las fechas y pidió tres días más."
+    },
+    {
+     "id": "r.g02.adult.p02.q2",
+     "skill": "reading.g02.m1.s2",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "breath",
+       "textEs": "breath (aliento)",
+       "correct": false
+      },
+      {
+       "text": "agreed",
+       "textEs": "agreed (aceptó)",
+       "correct": false
+      },
+      {
+       "text": "explained",
+       "textEs": "explained (explicó)",
+       "correct": true
+      },
+      {
+       "text": "paid",
+       "textEs": "paid (pagó)",
+       "correct": false
+      }
+     ],
+     "question": "Find the word with the vowel team \"ai.\" It tells what Marcus did about the dates.",
+     "questionEs": "Busca la palabra con \"ai\" que dice qué hizo con las fechas.",
+     "why": "He explained the dates to the landlord.",
+     "whyEs": "Le explicó las fechas a la dueña."
+    },
+    {
+     "id": "r.g02.adult.p02.q3",
+     "skill": "reading.g02.m2.s2",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "mail + man",
+       "textEs": "mail + man (cartero)",
+       "correct": false
+      },
+      {
+       "text": "land + lord",
+       "textEs": "land + lord (arrendador)",
+       "correct": true
+      },
+      {
+       "text": "door + man",
+       "textEs": "door + man (portero)",
+       "correct": false
+      },
+      {
+       "text": "fire + man",
+       "textEs": "fire + man (bombero)",
+       "correct": false
+      }
+     ],
+     "question": "Which shows the two parts of the word for the person Marcus called?",
+     "questionEs": "¿Cuáles son las dos partes de la palabra de la persona a quien llamó?",
+     "why": "He called the landlord, the owner of the place he rents.",
+     "whyEs": "Llamó al \"landlord\", quien le alquila."
+    }
+   ]
+  },
+  {
+   "id": "r.g02.adult.p03",
+   "grade": 2,
+   "audience": "adult",
+   "title": "The Wrong Box",
+   "kind": "story",
+   "source": "made up",
+   "text": "A box sat at Dana's door. She cut the tape and found a pair of work boots. She had not ordered boots. The label showed a name she did not know and a flat number one floor up. Dana taped the box shut. After her shift, she carried it upstairs. A tired man opened the door and grinned. He had been waiting all week for those boots.",
+   "questions": [
+    {
+     "id": "r.g02.adult.p03.q1",
+     "skill": "reading.g02.m3.s2",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "The mail is late every week",
+       "textEs": "El correo llega tarde cada semana",
+       "correct": false
+      },
+      {
+       "text": "Dana buys boots for her job",
+       "textEs": "Dana compra botas para su trabajo",
+       "correct": false
+      },
+      {
+       "text": "Dana gets a box to its owner",
+       "textEs": "Dana lleva una caja a su dueño",
+       "correct": true
+      },
+      {
+       "text": "A man moves to a new flat",
+       "textEs": "Un hombre se muda de apartamento",
+       "correct": false
+      }
+     ],
+     "question": "Which sentence tells the main idea?",
+     "questionEs": "¿Qué oración dice la idea principal?",
+     "why": "The whole story is about a box that came to the wrong door.",
+     "whyEs": "Todo el cuento trata de una caja que llegó a la puerta equivocada."
+    },
+    {
+     "id": "r.g02.adult.p03.q2",
+     "skill": "reading.g02.m4.s2",
+     "difficulty": 1.7,
+     "choices": [
+      {
+       "text": "The tape will not come off",
+       "textEs": "La cinta no se despega",
+       "correct": false
+      },
+      {
+       "text": "The boots are the wrong size",
+       "textEs": "Las botas son de otra talla",
+       "correct": false
+      },
+      {
+       "text": "The box came to the wrong flat",
+       "textEs": "La caja llegó al apartamento equivocado",
+       "correct": true
+      },
+      {
+       "text": "The man is not at home",
+       "textEs": "El hombre no está en casa",
+       "correct": false
+      }
+     ],
+     "question": "What is the problem in this story?",
+     "questionEs": "¿Cuál es el problema?",
+     "why": "The label had a name Dana did not know and a different flat number.",
+     "whyEs": "La etiqueta tenía un nombre desconocido y otro número."
+    },
+    {
+     "id": "r.g02.adult.p03.q3",
+     "skill": "reading.g02.m1.s3",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "floor",
+       "textEs": "floor (piso)",
+       "correct": true
+      },
+      {
+       "text": "storm",
+       "textEs": "storm (tormenta)",
+       "correct": false
+      },
+      {
+       "text": "corner",
+       "textEs": "corner (esquina)",
+       "correct": false
+      },
+      {
+       "text": "porch",
+       "textEs": "porch (porche)",
+       "correct": false
+      }
+     ],
+     "question": "Find the word with \"or.\" The flat on the label was one ___ up.",
+     "questionEs": "Busca la palabra con \"or\": el apartamento estaba un ___ más arriba.",
+     "why": "The label showed a flat number one floor up.",
+     "whyEs": "La etiqueta mostraba un número un piso más arriba."
+    }
+   ]
+  },
+  {
+   "id": "r.g02.adult.p04",
+   "grade": 2,
+   "audience": "adult",
+   "title": "The Stalled Car",
+   "kind": "story",
+   "source": "made up",
+   "text": "Ines turned the key, and her car just clicked. The clock said 7:40, and her class began at 8:15. She looked under the hood but saw nothing strange. Her neighbor walked over holding two thick cables. He had learned to jump a battery from his dad. He clamped the cables on, and the engine roared. Ines thanked him and drove straight to class.",
+   "questions": [
+    {
+     "id": "r.g02.adult.p04.q1",
+     "skill": "reading.g02.m2.s3",
+     "difficulty": 1.7,
+     "choices": [
+      {
+       "text": "beeped",
+       "textEs": "beeped (sonó)",
+       "correct": false
+      },
+      {
+       "text": "clicked",
+       "textEs": "clicked (hizo clic)",
+       "correct": true
+      },
+      {
+       "text": "smoked",
+       "textEs": "smoked (echó humo)",
+       "correct": false
+      },
+      {
+       "text": "honked",
+       "textEs": "honked (pitó)",
+       "correct": false
+      }
+     ],
+     "question": "Which -ed word tells what the car did when Ines turned the key?",
+     "questionEs": "¿Qué palabra con -ed dice qué hizo el auto?",
+     "why": "The first sentence says her car just clicked.",
+     "whyEs": "La primera oración dice que el auto solo hizo clic."
+    },
+    {
+     "id": "r.g02.adult.p04.q2",
+     "skill": "reading.g02.m3.s3",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "She looked under the hood",
+       "textEs": "Miró debajo del capó",
+       "correct": false
+      },
+      {
+       "text": "Her neighbor held two thick cables",
+       "textEs": "El vecino traía dos cables gruesos",
+       "correct": false
+      },
+      {
+       "text": "It was 7:40 and class began at 8:15",
+       "textEs": "Eran las 7:40 y la clase empezaba a las 8:15",
+       "correct": true
+      },
+      {
+       "text": "The engine roared when it started",
+       "textEs": "El motor rugió al arrancar",
+       "correct": false
+      }
+     ],
+     "question": "Which detail shows Ines was short on time?",
+     "questionEs": "¿Qué detalle muestra que a Ines le faltaba tiempo?",
+     "why": "Only 35 minutes were left before class.",
+     "whyEs": "Solo quedaban 35 minutos para la clase."
+    },
+    {
+     "id": "r.g02.adult.p04.q3",
+     "skill": "reading.g02.m4.s3",
+     "difficulty": 2.3,
+     "choices": [
+      {
+       "text": "Her dad drives over to help",
+       "textEs": "Su papá viene a ayudar",
+       "correct": false
+      },
+      {
+       "text": "Ines takes the bus to class",
+       "textEs": "Ines toma el autobús",
+       "correct": false
+      },
+      {
+       "text": "She waits and tries the key",
+       "textEs": "Espera y prueba la llave",
+       "correct": false
+      },
+      {
+       "text": "A neighbor jumps the battery",
+       "textEs": "Un vecino le pasa corriente",
+       "correct": true
+      }
+     ],
+     "question": "How is the problem solved?",
+     "questionEs": "¿Cómo se resuelve el problema?",
+     "why": "He clamped on the cables and the engine started.",
+     "whyEs": "Puso los cables y el motor arrancó."
+    }
+   ]
+  },
+  {
+   "id": "r.g02.adult.p05",
+   "grade": 2,
+   "audience": "adult",
+   "title": "Why Dough Rises",
+   "kind": "info",
+   "source": "yeast ferments sugars and releases carbon dioxide gas that makes dough rise",
+   "text": "Bread dough is made with flour, water, salt and often yeast. Yeast is a tiny living thing. It feeds on sugars in the dough. As it feeds, it gives off a gas. The dough is stretchy, so it traps the gas in little bubbles. That makes the dough swell and rise in the breadpan. A warm spot speeds things up, but very high heat kills the yeast.",
+   "questions": [
+    {
+     "id": "r.g02.adult.p05.q1",
+     "skill": "reading.g02.m1.s1",
+     "difficulty": 1.7,
+     "choices": [
+      {
+       "text": "rule",
+       "textEs": "rule (regla)",
+       "correct": false
+      },
+      {
+       "text": "rope",
+       "textEs": "rope (soga)",
+       "correct": false
+      },
+      {
+       "text": "rise",
+       "textEs": "rise (subir)",
+       "correct": true
+      },
+      {
+       "text": "ride",
+       "textEs": "ride (paseo)",
+       "correct": false
+      }
+     ],
+     "question": "Which silent e word fits? \"That makes the dough swell and ___.\"",
+     "questionEs": "¿Qué palabra con e muda completa esa oración del texto?",
+     "why": "The text says the dough swells and rises in the pan.",
+     "whyEs": "El texto dice que la masa se hincha y sube."
+    },
+    {
+     "id": "r.g02.adult.p05.q2",
+     "skill": "reading.g02.m2.s1",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "dishpan",
+       "textEs": "dishpan (palangana)",
+       "correct": false
+      },
+      {
+       "text": "dustpan",
+       "textEs": "dustpan (recogedor)",
+       "correct": false
+      },
+      {
+       "text": "saucepan",
+       "textEs": "saucepan (cacerola)",
+       "correct": false
+      },
+      {
+       "text": "breadpan",
+       "textEs": "breadpan (molde de pan)",
+       "correct": true
+      }
+     ],
+     "question": "Which word made of two words is in the text?",
+     "questionEs": "¿Qué palabra de dos partes está en el texto?",
+     "why": "Bread plus pan makes breadpan, where the dough rises.",
+     "whyEs": "Bread más pan forma breadpan, donde sube la masa."
+    },
+    {
+     "id": "r.g02.adult.p05.q3",
+     "skill": "reading.g02.m3.s1",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "Why bread dough gets bigger",
+       "textEs": "Por qué crece la masa",
+       "correct": true
+      },
+      {
+       "text": "How to slice a warm loaf",
+       "textEs": "Cómo rebanar un pan caliente",
+       "correct": false
+      },
+      {
+       "text": "How flour is made from wheat",
+       "textEs": "Cómo se hace la harina",
+       "correct": false
+      },
+      {
+       "text": "Why bread goes stale",
+       "textEs": "Por qué el pan se pone duro",
+       "correct": false
+      }
+     ],
+     "question": "What is this text mostly about?",
+     "questionEs": "¿De qué trata sobre todo este texto?",
+     "why": "The text explains how yeast gas makes the dough rise.",
+     "whyEs": "El texto explica que el gas de la levadura hace subir la masa."
+    }
+   ]
+  },
+  {
+   "id": "r.g02.adult.p06",
+   "grade": 2,
+   "audience": "adult",
+   "title": "The Job Board",
+   "kind": "story",
+   "source": "made up",
+   "text": "Wes stopped by the job board at the grocery store. First, he read each card. Next, he copied the number from one that said \"painter wanted.\" That evening, he called and left a clear message. Two days later, a woman named Ruth called back. Last, they set a time to meet at the house. Wes washed his best work shirt the night before.",
+   "questions": [
+    {
+     "id": "r.g02.adult.p06.q1",
+     "skill": "reading.g02.m4.s1",
+     "difficulty": 1.7,
+     "choices": [
+      {
+       "text": "Copies down a number",
+       "textEs": "Copia un número",
+       "correct": true
+      },
+      {
+       "text": "Washes his work shirt",
+       "textEs": "Lava su camisa",
+       "correct": false
+      },
+      {
+       "text": "Meets Ruth at the house",
+       "textEs": "Se reúne con Ruth",
+       "correct": false
+      },
+      {
+       "text": "Leaves a voice message",
+       "textEs": "Deja un mensaje",
+       "correct": false
+      }
+     ],
+     "question": "What does Wes do right after reading the cards?",
+     "questionEs": "¿Qué hace Wes justo después de leer las tarjetas?",
+     "why": "The story says, \"Next, he copied the number.\"",
+     "whyEs": "El cuento dice que luego copió el número."
+    },
+    {
+     "id": "r.g02.adult.p06.q2",
+     "skill": "reading.g02.m1.s2",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "clear",
+       "textEs": "clear (claro)",
+       "correct": true
+      },
+      {
+       "text": "short",
+       "textEs": "short (corto)",
+       "correct": false
+      },
+      {
+       "text": "quick",
+       "textEs": "quick (rápido)",
+       "correct": false
+      },
+      {
+       "text": "sweet",
+       "textEs": "sweet (dulce)",
+       "correct": false
+      }
+     ],
+     "question": "Find the word with \"ea\" that tells what kind of message Wes left.",
+     "questionEs": "Busca la palabra con \"ea\" que dice cómo fue su mensaje.",
+     "why": "The story says he left a clear message.",
+     "whyEs": "El cuento dice que dejó un mensaje claro."
+    },
+    {
+     "id": "r.g02.adult.p06.q3",
+     "skill": "reading.g02.m2.s2",
+     "difficulty": 2.3,
+     "choices": [
+      {
+       "text": "bak + er",
+       "textEs": "bak + er (panadero)",
+       "correct": false
+      },
+      {
+       "text": "plumb + er",
+       "textEs": "plumb + er (plomero)",
+       "correct": false
+      },
+      {
+       "text": "driv + er",
+       "textEs": "driv + er (chofer)",
+       "correct": false
+      },
+      {
+       "text": "paint + er",
+       "textEs": "paint + er (pintor)",
+       "correct": true
+      }
+     ],
+     "question": "Which shows the two parts of the word for the job he wants to do?",
+     "questionEs": "¿Cuáles son las dos partes de la palabra del trabajo que quiere?",
+     "why": "The card said \"painter wanted.\" A painter is one who paints.",
+     "whyEs": "La tarjeta pedía un pintor: quien pinta."
+    }
+   ]
+  },
+  {
+   "id": "r.g02.adult.p07",
+   "grade": 2,
+   "audience": "adult",
+   "title": "The Night Class",
+   "kind": "story",
+   "source": "made up",
+   "text": "Nadia had not been in a classroom for twenty years. She stood by the door and nearly went home. A man about her age held the door for her. \"First night?\" he asked. \"Me too.\" They sat side by side in the back row. The teacher gave each person a folder and a pen. By the break, Nadia had asked two questions out loud.",
+   "questions": [
+    {
+     "id": "r.g02.adult.p07.q1",
+     "skill": "reading.g02.m3.s2",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "Two old friends meet again at night",
+       "textEs": "Dos viejos amigos se reencuentran",
+       "correct": false
+      },
+      {
+       "text": "A teacher hands out folders and pens",
+       "textEs": "Un maestro reparte carpetas y bolígrafos",
+       "correct": false
+      },
+      {
+       "text": "Nadia finds courage to stay in class",
+       "textEs": "Nadia se anima a quedarse en clase",
+       "correct": true
+      },
+      {
+       "text": "Nadia learns to teach a night class",
+       "textEs": "Nadia aprende a dar clases",
+       "correct": false
+      }
+     ],
+     "question": "Which sentence tells the main idea?",
+     "questionEs": "¿Qué oración dice la idea principal?",
+     "why": "She nearly goes home, but by the break she is asking questions.",
+     "whyEs": "Casi se va, pero en el descanso ya hace preguntas."
+    },
+    {
+     "id": "r.g02.adult.p07.q2",
+     "skill": "reading.g02.m4.s2",
+     "difficulty": 1.7,
+     "choices": [
+      {
+       "text": "She does not have a pen",
+       "textEs": "No tiene bolígrafo",
+       "correct": false
+      },
+      {
+       "text": "She is nervous about going in",
+       "textEs": "Le da nervios entrar",
+       "correct": true
+      },
+      {
+       "text": "She cannot find the building",
+       "textEs": "No encuentra el edificio",
+       "correct": false
+      },
+      {
+       "text": "She arrives after class ends",
+       "textEs": "Llega cuando termina la clase",
+       "correct": false
+      }
+     ],
+     "question": "What is Nadia's problem at the start?",
+     "questionEs": "¿Cuál es el problema de Nadia al principio?",
+     "why": "She stood by the door and nearly went home.",
+     "whyEs": "Se quedó en la puerta y casi se fue."
+    },
+    {
+     "id": "r.g02.adult.p07.q3",
+     "skill": "reading.g02.m1.s3",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "folder",
+       "textEs": "folder (carpeta)",
+       "correct": true
+      },
+      {
+       "text": "paper",
+       "textEs": "paper (papel)",
+       "correct": false
+      },
+      {
+       "text": "marker",
+       "textEs": "marker (marcador)",
+       "correct": false
+      },
+      {
+       "text": "poster",
+       "textEs": "poster (cartel)",
+       "correct": false
+      }
+     ],
+     "question": "Find the word with \"er\" that names what the teacher gave out with a pen.",
+     "questionEs": "Busca la palabra con \"er\" que nombra lo que repartió el maestro junto con un bolígrafo.",
+     "why": "The teacher gave each person a folder and a pen.",
+     "whyEs": "El maestro dio a cada uno una carpeta y un bolígrafo."
+    }
+   ]
+  },
+  {
+   "id": "r.g02.adult.p08",
+   "grade": 2,
+   "audience": "adult",
+   "title": "The Stuck Zipper",
+   "kind": "story",
+   "source": "made up",
+   "text": "Omari's winter coat zipper would not move past his chest. He tugged it hard, and it got worse. A new coat cost too much this month. His wife told him an old trick. She rubbed a pencil tip along the metal teeth. The soft lead made them slide better. Then he pulled the tab gently down and back up. The coat closed all the way.",
+   "questions": [
+    {
+     "id": "r.g02.adult.p08.q1",
+     "skill": "reading.g02.m2.s3",
+     "difficulty": 1.7,
+     "choices": [
+      {
+       "text": "oiled",
+       "textEs": "oiled (aceitó)",
+       "correct": false
+      },
+      {
+       "text": "stitched",
+       "textEs": "stitched (cosió)",
+       "correct": false
+      },
+      {
+       "text": "patched",
+       "textEs": "patched (parchó)",
+       "correct": false
+      },
+      {
+       "text": "tugged",
+       "textEs": "tugged (jaló)",
+       "correct": true
+      }
+     ],
+     "question": "Which -ed word tells what Omari did to the zipper at first?",
+     "questionEs": "¿Qué palabra con -ed dice qué hizo Omari primero?",
+     "why": "The story says, \"He tugged it hard.\"",
+     "whyEs": "El cuento dice que lo jaló fuerte."
+    },
+    {
+     "id": "r.g02.adult.p08.q2",
+     "skill": "reading.g02.m3.s3",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "His wife knew a trick",
+       "textEs": "Su esposa sabía un truco",
+       "correct": false
+      },
+      {
+       "text": "A new coat cost too much",
+       "textEs": "Un abrigo nuevo costaba mucho",
+       "correct": true
+      },
+      {
+       "text": "His coat was for winter",
+       "textEs": "Su abrigo era de invierno",
+       "correct": false
+      },
+      {
+       "text": "The zipper teeth were metal",
+       "textEs": "Los dientes eran de metal",
+       "correct": false
+      }
+     ],
+     "question": "Which detail shows why he wants to fix it and not replace it?",
+     "questionEs": "¿Qué detalle muestra por qué quiere arreglarlo y no cambiarlo?",
+     "why": "The story says a new coat cost too much this month.",
+     "whyEs": "El cuento dice que este mes un abrigo nuevo costaba demasiado."
+    },
+    {
+     "id": "r.g02.adult.p08.q3",
+     "skill": "reading.g02.m4.s3",
+     "difficulty": 2.3,
+     "choices": [
+      {
+       "text": "Pencil lead helps the teeth slide",
+       "textEs": "El grafito del lápiz hace que corran",
+       "correct": true
+      },
+      {
+       "text": "They buy a coat on sale",
+       "textEs": "Compran un abrigo en oferta",
+       "correct": false
+      },
+      {
+       "text": "He tugs harder until it moves",
+       "textEs": "Jala más fuerte hasta que se mueve",
+       "correct": false
+      },
+      {
+       "text": "A tailor sews in a new zipper",
+       "textEs": "Un sastre pone un cierre nuevo",
+       "correct": false
+      }
+     ],
+     "question": "How is the problem solved?",
+     "questionEs": "¿Cómo se resuelve el problema?",
+     "why": "She rubs a pencil on the teeth, then he pulls gently.",
+     "whyEs": "Ella pasa un lápiz por los dientes y él jala con suavidad."
+    }
+   ]
+  },
+  {
+   "id": "r.g02.adult.p09",
+   "grade": 2,
+   "audience": "adult",
+   "title": "The Smoke Alarm",
+   "kind": "info",
+   "source": "fire safety agencies recommend testing smoke alarms monthly",
+   "text": "A smoke alarm in the hallway can wake you when there is a fire. But it only helps if it works. Once a month, press the test button and hold it until you hear a loud beep. If you hear nothing, put in a new battery and test it again. A short chirp now and then often means the battery is low. Some alarms have a sealed battery, so the whole alarm gets replaced.",
+   "questions": [
+    {
+     "id": "r.g02.adult.p09.q1",
+     "skill": "reading.g02.m1.s1",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "wake",
+       "textEs": "wake (despertar)",
+       "correct": true
+      },
+      {
+       "text": "make",
+       "textEs": "make (hacer)",
+       "correct": false
+      },
+      {
+       "text": "bake",
+       "textEs": "bake (hornear)",
+       "correct": false
+      },
+      {
+       "text": "take",
+       "textEs": "take (llevar)",
+       "correct": false
+      }
+     ],
+     "question": "Which silent e word fits? \"A smoke alarm can ___ you when there is a fire.\"",
+     "questionEs": "¿Qué palabra con e muda completa la primera oración?",
+     "why": "The first sentence says it can wake you.",
+     "whyEs": "La primera oración dice que puede despertarte."
+    },
+    {
+     "id": "r.g02.adult.p09.q2",
+     "skill": "reading.g02.m2.s1",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "mailbox",
+       "textEs": "mailbox (buzón)",
+       "correct": false
+      },
+      {
+       "text": "hallway",
+       "textEs": "hallway (pasillo)",
+       "correct": true
+      },
+      {
+       "text": "driveway",
+       "textEs": "driveway (entrada del auto)",
+       "correct": false
+      },
+      {
+       "text": "sidewalk",
+       "textEs": "sidewalk (acera)",
+       "correct": false
+      }
+     ],
+     "question": "Which word made of two words is in the text?",
+     "questionEs": "¿Qué palabra de dos partes está en el texto?",
+     "why": "Hall plus way makes hallway, where this alarm is.",
+     "whyEs": "Hall más way forma hallway, donde está la alarma."
+    },
+    {
+     "id": "r.g02.adult.p09.q3",
+     "skill": "reading.g02.m3.s1",
+     "difficulty": 1.7,
+     "choices": [
+      {
+       "text": "Putting out a kitchen fire",
+       "textEs": "Apagar un fuego en la cocina",
+       "correct": false
+      },
+      {
+       "text": "Keeping a smoke alarm working",
+       "textEs": "Mantener la alarma de humo funcionando",
+       "correct": true
+      },
+      {
+       "text": "Buying batteries on sale",
+       "textEs": "Comprar pilas en oferta",
+       "correct": false
+      },
+      {
+       "text": "Finding the way outside",
+       "textEs": "Encontrar la salida",
+       "correct": false
+      }
+     ],
+     "question": "What is this text mostly about?",
+     "questionEs": "¿De qué trata sobre todo este texto?",
+     "why": "Each sentence is about testing the alarm or its battery.",
+     "whyEs": "Cada oración trata de probar la alarma o su pila."
+    }
+   ]
+  },
+  {
+   "id": "r.g02.adult.p10",
+   "grade": 2,
+   "audience": "adult",
+   "title": "Saturday Shift",
+   "kind": "story",
+   "source": "made up",
+   "text": "Kofi trained the new cook on a busy Saturday. First, he showed her where the clean pans were stored. Then they chopped onions side by side. Around noon, the orders began to pile up. She mixed up two plates and looked upset. Kofi told her that he had done the same thing on his first day. After the rush, they shared a pot of coffee.",
+   "questions": [
+    {
+     "id": "r.g02.adult.p10.q1",
+     "skill": "reading.g02.m4.s1",
+     "difficulty": 1.7,
+     "choices": [
+      {
+       "text": "Chop onions together",
+       "textEs": "Pican cebollas juntos",
+       "correct": true
+      },
+      {
+       "text": "Share a pot of coffee",
+       "textEs": "Comparten café",
+       "correct": false
+      },
+      {
+       "text": "Mix up two plates",
+       "textEs": "Confunden dos platos",
+       "correct": false
+      },
+      {
+       "text": "Get a pile of orders",
+       "textEs": "Reciben muchos pedidos",
+       "correct": false
+      }
+     ],
+     "question": "What do they do right after he shows her the pans?",
+     "questionEs": "¿Qué hacen justo después de ver las ollas?",
+     "why": "The story says, \"Then they chopped onions side by side.\"",
+     "whyEs": "El cuento dice que después picaron cebollas lado a lado."
+    },
+    {
+     "id": "r.g02.adult.p10.q2",
+     "skill": "reading.g02.m1.s2",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "cheap",
+       "textEs": "cheap (baratas)",
+       "correct": false
+      },
+      {
+       "text": "clean",
+       "textEs": "clean (limpias)",
+       "correct": true
+      },
+      {
+       "text": "heavy",
+       "textEs": "heavy (pesadas)",
+       "correct": false
+      },
+      {
+       "text": "steel",
+       "textEs": "steel (de acero)",
+       "correct": false
+      }
+     ],
+     "question": "Find the word with \"ea\" that tells what kind of pans he showed her.",
+     "questionEs": "Busca la palabra con \"ea\" que dice cómo estaban las ollas.",
+     "why": "He showed her where the clean pans were stored.",
+     "whyEs": "Le mostró dónde se guardaban las ollas limpias."
+    },
+    {
+     "id": "r.g02.adult.p10.q3",
+     "skill": "reading.g02.m2.s2",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "pep + pers",
+       "textEs": "pep + pers (pimientos)",
+       "correct": false
+      },
+      {
+       "text": "gar + lic",
+       "textEs": "gar + lic (ajo)",
+       "correct": false
+      },
+      {
+       "text": "on + ions",
+       "textEs": "on + ions (cebollas)",
+       "correct": true
+      },
+      {
+       "text": "car + rots",
+       "textEs": "car + rots (zanahorias)",
+       "correct": false
+      }
+     ],
+     "question": "Which shows the two parts of what they chopped?",
+     "questionEs": "¿Cuáles son las dos partes de la palabra de lo que picaron?",
+     "why": "They chopped onions.",
+     "whyEs": "Picaron cebollas."
+    }
+   ]
+  },
+  {
+   "id": "r.g02.adult.p11",
+   "grade": 2,
+   "audience": "adult",
+   "title": "The Borrowed Ladder",
+   "kind": "story",
+   "source": "made up",
+   "text": "Hal needed to clean the leaves out of his gutter. He did not own a ladder. He saw one lying in his neighbor's yard. He could have just taken it for an hour. Instead, he knocked and asked. Mrs. Chen said yes and warned him that one rung was loose. She brought out her other ladder. Hal cleaned the gutter and returned it with a jar of jam.",
+   "questions": [
+    {
+     "id": "r.g02.adult.p11.q1",
+     "skill": "reading.g02.m3.s2",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "Asking first helps Hal stay safe",
+       "textEs": "Preguntar primero protege a Hal",
+       "correct": true
+      },
+      {
+       "text": "Leaves fall into gutters often",
+       "textEs": "Las hojas caen en las canaletas",
+       "correct": false
+      },
+      {
+       "text": "Hal buys a ladder of his own",
+       "textEs": "Hal compra su propia escalera",
+       "correct": false
+      },
+      {
+       "text": "Mrs. Chen makes jam to sell",
+       "textEs": "La señora Chen vende mermelada",
+       "correct": false
+      }
+     ],
+     "question": "Which sentence tells the main idea?",
+     "questionEs": "¿Qué oración dice la idea principal?",
+     "why": "Because he asked, he learned about the loose rung and got a better ladder.",
+     "whyEs": "Como preguntó, supo del peldaño flojo y obtuvo otra escalera."
+    },
+    {
+     "id": "r.g02.adult.p11.q2",
+     "skill": "reading.g02.m4.s2",
+     "difficulty": 1.7,
+     "choices": [
+      {
+       "text": "His neighbor will not speak",
+       "textEs": "Su vecina no le habla",
+       "correct": false
+      },
+      {
+       "text": "He is afraid of the leaves",
+       "textEs": "Le dan miedo las hojas",
+       "correct": false
+      },
+      {
+       "text": "His gutter has a large hole",
+       "textEs": "Su canaleta tiene un hoyo",
+       "correct": false
+      },
+      {
+       "text": "He has no ladder for the job",
+       "textEs": "No tiene escalera para el trabajo",
+       "correct": true
+      }
+     ],
+     "question": "What is Hal's problem at the start?",
+     "questionEs": "¿Cuál es el problema de Hal al principio?",
+     "why": "He needed to clean the gutter and did not own a ladder.",
+     "whyEs": "Debía limpiar la canaleta y no tenía escalera."
+    },
+    {
+     "id": "r.g02.adult.p11.q3",
+     "skill": "reading.g02.m1.s3",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "yard",
+       "textEs": "yard (patio)",
+       "correct": true
+      },
+      {
+       "text": "car",
+       "textEs": "car (auto)",
+       "correct": false
+      },
+      {
+       "text": "barn",
+       "textEs": "barn (granero)",
+       "correct": false
+      },
+      {
+       "text": "jar",
+       "textEs": "jar (frasco)",
+       "correct": false
+      }
+     ],
+     "question": "Find the word with \"ar\" that names where the ladder was lying.",
+     "questionEs": "Busca la palabra con \"ar\" que nombra dónde estaba la escalera.",
+     "why": "The ladder was lying in the neighbor's yard.",
+     "whyEs": "La escalera estaba en el patio de la vecina."
+    }
+   ]
+  },
+  {
+   "id": "r.g02.adult.p12",
+   "grade": 2,
+   "audience": "adult",
+   "title": "The Work Form",
+   "kind": "story",
+   "source": "made up",
+   "text": "Nadia had to send in a work form by Friday. Her old phone froze each time she opened it. So she walked to the library on her lunch break. A man at the desk showed her a free computer. She typed slowly and checked each box twice. Then she printed a copy to keep. On the way out, she signed up for the Monday computer class.",
+   "questions": [
+    {
+     "id": "r.g02.adult.p12.q1",
+     "skill": "reading.g02.m2.s3",
+     "difficulty": 1.7,
+     "choices": [
+      {
+       "text": "filled",
+       "textEs": "filled (llenó)",
+       "correct": false
+      },
+      {
+       "text": "skipped",
+       "textEs": "skipped (saltó)",
+       "correct": false
+      },
+      {
+       "text": "checked",
+       "textEs": "checked (revisó)",
+       "correct": true
+      },
+      {
+       "text": "crossed",
+       "textEs": "crossed (tachó)",
+       "correct": false
+      }
+     ],
+     "question": "Which -ed word tells what Nadia did with each box?",
+     "questionEs": "¿Qué palabra con -ed dice qué hizo Nadia con cada casilla?",
+     "why": "The story says she checked each box twice.",
+     "whyEs": "El cuento dice que revisó cada casilla dos veces."
+    },
+    {
+     "id": "r.g02.adult.p12.q2",
+     "skill": "reading.g02.m3.s3",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "She printed a copy to keep",
+       "textEs": "Imprimió una copia para guardar",
+       "correct": false
+      },
+      {
+       "text": "A man was at the front desk",
+       "textEs": "Había un hombre en el mostrador",
+       "correct": false
+      },
+      {
+       "text": "The library computer was free",
+       "textEs": "La computadora era gratis",
+       "correct": false
+      },
+      {
+       "text": "She went on her lunch break",
+       "textEs": "Fue en su hora de almuerzo",
+       "correct": true
+      }
+     ],
+     "question": "Which detail shows she did this on a work day?",
+     "questionEs": "¿Qué detalle muestra que lo hizo en un día de trabajo?",
+     "why": "A lunch break is a rest in the middle of work.",
+     "whyEs": "La hora de almuerzo es un descanso en medio del trabajo."
+    },
+    {
+     "id": "r.g02.adult.p12.q3",
+     "skill": "reading.g02.m4.s3",
+     "difficulty": 2.3,
+     "choices": [
+      {
+       "text": "She uses a library computer",
+       "textEs": "Usa una computadora de la biblioteca",
+       "correct": true
+      },
+      {
+       "text": "Her boss gives her more time",
+       "textEs": "Su jefe le da más tiempo",
+       "correct": false
+      },
+      {
+       "text": "A friend mails the form for her",
+       "textEs": "Un amigo envía el formulario por ella",
+       "correct": false
+      },
+      {
+       "text": "She buys a new phone at lunch",
+       "textEs": "Compra un teléfono nuevo al almorzar",
+       "correct": false
+      }
+     ],
+     "question": "How does Nadia get past the problem with her phone?",
+     "questionEs": "¿Cómo supera Nadia el problema con su teléfono?",
+     "why": "Her phone froze, so she did the form at the library.",
+     "whyEs": "El teléfono se trababa, así que hizo el formulario en la biblioteca."
+    }
+   ]
+  },
+  {
+   "id": "r.g02.child.p01",
+   "grade": 2,
+   "audience": "child",
+   "title": "From Egg to Frog",
+   "kind": "info",
+   "source": "frog life cycle, a stable fact found in any basic science text",
+   "text": "Many frogs begin life as tiny eggs in a pond. A tadpole hatches from each egg. It has a long tail and lives in the water. Over time, it grows back legs and then front legs. Its tail gets shorter and shorter. In the end, it is a frog that can hop on land. A big one may be a bullfrog.",
+   "questions": [
+    {
+     "id": "r.g02.child.p01.q1",
+     "skill": "reading.g02.m1.s1",
+     "difficulty": 1.7,
+     "choices": [
+      {
+       "text": "line",
+       "textEs": "line (línea)",
+       "correct": false
+      },
+      {
+       "text": "life",
+       "textEs": "life (vida)",
+       "correct": true
+      },
+      {
+       "text": "like",
+       "textEs": "like (como)",
+       "correct": false
+      },
+      {
+       "text": "lime",
+       "textEs": "lime (lima)",
+       "correct": false
+      }
+     ],
+     "question": "Which silent e word fits? \"Many frogs begin ___ as tiny eggs.\"",
+     "questionEs": "¿Qué palabra con e muda completa la oración del texto?",
+     "why": "The first sentence says frogs begin life as tiny eggs.",
+     "whyEs": "La primera oración dice que las ranas empiezan la vida como huevos."
+    },
+    {
+     "id": "r.g02.child.p01.q2",
+     "skill": "reading.g02.m2.s1",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "bullfrog",
+       "textEs": "bullfrog (rana toro)",
+       "correct": true
+      },
+      {
+       "text": "starfish",
+       "textEs": "starfish (estrella de mar)",
+       "correct": false
+      },
+      {
+       "text": "catfish",
+       "textEs": "catfish (bagre)",
+       "correct": false
+      },
+      {
+       "text": "goldfish",
+       "textEs": "goldfish (pez dorado)",
+       "correct": false
+      }
+     ],
+     "question": "Which word made of two words is in the text?",
+     "questionEs": "¿Qué palabra formada por dos palabras está en el texto?",
+     "why": "Bull and frog make bullfrog, the last word of the text.",
+     "whyEs": "Bull y frog forman bullfrog, la última palabra del texto."
+    },
+    {
+     "id": "r.g02.child.p01.q3",
+     "skill": "reading.g02.m3.s1",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "How a frog grows",
+       "textEs": "Cómo crece una rana",
+       "correct": true
+      },
+      {
+       "text": "Why fish have tails",
+       "textEs": "Por qué los peces tienen cola",
+       "correct": false
+      },
+      {
+       "text": "Where birds lay eggs",
+       "textEs": "Dónde ponen huevos las aves",
+       "correct": false
+      },
+      {
+       "text": "How to clean a pond",
+       "textEs": "Cómo limpiar un estanque",
+       "correct": false
+      }
+     ],
+     "question": "What is this text mostly about?",
+     "questionEs": "¿De qué trata sobre todo este texto?",
+     "why": "Each sentence tells a step from egg to frog.",
+     "whyEs": "Cada oración cuenta un paso del huevo a la rana."
+    }
+   ]
+  },
+  {
+   "id": "r.g02.child.p02",
+   "grade": 2,
+   "audience": "child",
+   "title": "The Sandcastle",
+   "kind": "story",
+   "source": "made up",
+   "text": "Jade and Cole went to the beach. They dug in the wet sand and made a castle with a deep moat. Jade put a white shell on top. Then a big wave rolled in. The moat filled up, and one side of the castle fell. Cole did not cry. \"Let's make it again, higher up,\" he said. So they did.",
+   "questions": [
+    {
+     "id": "r.g02.child.p02.q1",
+     "skill": "reading.g02.m4.s1",
+     "difficulty": 1.7,
+     "choices": [
+      {
+       "text": "They go to the beach",
+       "textEs": "Van a la playa",
+       "correct": false
+      },
+      {
+       "text": "They dig a moat",
+       "textEs": "Cavan un foso",
+       "correct": false
+      },
+      {
+       "text": "A big wave rolls in",
+       "textEs": "Llega una ola grande",
+       "correct": true
+      },
+      {
+       "text": "They build it higher up",
+       "textEs": "Lo construyen más arriba",
+       "correct": false
+      }
+     ],
+     "question": "What happens right after Jade puts on the shell?",
+     "questionEs": "¿Qué pasa justo después de que Jade pone la concha?",
+     "why": "The story says, \"Then a big wave rolled in.\"",
+     "whyEs": "El cuento dice que entonces llegó una ola grande."
+    },
+    {
+     "id": "r.g02.child.p02.q2",
+     "skill": "reading.g02.m1.s2",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "beach",
+       "textEs": "beach (playa)",
+       "correct": true
+      },
+      {
+       "text": "boat",
+       "textEs": "boat (barco)",
+       "correct": false
+      },
+      {
+       "text": "park",
+       "textEs": "park (parque)",
+       "correct": false
+      },
+      {
+       "text": "street",
+       "textEs": "street (calle)",
+       "correct": false
+      }
+     ],
+     "question": "Find the word with the vowel team \"ea.\" Where did they go?",
+     "questionEs": "Busca la palabra con \"ea\". ¿A dónde fueron?",
+     "why": "In \"beach,\" the letters ea say a long e.",
+     "whyEs": "En \"beach\", las letras ea suenan como una i larga."
+    },
+    {
+     "id": "r.g02.child.p02.q3",
+     "skill": "reading.g02.m2.s2",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "castle",
+       "textEs": "castle (castillo)",
+       "correct": false
+      },
+      {
+       "text": "shell",
+       "textEs": "shell (concha)",
+       "correct": false
+      },
+      {
+       "text": "moat",
+       "textEs": "moat (foso)",
+       "correct": false
+      },
+      {
+       "text": "sand",
+       "textEs": "sand (arena)",
+       "correct": true
+      }
+     ],
+     "question": "The word \"sandcastle\" is made of two words. Which part names what they dug in?",
+     "questionEs": "\"Sandcastle\" tiene dos palabras. ¿Qué parte nombra dónde cavaron?",
+     "why": "Sand plus castle makes sandcastle, and they dug in the sand.",
+     "whyEs": "Sand más castle forma sandcastle, y cavaron en la arena."
+    }
+   ]
+  },
+  {
+   "id": "r.g02.child.p03",
+   "grade": 2,
+   "audience": "child",
+   "title": "The Missing Mitten",
+   "kind": "story",
+   "source": "made up",
+   "text": "Nora got to school with just one mitten. Her hand was cold at recess. She checked her coat and her backpack. No luck. Then her friend Ravi had a thought. \"Did you look in your sleeve?\" Nora shook her coat arm. Out fell the green mitten! She put it on and ran to the swings.",
+   "questions": [
+    {
+     "id": "r.g02.child.p03.q1",
+     "skill": "reading.g02.m3.s2",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "Ravi gets a new green coat.",
+       "textEs": "Ravi recibe un abrigo verde nuevo.",
+       "correct": false
+      },
+      {
+       "text": "Recess is too short at school.",
+       "textEs": "El recreo es muy corto.",
+       "correct": false
+      },
+      {
+       "text": "Nora looks for a mitten and finds it.",
+       "textEs": "Nora busca un mitón y lo encuentra.",
+       "correct": true
+      },
+      {
+       "text": "Nora does not like the swings.",
+       "textEs": "A Nora no le gustan los columpios.",
+       "correct": false
+      }
+     ],
+     "question": "Which sentence tells the main idea?",
+     "questionEs": "¿Qué oración dice la idea principal?",
+     "why": "The whole story is about losing and finding the mitten.",
+     "whyEs": "Todo el cuento trata de perder y hallar el mitón."
+    },
+    {
+     "id": "r.g02.child.p03.q2",
+     "skill": "reading.g02.m4.s2",
+     "difficulty": 1.7,
+     "choices": [
+      {
+       "text": "Her backpack is torn",
+       "textEs": "Su mochila está rota",
+       "correct": false
+      },
+      {
+       "text": "Ravi will not help",
+       "textEs": "Ravi no quiere ayudar",
+       "correct": false
+      },
+      {
+       "text": "Recess is called off",
+       "textEs": "Se canceló el recreo",
+       "correct": false
+      },
+      {
+       "text": "One mitten is missing",
+       "textEs": "Le falta un mitón",
+       "correct": true
+      }
+     ],
+     "question": "What is Nora's problem?",
+     "questionEs": "¿Cuál es el problema de Nora?",
+     "why": "She got to school with just one mitten, and her hand was cold.",
+     "whyEs": "Llegó con un solo mitón y tenía la mano fría."
+    },
+    {
+     "id": "r.g02.child.p03.q3",
+     "skill": "reading.g02.m1.s3",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "fell",
+       "textEs": "fell (cayó)",
+       "correct": false
+      },
+      {
+       "text": "arm",
+       "textEs": "arm (brazo)",
+       "correct": true
+      },
+      {
+       "text": "shook",
+       "textEs": "shook (sacudió)",
+       "correct": false
+      },
+      {
+       "text": "green",
+       "textEs": "green (verde)",
+       "correct": false
+      }
+     ],
+     "question": "Find the word where r changes the vowel sound.",
+     "questionEs": "Busca la palabra donde la r cambia el sonido de la vocal.",
+     "why": "In \"arm,\" the r changes how the a sounds.",
+     "whyEs": "En \"arm\", la r cambia el sonido de la a."
+    }
+   ]
+  },
+  {
+   "id": "r.g02.child.p04",
+   "grade": 2,
+   "audience": "child",
+   "title": "The Dry Plant",
+   "kind": "story",
+   "source": "made up",
+   "text": "The class fern looked sad. Its leaves were brown at the tips, and the soil was dry and hard. \"No one gave it water over the break,\" said Mr. Hill. Omar filled a cup at the sink. He poured it in slowly. Then the class made a chart with a name for each day. Now someone checks the fern every morning.",
+   "questions": [
+    {
+     "id": "r.g02.child.p04.q1",
+     "skill": "reading.g02.m2.s3",
+     "difficulty": 1.7,
+     "choices": [
+      {
+       "text": "splashed",
+       "textEs": "splashed (salpicó)",
+       "correct": false
+      },
+      {
+       "text": "boiled",
+       "textEs": "boiled (hirvió)",
+       "correct": false
+      },
+      {
+       "text": "poured",
+       "textEs": "poured (vertió)",
+       "correct": true
+      },
+      {
+       "text": "spilled",
+       "textEs": "spilled (derramó)",
+       "correct": false
+      }
+     ],
+     "question": "Which -ed word tells what Omar did with the water?",
+     "questionEs": "¿Qué palabra terminada en -ed dice qué hizo Omar con el agua?",
+     "why": "The story says, \"He poured it in slowly.\"",
+     "whyEs": "El cuento dice que la vertió despacio."
+    },
+    {
+     "id": "r.g02.child.p04.q2",
+     "skill": "reading.g02.m3.s3",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "Omar went to the sink",
+       "textEs": "Omar fue al fregadero",
+       "correct": false
+      },
+      {
+       "text": "The soil was dry and hard",
+       "textEs": "La tierra estaba seca y dura",
+       "correct": true
+      },
+      {
+       "text": "The class made a chart",
+       "textEs": "La clase hizo una tabla",
+       "correct": false
+      },
+      {
+       "text": "There was a school break",
+       "textEs": "Hubo vacaciones",
+       "correct": false
+      }
+     ],
+     "question": "Which detail shows the fern needed water?",
+     "questionEs": "¿Qué detalle muestra que el helecho necesitaba agua?",
+     "why": "Dry, hard soil is a sign there is no water in it.",
+     "whyEs": "La tierra seca y dura muestra que no tiene agua."
+    },
+    {
+     "id": "r.g02.child.p04.q3",
+     "skill": "reading.g02.m4.s3",
+     "difficulty": 2.3,
+     "choices": [
+      {
+       "text": "Someone checks it each morning",
+       "textEs": "Alguien lo revisa cada mañana",
+       "correct": true
+      },
+      {
+       "text": "They move it to the sink",
+       "textEs": "Lo ponen junto al fregadero",
+       "correct": false
+      },
+      {
+       "text": "They give it to Mr. Hill",
+       "textEs": "Se lo dan al señor Hill",
+       "correct": false
+      },
+      {
+       "text": "They cut off the brown tips",
+       "textEs": "Cortan las puntas cafés",
+       "correct": false
+      }
+     ],
+     "question": "How does the class solve the problem for good?",
+     "questionEs": "¿Cómo resuelve la clase el problema para siempre?",
+     "why": "A chart with names means the fern is checked every day.",
+     "whyEs": "La tabla con nombres hace que lo revisen a diario."
+    }
+   ]
+  },
+  {
+   "id": "r.g02.child.p05",
+   "grade": 2,
+   "audience": "child",
+   "title": "Sunflowers",
+   "kind": "info",
+   "source": "young sunflower heads follow the sun across the sky, a well documented plant behavior",
+   "text": "A young sunflower does a neat thing. In the morning, its top faces east, where the sun will rise. As the day goes on, it slowly turns to follow the sun. At night, it swings back to the east. When the flower is fully grown, it stops turning. Most grown sunflowers stay facing east.",
+   "questions": [
+    {
+     "id": "r.g02.child.p05.q1",
+     "skill": "reading.g02.m1.s1",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "slide",
+       "textEs": "slide (resbalar)",
+       "correct": false
+      },
+      {
+       "text": "hide",
+       "textEs": "hide (esconderse)",
+       "correct": false
+      },
+      {
+       "text": "rise",
+       "textEs": "rise (salir)",
+       "correct": true
+      },
+      {
+       "text": "fade",
+       "textEs": "fade (apagarse)",
+       "correct": false
+      }
+     ],
+     "question": "Which silent e word tells what the sun will do in the east?",
+     "questionEs": "¿Qué palabra con e muda dice qué hará el sol en el este?",
+     "why": "The text says the top faces east, \"where the sun will rise.\"",
+     "whyEs": "El texto dice que mira al este, donde saldrá el sol."
+    },
+    {
+     "id": "r.g02.child.p05.q2",
+     "skill": "reading.g02.m2.s1",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "may + flower",
+       "textEs": "may + flower (flor de mayo)",
+       "correct": false
+      },
+      {
+       "text": "sun + flower",
+       "textEs": "sun + flower (girasol)",
+       "correct": true
+      },
+      {
+       "text": "wild + flower",
+       "textEs": "wild + flower (flor silvestre)",
+       "correct": false
+      },
+      {
+       "text": "corn + flower",
+       "textEs": "corn + flower (aciano)",
+       "correct": false
+      }
+     ],
+     "question": "The flower in this text has a two-word name. Which is it?",
+     "questionEs": "La flor del texto tiene un nombre de dos palabras. ¿Cuál es?",
+     "why": "The text is about the sunflower, made of sun and flower.",
+     "whyEs": "El texto trata del girasol: sun y flower."
+    },
+    {
+     "id": "r.g02.child.p05.q3",
+     "skill": "reading.g02.m3.s1",
+     "difficulty": 1.7,
+     "choices": [
+      {
+       "text": "Why it gets dark at night",
+       "textEs": "Por qué oscurece de noche",
+       "correct": false
+      },
+      {
+       "text": "How to pick flowers",
+       "textEs": "Cómo cortar flores",
+       "correct": false
+      },
+      {
+       "text": "How the sun gets hot",
+       "textEs": "Cómo se calienta el sol",
+       "correct": false
+      },
+      {
+       "text": "How sunflowers turn",
+       "textEs": "Cómo giran los girasoles",
+       "correct": true
+      }
+     ],
+     "question": "What is this text mostly about?",
+     "questionEs": "¿De qué trata sobre todo este texto?",
+     "why": "Most sentences tell which way the sunflower faces.",
+     "whyEs": "La mayoría de las oraciones dicen hacia dónde mira."
+    }
+   ]
+  },
+  {
+   "id": "r.g02.child.p06",
+   "grade": 2,
+   "audience": "child",
+   "title": "The Bake Sale",
+   "kind": "story",
+   "source": "made up",
+   "text": "Priya and her aunt made corn muffins for the bake sale. First they mixed the batter in a blue bowl. Next they spooned it into a pan. The muffins baked until the tops turned gold. When they were cool, Priya put them in a box. At the sale, all twelve were gone before noon.",
+   "questions": [
+    {
+     "id": "r.g02.child.p06.q1",
+     "skill": "reading.g02.m4.s1",
+     "difficulty": 1.7,
+     "choices": [
+      {
+       "text": "Spooned batter into a pan",
+       "textEs": "Pusieron la mezcla en el molde",
+       "correct": true
+      },
+      {
+       "text": "Let the muffins cool",
+       "textEs": "Dejaron enfriar los panecillos",
+       "correct": false
+      },
+      {
+       "text": "Put muffins in a box",
+       "textEs": "Pusieron los panecillos en una caja",
+       "correct": false
+      },
+      {
+       "text": "Sold them at the sale",
+       "textEs": "Los vendieron en la venta",
+       "correct": false
+      }
+     ],
+     "question": "What did they do right before the muffins baked?",
+     "questionEs": "¿Qué hicieron justo antes de hornear?",
+     "why": "Mix, then spoon into the pan, then bake.",
+     "whyEs": "Primero mezclar, luego llenar el molde y después hornear."
+    },
+    {
+     "id": "r.g02.child.p06.q2",
+     "skill": "reading.g02.m1.s2",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "bowl",
+       "textEs": "bowl (tazón)",
+       "correct": false
+      },
+      {
+       "text": "noon",
+       "textEs": "noon (mediodía)",
+       "correct": false
+      },
+      {
+       "text": "gold",
+       "textEs": "gold (dorados)",
+       "correct": false
+      },
+      {
+       "text": "cool",
+       "textEs": "cool (frescos)",
+       "correct": true
+      }
+     ],
+     "question": "Find the word with the vowel team \"oo.\" It tells how the muffins felt later.",
+     "questionEs": "Busca la palabra con \"oo\" que dice cómo quedaron después.",
+     "why": "The muffins were cool, and \"cool\" has oo in the middle.",
+     "whyEs": "Los panecillos estaban frescos, y \"cool\" tiene oo."
+    },
+    {
+     "id": "r.g02.child.p06.q3",
+     "skill": "reading.g02.m2.s2",
+     "difficulty": 2.3,
+     "choices": [
+      {
+       "text": "cup + cakes",
+       "textEs": "cup + cakes (pastelitos)",
+       "correct": false
+      },
+      {
+       "text": "pan + cakes",
+       "textEs": "pan + cakes (panqueques)",
+       "correct": false
+      },
+      {
+       "text": "muf + fins",
+       "textEs": "muf + fins (panecillos)",
+       "correct": true
+      },
+      {
+       "text": "bis + cuits",
+       "textEs": "bis + cuits (galletas)",
+       "correct": false
+      }
+     ],
+     "question": "Which shows the two parts of what Priya and her aunt baked?",
+     "questionEs": "¿Cuáles son las dos partes de la palabra de lo que hornearon?",
+     "why": "They made corn muffins. Split the word between the two f letters.",
+     "whyEs": "Hicieron muffins. La palabra se divide entre las dos f."
+    }
+   ]
+  },
+  {
+   "id": "r.g02.child.p07",
+   "grade": 2,
+   "audience": "child",
+   "title": "The Kite in the Tree",
+   "kind": "story",
+   "source": "made up",
+   "text": "Max flew his new kite in the park. A gust of wind sent it into a tall oak. Max pulled the string, but the kite would not budge. He wanted to climb the tree. His dad said the branches were too thin. Instead, Dad got a long pole from the shed. He nudged the kite, and it floated down.",
+   "questions": [
+    {
+     "id": "r.g02.child.p07.q1",
+     "skill": "reading.g02.m3.s2",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "Max learns to climb trees",
+       "textEs": "Max aprende a trepar árboles",
+       "correct": false
+      },
+      {
+       "text": "A stuck kite gets help down",
+       "textEs": "Bajan una cometa atorada",
+       "correct": true
+      },
+      {
+       "text": "Dad fixes up an old shed",
+       "textEs": "Papá arregla un viejo cobertizo",
+       "correct": false
+      },
+      {
+       "text": "Oak trees grow in parks",
+       "textEs": "Los robles crecen en parques",
+       "correct": false
+      }
+     ],
+     "question": "Which sentence tells the main idea?",
+     "questionEs": "¿Qué oración dice la idea principal?",
+     "why": "The story starts when the kite gets stuck and ends when it comes down.",
+     "whyEs": "El cuento empieza cuando se atora y acaba cuando baja."
+    },
+    {
+     "id": "r.g02.child.p07.q2",
+     "skill": "reading.g02.m4.s2",
+     "difficulty": 1.7,
+     "choices": [
+      {
+       "text": "There is no wind to fly",
+       "textEs": "No hay viento",
+       "correct": false
+      },
+      {
+       "text": "The pole is too short",
+       "textEs": "El palo es muy corto",
+       "correct": false
+      },
+      {
+       "text": "The kite is stuck in a tree",
+       "textEs": "La cometa está atorada",
+       "correct": true
+      },
+      {
+       "text": "The string snaps in two",
+       "textEs": "El hilo se rompe",
+       "correct": false
+      }
+     ],
+     "question": "What is the problem in the story?",
+     "questionEs": "¿Cuál es el problema del cuento?",
+     "why": "The wind sent the kite into a tall oak.",
+     "whyEs": "El viento mandó la cometa a un roble alto."
+    },
+    {
+     "id": "r.g02.child.p07.q3",
+     "skill": "reading.g02.m1.s3",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "park",
+       "textEs": "park (parque)",
+       "correct": true
+      },
+      {
+       "text": "farm",
+       "textEs": "farm (granja)",
+       "correct": false
+      },
+      {
+       "text": "barn",
+       "textEs": "barn (granero)",
+       "correct": false
+      },
+      {
+       "text": "yard",
+       "textEs": "yard (patio)",
+       "correct": false
+      }
+     ],
+     "question": "Where did Max fly his kite? Pick the word with \"ar.\"",
+     "questionEs": "¿Dónde voló Max su cometa? Elige la palabra con \"ar\".",
+     "why": "The first sentence says he flew it in the park.",
+     "whyEs": "La primera oración dice que la voló en el parque."
+    }
+   ]
+  },
+  {
+   "id": "r.g02.child.p08",
+   "grade": 2,
+   "audience": "child",
+   "title": "Too Loud to Read",
+   "kind": "story",
+   "source": "made up",
+   "text": "Theo wanted to read his book about ships. His little sister was banging pots in the kitchen. He tried putting his hands over his ears, but then he could not turn the page. So Theo made a deal. He would read to her if she sat still. She sat down beside him and listened to every page.",
+   "questions": [
+    {
+     "id": "r.g02.child.p08.q1",
+     "skill": "reading.g02.m2.s3",
+     "difficulty": 1.7,
+     "choices": [
+      {
+       "text": "stacking",
+       "textEs": "stacking (apilando)",
+       "correct": false
+      },
+      {
+       "text": "banging",
+       "textEs": "banging (golpeando)",
+       "correct": true
+      },
+      {
+       "text": "washing",
+       "textEs": "washing (lavando)",
+       "correct": false
+      },
+      {
+       "text": "filling",
+       "textEs": "filling (llenando)",
+       "correct": false
+      }
+     ],
+     "question": "Which -ing word tells what Theo's sister did to the pots?",
+     "questionEs": "¿Qué palabra con -ing dice qué hacía la hermana con las ollas?",
+     "why": "The story says she was banging pots in the kitchen.",
+     "whyEs": "El cuento dice que golpeaba ollas en la cocina."
+    },
+    {
+     "id": "r.g02.child.p08.q2",
+     "skill": "reading.g02.m3.s3",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "He could turn the page",
+       "textEs": "Podía pasar la página",
+       "correct": false
+      },
+      {
+       "text": "He put his hands over his ears",
+       "textEs": "Se tapó los oídos",
+       "correct": true
+      },
+      {
+       "text": "His sister sat beside him",
+       "textEs": "Su hermana se sentó a su lado",
+       "correct": false
+      },
+      {
+       "text": "His book was about ships",
+       "textEs": "Su libro era de barcos",
+       "correct": false
+      }
+     ],
+     "question": "Which detail shows that the noise bothered Theo?",
+     "questionEs": "¿Qué detalle muestra que el ruido molestaba a Theo?",
+     "why": "People cover their ears to block a loud sound.",
+     "whyEs": "Uno se tapa los oídos para no oír un ruido fuerte."
+    },
+    {
+     "id": "r.g02.child.p08.q3",
+     "skill": "reading.g02.m4.s3",
+     "difficulty": 2.3,
+     "choices": [
+      {
+       "text": "Theo goes to another room",
+       "textEs": "Theo se va a otro cuarto",
+       "correct": false
+      },
+      {
+       "text": "Theo takes away the pots",
+       "textEs": "Theo le quita las ollas",
+       "correct": false
+      },
+      {
+       "text": "Theo reads out loud to her",
+       "textEs": "Theo le lee en voz alta",
+       "correct": true
+      },
+      {
+       "text": "Their dad stops the noise",
+       "textEs": "Su papá detiene el ruido",
+       "correct": false
+      }
+     ],
+     "question": "How is the problem solved?",
+     "questionEs": "¿Cómo se resuelve el problema?",
+     "why": "They make a deal: he reads to her and she sits still.",
+     "whyEs": "Hacen un trato: él le lee y ella se queda quieta."
+    }
+   ]
+  },
+  {
+   "id": "r.g02.child.p09",
+   "grade": 2,
+   "audience": "child",
+   "title": "Night Fliers",
+   "kind": "info",
+   "source": "bats rest upside down and many species hunt insects at night, stable facts",
+   "text": "Bats are the only mammals that can truly fly. In the day, many bats rest in caves, trees or old barns. They hang upside down by their feet. At night, they wake up and go out to find food. Lots of kinds eat bugs. A bat can make high sounds and listen for the echo. That helps it find a bug in the dark.",
+   "questions": [
+    {
+     "id": "r.g02.child.p09.q1",
+     "skill": "reading.g02.m1.s1",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "barns",
+       "textEs": "barns (graneros)",
+       "correct": false
+      },
+      {
+       "text": "caves",
+       "textEs": "caves (cuevas)",
+       "correct": true
+      },
+      {
+       "text": "trees",
+       "textEs": "trees (árboles)",
+       "correct": false
+      },
+      {
+       "text": "feet",
+       "textEs": "feet (patas)",
+       "correct": false
+      }
+     ],
+     "question": "Find the word with a silent e that names a place bats rest.",
+     "questionEs": "Busca la palabra con e muda que nombra donde descansan.",
+     "why": "Caves has a silent e, so the a says its name.",
+     "whyEs": "En \"caves\" la e es muda y la a suena como su nombre."
+    },
+    {
+     "id": "r.g02.child.p09.q2",
+     "skill": "reading.g02.m2.s1",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "Eats a big bug",
+       "textEs": "Come un insecto grande",
+       "correct": false
+      },
+      {
+       "text": "Hangs and rests",
+       "textEs": "Cuelga y descansa",
+       "correct": true
+      },
+      {
+       "text": "Flies to a barn",
+       "textEs": "Vuela a un granero",
+       "correct": false
+      },
+      {
+       "text": "Hears an echo",
+       "textEs": "Oye un eco",
+       "correct": false
+      }
+     ],
+     "question": "The text says \"upside down.\" What does a bat do that way?",
+     "questionEs": "El texto dice \"upside down\". ¿Qué hace el murciélago así?",
+     "why": "The text says, \"They hang upside down by their feet.\"",
+     "whyEs": "El texto dice que cuelgan cabeza abajo de las patas."
+    },
+    {
+     "id": "r.g02.child.p09.q3",
+     "skill": "reading.g02.m3.s1",
+     "difficulty": 1.7,
+     "choices": [
+      {
+       "text": "How bats live",
+       "textEs": "Cómo viven los murciélagos",
+       "correct": true
+      },
+      {
+       "text": "How caves form",
+       "textEs": "Cómo se forman las cuevas",
+       "correct": false
+      },
+      {
+       "text": "How to build a barn",
+       "textEs": "Cómo construir un granero",
+       "correct": false
+      },
+      {
+       "text": "Why the night is dark",
+       "textEs": "Por qué la noche es oscura",
+       "correct": false
+      }
+     ],
+     "question": "What is this text mostly about?",
+     "questionEs": "¿De qué trata sobre todo este texto?",
+     "why": "The text tells where bats rest, when they wake and how they eat.",
+     "whyEs": "El texto dice dónde descansan, cuándo despiertan y cómo comen."
+    }
+   ]
+  },
+  {
+   "id": "r.g02.child.p10",
+   "grade": 2,
+   "audience": "child",
+   "title": "Planting Day",
+   "kind": "story",
+   "source": "made up",
+   "text": "On Saturday, the whole street met at the empty lot. First, the grown-ups cleared away rocks and trash. Then the kids dug small holes in rows. Lena dropped bean seeds in each hole and patted the dirt flat. Last of all, her brother watered every row with a bucket. By July, green vines were climbing the fence.",
+   "questions": [
+    {
+     "id": "r.g02.child.p10.q1",
+     "skill": "reading.g02.m4.s1",
+     "difficulty": 1.7,
+     "choices": [
+      {
+       "text": "The kids dig small holes",
+       "textEs": "Los niños cavan hoyos",
+       "correct": false
+      },
+      {
+       "text": "Her brother waters the rows",
+       "textEs": "Su hermano riega las filas",
+       "correct": false
+      },
+      {
+       "text": "Lena drops in bean seeds",
+       "textEs": "Lena echa las semillas",
+       "correct": false
+      },
+      {
+       "text": "Rocks and trash are cleared",
+       "textEs": "Quitan piedras y basura",
+       "correct": true
+      }
+     ],
+     "question": "What happens first at the lot?",
+     "questionEs": "¿Qué pasa primero en el terreno?",
+     "why": "The story says, \"First, the grown-ups cleared away rocks and trash.\"",
+     "whyEs": "El cuento dice que primero los adultos quitaron piedras y basura."
+    },
+    {
+     "id": "r.g02.child.p10.q2",
+     "skill": "reading.g02.m1.s2",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "green",
+       "textEs": "green (verde)",
+       "correct": false
+      },
+      {
+       "text": "dirt",
+       "textEs": "dirt (tierra)",
+       "correct": false
+      },
+      {
+       "text": "bean",
+       "textEs": "bean (frijol)",
+       "correct": true
+      },
+      {
+       "text": "street",
+       "textEs": "street (calle)",
+       "correct": false
+      }
+     ],
+     "question": "Find the word with the vowel team \"ea\" that tells what kind of seeds Lena dropped.",
+     "questionEs": "Busca la palabra con \"ea\" que dice qué semillas echó Lena.",
+     "why": "The story says, \"Lena dropped bean seeds.\" The letters \"ea\" make the long e sound in \"bean.\"",
+     "whyEs": "El cuento dice \"Lena dropped bean seeds\". En \"bean\", las letras \"ea\" suenan como e larga."
+    },
+    {
+     "id": "r.g02.child.p10.q3",
+     "skill": "reading.g02.m2.s2",
+     "difficulty": 2.3,
+     "choices": [
+      {
+       "text": "bas + ket",
+       "textEs": "bas + ket (canasta)",
+       "correct": false
+      },
+      {
+       "text": "pock + et",
+       "textEs": "pock + et (bolsillo)",
+       "correct": false
+      },
+      {
+       "text": "jack + et",
+       "textEs": "jack + et (chaqueta)",
+       "correct": false
+      },
+      {
+       "text": "buck + et",
+       "textEs": "buck + et (cubeta)",
+       "correct": true
+      }
+     ],
+     "question": "Which shows the two parts of the thing her brother used to water?",
+     "questionEs": "¿Cuáles son las dos partes de la palabra de lo que usó su hermano?",
+     "why": "He watered every row with a bucket. Each part has one vowel sound.",
+     "whyEs": "Regó con una cubeta. Cada parte tiene un sonido vocal."
+    }
+   ]
+  },
+  {
+   "id": "r.g02.child.p11",
+   "grade": 2,
+   "audience": "child",
+   "title": "Soup for Gran",
+   "kind": "story",
+   "source": "made up",
+   "text": "Gran had a cold and stayed in bed. Jonah wanted to cheer her up. He could not use the stove by himself, so he asked Mom for help. Together they warmed some soup. Jonah put the bowl on a tray with a spoon and a drawing of a bright red bird. Gran smiled before she even took a sip.",
+   "questions": [
+    {
+     "id": "r.g02.child.p11.q1",
+     "skill": "reading.g02.m3.s2",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "Mom buys a brand new stove",
+       "textEs": "Mamá compra una estufa nueva",
+       "correct": false
+      },
+      {
+       "text": "Gran teaches Jonah to draw",
+       "textEs": "La abuela le enseña a dibujar",
+       "correct": false
+      },
+      {
+       "text": "A red bird gets into the house",
+       "textEs": "Un pájaro rojo entra a la casa",
+       "correct": false
+      },
+      {
+       "text": "Jonah helps cheer up Gran",
+       "textEs": "Jonah anima a su abuela",
+       "correct": true
+      }
+     ],
+     "question": "Which sentence tells the main idea?",
+     "questionEs": "¿Qué oración dice la idea principal?",
+     "why": "Each thing Jonah does is meant to help Gran feel better.",
+     "whyEs": "Todo lo que hace Jonah es para que la abuela se sienta mejor."
+    },
+    {
+     "id": "r.g02.child.p11.q2",
+     "skill": "reading.g02.m4.s2",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "Gran will not let him come in",
+       "textEs": "La abuela no lo deja entrar",
+       "correct": false
+      },
+      {
+       "text": "He cannot use the stove alone",
+       "textEs": "No puede usar la estufa solo",
+       "correct": true
+      },
+      {
+       "text": "He cannot find a clean bowl",
+       "textEs": "No encuentra un tazón limpio",
+       "correct": false
+      },
+      {
+       "text": "He does not know how to draw",
+       "textEs": "No sabe dibujar",
+       "correct": false
+      }
+     ],
+     "question": "What is hard for Jonah at first?",
+     "questionEs": "¿Qué le cuesta a Jonah al principio?",
+     "why": "The story says he could not use the stove by himself.",
+     "whyEs": "El cuento dice que no podía usar la estufa solo."
+    },
+    {
+     "id": "r.g02.child.p11.q3",
+     "skill": "reading.g02.m1.s3",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "bright",
+       "textEs": "bright (brillante)",
+       "correct": false
+      },
+      {
+       "text": "smiled",
+       "textEs": "smiled (sonrió)",
+       "correct": false
+      },
+      {
+       "text": "tray",
+       "textEs": "tray (bandeja)",
+       "correct": false
+      },
+      {
+       "text": "bird",
+       "textEs": "bird (pájaro)",
+       "correct": true
+      }
+     ],
+     "question": "Find the word with \"ir\" that names what Jonah drew.",
+     "questionEs": "Busca la palabra con \"ir\" que nombra lo que dibujó.",
+     "why": "In \"bird,\" the letters ir make one sound.",
+     "whyEs": "En \"bird\", las letras ir hacen un solo sonido."
+    }
+   ]
+  },
+  {
+   "id": "r.g02.child.p12",
+   "grade": 2,
+   "audience": "child",
+   "title": "The Wobbly Shelf",
+   "kind": "story",
+   "source": "made up",
+   "text": "The shelf in Ana's room wobbled each time she set a book on it. One night, three books slid off and woke the cat. In the morning, Ana and her uncle looked under the shelf. One screw was missing. Her uncle found a new screw in his box. He turned it tight. Now the shelf does not move at all.",
+   "questions": [
+    {
+     "id": "r.g02.child.p12.q1",
+     "skill": "reading.g02.m2.s3",
+     "difficulty": 1.7,
+     "choices": [
+      {
+       "text": "wobbled",
+       "textEs": "wobbled (se tambaleaba)",
+       "correct": true
+      },
+      {
+       "text": "squeaked",
+       "textEs": "squeaked (chirriaba)",
+       "correct": false
+      },
+      {
+       "text": "tipped",
+       "textEs": "tipped (se volcó)",
+       "correct": false
+      },
+      {
+       "text": "cracked",
+       "textEs": "cracked (se rajó)",
+       "correct": false
+      }
+     ],
+     "question": "Which -ed word tells what the shelf did before it was fixed?",
+     "questionEs": "¿Qué palabra con -ed dice qué hacía el estante antes del arreglo?",
+     "why": "The first sentence says the shelf wobbled.",
+     "whyEs": "La primera oración dice que el estante se tambaleaba."
+    },
+    {
+     "id": "r.g02.child.p12.q2",
+     "skill": "reading.g02.m3.s3",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "Three books slid off",
+       "textEs": "Se cayeron tres libros",
+       "correct": false
+      },
+      {
+       "text": "The cat woke up",
+       "textEs": "El gato se despertó",
+       "correct": false
+      },
+      {
+       "text": "The shelf was in her room",
+       "textEs": "El estante estaba en su cuarto",
+       "correct": false
+      },
+      {
+       "text": "One screw was missing",
+       "textEs": "Faltaba un tornillo",
+       "correct": true
+      }
+     ],
+     "question": "Which detail tells why the shelf wobbled?",
+     "questionEs": "¿Qué detalle dice por qué se tambaleaba?",
+     "why": "A missing screw makes a shelf loose. The falling books were what happened next.",
+     "whyEs": "Sin un tornillo, el estante queda flojo. Los libros cayeron después."
+    },
+    {
+     "id": "r.g02.child.p12.q3",
+     "skill": "reading.g02.m4.s3",
+     "difficulty": 2,
+     "choices": [
+      {
+       "text": "Ana takes all the books away",
+       "textEs": "Ana quita todos los libros",
+       "correct": false
+      },
+      {
+       "text": "Her uncle puts in a new screw",
+       "textEs": "Su tío pone un tornillo nuevo",
+       "correct": true
+      },
+      {
+       "text": "The cat sleeps in a new spot",
+       "textEs": "El gato duerme en otro lugar",
+       "correct": false
+      },
+      {
+       "text": "They buy a bigger shelf",
+       "textEs": "Compran un estante más grande",
+       "correct": false
+      }
+     ],
+     "question": "How is the problem solved?",
+     "questionEs": "¿Cómo se resuelve el problema?",
+     "why": "He found a screw and turned it tight.",
+     "whyEs": "Halló un tornillo y lo apretó."
+    }
+   ]
+  }
+ ]
+}

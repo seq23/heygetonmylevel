@@ -1,0 +1,120 @@
+// The level check and moving up, as plain functions with no browser in them (tested by
+// scripts/levels-engine.test.mjs). Nothing here stores or sends anything.
+//
+// The method (panel, 23 Dec 2026): start two grades below the grade given (grade 4 for someone not in
+// school), ask three questions, move up two, up one or down one until the grade is boxed in, then ask
+// six more there; five right confirms it, otherwise try the grade below. A level never drops by itself.
+
+export const AGES = ["under13", "teen", "adult"];
+export const SUBJECTS = ["reading", "writing", "math"];
+export const TOP = 13; // grade 13 is college level
+export const BLOCK = 3;
+export const CONFIRM = 6;
+export const MOVE = 10;
+const MOVE_FEWEST = 6;
+
+export const gradeName = (g) => {
+  if (g >= TOP) return "college";
+  const end = g === 1 ? "st" : g === 2 ? "nd" : g === 3 ? "rd" : "th";
+  return `${g}${end} grade`;
+};
+
+export const startGrade = (inGrade) => (inGrade == null ? 4 : Math.max(1, Math.min(TOP, inGrade) - 2));
+
+const base = (mode, grade, used) => ({ mode, phase: "ask", grade, lo: 0, hi: TOP + 1, items: [], i: 0, right: 0, used, answered: 0, result: null });
+
+/** Puts a set of questions on the state, or ends it honestly when there are not enough. */
+function place(state, items, grade, fewest) {
+  if (items.length < fewest) return { ...state, grade, items: [], result: { kind: "more", sofar: state.lo } };
+  const used = [...state.used, ...new Set(items.map((x) => x.group))];
+  return { ...state, grade, items, i: 0, right: 0, used };
+}
+
+/** Fresh questions, never asked before. */
+const deal = (state, pick, grade, want, fewest) => place(state, pick(grade, want, state.used), grade, fewest);
+
+export const startCheck = (inGrade, pick, used = []) => deal(base("check", startGrade(inGrade), used), pick, startGrade(inGrade), BLOCK, BLOCK);
+
+/**
+ * The Level Check for one grade: up to ten questions, eight in ten right moves up. Fresh ones first. A
+ * small set (writing has eight a grade) then repeats ones asked before: first those whose answers were
+ * never shown (`shown` lists the practised ones), and only then practised ones. The screen says so.
+ */
+export function startMove(grade, pick, used = [], shown = []) {
+  let items = [];
+  let repeats = false;
+  for (const skip of [used, shown, []]) {
+    items = pick(grade, MOVE, skip);
+    if (items.length >= MOVE_FEWEST) break;
+    repeats = true;
+  }
+  return place({ ...base("move", grade, used), phase: "move", repeats }, items, grade, MOVE_FEWEST);
+}
+
+export const moveNeeds = (n) => Math.ceil(n * 0.8);
+
+function afterBlock(state, pick) {
+  const g = state.grade;
+  const passed = state.right >= 2;
+  const lo = passed ? Math.max(state.lo, g) : state.lo;
+  const hi = passed ? state.hi : Math.min(state.hi, g);
+  const s = { ...state, lo, hi };
+  if (hi - lo <= 1) return deal({ ...s, phase: "confirm" }, pick, Math.max(lo, 1), CONFIRM, CONFIRM - 1);
+  const step = state.right === 3 ? 2 : state.right === 2 ? 1 : -1;
+  return deal(s, pick, Math.max(lo + 1, Math.min(hi - 1, g + step)), BLOCK, BLOCK);
+}
+
+function afterConfirm(state, pick) {
+  // Six questions need five right; a grade with only five fresh ones needs four. One miss either way.
+  if (state.right >= state.items.length - 1) return { ...state, result: { kind: "level", level: state.grade } };
+  if (state.grade <= 1) return { ...state, result: { kind: "level", level: 0 } };
+  return deal(state, pick, state.grade - 1, CONFIRM, CONFIRM - 1);
+}
+
+/**
+ * One answer. An answer that is not for the question on screen (a double tap, a late event, a finished
+ * check) changes nothing.
+ */
+export function answer(state, itemId, choice, pick) {
+  const item = state.items[state.i];
+  if (state.result || !item || item.id !== itemId || !Number.isInteger(choice) || choice < 0 || choice >= item.choices.length) return state;
+  const s = { ...state, i: state.i + 1, right: state.right + (choice === item.answer ? 1 : 0), answered: state.answered + 1 };
+  if (s.i < s.items.length) return s;
+  if (s.phase === "ask") return afterBlock(s, pick);
+  if (s.phase === "confirm") return afterConfirm(s, pick);
+  return { ...s, result: { kind: "move", passed: s.right >= moveNeeds(s.items.length), right: s.right, of: s.items.length, grade: s.grade } };
+}
+
+/** Stopping early keeps what is known and claims no level. */
+export const stop = (state) => (state.result ? state : { ...state, result: { kind: "more", sofar: state.lo } });
+
+/* ---------- what one learner has done in one subject, kept in memory only ---------- */
+
+export const blank = () => ({ level: null, picked: null, passed: [], pieces: [], used: [], shown: [], run: null });
+
+/** Takes a finished check or Level Check into the record. The level only ever goes up. */
+export function record(subject, rec, run) {
+  if (!run.result) return { ...rec, run };
+  const r = run.result;
+  let next = { ...rec, run, used: [...new Set([...rec.used, ...run.used])] };
+  if (r.kind === "level") next.level = Math.max(rec.level ?? 0, r.level);
+  if (r.kind === "move" && r.passed) next = levelUp(subject, { ...next, passed: [...next.passed, r.grade] }, r.grade);
+  return next;
+}
+
+/** Writing also needs one finished piece at that grade; reading and math need only the questions. */
+export function levelUp(subject, rec, grade) {
+  const ready = rec.passed.includes(grade) && (subject !== "writing" || rec.pieces.includes(grade));
+  return ready ? { ...rec, level: Math.max(rec.level ?? 0, grade) } : rec;
+}
+
+export const finishPiece = (rec, grade) => levelUp("writing", { ...rec, pieces: [...new Set([...rec.pieces, grade])] }, grade);
+
+/** The grade to practise at. */
+export const practiceGrade = (rec) => (rec.level != null ? Math.max(1, rec.level) : rec.picked);
+
+/** The grade the next Level Check is for, or null at the top. */
+export function nextGrade(rec) {
+  if (rec.level != null) return rec.level >= TOP ? null : rec.level + 1;
+  return rec.picked;
+}

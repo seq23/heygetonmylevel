@@ -8,9 +8,13 @@ import App from "./App";
 import { gradeBands } from "./data/curriculum";
 
 // Public, indexable pages only. /select-level and /assessment need a session and
-// send a fresh visitor back to "/", so they are not prerendered or listed.
+// send a fresh visitor back to "/reading-practice", so they are not prerendered or listed.
 export const PRERENDER_ROUTES = [
   "/",
+  "/reading-practice",
+  "/levels/reading",
+  "/levels/writing",
+  "/levels/math",
   "/curriculum",
   ...gradeBands.map((gb) => `/curriculum/${gb.slug}`),
   "/about",
