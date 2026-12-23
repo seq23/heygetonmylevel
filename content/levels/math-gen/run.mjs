@@ -19,7 +19,7 @@ const pad = (n) => String(n).padStart(2, "0");
 const isNeg = (v) => (Array.isArray(v) ? v.some(isNeg) : v instanceof Frac ? v.n < 0 : typeof v === "number" && v < 0);
 // choices that use a word from the child question that the adult question never says
 const strayWords = (x, choices) => !x.ad ? [] : [...new Set(choices.join(" ").toLowerCase().match(/[a-z]{4,}/g) ?? [])].filter((w) => x.q.toLowerCase().includes(w) && !x.ad.toLowerCase().includes(w));
-const badText = (s, long) => ((!long && /\.\d{5,}/.test(s)) || /undefined|NaN|\[object|null|Infinity|\+ -|- -|\{|\}/.test(s) ? "broken text" : /(^|[^\d.,/$:-])1 (?!(is|as|has|less|plus|minus|times|does|this|pass)\b)[a-z]+s\b/.test(s) ? "1 with a plural" : /\ba [aeio]/i.test(s.replace(/\ba (one|once|unit)/gi, "")) ? "a before a vowel" : null);
+const badText = (s, long) => ((!long && /\.\d{5,}/.test(s)) || /undefined|NaN|\[object|null|Infinity|\+ -|- -|\{|\}/.test(s) ? "broken text" : /(^|[^\d.,/$:-])1 (?!(is|as|has|less|plus|minus|times|does|this|pass)\b)[a-z]+s\b/.test(s) ? "1 with a plural" : /\ba (?!one|once)[aeio]/i.test(s) ? "a before a vowel" : null);
 
 export function prove(g, t, n = N) {
   const errs = [], [skill, , ask, numbers, , , wrong, gen, opt = {}] = t;
