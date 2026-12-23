@@ -271,36 +271,6 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      delete_session_data: {
-        Args: { p_secret: string; session_uuid: string }
-        Returns: undefined
-      }
-      increment_country_stat:
-        | { Args: { p_country: string }; Returns: undefined }
-        | {
-            Args: { p_city?: string; p_country: string; p_region?: string }
-            Returns: undefined
-          }
-      increment_usage_stat: {
-        Args: { p_call_type: string }
-        Returns: undefined
-      }
-      passage_is_open: { Args: { passage_uuid: string }; Returns: boolean }
-      rate_limit_hit: {
-        Args: { p_bucket: string; p_window_seconds: number }
-        Returns: number
-      }
-      session_is_open: { Args: { session_uuid: string }; Returns: boolean }
-      update_session: {
-        Args: {
-          p_assessment_taken?: boolean
-          p_end?: boolean
-          p_reading_level?: number
-          p_secret: string
-          session_uuid: string
-        }
-        Returns: undefined
-      }
       add_passage: {
         Args: {
           p_fk_grade_level: number
@@ -327,6 +297,40 @@ export type Database = {
           p_question_id: string
           p_secret: string
           p_user_answer: string
+          session_uuid: string
+        }
+        Returns: undefined
+      }
+      delete_session_data: {
+        Args: { p_secret: string; session_uuid: string }
+        Returns: undefined
+      }
+      increment_country_stat:
+        | { Args: { p_country: string }; Returns: undefined }
+        | {
+            Args: { p_city?: string; p_country: string; p_region?: string }
+            Returns: undefined
+          }
+      increment_usage_stat: {
+        Args: { p_call_type: string }
+        Returns: undefined
+      }
+      passage_is_open: { Args: { passage_uuid: string }; Returns: boolean }
+      rate_limit_hit: {
+        Args: { p_bucket: string; p_window_seconds: number }
+        Returns: number
+      }
+      session_is_open: { Args: { session_uuid: string }; Returns: boolean }
+      session_secret_ok: {
+        Args: { p_secret: string; session_uuid: string }
+        Returns: boolean
+      }
+      update_session: {
+        Args: {
+          p_assessment_taken?: boolean
+          p_end?: boolean
+          p_reading_level?: number
+          p_secret: string
           session_uuid: string
         }
         Returns: undefined
