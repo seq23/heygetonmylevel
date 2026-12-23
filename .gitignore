@@ -27,3 +27,9 @@ dist-ssr
 .search-loop-engine/
 .search-loop-run.log
 learn-dist/
+
+# local key files (never commit; the example stays)
+.env
+.env.*
+!.env.example
+*.local.env
