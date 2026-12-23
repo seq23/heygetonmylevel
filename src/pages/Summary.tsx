@@ -16,11 +16,11 @@ const Summary = () => {
 
   const handleStartNewSession = async () => {
     await endSession();
-    navigate("/");
+    navigate("/reading-practice");
   };
 
   if (!session) {
-    return <Navigate to="/" replace />;
+    return <Navigate to="/reading-practice" replace />;
   }
 
   const accuracy =

@@ -1,0 +1,2503 @@
+{
+ "spanishStatus": "needs a fluent reader before release",
+ "difficultyNote": "Question difficulty is an author estimate. Passage readability is an estimate from the Flesch-Kincaid grade formula (see check.mjs). Neither has been tried with learners.",
+ "grade": 8,
+ "passages": [
+  {
+   "id": "r.g08.adult.p01",
+   "grade": 8,
+   "audience": "adult",
+   "title": "When Insulin Stops Getting Through",
+   "kind": "info",
+   "source": "NIH National Institute of Diabetes and Digestive and Kidney Diseases, insulin resistance and prediabetes page, read 23 Dec 2026",
+   "text": "A doctor who says that you have insulin resistance is describing something that you probably cannot feel. To understand it, you first need to know what insulin does.\nInsulin is a hormone, made in an organ called the pancreas, that helps the sugar in your blood move into your cells, where it is used for energy. You might picture insulin as a key that opens the door of each cell so that sugar can come in from the street.\nInsulin resistance is a condition in which the cells of the muscles, fat and liver do not respond well to insulin. The key still turns, but the lock has grown stiff, so the pancreas makes more and more keys to get the same doors open. As long as it can keep up, the amount of sugar in the blood stays in a healthy range.\nWhen it cannot keep up, blood sugar rises. If the level is higher than normal but not high enough to be called diabetes, the condition is known as prediabetes, which usually has no symptoms and is found through a blood test.\nThe news is not all bad. In a study paid for by the National Institutes of Health, people at high risk who lost 5 to 7 percent of their starting weight lowered their chance of developing diabetes.",
+   "questions": [
+    {
+     "id": "r.g08.adult.p01.q1",
+     "skill": "reading.g08.m1.s1",
+     "difficulty": 7.7,
+     "choices": [
+      {
+       "text": "a condition in which cells do not respond well to insulin",
+       "textEs": "una condición en que las células no responden bien a la insulina",
+       "correct": true
+      },
+      {
+       "text": "a level of blood sugar that is high enough to be diabetes",
+       "textEs": "un nivel de azúcar tan alto que ya es diabetes",
+       "correct": false
+      },
+      {
+       "text": "a blood test that a doctor uses to look for diabetes",
+       "textEs": "un análisis de sangre para buscar la diabetes",
+       "correct": false
+      },
+      {
+       "text": "a hormone that an organ called the pancreas produces",
+       "textEs": "una hormona que produce el páncreas",
+       "correct": false
+      }
+     ],
+     "question": "How does the article define \"insulin resistance\"?",
+     "questionEs": "¿Cómo define el artículo \"insulin resistance\"?",
+     "why": "The third paragraph gives this definition.",
+     "whyEs": "El tercer párrafo da esta definición."
+    },
+    {
+     "id": "r.g08.adult.p01.q2",
+     "skill": "reading.g08.m1.s2",
+     "difficulty": 8,
+     "choices": [
+      {
+       "text": "a doctor who orders the blood test",
+       "textEs": "un médico que pide el análisis",
+       "correct": false
+      },
+      {
+       "text": "sugar that is waiting in the street",
+       "textEs": "azúcar que espera en la calle",
+       "correct": false
+      },
+      {
+       "text": "a pancreas that makes too many keys",
+       "textEs": "un páncreas que hace demasiadas llaves",
+       "correct": false
+      },
+      {
+       "text": "cells that respond poorly to insulin",
+       "textEs": "células que responden mal a la insulina",
+       "correct": true
+      }
+     ],
+     "question": "In the comparison with keys, what does the stiff lock stand for?",
+     "questionEs": "En la comparación con las llaves, ¿qué representa la cerradura dura?",
+     "why": "Insulin is the key, so the lock is the part of the cell that should respond to it.",
+     "whyEs": "La insulina es la llave; la cerradura es la parte de la célula que debe responder."
+    },
+    {
+     "id": "r.g08.adult.p01.q3",
+     "skill": "reading.g08.m1.s3",
+     "difficulty": 8.3,
+     "choices": [
+      {
+       "text": "A person has the strength to avoid eating any sugar.",
+       "textEs": "Una persona tiene fuerza para no comer azúcar.",
+       "correct": false
+      },
+      {
+       "text": "A patient refuses to follow the advice of a doctor.",
+       "textEs": "Un paciente se niega a seguir el consejo médico.",
+       "correct": false
+      },
+      {
+       "text": "The body fights off an illness before it can spread.",
+       "textEs": "El cuerpo vence una enfermedad antes de que avance.",
+       "correct": false
+      },
+      {
+       "text": "Cells react weakly to a signal that they are given.",
+       "textEs": "Las células reaccionan poco a una señal que reciben.",
+       "correct": true
+      }
+     ],
+     "question": "In everyday speech, \"resistance\" often means fighting back on purpose. What does it mean here?",
+     "questionEs": "En el habla diaria, \"resistance\" suele ser oponerse a propósito. ¿Qué significa aquí?",
+     "why": "No one chooses it. The word names how the cells respond.",
+     "whyEs": "Nadie lo elige. La palabra nombra cómo responden las células."
+    }
+   ]
+  },
+  {
+   "id": "r.g08.adult.p02",
+   "grade": 8,
+   "audience": "adult",
+   "title": "Did the New Schedule Cut Injuries?",
+   "kind": "doc",
+   "source": "made up",
+   "text": "A memo from a warehouse safety committee:\nIn March our warehouse replaced its ten-hour shifts with eight-hour shifts, and the committee was asked whether the change has made the building safer. We believe that it has, although we are not yet certain.\nDuring the six months before the change, the injury log shows nineteen reports, most of them strains that happened near the end of a shift. During the six months after it, the log shows eleven. The number of hours worked was nearly the same in both periods, so the drop cannot be explained by a smaller workload.\nWorkers have opinions of their own. Someone on the loading dock told us that he feels \"like a new man,\" and several people said that they are glad to be home in time for supper. A supervisor remarked that the mood in the break room has never been better.\nWe should point out one complication. In April, a month after the new schedule began, the company also bought four powered lifts, which means that workers no longer raise the heaviest boxes by hand. We recommend keeping the eight-hour shifts for now, and we would like another six months to look more closely at what is causing the change.",
+   "questions": [
+    {
+     "id": "r.g08.adult.p02.q1",
+     "skill": "reading.g08.m2.s1",
+     "difficulty": 7.7,
+     "choices": [
+      {
+       "text": "Workers are glad to be at home by suppertime.",
+       "textEs": "Los trabajadores se alegran de cenar en casa.",
+       "correct": false
+      },
+      {
+       "text": "A supervisor noticed a better mood at break time.",
+       "textEs": "Un supervisor notó mejor ánimo en el descanso.",
+       "correct": false
+      },
+      {
+       "text": "The company bought four powered lifts in April.",
+       "textEs": "La empresa compró cuatro elevadores en abril.",
+       "correct": false
+      },
+      {
+       "text": "Injury reports fell from nineteen to eleven.",
+       "textEs": "Los reportes de lesiones bajaron de diecinueve a once.",
+       "correct": true
+      }
+     ],
+     "question": "Which detail best supports the claim that the building is safer?",
+     "questionEs": "¿Qué detalle apoya mejor la afirmación de que el edificio es más seguro?",
+     "why": "Only this detail counts injuries.",
+     "whyEs": "Solo este detalle cuenta las lesiones."
+    },
+    {
+     "id": "r.g08.adult.p02.q2",
+     "skill": "reading.g08.m2.s2",
+     "difficulty": 8,
+     "choices": [
+      {
+       "text": "It was kept by people who wanted the schedule to succeed.",
+       "textEs": "Lo llevaron personas que querían que el horario funcionara.",
+       "correct": false
+      },
+      {
+       "text": "It shows that eight-hour shifts are popular on the dock.",
+       "textEs": "Muestra que los turnos de ocho horas gustan en el muelle.",
+       "correct": false
+      },
+      {
+       "text": "It counts what happened to everyone in two equal periods.",
+       "textEs": "Cuenta lo que les pasó a todos en dos periodos iguales.",
+       "correct": true
+      },
+      {
+       "text": "It explains how each of the workers felt about the change.",
+       "textEs": "Explica cómo se sintió cada trabajador con el cambio.",
+       "correct": false
+      }
+     ],
+     "question": "Why is the injury log stronger evidence than the dock worker's comment?",
+     "questionEs": "¿Por qué el registro de lesiones es mejor prueba que el comentario del trabajador?",
+     "why": "The comment tells how one person feels, not how many people were hurt.",
+     "whyEs": "El comentario dice cómo se siente una persona, no cuántas se lastimaron."
+    },
+    {
+     "id": "r.g08.adult.p02.q3",
+     "skill": "reading.g08.m2.s3",
+     "difficulty": 8.3,
+     "choices": [
+      {
+       "text": "the price that the company paid for each new lift",
+       "textEs": "el precio que la empresa pagó por cada elevador",
+       "correct": false
+      },
+      {
+       "text": "injury counts from areas where no lifts are used",
+       "textEs": "número de lesiones en áreas donde no se usan elevadores",
+       "correct": true
+      },
+      {
+       "text": "a survey of how much workers enjoy their evenings",
+       "textEs": "una encuesta sobre cuánto disfrutan sus tardes",
+       "correct": false
+      },
+      {
+       "text": "the names of the workers who reported an injury",
+       "textEs": "los nombres de quienes reportaron una lesión",
+       "correct": false
+      }
+     ],
+     "question": "What information would best show that the shorter shifts, and not the lifts, caused the drop?",
+     "questionEs": "¿Qué información mostraría mejor que los turnos cortos, y no los elevadores, causaron la baja?",
+     "why": "If injuries fell there too, the lifts could not be the reason.",
+     "whyEs": "Si allí también bajaron, los elevadores no serían la razón."
+    }
+   ]
+  },
+  {
+   "id": "r.g08.adult.p03",
+   "grade": 8,
+   "audience": "adult",
+   "title": "The Regulars",
+   "kind": "story",
+   "source": "made up",
+   "text": "The breakfast crowd at the Blue Kettle believed that the place belonged to them, and in most of the ways that mattered they were right. Earl corrected the crossword puzzles of strangers. The Pruitt sisters, who had not agreed about anything since 1974, sent back each other's toast. If a tourist happened to sit on the fourth stool, somebody would cough until he moved, because the fourth stool was Walt's.\nDenise, who had poured their coffee for nineteen years, liked to say that she was not so much a waitress as a zookeeper.\nOn the second Monday in November the bell over the door rang at six fifteen, as it always did, and everyone looked up, but it was only the man who delivered the bread. Denise had already filled Walt's cup out of habit, and the steam rose from it and thinned and disappeared. Nobody reached for the crossword. The clock above the pie case, which none of them had ever noticed, ticked on with great patience.\nAt a quarter to seven a young man in a borrowed-looking tie came in, asked whether this was the place where his grandfather used to eat, and began to sit down on the fourth stool.\nEarl cleared his throat, and Denise gave him a look. Then he slid the crossword along the counter to the young man, and with it, after a moment, his own pen.",
+   "questions": [
+    {
+     "id": "r.g08.adult.p03.q1",
+     "skill": "reading.g08.m3.s1",
+     "difficulty": 7.7,
+     "choices": [
+      {
+       "text": "furious",
+       "textEs": "furioso",
+       "correct": false
+      },
+      {
+       "text": "businesslike",
+       "textEs": "de negocios",
+       "correct": false
+      },
+      {
+       "text": "teasing",
+       "textEs": "burlón con cariño",
+       "correct": true
+      },
+      {
+       "text": "frightened",
+       "textEs": "asustado",
+       "correct": false
+      }
+     ],
+     "question": "What is the tone of the first two paragraphs?",
+     "questionEs": "¿Cuál es el tono de los dos primeros párrafos?",
+     "why": "The narrator pokes gentle fun at the regulars and their habits.",
+     "whyEs": "Quien narra se burla con cariño de los clientes y sus costumbres."
+    },
+    {
+     "id": "r.g08.adult.p03.q2",
+     "skill": "reading.g08.m3.s2",
+     "difficulty": 8,
+     "choices": [
+      {
+       "text": "sent back each other's toast",
+       "textEs": "sent back each other's toast",
+       "correct": false
+      },
+      {
+       "text": "somebody would cough until he moved",
+       "textEs": "somebody would cough until he moved",
+       "correct": false
+      },
+      {
+       "text": "not so much a waitress as a zookeeper",
+       "textEs": "not so much a waitress as a zookeeper",
+       "correct": false
+      },
+      {
+       "text": "the steam rose from it and thinned and disappeared",
+       "textEs": "the steam rose from it and thinned and disappeared",
+       "correct": true
+      }
+     ],
+     "question": "Which words best create the hushed tone of the third paragraph?",
+     "questionEs": "¿Qué palabras crean mejor el tono callado del tercer párrafo?",
+     "why": "The fading steam suggests that someone is gone.",
+     "whyEs": "El vapor que se desvanece sugiere que alguien ya no está."
+    },
+    {
+     "id": "r.g08.adult.p03.q3",
+     "skill": "reading.g08.m3.s3",
+     "difficulty": 8.3,
+     "choices": [
+      {
+       "text": "when the sisters send back one another's toast",
+       "textEs": "cuando las hermanas se devuelven el pan tostado",
+       "correct": false
+      },
+      {
+       "text": "when Earl gives the young man his own good pen",
+       "textEs": "cuando Earl le da al joven su propia pluma",
+       "correct": false
+      },
+      {
+       "text": "when Denise calls herself a kind of zookeeper",
+       "textEs": "cuando Denise se llama a sí misma cuidadora de zoológico",
+       "correct": false
+      },
+      {
+       "text": "when the bell rings and it is only the bread man",
+       "textEs": "cuando suena la campana y es solo el repartidor de pan",
+       "correct": true
+      }
+     ],
+     "question": "Where does the tone of the story first change?",
+     "questionEs": "¿Dónde cambia por primera vez el tono del cuento?",
+     "why": "Everyone looks up for Walt, and he does not come. The jokes stop there.",
+     "whyEs": "Todos miran esperando a Walt, y él no llega. Allí paran las bromas."
+    }
+   ]
+  },
+  {
+   "id": "r.g08.adult.p04",
+   "grade": 8,
+   "audience": "adult",
+   "title": "Run the Night Bus",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Remarks made to the city council:\nThe city should run the Number 9 bus until one in the morning, and I have two reasons to offer.\nThe first is that people need it to get to work. The hospital, the bakery and the airport all change shifts at eleven at night, and yet the last Number 9 leaves downtown at 10:40. When the transit office surveyed riders in the spring, 412 of them said that they pay for a ride home at least twice a week, and that the average cost was fourteen dollars. For someone who earns fifteen dollars an hour, that is nearly an hour of work.\nThe second is that our city was the first in the state to have electric streetlights, so it is only natural that we should lead the way again.\nI have heard the objection that late buses would run almost empty, and I agree that nobody wants to pay for an empty bus. That is why I am asking for a six-month trial with smaller vehicles, which cost about half as much to operate, and for a rule that ends the service if fewer than twelve people ride on an average trip. When Marlow tried the same plan, it averaged nineteen.\nI ask the council to give working people a way home, and to let the numbers decide the rest.",
+   "questions": [
+    {
+     "id": "r.g08.adult.p04.q1",
+     "skill": "reading.g08.m4.s1",
+     "difficulty": 7.7,
+     "choices": [
+      {
+       "text": "Riders pay an average of fourteen dollars.",
+       "textEs": "Los pasajeros pagan catorce dólares en promedio.",
+       "correct": false
+      },
+      {
+       "text": "Smaller vehicles cost half as much to run.",
+       "textEs": "Los vehículos pequeños cuestan la mitad.",
+       "correct": false
+      },
+      {
+       "text": "The Number 9 bus should run later at night.",
+       "textEs": "El autobús 9 debe funcionar hasta más tarde.",
+       "correct": true
+      },
+      {
+       "text": "The hospital changes its shift at eleven.",
+       "textEs": "El hospital cambia de turno a las once.",
+       "correct": false
+      }
+     ],
+     "question": "What is the speaker's main claim?",
+     "questionEs": "¿Cuál es la afirmación principal de quien habla?",
+     "why": "The other choices are facts used to support this request.",
+     "whyEs": "Las otras opciones son datos que apoyan esta petición."
+    },
+    {
+     "id": "r.g08.adult.p04.q2",
+     "skill": "reading.g08.m4.s2",
+     "difficulty": 8,
+     "choices": [
+      {
+       "text": "Riders often have to pay for another way home.",
+       "textEs": "Los pasajeros a menudo pagan otra forma de volver.",
+       "correct": false
+      },
+      {
+       "text": "A similar plan in Marlow attracted enough riders.",
+       "textEs": "Un plan parecido en Marlow atrajo suficientes pasajeros.",
+       "correct": false
+      },
+      {
+       "text": "The city was the first with electric streetlights.",
+       "textEs": "La ciudad fue la primera con alumbrado eléctrico.",
+       "correct": true
+      },
+      {
+       "text": "Many workers end their shifts after the last bus.",
+       "textEs": "Muchos terminan su turno después del último autobús.",
+       "correct": false
+      }
+     ],
+     "question": "Which reason does not logically support the claim?",
+     "questionEs": "¿Qué razón no apoya lógicamente la afirmación?",
+     "why": "Old streetlights say nothing about whether a late bus is needed now.",
+     "whyEs": "El alumbrado antiguo no dice nada sobre si hace falta un autobús nocturno."
+    },
+    {
+     "id": "r.g08.adult.p04.q3",
+     "skill": "reading.g08.m4.s3",
+     "difficulty": 8.3,
+     "choices": [
+      {
+       "text": "by insisting that every one of the late buses would be full",
+       "textEs": "insiste en que todos los autobuses irían llenos",
+       "correct": false
+      },
+      {
+       "text": "by agreeing with the concern and proposing a trial with a limit",
+       "textEs": "acepta la preocupación y propone una prueba con un límite",
+       "correct": true
+      },
+      {
+       "text": "by saying that the city has more than enough money to spend",
+       "textEs": "dice que la ciudad tiene dinero de sobra",
+       "correct": false
+      },
+      {
+       "text": "by arguing that people who object do not work for a living",
+       "textEs": "sostiene que quienes se oponen no trabajan",
+       "correct": false
+      }
+     ],
+     "question": "How does the speaker answer the objection about empty buses?",
+     "questionEs": "¿Cómo responde a la objeción de los autobuses vacíos?",
+     "why": "The speaker offers smaller buses and a rule that ends the service if few people ride.",
+     "whyEs": "Ofrece autobuses pequeños y una regla que termina el servicio si viajan pocos."
+    }
+   ]
+  },
+  {
+   "id": "r.g08.adult.p05",
+   "grade": 8,
+   "audience": "adult",
+   "title": "Two Prices for One Loan",
+   "kind": "info",
+   "source": "Consumer Financial Protection Bureau, difference between an interest rate and an APR, read 23 Dec 2026",
+   "text": "Anyone who shops for a mortgage soon notices that each lender gives two percentages, one a little higher than the other. They look like rivals, but they answer different questions.\nThe interest rate is the cost that you pay each year to borrow the money, expressed as a percentage. It does not include the fees that the lender charges for making the loan.\nThe annual percentage rate, usually shortened to APR, is a broader measure of the cost of borrowing, because it includes the interest rate and also certain fees. That is why it is normally the higher of the two numbers.\nThink of buying a concert ticket online. The interest rate is like the price printed on the ticket, while the APR is more like the total at checkout, after the service charges have been added. Two sellers may advertise the same ticket price and still charge you very different totals.\nThis has a practical use. Suppose that one lender offers you 6 percent interest and another offers 5.9 percent, and that the second charges far higher fees. The lower rate could turn out to be the more expensive loan. If you compare one lender's APR with another lender's APR, and never one lender's rate with another's APR, you will be measuring the same thing on both sides.",
+   "questions": [
+    {
+     "id": "r.g08.adult.p05.q1",
+     "skill": "reading.g08.m1.s1",
+     "difficulty": 7.7,
+     "choices": [
+      {
+       "text": "a price that is printed on the front of every concert ticket",
+       "textEs": "un precio impreso en cada boleto de concierto",
+       "correct": false
+      },
+      {
+       "text": "a measure of loan cost that includes interest and certain fees",
+       "textEs": "una medida del costo que incluye el interés y ciertos cargos",
+       "correct": true
+      },
+      {
+       "text": "a yearly cost of borrowing that leaves out what lenders charge",
+       "textEs": "un costo anual que deja fuera lo que cobran los prestamistas",
+       "correct": false
+      },
+      {
+       "text": "a fee that a lender adds when a person pays a mortgage late",
+       "textEs": "un cargo que se agrega cuando alguien paga tarde",
+       "correct": false
+      }
+     ],
+     "question": "How does the article define \"APR\"?",
+     "questionEs": "¿Cómo define el artículo \"APR\"?",
+     "why": "The third paragraph calls it a broader measure that includes the rate and fees.",
+     "whyEs": "El tercer párrafo la llama una medida más amplia con la tasa y cargos."
+    },
+    {
+     "id": "r.g08.adult.p05.q2",
+     "skill": "reading.g08.m1.s2",
+     "difficulty": 8,
+     "choices": [
+      {
+       "text": "the borrowed money",
+       "textEs": "el dinero prestado",
+       "correct": false
+      },
+      {
+       "text": "the interest rate",
+       "textEs": "la tasa de interés",
+       "correct": false
+      },
+      {
+       "text": "the second lender",
+       "textEs": "el segundo prestamista",
+       "correct": false
+      },
+      {
+       "text": "the lender's fees",
+       "textEs": "los cargos del prestamista",
+       "correct": true
+      }
+     ],
+     "question": "In the ticket comparison, what are the service charges like?",
+     "questionEs": "En la comparación con el boleto, ¿a qué se parecen los cargos de servicio?",
+     "why": "Both are added to the first price to make the real total.",
+     "whyEs": "Los dos se suman al primer precio para dar el total real."
+    },
+    {
+     "id": "r.g08.adult.p05.q3",
+     "skill": "reading.g08.m1.s3",
+     "difficulty": 8.3,
+     "choices": [
+      {
+       "text": "money paid for the use of borrowed money",
+       "textEs": "dinero que se paga por usar dinero prestado",
+       "correct": true
+      },
+      {
+       "text": "a share of a home that belongs to a lender",
+       "textEs": "parte de la casa que pertenece al prestamista",
+       "correct": false
+      },
+      {
+       "text": "money that a buyer saves by comparing loans",
+       "textEs": "dinero que se ahorra al comparar préstamos",
+       "correct": false
+      },
+      {
+       "text": "a wish to know more about a home or a loan",
+       "textEs": "deseo de saber más de una casa o un préstamo",
+       "correct": false
+      }
+     ],
+     "question": "A person may say that she has an \"interest\" in music. What does \"interest\" mean in this article?",
+     "questionEs": "Una persona puede decir que tiene \"interest\" en la música. ¿Qué significa \"interest\" en este artículo?",
+     "why": "The article says the rate is the cost that you pay each year to borrow.",
+     "whyEs": "El artículo dice que la tasa es el costo anual de pedir prestado."
+    }
+   ]
+  },
+  {
+   "id": "r.g08.adult.p06",
+   "grade": 8,
+   "audience": "adult",
+   "title": "Who Moved the Property Line?",
+   "kind": "doc",
+   "source": "made up",
+   "text": "A letter to a neighborhood mediator:\nThank you for agreeing to hear both sides. My neighbor says that my new fence stands two feet inside his yard, and I believe that he is mistaken.\nI base this on two things. When I bought the house in 2016, a licensed surveyor marked the corners with iron pins, and his drawing, which I have enclosed, places the line forty feet from the edge of the driveway. Last week I measured from the driveway to the fence at three points, with a friend holding the other end of the tape, and each time the distance was a little under thirty-nine feet, which would put the fence on my own side.\nMy neighbor has told me that his late uncle \"always mowed up to the lilacs,\" and that everyone on the block understood the lilacs to be the border. The man who used to deliver our mail agrees with him. I do not doubt that they are honest, but I think that a mowing habit is not the same as a boundary.\nIn fairness, I must mention that I found only one of the iron pins. The driveway was also repaved in 2020, and I cannot say for sure that its edge is exactly where it was when the survey was made.",
+   "questions": [
+    {
+     "id": "r.g08.adult.p06.q1",
+     "skill": "reading.g08.m2.s1",
+     "difficulty": 7.7,
+     "choices": [
+      {
+       "text": "the memory of a former mail carrier",
+       "textEs": "el recuerdo de un antiguo cartero",
+       "correct": false
+      },
+      {
+       "text": "the surveyor's drawing of the line",
+       "textEs": "el plano del topógrafo con la línea",
+       "correct": true
+      },
+      {
+       "text": "the new paving on the driveway",
+       "textEs": "el pavimento nuevo de la entrada",
+       "correct": false
+      },
+      {
+       "text": "the lilacs that grow along the yards",
+       "textEs": "las lilas que crecen junto a los patios",
+       "correct": false
+      }
+     ],
+     "question": "What evidence most directly supports the writer's claim?",
+     "questionEs": "¿Qué prueba apoya más directamente la afirmación?",
+     "why": "The drawing was made by a licensed expert to show the line.",
+     "whyEs": "Un experto con licencia hizo el plano para mostrar la línea."
+    },
+    {
+     "id": "r.g08.adult.p06.q2",
+     "skill": "reading.g08.m2.s2",
+     "difficulty": 8,
+     "choices": [
+      {
+       "text": "The lilacs were planted by the person who built the fence.",
+       "textEs": "Quien hizo la cerca plantó las lilas.",
+       "correct": false
+      },
+      {
+       "text": "People can mow land without knowing or caring who owns it.",
+       "textEs": "Se puede cortar el pasto sin saber o sin fijarse de quién es.",
+       "correct": true
+      },
+      {
+       "text": "The uncle stopped mowing before the neighbor owned a home.",
+       "textEs": "El tío dejó de cortar antes de que el vecino tuviera casa.",
+       "correct": false
+      },
+      {
+       "text": "The uncle is known to have lied about where he was mowing.",
+       "textEs": "Se sabe que el tío mentía sobre dónde cortaba.",
+       "correct": false
+      }
+     ],
+     "question": "Why is the uncle's mowing weak evidence of the border?",
+     "questionEs": "¿Por qué es una prueba débil del límite que el tío cortara el pasto allí?",
+     "why": "The writer says that a mowing habit is not the same as a boundary.",
+     "whyEs": "Quien escribe dice que una costumbre no es lo mismo que un límite."
+    },
+    {
+     "id": "r.g08.adult.p06.q3",
+     "skill": "reading.g08.m2.s3",
+     "difficulty": 8.3,
+     "choices": [
+      {
+       "text": "a new survey that locates all of the corners",
+       "textEs": "un nuevo estudio que ubique todas las esquinas",
+       "correct": true
+      },
+      {
+       "text": "more neighbors who remember where the uncle mowed",
+       "textEs": "más vecinos que recuerden dónde cortaba el tío",
+       "correct": false
+      },
+      {
+       "text": "a receipt that shows how much the new fence cost",
+       "textEs": "un recibo con el costo de la cerca nueva",
+       "correct": false
+      },
+      {
+       "text": "a fourth measurement from the edge of the driveway",
+       "textEs": "una cuarta medida desde el borde de la entrada",
+       "correct": false
+      }
+     ],
+     "question": "What added evidence would best settle the dispute?",
+     "questionEs": "¿Qué otra prueba resolvería mejor la disputa?",
+     "why": "The driveway may have moved and pins are missing, so only a new survey would be sure.",
+     "whyEs": "La entrada pudo moverse y faltan marcas; solo un nuevo estudio daría certeza."
+    }
+   ]
+  },
+  {
+   "id": "r.g08.adult.p07",
+   "grade": 8,
+   "audience": "adult",
+   "title": "First Week on the Night Shift",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Dear Lorraine,\nYou wanted to know how the new job is going, so I will be honest with you. The building at night is a cold and echoing place, and I push my cart through it like the last person on earth. The vending machine hums to itself. On Tuesday I ate my sandwich sitting on an overturned bucket, because I had not been told that there was a break room, and I was ashamed to ask at my age.\nI have not said any of this to the children, who are so proud of me for starting over that I could not bear to spoil it.\nBut last night something happened that I keep thinking about. Around three o'clock I was mopping outside the nurses' station when one of them, a big tired woman named Opal, came around the desk with two cups in her hands and said that anybody who got the wax off that floor deserved a decent coffee. She pulled out a chair for me as though she had been expecting me all week.\nIt turns out that they all eat together at three, the nurses and the guards and the man who runs the boiler, and that they have been wondering when I would come. The boiler man grows tomatoes, and he has opinions about mine.\nThe halls are as long as ever, but I have begun to notice how many of the doors have a light under them.\nYour brother, Desmond",
+   "questions": [
+    {
+     "id": "r.g08.adult.p07.q1",
+     "skill": "reading.g08.m3.s1",
+     "difficulty": 7.7,
+     "choices": [
+      {
+       "text": "thankful",
+       "textEs": "agradecido",
+       "correct": false
+      },
+      {
+       "text": "excited",
+       "textEs": "emocionado",
+       "correct": false
+      },
+      {
+       "text": "boastful",
+       "textEs": "presumido",
+       "correct": false
+      },
+      {
+       "text": "isolated",
+       "textEs": "aislado",
+       "correct": true
+      }
+     ],
+     "question": "Which word best names the tone at the start of the letter?",
+     "questionEs": "¿Qué palabra nombra mejor el tono al comienzo de la carta?",
+     "why": "He feels like the last person on earth and eats alone on a bucket.",
+     "whyEs": "Se siente la última persona en la tierra y come solo sobre un balde."
+    },
+    {
+     "id": "r.g08.adult.p07.q2",
+     "skill": "reading.g08.m3.s2",
+     "difficulty": 8,
+     "choices": [
+      {
+       "text": "The boiler man has opinions about tomatoes.",
+       "textEs": "El hombre de la caldera opina sobre tomates.",
+       "correct": false
+      },
+      {
+       "text": "The building is \"a cold and echoing place.\"",
+       "textEs": "El edificio es \"a cold and echoing place\".",
+       "correct": true
+      },
+      {
+       "text": "His children are proud that he is starting over.",
+       "textEs": "Sus hijos están orgullosos de que vuelva a empezar.",
+       "correct": false
+      },
+      {
+       "text": "Opal brings him a cup of coffee late at night.",
+       "textEs": "Opal le trae un café tarde en la noche.",
+       "correct": false
+      }
+     ],
+     "question": "Which detail most helps to create that opening tone?",
+     "questionEs": "¿Qué detalle ayuda más a crear ese tono inicial?",
+     "why": "Cold and echoing make the place feel empty.",
+     "whyEs": "Frío y con eco hacen que el lugar parezca vacío."
+    },
+    {
+     "id": "r.g08.adult.p07.q3",
+     "skill": "reading.g08.m3.s3",
+     "difficulty": 8.3,
+     "choices": [
+      {
+       "text": "He wishes that he could work in the daytime.",
+       "textEs": "Desearía trabajar de día.",
+       "correct": false
+      },
+      {
+       "text": "He now sees that other people are near him.",
+       "textEs": "Ahora ve que hay otras personas cerca.",
+       "correct": true
+      },
+      {
+       "text": "He thinks that patients should be asleep.",
+       "textEs": "Piensa que los pacientes deberían dormir.",
+       "correct": false
+      },
+      {
+       "text": "He is worried that power is being wasted.",
+       "textEs": "Le preocupa que se desperdicie luz.",
+       "correct": false
+      }
+     ],
+     "question": "What does the shift in tone suggest about the lights under the doors?",
+     "questionEs": "¿Qué sugiere el cambio de tono sobre las luces bajo las puertas?",
+     "why": "After the shared meal, the same halls no longer feel empty.",
+     "whyEs": "Después de comer juntos, los mismos pasillos ya no parecen vacíos."
+    }
+   ]
+  },
+  {
+   "id": "r.g08.adult.p08",
+   "grade": 8,
+   "audience": "adult",
+   "title": "Keep the Library Open on Sundays",
+   "kind": "doc",
+   "source": "made up",
+   "text": "An editorial in a town newspaper:\nThe county may close the library on Sundays in order to save $48,000 a year. We think that this would be a mistake.\nOur first reason is who uses it. A count taken last winter found that an average of 310 people came in on Sundays, more than on any weekday, and that a third of them used the computers, often to apply for jobs or finish classwork. Our second reason is that no other public building with heat, chairs and internet is open that day. Our third reason is that the library has a handsome front door, which was featured on a postcard in 1931.\nSupporters of the plan argue that the savings are needed to repair the roof. We accept that the roof must be repaired. But the county's own budget shows that opening two hours later on Mondays and Tuesdays, when the building is nearly empty, would save $45,000, and that would leave a gap of only $3,000, which the Friends of the Library have offered to cover with their book sale.\nA town shows what it values by what it keeps open. We hope that the commissioners will look at the numbers and leave Sundays alone.",
+   "questions": [
+    {
+     "id": "r.g08.adult.p08.q1",
+     "skill": "reading.g08.m4.s1",
+     "difficulty": 7.7,
+     "choices": [
+      {
+       "text": "a count of Sunday visitors",
+       "textEs": "un conteo de visitantes del domingo",
+       "correct": true
+      },
+      {
+       "text": "a postcard made in 1931",
+       "textEs": "una postal de 1931",
+       "correct": false
+      },
+      {
+       "text": "a plan to repair the roof",
+       "textEs": "un plan para reparar el techo",
+       "correct": false
+      },
+      {
+       "text": "a promise about a book sale",
+       "textEs": "una promesa sobre una venta de libros",
+       "correct": false
+      }
+     ],
+     "question": "What evidence supports the reason about who uses the library?",
+     "questionEs": "¿Qué prueba apoya la razón sobre quién usa la biblioteca?",
+     "why": "The winter count found about 310 visitors on Sundays.",
+     "whyEs": "El conteo de invierno halló unos 310 visitantes los domingos."
+    },
+    {
+     "id": "r.g08.adult.p08.q2",
+     "skill": "reading.g08.m4.s2",
+     "difficulty": 8,
+     "choices": [
+      {
+       "text": "the one about the computers",
+       "textEs": "la de las computadoras",
+       "correct": false
+      },
+      {
+       "text": "the one about Sunday visitors",
+       "textEs": "la de los visitantes del domingo",
+       "correct": false
+      },
+      {
+       "text": "the one about other buildings",
+       "textEs": "la de los otros edificios",
+       "correct": false
+      },
+      {
+       "text": "the one about the front door",
+       "textEs": "la de la puerta principal",
+       "correct": true
+      }
+     ],
+     "question": "Which of the three reasons does not follow?",
+     "questionEs": "¿Cuál de las tres razones no tiene lógica?",
+     "why": "A pretty door is no reason to open on a certain day.",
+     "whyEs": "Una puerta bonita no es razón para abrir cierto día."
+    },
+    {
+     "id": "r.g08.adult.p08.q3",
+     "skill": "reading.g08.m4.s3",
+     "difficulty": 8.3,
+     "choices": [
+      {
+       "text": "It proves that the roof does not need repairs.",
+       "textEs": "Prueba que el techo no necesita arreglos.",
+       "correct": false
+      },
+      {
+       "text": "It says that supporters of the plan never read.",
+       "textEs": "Dice que quienes apoyan el plan nunca leen.",
+       "correct": false
+      },
+      {
+       "text": "It finds nearly the same savings in another way.",
+       "textEs": "Encuentra casi el mismo ahorro de otra manera.",
+       "correct": true
+      },
+      {
+       "text": "It shows that saving money is not important.",
+       "textEs": "Muestra que ahorrar dinero no importa.",
+       "correct": false
+      }
+     ],
+     "question": "What makes the answer to the plan's supporters convincing?",
+     "questionEs": "¿Qué hace convincente la respuesta a quienes apoyan el plan?",
+     "why": "Later weekday hours save $45,000 and a book sale covers the rest.",
+     "whyEs": "Abrir más tarde ahorra $45,000 y una venta de libros cubre el resto."
+    }
+   ]
+  },
+  {
+   "id": "r.g08.adult.p09",
+   "grade": 8,
+   "audience": "adult",
+   "title": "Leave Without Losing Your Job",
+   "kind": "info",
+   "source": "US Department of Labor, Fact Sheet 28 on the Family and Medical Leave Act, read 23 Dec 2026",
+   "text": "The Family and Medical Leave Act is a federal law that lets certain workers take time away from a job for family or medical reasons and then return to it. The leave is unpaid, but it is protected, which means that the job, or one nearly identical to it, must be waiting when the worker comes back.\nNot everyone qualifies. An eligible employee is a person who works for a covered employer and has been there for at least twelve months. During the twelve months before the leave, he or she must have put in at least 1,250 hours. The employer must also have fifty or more employees within seventy-five miles of the place where the person works. A worker who misses even one of these tests is not eligible, no matter how good the reason for the leave may be.\nThe law allows most eligible employees up to twelve workweeks in a twelve-month period. In some cases the weeks do not have to be taken all at once. This is called intermittent leave, and it works less like a long vacation than like a punch card. The worker uses up the time in small pieces, perhaps an afternoon every week for a medical treatment, until the total is gone.\nAn employer may ask for a certification, which is a form from a health care provider that supports the request, and the worker must be given at least fifteen calendar days to return it.",
+   "questions": [
+    {
+     "id": "r.g08.adult.p09.q1",
+     "skill": "reading.g08.m1.s1",
+     "difficulty": 7.7,
+     "choices": [
+      {
+       "text": "a period of fifteen days in which a worker may rest",
+       "textEs": "un periodo de quince días para descansar",
+       "correct": false
+      },
+      {
+       "text": "a promise that the job will be waiting for the worker",
+       "textEs": "una promesa de que el empleo seguirá esperando",
+       "correct": false
+      },
+      {
+       "text": "a health care provider's form that supports the request",
+       "textEs": "un formulario de un profesional de salud que apoya la solicitud",
+       "correct": true
+      },
+      {
+       "text": "a count of the hours that a worker has put in so far",
+       "textEs": "un conteo de las horas que se han trabajado",
+       "correct": false
+      }
+     ],
+     "question": "How does the article define a \"certification\"?",
+     "questionEs": "¿Cómo define el artículo \"certification\"?",
+     "why": "The last paragraph gives the meaning right after the word.",
+     "whyEs": "El último párrafo da el significado justo después de la palabra."
+    },
+    {
+     "id": "r.g08.adult.p09.q2",
+     "skill": "reading.g08.m1.s2",
+     "difficulty": 8,
+     "choices": [
+      {
+       "text": "The total is fixed, but it can be used a little at a time.",
+       "textEs": "El total es fijo, pero se puede usar poco a poco.",
+       "correct": true
+      },
+      {
+       "text": "The leave has to be used all at once, like a long vacation.",
+       "textEs": "El permiso se usa de una vez, como unas vacaciones.",
+       "correct": false
+      },
+      {
+       "text": "The worker is paid a small amount for each hour of leave.",
+       "textEs": "Se paga una pequeña cantidad por cada hora.",
+       "correct": false
+      },
+      {
+       "text": "The worker must clock in before every medical treatment.",
+       "textEs": "Hay que marcar la entrada antes de cada tratamiento.",
+       "correct": false
+      }
+     ],
+     "question": "What does the punch card comparison help the reader understand about intermittent leave?",
+     "questionEs": "¿Qué ayuda a entender la comparación con la tarjeta perforada sobre \"intermittent leave\"?",
+     "why": "Each use takes a piece of the total, until none is left.",
+     "whyEs": "Cada uso quita una parte del total hasta que no queda nada."
+    },
+    {
+     "id": "r.g08.adult.p09.q3",
+     "skill": "reading.g08.m1.s3",
+     "difficulty": 8.3,
+     "choices": [
+      {
+       "text": "The worker's pay will continue during leave.",
+       "textEs": "La persona sigue cobrando durante el permiso.",
+       "correct": false
+      },
+      {
+       "text": "The worker has a right to return to the job.",
+       "textEs": "La persona tiene derecho a volver al empleo.",
+       "correct": true
+      },
+      {
+       "text": "The reason for the leave must be kept secret.",
+       "textEs": "El motivo del permiso debe ser secreto.",
+       "correct": false
+      },
+      {
+       "text": "The worker is kept away from unsafe tasks.",
+       "textEs": "La persona no hace tareas peligrosas.",
+       "correct": false
+      }
+     ],
+     "question": "Most people think of something \"protected\" as kept safe from harm. What does it mean when leave is \"protected\"?",
+     "questionEs": "Se suele pensar que algo \"protected\" está a salvo de daños. ¿Qué significa que el permiso esté \"protected\"?",
+     "why": "The first paragraph says that the job, or one nearly identical, must be waiting.",
+     "whyEs": "El primer párrafo dice que el empleo, o uno casi idéntico, debe estar esperando."
+    }
+   ]
+  },
+  {
+   "id": "r.g08.adult.p10",
+   "grade": 8,
+   "audience": "adult",
+   "title": "Does the Filter Save Money?",
+   "kind": "doc",
+   "source": "made up",
+   "text": "A post on a homeowners' website:\nEight months ago I had a whole-house water filter put in, and I have been asked whether it was worth the $1,400. For my family, I believe that it will pay for itself in about four years.\nBefore the filter, we bought bottled water every week, and the receipts I saved show that we spent an average of $31 a month. Since it was installed we have bought none. I have also kept track of the cost of the filter itself, which needs a $24 cartridge every six months, so our savings come to about $27 a month.\nOther people are enthusiastic for other reasons. The salesman told me that his customers \"never look back,\" and my sister swears that her hair is softer when she stays with us.\nI want to be careful about one more claim. The company says that filtered water makes a water heater last longer, and if that is true we may save a good deal more, but our heater is only three years old and I have nothing to compare it with. Your own results would also depend on how much bottled water you buy now, since a family that buys none would save nothing by giving it up.",
+   "questions": [
+    {
+     "id": "r.g08.adult.p10.q1",
+     "skill": "reading.g08.m2.s1",
+     "difficulty": 7.7,
+     "choices": [
+      {
+       "text": "receipts for the bottled water they used to buy",
+       "textEs": "recibos del agua embotellada que compraban antes",
+       "correct": true
+      },
+      {
+       "text": "a sister's belief that her hair has become softer",
+       "textEs": "la idea de una hermana de que su pelo está más suave",
+       "correct": false
+      },
+      {
+       "text": "a new water heater that has lasted for three years",
+       "textEs": "un calentador de agua que ha durado tres años",
+       "correct": false
+      },
+      {
+       "text": "a statement by the salesman about his customers",
+       "textEs": "un comentario del vendedor sobre sus clientes",
+       "correct": false
+      }
+     ],
+     "question": "What evidence does the writer give that the filter saves money?",
+     "questionEs": "¿Qué prueba da quien escribe de que el filtro ahorra dinero?",
+     "why": "The receipts show the exact spending that has now stopped.",
+     "whyEs": "Los recibos muestran el gasto exacto que ya no hacen."
+    },
+    {
+     "id": "r.g08.adult.p10.q2",
+     "skill": "reading.g08.m2.s2",
+     "difficulty": 8,
+     "choices": [
+      {
+       "text": "He does not know what the filter really costs.",
+       "textEs": "No sabe cuánto cuesta el filtro.",
+       "correct": false
+      },
+      {
+       "text": "He says that some customers were unhappy.",
+       "textEs": "Dice que algunos clientes no quedaron contentos.",
+       "correct": false
+      },
+      {
+       "text": "He has sold filters for only eight months.",
+       "textEs": "Lleva solo ocho meses vendiendo filtros.",
+       "correct": false
+      },
+      {
+       "text": "He profits from sales and gives no figures.",
+       "textEs": "Gana con las ventas y no da cifras.",
+       "correct": true
+      }
+     ],
+     "question": "Why should a reader give little weight to the salesman's remark?",
+     "questionEs": "¿Por qué se debe dar poco peso al comentario del vendedor?",
+     "why": "A person who earns money from a product has a reason to praise it.",
+     "whyEs": "Quien gana dinero con un producto tiene motivo para elogiarlo."
+    },
+    {
+     "id": "r.g08.adult.p10.q3",
+     "skill": "reading.g08.m2.s3",
+     "difficulty": 8.3,
+     "choices": [
+      {
+       "text": "how long heaters last in similar homes with and without the filter",
+       "textEs": "cuánto duran en casas parecidas con filtro y sin filtro",
+       "correct": true
+      },
+      {
+       "text": "how many bottles of water the family bought before the filter came",
+       "textEs": "cuántas botellas compraba la familia antes del filtro",
+       "correct": false
+      },
+      {
+       "text": "how much hot water the writer's family has used since last spring",
+       "textEs": "cuánta agua caliente ha usado la familia desde la primavera",
+       "correct": false
+      },
+      {
+       "text": "how many people have bought a filter from the company this year",
+       "textEs": "cuántas personas compraron un filtro a la empresa este año",
+       "correct": false
+      }
+     ],
+     "question": "What evidence would be needed to support the company's claim about water heaters?",
+     "questionEs": "¿Qué prueba haría falta para apoyar lo que dice la empresa sobre los calentadores?",
+     "why": "The writer says there is nothing to compare the heater with.",
+     "whyEs": "Quien escribe dice que no tiene con qué comparar el calentador."
+    }
+   ]
+  },
+  {
+   "id": "r.g08.adult.p11",
+   "grade": 8,
+   "audience": "adult",
+   "title": "A Word About the Lawn Mower",
+   "kind": "story",
+   "source": "made up",
+   "text": "Let me state for the record that I have never been defeated by a machine, and that what happened with my father-in-law's lawn mower was a draw. It was older than my marriage and considerably less forgiving. He had left it to me in his will, along with a coffee can of mysterious screws and a note that said, \"She pulls to the left,\" which I took at first to be a remark about my wife.\nFor three Saturdays I pulled the cord while the neighbors brought out chairs. I cleaned the plug, I drained the fuel, and I addressed the engine in language that I would not repeat in front of a priest.\nOn the fourth Saturday I sat down in the wet grass and took off the cover, and there, taped to the inside where nobody else would ever have looked, was a strip of paper covered with his small square handwriting. It listed every repair that he had made since 1988, and beside the last one, which was dated the week before he went into the hospital, he had written, \"Runs fine now. Should last him.\"\nI read it twice before I put the cover back on.\nThe mower started on the second pull. I cut the whole yard, and then I went on and cut the neighbor's, bearing slightly to the left, and I was in no hurry at all to be finished.",
+   "questions": [
+    {
+     "id": "r.g08.adult.p11.q1",
+     "skill": "reading.g08.m3.s1",
+     "difficulty": 7.7,
+     "choices": [
+      {
+       "text": "solemn",
+       "textEs": "solemne",
+       "correct": false
+      },
+      {
+       "text": "humorous",
+       "textEs": "humorístico",
+       "correct": true
+      },
+      {
+       "text": "suspicious",
+       "textEs": "desconfiado",
+       "correct": false
+      },
+      {
+       "text": "mournful",
+       "textEs": "de luto",
+       "correct": false
+      }
+     ],
+     "question": "What is the tone of the opening paragraph?",
+     "questionEs": "¿Cuál es el tono del párrafo inicial?",
+     "why": "The narrator jokes about a draw with a machine and misreads a note about his wife.",
+     "whyEs": "Quien narra bromea sobre empatar con una máquina y malinterpreta una nota."
+    },
+    {
+     "id": "r.g08.adult.p11.q2",
+     "skill": "reading.g08.m3.s2",
+     "difficulty": 8,
+     "choices": [
+      {
+       "text": "his small square handwriting",
+       "textEs": "his small square handwriting",
+       "correct": false
+      },
+      {
+       "text": "dated the week before",
+       "textEs": "dated the week before",
+       "correct": false
+      },
+      {
+       "text": "a coffee can of mysterious screws",
+       "textEs": "a coffee can of mysterious screws",
+       "correct": false
+      },
+      {
+       "text": "considerably less forgiving",
+       "textEs": "considerably less forgiving",
+       "correct": true
+      }
+     ],
+     "question": "Which phrase makes the mower sound like a person in order to be funny?",
+     "questionEs": "¿Qué frase hace que la podadora parezca una persona para ser gracioso?",
+     "why": "A machine cannot forgive anyone, so the phrase is a joke.",
+     "whyEs": "Una máquina no puede perdonar, así que la frase es una broma."
+    },
+    {
+     "id": "r.g08.adult.p11.q3",
+     "skill": "reading.g08.m3.s3",
+     "difficulty": 8.3,
+     "choices": [
+      {
+       "text": "finding the father-in-law's list under the cover",
+       "textEs": "encontrar la lista del suegro bajo la cubierta",
+       "correct": true
+      },
+      {
+       "text": "draining the fuel and cleaning out the spark plug",
+       "textEs": "vaciar el combustible y limpiar la bujía",
+       "correct": false
+      },
+      {
+       "text": "reading the note about pulling toward the left",
+       "textEs": "leer la nota de que jala a la izquierda",
+       "correct": false
+      },
+      {
+       "text": "hearing the neighbors come outside to watch him",
+       "textEs": "oír que los vecinos salen a mirarlo",
+       "correct": false
+      }
+     ],
+     "question": "What marks the turn from a comic tone to a tender one?",
+     "questionEs": "¿Qué marca el paso de un tono cómico a uno tierno?",
+     "why": "The words \"Should last him\" show that the older man was thinking of him.",
+     "whyEs": "Las palabras \"Should last him\" muestran que el suegro pensaba en él."
+    }
+   ]
+  },
+  {
+   "id": "r.g08.adult.p12",
+   "grade": 8,
+   "audience": "adult",
+   "title": "Let the Tenants Keep the Garden",
+   "kind": "doc",
+   "source": "made up",
+   "text": "A petition to the owner of an apartment building:\nWe ask you to let us keep the garden behind the building instead of turning it into six more parking spaces.\nThe garden saves money for the people who live here. Last summer, twenty-two households grew vegetables in it, and the eight families who kept records estimated that each had saved about $40 a month on groceries. It also keeps good tenants from leaving, for in your own exit survey only one of the garden households moved out last year, compared with eleven of the forty others. Finally, tomatoes were once believed to be poisonous, so people are often wrong about gardens.\nWe understand that parking is a real problem. Drivers who come home after eight o'clock often circle the block for ten minutes, and we do not ask you to ignore them. However, the church next door has offered to rent us fifteen spaces overnight for $300 a month, which is far less than the $26,000 that the paving would cost, and it could begin in two weeks.\nWe would be glad to meet with you on any evening that suits you, and we have signed our names and apartment numbers below.",
+   "questions": [
+    {
+     "id": "r.g08.adult.p12.q1",
+     "skill": "reading.g08.m4.s1",
+     "difficulty": 7.7,
+     "choices": [
+      {
+       "text": "The owner should let the tenants keep their garden.",
+       "textEs": "El dueño debe dejar que conserven el jardín.",
+       "correct": false
+      },
+      {
+       "text": "A garden is a better use of the land than parking is.",
+       "textEs": "Un jardín es mejor uso del terreno que el estacionamiento.",
+       "correct": false
+      },
+      {
+       "text": "The garden saves money for the people who live here.",
+       "textEs": "El jardín ahorra dinero a quienes viven aquí.",
+       "correct": false
+      },
+      {
+       "text": "Only one of the garden households moved out last year.",
+       "textEs": "Solo se mudó uno de los hogares del jardín el año pasado.",
+       "correct": true
+      }
+     ],
+     "question": "Which is evidence rather than a claim?",
+     "questionEs": "¿Cuál es una prueba y no una afirmación?",
+     "why": "It is a fact from the survey. The others are what the tenants argue.",
+     "whyEs": "Es un dato de la encuesta. Las otras son lo que defienden los inquilinos."
+    },
+    {
+     "id": "r.g08.adult.p12.q2",
+     "skill": "reading.g08.m4.s2",
+     "difficulty": 8,
+     "choices": [
+      {
+       "text": "the high price of paving the lot",
+       "textEs": "el alto precio de pavimentar",
+       "correct": false
+      },
+      {
+       "text": "the number of tenants who stay",
+       "textEs": "el número de inquilinos que se quedan",
+       "correct": false
+      },
+      {
+       "text": "the savings on the grocery bill",
+       "textEs": "el ahorro en la cuenta de comida",
+       "correct": false
+      },
+      {
+       "text": "the old belief about tomatoes",
+       "textEs": "la antigua creencia sobre los tomates",
+       "correct": true
+      }
+     ],
+     "question": "Which reason fails to support keeping the garden?",
+     "questionEs": "¿Qué razón no sirve para apoyar que se conserve el jardín?",
+     "why": "An old mistake about tomatoes does not show that this garden is worth keeping.",
+     "whyEs": "Un viejo error sobre los tomates no muestra que valga la pena este jardín."
+    },
+    {
+     "id": "r.g08.adult.p12.q3",
+     "skill": "reading.g08.m4.s3",
+     "difficulty": 8.3,
+     "choices": [
+      {
+       "text": "They ask the drivers to sell some of their cars.",
+       "textEs": "Piden a los conductores que vendan autos.",
+       "correct": false
+      },
+      {
+       "text": "They deny that drivers have trouble at night.",
+       "textEs": "Niegan que haya problemas por la noche.",
+       "correct": false
+      },
+      {
+       "text": "They blame the church for taking the spaces.",
+       "textEs": "Culpan a la iglesia de ocupar los lugares.",
+       "correct": false
+      },
+      {
+       "text": "They admit it and offer a cheaper solution.",
+       "textEs": "Lo admiten y ofrecen una solución más barata.",
+       "correct": true
+      }
+     ],
+     "question": "How do the tenants deal with the parking problem?",
+     "questionEs": "¿Cómo tratan los inquilinos el problema del estacionamiento?",
+     "why": "They call it a real problem and point to fifteen spaces at the church.",
+     "whyEs": "Lo llaman un problema real y señalan quince lugares en la iglesia."
+    }
+   ]
+  },
+  {
+   "id": "r.g08.teen.p01",
+   "grade": 8,
+   "audience": "teen",
+   "title": "The Clock Inside You",
+   "kind": "info",
+   "source": "NIH National Institute of General Medical Sciences, circadian rhythms page, read 23 Dec 2026",
+   "text": "If you have ever flown across several time zones and found yourself wide awake at three in the morning, you have met your circadian rhythms. The term refers to the physical, mental and behavioral changes that your body goes through on a cycle of roughly twenty-four hours.\nThese cycles are run by biological clocks, which are found in organs and tissues throughout the body. To keep all of them in step, the brain has a master clock, a cluster of nerve cells that acts somewhat like the conductor of an orchestra. The musicians can each play alone, but without the conductor they would soon drift apart.\nThe master clock takes its main signal from light. As evening comes and less light enters the eyes, it directs the body to make more melatonin, a hormone that causes sleepiness. In the morning, light cuts that supply back again. This is also why the glow of a phone at midnight can cause trouble, since the bright screen may confuse the clocks about what time it is.\nWhen travel or a changing schedule pushes the clocks out of step with the outside world, people feel tired and foggy. If the disruption continues for a long time, it has been linked to more serious health problems, including heart disease and diabetes.",
+   "questions": [
+    {
+     "id": "r.g08.teen.p01.q1",
+     "skill": "reading.g08.m1.s1",
+     "difficulty": 7.7,
+     "choices": [
+      {
+       "text": "the tired and foggy feeling that comes after a long flight",
+       "textEs": "el cansancio que se siente tras un vuelo largo",
+       "correct": false
+      },
+      {
+       "text": "a cluster of nerve cells that is found inside the brain",
+       "textEs": "un grupo de células nerviosas dentro del cerebro",
+       "correct": false
+      },
+      {
+       "text": "a hormone that the body makes when the evening comes",
+       "textEs": "una hormona que el cuerpo produce al anochecer",
+       "correct": false
+      },
+      {
+       "text": "changes in the body that follow a cycle of about a day",
+       "textEs": "cambios del cuerpo que siguen un ciclo de más o menos un día",
+       "correct": true
+      }
+     ],
+     "question": "How does the article define \"circadian rhythms\"?",
+     "questionEs": "¿Cómo define el artículo \"circadian rhythms\"?",
+     "why": "The first paragraph says the term refers to changes on a cycle of roughly 24 hours.",
+     "whyEs": "El primer párrafo dice que son cambios en un ciclo de unas 24 horas."
+    },
+    {
+     "id": "r.g08.teen.p01.q2",
+     "skill": "reading.g08.m1.s2",
+     "difficulty": 8,
+     "choices": [
+      {
+       "text": "that it keeps many separate clocks working together",
+       "textEs": "que mantiene juntos muchos relojes separados",
+       "correct": true
+      },
+      {
+       "text": "that it must be trained for years before it can work",
+       "textEs": "que se debe entrenar durante años",
+       "correct": false
+      },
+      {
+       "text": "that it makes a steady sound that the body can hear",
+       "textEs": "que hace un sonido constante que el cuerpo oye",
+       "correct": false
+      },
+      {
+       "text": "that it is the only clock found anywhere in the body",
+       "textEs": "que es el único reloj del cuerpo",
+       "correct": false
+      }
+     ],
+     "question": "What does comparing the master clock to a conductor help the reader understand?",
+     "questionEs": "¿Qué ayuda a entender la comparación del reloj maestro con un director de orquesta?",
+     "why": "The musicians are the other clocks, which would drift apart without a leader.",
+     "whyEs": "Los músicos son los otros relojes, que se separarían sin un líder."
+    },
+    {
+     "id": "r.g08.teen.p01.q3",
+     "skill": "reading.g08.m1.s3",
+     "difficulty": 8.3,
+     "choices": [
+      {
+       "text": "a daily schedule that a person decides to follow",
+       "textEs": "un horario diario que una persona decide seguir",
+       "correct": false
+      },
+      {
+       "text": "a natural system that times what the body does",
+       "textEs": "un sistema natural que marca los tiempos del cuerpo",
+       "correct": true
+      },
+      {
+       "text": "a device on a phone that tracks a person's sleep",
+       "textEs": "un aparato del teléfono que mide el sueño",
+       "correct": false
+      },
+      {
+       "text": "the difference in hours between two time zones",
+       "textEs": "la diferencia de horas entre dos zonas",
+       "correct": false
+      }
+     ],
+     "question": "In everyday speech a clock hangs on a wall. What does \"clock\" mean in this article?",
+     "questionEs": "En el habla diaria un reloj cuelga de la pared. ¿Qué significa \"clock\" en este artículo?",
+     "why": "These clocks are in organs and tissues, so no one can see or set them by hand.",
+     "whyEs": "Estos relojes están en órganos y tejidos; nadie los ajusta a mano."
+    }
+   ]
+  },
+  {
+   "id": "r.g08.teen.p02",
+   "grade": 8,
+   "audience": "teen",
+   "title": "Does the Homework Club Work?",
+   "kind": "doc",
+   "source": "made up",
+   "text": "A report to the school board from a parent volunteer:\nLast September our school opened a homework club that meets on Tuesdays and Thursdays, and after watching it for a full term I believe that it is raising grades.\nIn the first term, the thirty-four students who came at least once a week raised their math average from 71 to 78, while the average for students who never came rose by only one point, from 74 to 75. Teachers handed in these figures themselves, and the office checked them before I was allowed to include them here.\nI have also spoken with students. A seventh grader named Kofi told me that the club is \"way better than going home,\" and almost everyone I asked said that the snacks were excellent. My own daughter, who joined in October, now finishes her work before dinner instead of arguing about it until bedtime.\nI should be fair about what we do not know. Because the students who came chose to come, they may have been more eager to improve from the start, and we have results for just one term and only one subject. Even so, I hope that the board will pay for the club through June while we gather the additional information that would settle the question.",
+   "questions": [
+    {
+     "id": "r.g08.teen.p02.q1",
+     "skill": "reading.g08.m2.s1",
+     "difficulty": 7.7,
+     "choices": [
+      {
+       "text": "Weekly members' math average rose from 71 to 78.",
+       "textEs": "El promedio de matemáticas de los miembros subió de 71 a 78.",
+       "correct": true
+      },
+      {
+       "text": "The club has met on two afternoons of every week.",
+       "textEs": "El club se ha reunido dos tardes por semana.",
+       "correct": false
+      },
+      {
+       "text": "Almost every student thought highly of the snacks.",
+       "textEs": "A casi todos les gustaron mucho las meriendas.",
+       "correct": false
+      },
+      {
+       "text": "One seventh grader likes the club better than home.",
+       "textEs": "Un alumno prefiere el club a estar en casa.",
+       "correct": false
+      }
+     ],
+     "question": "Which detail supports the claim that the club is raising grades?",
+     "questionEs": "¿Qué detalle apoya la afirmación de que el club sube las notas?",
+     "why": "Only this detail measures grades.",
+     "whyEs": "Solo este detalle mide las notas."
+    },
+    {
+     "id": "r.g08.teen.p02.q2",
+     "skill": "reading.g08.m2.s2",
+     "difficulty": 8,
+     "choices": [
+      {
+       "text": "They show that students enjoy the time they spend there.",
+       "textEs": "Muestran que los alumnos disfrutan ese tiempo.",
+       "correct": false
+      },
+      {
+       "text": "They were collected by a parent who believes in the club.",
+       "textEs": "Los reunió una madre que cree en el club.",
+       "correct": false
+      },
+      {
+       "text": "They describe students who were doing well in every subject.",
+       "textEs": "Describen a alumnos buenos en todas las materias.",
+       "correct": false
+      },
+      {
+       "text": "They cover many students and were checked by the office.",
+       "textEs": "Incluyen a muchos alumnos y la oficina los revisó.",
+       "correct": true
+      }
+     ],
+     "question": "Why are the averages stronger evidence than Kofi's comment?",
+     "questionEs": "¿Por qué los promedios son mejor prueba que el comentario de Kofi?",
+     "why": "Kofi is one student telling what he likes, not how his grades changed.",
+     "whyEs": "Kofi es un solo alumno que dice lo que le gusta, no cómo cambiaron sus notas."
+    },
+    {
+     "id": "r.g08.teen.p02.q3",
+     "skill": "reading.g08.m2.s3",
+     "difficulty": 8.3,
+     "choices": [
+      {
+       "text": "the cost of keeping the club open from now until next June",
+       "textEs": "el costo de mantener abierto el club hasta junio",
+       "correct": false
+      },
+      {
+       "text": "results for equally eager students who had no chance to join",
+       "textEs": "resultados de alumnos igual de motivados que no pudieron entrar",
+       "correct": true
+      },
+      {
+       "text": "the names of the teachers who handed in their math averages",
+       "textEs": "los nombres de los maestros que dieron los promedios",
+       "correct": false
+      },
+      {
+       "text": "a longer list of comments from the students who like to attend",
+       "textEs": "una lista más larga de comentarios de quienes asisten",
+       "correct": false
+      }
+     ],
+     "question": "What additional information would best show that the club itself caused the gain?",
+     "questionEs": "¿Qué información adicional mostraría mejor que el club causó la mejora?",
+     "why": "The writer admits that members may simply have been more eager.",
+     "whyEs": "La autora admite que los miembros quizá solo tenían más ganas."
+    }
+   ]
+  },
+  {
+   "id": "r.g08.teen.p03",
+   "grade": 8,
+   "audience": "teen",
+   "title": "The Last Day of the Snack Bar",
+   "kind": "story",
+   "source": "made up",
+   "text": "For as long as anyone could remember, the snack bar at Tully Lake had been run by Mr. Bixby, who believed that every problem could be solved with extra mustard. He wore a paper hat, he sang the orders out loud, and he once chased a goose the whole length of the beach because it had stolen a customer's bun.\nNadia had worked for him for two summers and could imitate him so perfectly that when she bellowed, \"One dog, heavy on the sunshine!\" the little kids in line would shriek with laughter.\nOn the last Sunday of August, with the umbrellas already folded and nobody waiting in line, they scrubbed the grill together while the lake turned gray. Mr. Bixby took down the menu board, looked at it for a long moment, and leaned it carefully against the wall.\n\"They're putting in machines next year,\" he said, as if he were talking about the weather. \"Quieter, I suppose.\"\nNadia wrung out her rag and discovered that for the first time all summer she could not think of a single joke. The water slapped softly at the dock. Without the radio, she noticed, the place seemed much smaller than it had in July, when the line had stretched all the way to the parking lot.\nWhen she turned to leave, he set something on the counter between them, and it took her a moment to understand that it was the paper hat, folded flat.",
+   "questions": [
+    {
+     "id": "r.g08.teen.p03.q1",
+     "skill": "reading.g08.m3.s1",
+     "difficulty": 7.7,
+     "choices": [
+      {
+       "text": "formal",
+       "textEs": "formal",
+       "correct": false
+      },
+      {
+       "text": "bitter",
+       "textEs": "amargo",
+       "correct": false
+      },
+      {
+       "text": "playful",
+       "textEs": "juguetón",
+       "correct": true
+      },
+      {
+       "text": "fearful",
+       "textEs": "temeroso",
+       "correct": false
+      }
+     ],
+     "question": "What is the tone of the first two paragraphs?",
+     "questionEs": "¿Cuál es el tono de los dos primeros párrafos?",
+     "why": "The goose chase and the shouted orders are told for fun.",
+     "whyEs": "La persecución del ganso y los pedidos a gritos se cuentan para divertir."
+    },
+    {
+     "id": "r.g08.teen.p03.q2",
+     "skill": "reading.g08.m3.s2",
+     "difficulty": 8,
+     "choices": [
+      {
+       "text": "The water slapped softly at the dock.",
+       "textEs": "The water slapped softly at the dock.",
+       "correct": true
+      },
+      {
+       "text": "Every problem could be solved with extra mustard.",
+       "textEs": "Every problem could be solved with extra mustard.",
+       "correct": false
+      },
+      {
+       "text": "He wore a paper hat, he sang the orders out loud.",
+       "textEs": "He wore a paper hat, he sang the orders out loud.",
+       "correct": false
+      },
+      {
+       "text": "The little kids in line would shriek with laughter.",
+       "textEs": "The little kids in line would shriek with laughter.",
+       "correct": false
+      }
+     ],
+     "question": "Which words do the most to create the quiet, sad tone near the end?",
+     "questionEs": "¿Qué palabras crean más el tono callado y triste cerca del final?",
+     "why": "The soft sound shows how empty and still the place has become.",
+     "whyEs": "El sonido suave muestra lo vacío y quieto que está el lugar."
+    },
+    {
+     "id": "r.g08.teen.p03.q3",
+     "skill": "reading.g08.m3.s3",
+     "difficulty": 8.3,
+     "choices": [
+      {
+       "text": "when Nadia shouts an order in Mr. Bixby's voice",
+       "textEs": "cuando Nadia grita un pedido con la voz del señor Bixby",
+       "correct": false
+      },
+      {
+       "text": "when the goose runs off with a customer's bun",
+       "textEs": "cuando el ganso se lleva el pan de un cliente",
+       "correct": false
+      },
+      {
+       "text": "when he puts the folded paper hat on the counter",
+       "textEs": "cuando él pone el gorro doblado en el mostrador",
+       "correct": false
+      },
+      {
+       "text": "when they scrub the grill as the lake turns gray",
+       "textEs": "cuando limpian la parrilla mientras el lago se pone gris",
+       "correct": true
+      }
+     ],
+     "question": "Where does the tone of the story begin to change?",
+     "questionEs": "¿Dónde empieza a cambiar el tono del cuento?",
+     "why": "The third paragraph brings folded umbrellas, an empty line and a gray lake.",
+     "whyEs": "El tercer párrafo trae sombrillas dobladas, nadie en la fila y un lago gris."
+    }
+   ]
+  },
+  {
+   "id": "r.g08.teen.p04",
+   "grade": 8,
+   "audience": "teen",
+   "title": "Let Eighth Graders Leave for Lunch",
+   "kind": "doc",
+   "source": "made up",
+   "text": "A speech to the student council:\nEighth graders should be allowed to leave campus for lunch on Fridays, and I will give you two reasons.\nFirst, our cafeteria is too small. It holds two hundred students, but on Fridays, when every grade eats at once, two hundred and sixty of us are packed into it, and according to the lunch monitors the last students in line get about nine minutes to eat. If sixty eighth graders walked to the plaza instead, everyone who stayed behind would have a seat.\nSecond, eighth graders are the oldest students here, and our basketball team won the district title this year, which proves that we are ready for the responsibility.\nSome parents worry that students will come back late or get hurt crossing Alder Street, and that is a reasonable worry. It is the reason that our plan requires a signed permission form, sends two staff members to the crosswalk, and takes the privilege away for a month from anyone who returns after the bell. The high school has used the same rules for three years, and its principal reports that fewer than one student in a hundred is late.\nI ask you to vote yes for a trial that begins in January and ends in March, when we can examine the results together.",
+   "questions": [
+    {
+     "id": "r.g08.teen.p04.q1",
+     "skill": "reading.g08.m4.s1",
+     "difficulty": 7.7,
+     "choices": [
+      {
+       "text": "The cafeteria holds two hundred students at a time.",
+       "textEs": "En la cafetería caben doscientos alumnos a la vez.",
+       "correct": false
+      },
+      {
+       "text": "Eighth graders should be free to go out for Friday lunch.",
+       "textEs": "Los de octavo deben poder salir a almorzar los viernes.",
+       "correct": true
+      },
+      {
+       "text": "Some parents worry about students crossing the street.",
+       "textEs": "A algunos padres les preocupa que crucen la calle.",
+       "correct": false
+      },
+      {
+       "text": "The last students in line have nine minutes to eat.",
+       "textEs": "Los últimos de la fila tienen nueve minutos para comer.",
+       "correct": false
+      }
+     ],
+     "question": "Which of these is the speaker's main claim?",
+     "questionEs": "¿Cuál es la afirmación principal de quien habla?",
+     "why": "The others are evidence or an objection. This is what the speech argues for.",
+     "whyEs": "Las otras son pruebas o una objeción. Esto es lo que defiende el discurso."
+    },
+    {
+     "id": "r.g08.teen.p04.q2",
+     "skill": "reading.g08.m4.s2",
+     "difficulty": 8,
+     "choices": [
+      {
+       "text": "The last students in line have little time.",
+       "textEs": "Los últimos de la fila tienen poco tiempo.",
+       "correct": false
+      },
+      {
+       "text": "The high school's rules have worked well.",
+       "textEs": "Las reglas de la secundaria han funcionado bien.",
+       "correct": false
+      },
+      {
+       "text": "The cafeteria is over its limit on Fridays.",
+       "textEs": "La cafetería pasa de su límite los viernes.",
+       "correct": false
+      },
+      {
+       "text": "The basketball team won the district title.",
+       "textEs": "El equipo de baloncesto ganó el título del distrito.",
+       "correct": true
+      }
+     ],
+     "question": "Which reason does not logically support the claim?",
+     "questionEs": "¿Qué razón no apoya lógicamente la afirmación?",
+     "why": "Winning games says nothing about returning on time or crossing safely.",
+     "whyEs": "Ganar partidos no dice nada sobre volver a tiempo o cruzar con cuidado."
+    },
+    {
+     "id": "r.g08.teen.p04.q3",
+     "skill": "reading.g08.m4.s3",
+     "difficulty": 8.3,
+     "choices": [
+      {
+       "text": "by claiming that worried parents do not trust students",
+       "textEs": "afirma que esos padres no confían en los alumnos",
+       "correct": false
+      },
+      {
+       "text": "by saying that Alder Street has very little traffic now",
+       "textEs": "dice que en la calle Alder casi no hay tráfico",
+       "correct": false
+      },
+      {
+       "text": "by accepting it and listing rules that lower the risk",
+       "textEs": "la acepta y da reglas que reducen el riesgo",
+       "correct": true
+      },
+      {
+       "text": "by promising that no student will ever come back late",
+       "textEs": "promete que nadie volverá tarde jamás",
+       "correct": false
+      }
+     ],
+     "question": "How does the speaker answer the parents' worry?",
+     "questionEs": "¿Cómo responde el discurso a la preocupación de los padres?",
+     "why": "The speaker calls the worry reasonable and offers forms, staff and a penalty.",
+     "whyEs": "Dice que es una preocupación razonable y ofrece permisos, personal y un castigo."
+    }
+   ]
+  },
+  {
+   "id": "r.g08.teen.p05",
+   "grade": 8,
+   "audience": "teen",
+   "title": "Surge and Tide",
+   "kind": "info",
+   "source": "NOAA National Ocean Service, storm surge and storm tide page, read 23 Dec 2026",
+   "text": "When a hurricane nears the coast, reporters often speak of the wind, but the water can be just as dangerous. Two terms are used to describe it, and although they sound nearly the same, they measure different things.\nA storm surge is the abnormal rise of the sea that a storm produces, over and above the height that the tide would have reached anyway. In other words, the surge is only the extra water, so forecasters can predict a surge of ten feet without saying a word about the tide.\nA storm tide is the total, because it combines the surge with the normal tide to give the full height of the sea during the storm. Imagine a bathtub that is already partly full. The water in the tub is the ordinary tide, the bucket that somebody pours in is the surge, and the final level against the side of the tub is the storm tide.\nThe difference matters to anyone who must decide whether to leave home. If a storm brings a surge of ten feet at a time when the normal tide is two feet high, the storm tide will reach twelve feet, but the same storm arriving at a lower tide would push the water less far up the street.",
+   "questions": [
+    {
+     "id": "r.g08.teen.p05.q1",
+     "skill": "reading.g08.m1.s1",
+     "difficulty": 7.7,
+     "choices": [
+      {
+       "text": "the full height of the sea while a storm passes",
+       "textEs": "la altura total del mar durante la tormenta",
+       "correct": false
+      },
+      {
+       "text": "the extra rise in the sea that a storm causes",
+       "textEs": "la subida extra del mar que causa una tormenta",
+       "correct": true
+      },
+      {
+       "text": "the strong wind that comes before a hurricane",
+       "textEs": "el viento fuerte que llega antes de un huracán",
+       "correct": false
+      },
+      {
+       "text": "the normal level of the sea at the high tide",
+       "textEs": "el nivel normal del mar con marea alta",
+       "correct": false
+      }
+     ],
+     "question": "According to the article, what is a \"storm surge\"?",
+     "questionEs": "Según el artículo, ¿qué es \"storm surge\"?",
+     "why": "The second paragraph calls the surge \"only the extra water.\"",
+     "whyEs": "El segundo párrafo llama al \"surge\" \"only the extra water\"."
+    },
+    {
+     "id": "r.g08.teen.p05.q2",
+     "skill": "reading.g08.m1.s2",
+     "difficulty": 8,
+     "choices": [
+      {
+       "text": "the storm tide",
+       "textEs": "la marea de tormenta (\"storm tide\")",
+       "correct": false
+      },
+      {
+       "text": "the coastline",
+       "textEs": "la costa",
+       "correct": false
+      },
+      {
+       "text": "the ordinary tide",
+       "textEs": "la marea normal",
+       "correct": false
+      },
+      {
+       "text": "the surge",
+       "textEs": "la marejada (\"surge\")",
+       "correct": true
+      }
+     ],
+     "question": "In the bathtub comparison, what does the bucket of water stand for?",
+     "questionEs": "En la comparación con la bañera, ¿qué representa el balde de agua?",
+     "why": "The bucket is added to water that is already there, as the surge is added to the tide.",
+     "whyEs": "El balde se suma al agua que ya está, como el \"surge\" se suma a la marea."
+    },
+    {
+     "id": "r.g08.teen.p05.q3",
+     "skill": "reading.g08.m1.s3",
+     "difficulty": 8.3,
+     "choices": [
+      {
+       "text": "It refers to any wave that is tall enough to reach a street.",
+       "textEs": "Se refiere a cualquier ola que llegue a la calle.",
+       "correct": false
+      },
+      {
+       "text": "It measures only the electric power that is lost in a storm.",
+       "textEs": "Mide solo la electricidad que se pierde en una tormenta.",
+       "correct": false
+      },
+      {
+       "text": "It measures only seawater raised above the expected tide.",
+       "textEs": "Mide solo el agua del mar que sube sobre la marea esperada.",
+       "correct": true
+      },
+      {
+       "text": "It refers to the sudden excitement people feel in a storm.",
+       "textEs": "Se refiere a la emoción repentina en una tormenta.",
+       "correct": false
+      }
+     ],
+     "question": "In daily life, a \"surge\" can be any sudden increase, as in a surge of energy. How is the scientific meaning narrower?",
+     "questionEs": "En la vida diaria, \"surge\" puede ser cualquier aumento repentino. ¿En qué es más limitado el sentido científico?",
+     "why": "Forecasters use the word for one measured thing, not for any increase.",
+     "whyEs": "Los meteorólogos la usan para una sola medida, no para cualquier aumento."
+    }
+   ]
+  },
+  {
+   "id": "r.g08.teen.p06",
+   "grade": 8,
+   "audience": "teen",
+   "title": "Was the Old Mill Haunted?",
+   "kind": "doc",
+   "source": "made up",
+   "text": "From a local history newsletter:\nMany people in Brandt Falls will tell you that the old mill is haunted, and visitors pay eight dollars to walk through it by lantern light. After spending a month looking into the story, I now believe that the famous knocking sound has an ordinary cause.\nThe knocking is real, for I heard it on five of the twelve nights that I stayed there, and I recorded it each time. When I compared the recordings with the river gauge upstream, I found that all five nights came after heavy rain, when the water stood above four feet, and that on the seven silent nights it was lower than that. A retired millwright showed me a loose paddle on the wheel that could strike the frame when the river is high.\nThose who believe in the ghost offer a different kind of proof. My neighbor is certain that she felt a cold hand in 1988, and a guide told me that \"everybody knows\" about the miller's daughter, though I could find no record that the miller had a daughter at all.\nI have not solved the mystery completely, because nobody has yet tied the paddle down to see whether the knocking stops.",
+   "questions": [
+    {
+     "id": "r.g08.teen.p06.q1",
+     "skill": "reading.g08.m2.s1",
+     "difficulty": 7.7,
+     "choices": [
+      {
+       "text": "The writer spent a total of twelve nights at the mill.",
+       "textEs": "El autor pasó doce noches en el molino.",
+       "correct": false
+      },
+      {
+       "text": "Visitors pay eight dollars to tour the mill at night.",
+       "textEs": "Los visitantes pagan ocho dólares por la visita nocturna.",
+       "correct": false
+      },
+      {
+       "text": "It was heard only on nights when the river was high.",
+       "textEs": "Se oyó solo en noches en que el río estaba alto.",
+       "correct": true
+      },
+      {
+       "text": "A neighbor says that she felt a cold hand years ago.",
+       "textEs": "Una vecina dice que sintió una mano fría hace años.",
+       "correct": false
+      }
+     ],
+     "question": "Which finding best supports the writer's view of the knocking?",
+     "questionEs": "¿Qué hallazgo apoya mejor la idea del autor sobre los golpes?",
+     "why": "High water could move the loose paddle, so the pattern fits an ordinary cause.",
+     "whyEs": "El agua alta podría mover la paleta suelta; el patrón encaja con una causa común."
+    },
+    {
+     "id": "r.g08.teen.p06.q2",
+     "skill": "reading.g08.m2.s2",
+     "difficulty": 8,
+     "choices": [
+      {
+       "text": "It comes from a person who works at the old mill.",
+       "textEs": "Viene de alguien que trabaja en el viejo molino.",
+       "correct": false
+      },
+      {
+       "text": "It was not written down until many years later on.",
+       "textEs": "No se escribió hasta muchos años después.",
+       "correct": false
+      },
+      {
+       "text": "It was said by fewer people than the writer needed.",
+       "textEs": "Lo dijeron menos personas de las que el autor necesitaba.",
+       "correct": false
+      },
+      {
+       "text": "It repeats a belief without giving a fact to check.",
+       "textEs": "Repite una creencia sin dar un hecho que se pueda revisar.",
+       "correct": true
+      }
+     ],
+     "question": "Why is \"everybody knows\" weak evidence for the ghost?",
+     "questionEs": "¿Por qué \"everybody knows\" es una prueba débil del fantasma?",
+     "why": "The writer looked for a record of the daughter and found none.",
+     "whyEs": "El autor buscó un registro de la hija y no lo encontró."
+    },
+    {
+     "id": "r.g08.teen.p06.q3",
+     "skill": "reading.g08.m2.s3",
+     "difficulty": 8.3,
+     "choices": [
+      {
+       "text": "searching old records for the name of the miller's daughter",
+       "textEs": "buscar en registros el nombre de la hija del molinero",
+       "correct": false
+      },
+      {
+       "text": "recording the sounds of the mill on nights of low water",
+       "textEs": "grabar los sonidos del molino en noches de agua baja",
+       "correct": false
+      },
+      {
+       "text": "asking more neighbors to describe what they have felt there",
+       "textEs": "pedir a más vecinos que cuenten lo que sintieron",
+       "correct": false
+      },
+      {
+       "text": "fastening the paddle and listening on nights of high water",
+       "textEs": "sujetar la paleta y escuchar en noches de agua alta",
+       "correct": true
+      }
+     ],
+     "question": "What test would best settle whether the paddle makes the sound?",
+     "questionEs": "¿Qué prueba mostraría mejor si la paleta hace el ruido?",
+     "why": "If the knocking stops when the paddle is tied in high water, the paddle was the cause.",
+     "whyEs": "Si los golpes paran con la paleta atada y agua alta, la causa era la paleta."
+    }
+   ]
+  },
+  {
+   "id": "r.g08.teen.p07",
+   "grade": 8,
+   "audience": "teen",
+   "title": "Letter From a New City",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Dear Tía Rosa,\nYou asked me to tell you the truth about our new city, and the truth is that it is loud, gray and enormous, and that nobody in it has ever heard of our town. The people on the sidewalk look straight through you, as if you were a window. On my first day at school I ate lunch alone in a stairwell, where I counted the tiles on the wall until the bell rang.\nI know that Mamá has told you how well we are doing, and I have not corrected her, because she works so hard to sound cheerful on the phone.\nBut something happened on Saturday that I want you to know about. I was carrying the laundry when I smelled onions and cumin, exactly the way your kitchen smells, and I followed it down two flights of stairs to an apartment where an old man was cooking with his door propped open. He looked at my basket, and then at my face, and he handed me a plate without asking a single question.\nHis name is Mr. Haddad, and he is teaching me to play backgammon, although I am terrible at it. Through him I have discovered that there are eleven other kids in this building, and that one of them is in my science class.\nIt is still loud here, but I am starting to be able to pick out the voices.\nYour Mateo",
+   "questions": [
+    {
+     "id": "r.g08.teen.p07.q1",
+     "skill": "reading.g08.m3.s1",
+     "difficulty": 7.7,
+     "choices": [
+      {
+       "text": "proud",
+       "textEs": "orgulloso",
+       "correct": false
+      },
+      {
+       "text": "lonely",
+       "textEs": "solitario",
+       "correct": true
+      },
+      {
+       "text": "amused",
+       "textEs": "divertido",
+       "correct": false
+      },
+      {
+       "text": "grateful",
+       "textEs": "agradecido",
+       "correct": false
+      }
+     ],
+     "question": "Which word best names the tone at the start of the letter?",
+     "questionEs": "¿Qué palabra nombra mejor el tono al comienzo de la carta?",
+     "why": "He eats in a stairwell and feels that people look through him.",
+     "whyEs": "Come en una escalera y siente que la gente no lo ve."
+    },
+    {
+     "id": "r.g08.teen.p07.q2",
+     "skill": "reading.g08.m3.s2",
+     "difficulty": 8,
+     "choices": [
+      {
+       "text": "People look through him \"as if you were a window.\"",
+       "textEs": "La gente lo mira \"as if you were a window\".",
+       "correct": true
+      },
+      {
+       "text": "One of the kids in the building is in his science class.",
+       "textEs": "Un niño del edificio está en su clase de ciencias.",
+       "correct": false
+      },
+      {
+       "text": "His mother sounds cheerful when she is on the phone.",
+       "textEs": "Su madre suena alegre por teléfono.",
+       "correct": false
+      },
+      {
+       "text": "The smell of onions and cumin comes from downstairs.",
+       "textEs": "El olor a cebolla y comino viene de abajo.",
+       "correct": false
+      }
+     ],
+     "question": "Which detail most helps to create that opening tone?",
+     "questionEs": "¿Qué detalle ayuda más a crear ese tono inicial?",
+     "why": "Being like a window means that no one notices him.",
+     "whyEs": "Ser como una ventana significa que nadie lo nota."
+    },
+    {
+     "id": "r.g08.teen.p07.q3",
+     "skill": "reading.g08.m3.s3",
+     "difficulty": 8.3,
+     "choices": [
+      {
+       "text": "He can now hear his aunt's voice on the phone.",
+       "textEs": "Ahora oye la voz de su tía por teléfono.",
+       "correct": false
+      },
+      {
+       "text": "The building has become quieter since Saturday.",
+       "textEs": "El edificio está más callado desde el sábado.",
+       "correct": false
+      },
+      {
+       "text": "The noise is turning into people whom he knows.",
+       "textEs": "El ruido se va volviendo gente que él conoce.",
+       "correct": true
+      },
+      {
+       "text": "He has decided to complain about the neighbors.",
+       "textEs": "Decidió quejarse de los vecinos.",
+       "correct": false
+      }
+     ],
+     "question": "What does the shift in tone show about the line \"I am starting to be able to pick out the voices\"?",
+     "questionEs": "¿Qué muestra el cambio de tono sobre la línea \"I am starting to be able to pick out the voices\"?",
+     "why": "After meeting Mr. Haddad, the same loud place feels hopeful.",
+     "whyEs": "Después de conocer al señor Haddad, el mismo lugar ruidoso da esperanza."
+    }
+   ]
+  },
+  {
+   "id": "r.g08.teen.p08",
+   "grade": 8,
+   "audience": "teen",
+   "title": "Keep the Phones in the Pouches",
+   "kind": "doc",
+   "source": "made up",
+   "text": "An opinion piece in a student newspaper:\nThis fall our school began locking phones in cloth pouches from the first bell to the last, and although many of my friends hate the policy, I think that it should stay.\nMy first reason is attention. In a survey that the counseling office gave in October, 64 percent of teachers said that they now spend less class time asking students to put something away. My second reason is lunch, because before the pouches my table ate in silence, each of us bent over a screen, and now we argue about movies until the bell. My third reason is that phones were invented by adults, and adults are always telling us to be independent.\nThe strongest argument on the other side is safety, since students say that they would need to reach their families if there were an emergency. I take that seriously, but every classroom has a telephone, and each teacher carries a tool that opens the pouches in seconds. During the gas leak in November, all of them were open before we had reached the parking lot.\nA rule can be annoying and still be right, and this one, in my opinion, is both.",
+   "questions": [
+    {
+     "id": "r.g08.teen.p08.q1",
+     "skill": "reading.g08.m4.s1",
+     "difficulty": 7.7,
+     "choices": [
+      {
+       "text": "a tool that opens pouches",
+       "textEs": "una herramienta que abre las bolsas",
+       "correct": false
+      },
+      {
+       "text": "a gas leak in November",
+       "textEs": "una fuga de gas en noviembre",
+       "correct": false
+      },
+      {
+       "text": "a conversation about movies",
+       "textEs": "una charla sobre películas",
+       "correct": false
+      },
+      {
+       "text": "a survey of the teachers",
+       "textEs": "una encuesta a los maestros",
+       "correct": true
+      }
+     ],
+     "question": "What evidence does the writer give for the reason about attention?",
+     "questionEs": "¿Qué prueba da el autor para la razón sobre la atención?",
+     "why": "In the survey, 64 percent of teachers reported less time lost.",
+     "whyEs": "En la encuesta, el 64 por ciento de los maestros dijo perder menos tiempo."
+    },
+    {
+     "id": "r.g08.teen.p08.q2",
+     "skill": "reading.g08.m4.s2",
+     "difficulty": 8,
+     "choices": [
+      {
+       "text": "the one about attention during the school day",
+       "textEs": "la de la atención durante el día escolar",
+       "correct": false
+      },
+      {
+       "text": "the one about how students act during lunch",
+       "textEs": "la de cómo actúan los alumnos en el almuerzo",
+       "correct": false
+      },
+      {
+       "text": "the one about how teachers use class time",
+       "textEs": "la de cómo usan los maestros el tiempo de clase",
+       "correct": false
+      },
+      {
+       "text": "the one about adults who invented phones",
+       "textEs": "la de los adultos que inventaron los teléfonos",
+       "correct": true
+      }
+     ],
+     "question": "Which of the three reasons does not follow?",
+     "questionEs": "¿Cuál de las tres razones no tiene lógica?",
+     "why": "Who invented phones has nothing to do with whether pouches should stay.",
+     "whyEs": "Quién inventó los teléfonos no tiene que ver con mantener las bolsas."
+    },
+    {
+     "id": "r.g08.teen.p08.q3",
+     "skill": "reading.g08.m4.s3",
+     "difficulty": 8.3,
+     "choices": [
+      {
+       "text": "It shows that emergencies never happen at the school.",
+       "textEs": "Muestra que nunca hay emergencias en la escuela.",
+       "correct": false
+      },
+      {
+       "text": "It repeats that most of the teachers favor the pouches.",
+       "textEs": "Repite que la mayoría de los maestros quiere las bolsas.",
+       "correct": false
+      },
+      {
+       "text": "It admits that locking up phones can be very annoying.",
+       "textEs": "Admite que guardar los teléfonos puede ser muy molesto.",
+       "correct": false
+      },
+      {
+       "text": "It points to a real emergency in which the plan worked.",
+       "textEs": "Señala una emergencia real en la que el plan funcionó.",
+       "correct": true
+      }
+     ],
+     "question": "What makes the writer's answer about safety convincing?",
+     "questionEs": "¿Qué hace convincente la respuesta del autor sobre la seguridad?",
+     "why": "During the gas leak, the pouches were open before students reached the lot.",
+     "whyEs": "Durante la fuga, las bolsas se abrieron antes de llegar al estacionamiento."
+    }
+   ]
+  },
+  {
+   "id": "r.g08.teen.p09",
+   "grade": 8,
+   "audience": "teen",
+   "title": "One Earthquake, Many Numbers",
+   "kind": "info",
+   "source": "US Geological Survey, magnitude and intensity FAQ, read 23 Dec 2026",
+   "text": "After an earthquake, two people in different towns may argue about how strong it was, and both of them can be right. The reason is that scientists describe an earthquake in two separate ways.\nMagnitude is the size of the earthquake at its source. It is worked out from the records of instruments, and every earthquake has just one. Whether you were standing directly above it or sleeping two hundred miles away, the magnitude is the same.\nIntensity, on the other hand, is a measure of how strongly the ground shook at a particular place. A single earthquake therefore has many intensities, usually higher near the source and lower far away. In the United States it is rated with a scale that relies on what people felt and what was damaged. At the low end, doors rattle and dishes break, while at the high end buildings are badly damaged.\nA light bulb offers a useful comparison. The power of the bulb, printed on its base, does not change, but the brightness that reaches your book depends on how far away you sit. Magnitude is like the power of the bulb, and intensity is like the light on the page.\nSo when a headline announces a single number, it is almost certainly the magnitude. To learn what happened on your own street, you would have to ask about intensity.",
+   "questions": [
+    {
+     "id": "r.g08.teen.p09.q1",
+     "skill": "reading.g08.m1.s1",
+     "difficulty": 7.7,
+     "choices": [
+      {
+       "text": "the amount of damage done to a town's buildings",
+       "textEs": "el daño causado a los edificios de un pueblo",
+       "correct": false
+      },
+      {
+       "text": "how strongly the ground shakes at one location",
+       "textEs": "qué tan fuerte tiembla el suelo en un lugar",
+       "correct": false
+      },
+      {
+       "text": "the distance between a town and an earthquake",
+       "textEs": "la distancia entre un pueblo y el terremoto",
+       "correct": false
+      },
+      {
+       "text": "an earthquake's size at the place where it starts",
+       "textEs": "el tamaño de un terremoto en el lugar donde empieza",
+       "correct": true
+      }
+     ],
+     "question": "How does the text define \"magnitude\"?",
+     "questionEs": "¿Cómo define el texto \"magnitude\"?",
+     "why": "The second paragraph says it is the size at the source, and there is only one.",
+     "whyEs": "El segundo párrafo dice que es el tamaño en el origen, y que hay uno solo."
+    },
+    {
+     "id": "r.g08.teen.p09.q2",
+     "skill": "reading.g08.m1.s2",
+     "difficulty": 8,
+     "choices": [
+      {
+       "text": "the record of an instrument",
+       "textEs": "el registro de un instrumento",
+       "correct": false
+      },
+      {
+       "text": "the magnitude of the quake",
+       "textEs": "la magnitud del terremoto",
+       "correct": false
+      },
+      {
+       "text": "the intensity in one town",
+       "textEs": "la intensidad en un pueblo",
+       "correct": true
+      },
+      {
+       "text": "the number in a headline",
+       "textEs": "el número de un titular",
+       "correct": false
+      }
+     ],
+     "question": "In the light bulb comparison, what is like the light that reaches the page?",
+     "questionEs": "En la comparación con la bombilla, ¿qué se parece a la luz que llega a la página?",
+     "why": "Both change with distance from the source.",
+     "whyEs": "Las dos cambian con la distancia al origen."
+    },
+    {
+     "id": "r.g08.teen.p09.q3",
+     "skill": "reading.g08.m1.s3",
+     "difficulty": 8.3,
+     "choices": [
+      {
+       "text": "It is a way of saying that an event was very exciting.",
+       "textEs": "Es una manera de decir que algo fue muy emocionante.",
+       "correct": false
+      },
+      {
+       "text": "It is a single number that belongs to the whole earthquake.",
+       "textEs": "Es un solo número para todo el terremoto.",
+       "correct": false
+      },
+      {
+       "text": "It is a feeling of fear that people have in a disaster.",
+       "textEs": "Es el miedo que la gente siente en un desastre.",
+       "correct": false
+      },
+      {
+       "text": "It is a rating of shaking at a given place on a set scale.",
+       "textEs": "Es una medida del temblor en un lugar, con una escala fija.",
+       "correct": true
+      }
+     ],
+     "question": "People may say that a storm or a game was \"intense.\" How is \"intensity\" different in this article?",
+     "questionEs": "La gente dice que una tormenta o un partido fue \"intense\". ¿En qué es distinta \"intensity\" en este artículo?",
+     "why": "Scientists use the word for a rating, not for a general feeling.",
+     "whyEs": "Los científicos usan la palabra para una medida, no para una sensación."
+    }
+   ]
+  },
+  {
+   "id": "r.g08.teen.p10",
+   "grade": 8,
+   "audience": "teen",
+   "title": "Do the New Trees Cool the Street?",
+   "kind": "doc",
+   "source": "made up",
+   "text": "A class project presented to the city:\nTwo years ago the city planted forty maples along Birch Avenue, and our science class set out to learn whether the trees make the street cooler. We think that they do.\nOn ten sunny afternoons in September, we measured the temperature of the sidewalk at the same twelve spots on Birch Avenue and at twelve spots on Cole Avenue, which runs beside it and has no trees. We used the same thermometer and took every reading between two and three o'clock, and on average the sidewalk on Birch Avenue was eleven degrees cooler.\nResidents seem to agree with our conclusion. One woman told us that the street \"feels like a different planet,\" and a mail carrier said that he saves Birch Avenue for the hottest part of his route.\nThere are limits to our work. Since we measured the pavement and not the air, we cannot say how much cooler a person standing there would be. Also, Birch Avenue has newer, lighter concrete than Cole Avenue, and because light surfaces take in less heat, part of the difference may come from the concrete and not from the trees.",
+   "questions": [
+    {
+     "id": "r.g08.teen.p10.q1",
+     "skill": "reading.g08.m2.s1",
+     "difficulty": 7.7,
+     "choices": [
+      {
+       "text": "Forty maples were planted along it two years ago.",
+       "textEs": "Se plantaron cuarenta arces allí hace dos años.",
+       "correct": false
+      },
+      {
+       "text": "The class was able to visit it on ten afternoons.",
+       "textEs": "La clase pudo visitarla diez tardes.",
+       "correct": false
+      },
+      {
+       "text": "It runs beside another street that has no trees.",
+       "textEs": "Está al lado de otra calle sin árboles.",
+       "correct": false
+      },
+      {
+       "text": "Its sidewalk was eleven degrees cooler on average.",
+       "textEs": "Su acera estaba once grados más fresca en promedio.",
+       "correct": true
+      }
+     ],
+     "question": "What is the main evidence that the trees cool the street?",
+     "questionEs": "¿Cuál es la prueba principal de que los árboles enfrían la calle?",
+     "why": "This is the measured result. The others tell how the project was set up.",
+     "whyEs": "Este es el resultado medido. Los otros cuentan cómo se hizo el proyecto."
+    },
+    {
+     "id": "r.g08.teen.p10.q2",
+     "skill": "reading.g08.m2.s2",
+     "difficulty": 8,
+     "choices": [
+      {
+       "text": "They were taken by someone who lives on the street.",
+       "textEs": "Las tomó alguien que vive en la calle.",
+       "correct": false
+      },
+      {
+       "text": "They describe how hot the air felt on the street.",
+       "textEs": "Describen qué tan caliente se sentía el aire.",
+       "correct": false
+      },
+      {
+       "text": "They were taken in the same way in many spots.",
+       "textEs": "Se tomaron de la misma manera en muchos lugares.",
+       "correct": true
+      },
+      {
+       "text": "They were taken by people who like maple trees.",
+       "textEs": "Las tomaron personas a quienes les gustan los arces.",
+       "correct": false
+      }
+     ],
+     "question": "What makes the class's measurements stronger than the woman's remark?",
+     "questionEs": "¿Qué hace que las medidas de la clase sean más fuertes que el comentario de la mujer?",
+     "why": "The same tool, time and number of spots make a fair comparison.",
+     "whyEs": "La misma herramienta, hora y cantidad de lugares permiten comparar bien."
+    },
+    {
+     "id": "r.g08.teen.p10.q3",
+     "skill": "reading.g08.m2.s3",
+     "difficulty": 8.3,
+     "choices": [
+      {
+       "text": "asking a larger number of residents how each street feels",
+       "textEs": "preguntar a más vecinos cómo se siente cada calle",
+       "correct": false
+      },
+      {
+       "text": "measuring both streets again with a more costly thermometer",
+       "textEs": "medir otra vez las dos calles con un termómetro más caro",
+       "correct": false
+      },
+      {
+       "text": "comparing two streets with the same concrete, one with trees",
+       "textEs": "comparar dos calles con el mismo concreto, una con árboles",
+       "correct": true
+      },
+      {
+       "text": "counting how many leaves the maples have by next September",
+       "textEs": "contar cuántas hojas tienen los arces en septiembre",
+       "correct": false
+      }
+     ],
+     "question": "What further test would deal with the problem of the lighter concrete?",
+     "questionEs": "¿Qué otra prueba resolvería el problema del concreto más claro?",
+     "why": "If the concrete matches, it cannot be the cause of the difference.",
+     "whyEs": "Si el concreto es igual, no puede ser la causa de la diferencia."
+    }
+   ]
+  },
+  {
+   "id": "r.g08.teen.p11",
+   "grade": 8,
+   "audience": "teen",
+   "title": "My Brilliant Career in Baking",
+   "kind": "story",
+   "source": "made up",
+   "text": "I would like it to be known that the instructions were unclear. The recipe said \"a pinch of salt,\" and nobody had ever told me whose pinch it was supposed to be, although I have remarkably large hands. I also believe that a recipe which hides the word \"tablespoon\" behind the letter T is asking for trouble.\nBy four o'clock my grandmother's kitchen looked like the scene of a small explosion, with flour on the ceiling and egg in a drawer that I was certain I had never opened. The cake itself had risen proudly for ten minutes, thought better of it, and collapsed.\nI carried it to the table anyway, because it was her birthday, and because there was no time to buy another.\nShe did not laugh, which surprised me. She cut two slices, put one in front of me, and ate hers slowly to the last crumb before she reached for a tin on the shelf and took out a card so old that the ink had turned brown. It was the same recipe, and across the bottom, in a child's crooked printing, someone had written, \"Too much salt, but Mother ate it all.\"\n\"I was eleven,\" said my grandmother.\nWe sat there together for a while in the middle of all that flour, and I found that I did not want to clean it up just yet.",
+   "questions": [
+    {
+     "id": "r.g08.teen.p11.q1",
+     "skill": "reading.g08.m3.s1",
+     "difficulty": 7.7,
+     "choices": [
+      {
+       "text": "threatening",
+       "textEs": "amenazante",
+       "correct": false
+      },
+      {
+       "text": "worshipful",
+       "textEs": "de adoración",
+       "correct": false
+      },
+      {
+       "text": "joking",
+       "textEs": "de broma",
+       "correct": true
+      },
+      {
+       "text": "grieving",
+       "textEs": "de duelo",
+       "correct": false
+      }
+     ],
+     "question": "What is the tone of the opening paragraph?",
+     "questionEs": "¿Cuál es el tono del párrafo inicial?",
+     "why": "The narrator makes silly excuses for a baking disaster.",
+     "whyEs": "Quien narra da excusas tontas por un desastre de cocina."
+    },
+    {
+     "id": "r.g08.teen.p11.q2",
+     "skill": "reading.g08.m3.s2",
+     "difficulty": 8,
+     "choices": [
+      {
+       "text": "ate hers slowly to the last crumb",
+       "textEs": "ate hers slowly to the last crumb",
+       "correct": false
+      },
+      {
+       "text": "thought better of it, and collapsed",
+       "textEs": "thought better of it, and collapsed",
+       "correct": true
+      },
+      {
+       "text": "the ink had turned brown",
+       "textEs": "the ink had turned brown",
+       "correct": false
+      },
+      {
+       "text": "the letter T is asking for trouble",
+       "textEs": "the letter T is asking for trouble",
+       "correct": false
+      }
+     ],
+     "question": "Which phrase makes the cake sound like a person in order to be funny?",
+     "questionEs": "¿Qué frase hace que el pastel parezca una persona para ser gracioso?",
+     "why": "A cake cannot change its mind, so the phrase is a joke.",
+     "whyEs": "Un pastel no puede cambiar de idea, así que la frase es una broma."
+    },
+    {
+     "id": "r.g08.teen.p11.q3",
+     "skill": "reading.g08.m3.s3",
+     "difficulty": 8.3,
+     "choices": [
+      {
+       "text": "The grandmother eats her slice without laughing.",
+       "textEs": "La abuela come su pedazo sin reírse.",
+       "correct": true
+      },
+      {
+       "text": "The cake falls after it has risen for ten minutes.",
+       "textEs": "El pastel se cae tras subir diez minutos.",
+       "correct": false
+      },
+      {
+       "text": "The narrator complains about the word \"tablespoon.\"",
+       "textEs": "Quien narra se queja de la palabra \"tablespoon\".",
+       "correct": false
+      },
+      {
+       "text": "Flour is discovered on the kitchen's ceiling.",
+       "textEs": "Se descubre harina en el techo de la cocina.",
+       "correct": false
+      }
+     ],
+     "question": "What marks the turn from a comic tone to a tender one?",
+     "questionEs": "¿Qué marca el paso de un tono cómico a uno tierno?",
+     "why": "From that moment, the jokes stop and her kindness takes over.",
+     "whyEs": "Desde ese momento paran las bromas y aparece su cariño."
+    }
+   ]
+  },
+  {
+   "id": "r.g08.teen.p12",
+   "grade": 8,
+   "audience": "teen",
+   "title": "Should the Town Bring Back the Fair?",
+   "kind": "doc",
+   "source": "made up",
+   "text": "A letter to the editor:\nThe Lowell County Fair ended in 2019, and it is time to bring it back.\nA fair would help our businesses. In its last year it drew 9,000 visitors over three days, and the chamber of commerce found that restaurants took in about a third more than on an ordinary weekend. A fair would also give young people something to work for, because nearly two hundred students used to raise animals, bake pies or build machines to show there, and nothing has replaced it. Besides, my grandfather proposed to my grandmother on the Ferris wheel, so the fair must be good for the county.\nOpponents point out that the fair lost $22,000 in its final year, and they are correct. However, the county's own records show that almost all of that loss came from a single canceled concert. If the new fair leaves out the big-name singers and keeps the animals, the rides and the food, it should be able to pay its own way.\nI do not expect the county to write a blank check, but I do ask it to form a committee, set a budget, and give the residents an answer by spring.",
+   "questions": [
+    {
+     "id": "r.g08.teen.p12.q1",
+     "skill": "reading.g08.m4.s1",
+     "difficulty": 7.7,
+     "choices": [
+      {
+       "text": "A fair would be a help to the businesses of the town.",
+       "textEs": "Una feria ayudaría a los negocios del pueblo.",
+       "correct": false
+      },
+      {
+       "text": "Restaurants took in about a third more during the fair.",
+       "textEs": "Los restaurantes ganaron cerca de un tercio más en la feria.",
+       "correct": true
+      },
+      {
+       "text": "The new fair should be able to pay its own way.",
+       "textEs": "La nueva feria debería poder pagarse sola.",
+       "correct": false
+      },
+      {
+       "text": "It is time for the county to bring back its yearly fair.",
+       "textEs": "Es hora de que el condado recupere su feria.",
+       "correct": false
+      }
+     ],
+     "question": "Which is evidence rather than a claim?",
+     "questionEs": "¿Cuál es una prueba y no una afirmación?",
+     "why": "It is a finding that can be checked. The others are what the writer argues.",
+     "whyEs": "Es un dato que se puede revisar. Las otras son lo que el autor defiende."
+    },
+    {
+     "id": "r.g08.teen.p12.q2",
+     "skill": "reading.g08.m4.s2",
+     "difficulty": 8,
+     "choices": [
+      {
+       "text": "the crowd that came for three days",
+       "textEs": "el público que vino durante tres días",
+       "correct": false
+      },
+      {
+       "text": "the proposal on the Ferris wheel",
+       "textEs": "la propuesta de matrimonio en la rueda",
+       "correct": true
+      },
+      {
+       "text": "the money that restaurants earned",
+       "textEs": "el dinero que ganaron los restaurantes",
+       "correct": false
+      },
+      {
+       "text": "the projects that students prepared",
+       "textEs": "los proyectos que prepararon los alumnos",
+       "correct": false
+      }
+     ],
+     "question": "Which reason in the letter fails to support bringing the fair back?",
+     "questionEs": "¿Qué razón de la carta no sirve para apoyar el regreso de la feria?",
+     "why": "One couple's sweet memory does not show that the fair helps the county.",
+     "whyEs": "El bonito recuerdo de una pareja no muestra que la feria ayude al condado."
+    },
+    {
+     "id": "r.g08.teen.p12.q3",
+     "skill": "reading.g08.m4.s3",
+     "difficulty": 8.3,
+     "choices": [
+      {
+       "text": "The writer says that the opponents made up the number.",
+       "textEs": "Dice que los opositores inventaron la cifra.",
+       "correct": false
+      },
+      {
+       "text": "The writer admits it and explains how to avoid its cause.",
+       "textEs": "La admite y explica cómo evitar su causa.",
+       "correct": true
+      },
+      {
+       "text": "The writer claims that the county can afford to lose it.",
+       "textEs": "Afirma que el condado puede perder esa suma.",
+       "correct": false
+      },
+      {
+       "text": "The writer changes the subject to the students' animals.",
+       "textEs": "Cambia de tema a los animales de los alumnos.",
+       "correct": false
+      }
+     ],
+     "question": "How does the writer deal with the $22,000 loss?",
+     "questionEs": "¿Cómo trata el autor la pérdida de $22,000?",
+     "why": "The letter says the loss came mostly from one concert, which a new fair would skip.",
+     "whyEs": "Dice que vino casi toda de un concierto que la nueva feria no tendría."
+    }
+   ]
+  }
+ ]
+}

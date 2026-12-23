@@ -1,0 +1,1255 @@
+{
+ "spanishStatus": "needs a fluent reader before release",
+ "difficultyNote": "Question difficulty is an author estimate. Passage readability is an estimate from the Flesch-Kincaid grade formula (see check.mjs). Neither has been tried with learners.",
+ "grade": 9,
+ "passages": [
+  {
+   "id": "r.g09.shared.p01",
+   "grade": 9,
+   "audience": "shared",
+   "title": "When the Medicine Stops Working",
+   "kind": "info",
+   "source": "Centers for Disease Control and Prevention, About Antimicrobial Resistance, read 23 Dec 2026",
+   "text": "People sometimes say that they have \"become resistant\" to an antibiotic, as though the body had grown tired of the drug. That is not what happens. In antimicrobial resistance, it is the germs that change, not the patient.\nResistance occurs when bacteria or fungi evolve so that they can survive the drugs that were designed to kill them. The change is a natural process, but it speeds up whenever these medicines are used. A drug destroys the susceptible germs, the ones that have no defense against it, while any germ that happens to have some protection lives on. With its rivals gone, the survivor multiplies, and soon most of the germs that remain are resistant ones.\nThe trouble does not stay in one place, either. Resistant germs can pass their protective traits to other germs, including some that have never been exposed to the drug at all.\nThe result is an infection that may be difficult, and occasionally impossible, to treat. According to a 2026 report from the Centers for Disease Control and Prevention, more than 9.3 million drug-resistant infections occur in the United States each year, and more than 39,000 people die from them.\nBecause every use of these drugs gives the hardiest germs an advantage, each prescription matters to more people than the one who swallows it.",
+   "questions": [
+    {
+     "id": "r.g09.shared.p01.q1",
+     "skill": "reading.g09.m1.s1",
+     "difficulty": 8.7,
+     "choices": [
+      {
+       "text": "spread quickly between people",
+       "textEs": "que pasa rápido entre personas",
+       "correct": false
+      },
+      {
+       "text": "changed by an earlier illness",
+       "textEs": "cambiado por una enfermedad anterior",
+       "correct": false
+      },
+      {
+       "text": "easily harmed by the drug",
+       "textEs": "que el medicamento daña con facilidad",
+       "correct": true
+      },
+      {
+       "text": "too small for a doctor to see",
+       "textEs": "tan pequeño que el médico no lo ve",
+       "correct": false
+      }
+     ],
+     "question": "Which meaning of \"susceptible\" does the second paragraph support?",
+     "questionEs": "¿Qué significado de \"susceptible\" apoya el segundo párrafo?",
+     "why": "The next words explain it: these germs \"have no defense\" against the drug.",
+     "whyEs": "Las palabras que siguen lo explican: esos gérmenes no tienen defensa contra el medicamento."
+    },
+    {
+     "id": "r.g09.shared.p01.q2",
+     "skill": "reading.g09.m1.s2",
+     "difficulty": 9,
+     "choices": [
+      {
+       "text": "\"Resistance\" is about the patient, and \"resistant\" is about the illness itself.",
+       "textEs": "\"Resistance\" trata del paciente y \"resistant\" trata de la enfermedad.",
+       "correct": false
+      },
+      {
+       "text": "\"Resistance\" tells what the germs do, and \"resistant\" tells when they do it.",
+       "textEs": "\"Resistance\" dice qué hacen los gérmenes y \"resistant\" dice cuándo lo hacen.",
+       "correct": false
+      },
+      {
+       "text": "\"Resistance\" describes a kind of germ, and \"resistant\" names the drug used on it.",
+       "textEs": "\"Resistance\" describe un tipo de germen y \"resistant\" nombra el medicamento.",
+       "correct": false
+      },
+      {
+       "text": "\"Resistance\" names a condition, and \"resistant\" describes the germs that have it.",
+       "textEs": "\"Resistance\" nombra una condición y \"resistant\" describe a los gérmenes que la tienen.",
+       "correct": true
+      }
+     ],
+     "question": "The article uses both \"resistance\" and \"resistant.\" How do their jobs differ?",
+     "questionEs": "El artículo usa \"resistance\" y \"resistant\". ¿En qué se diferencia su función?",
+     "why": "The ending -ance makes a noun; the ending -ant makes a describing word.",
+     "whyEs": "La terminación -ance forma un sustantivo; -ant forma una palabra que describe."
+    },
+    {
+     "id": "r.g09.shared.p01.q3",
+     "skill": "reading.g09.m1.s3",
+     "difficulty": 9.3,
+     "choices": [
+      {
+       "text": "shown to be dishonest",
+       "textEs": "descubierto como deshonesto",
+       "correct": false
+      },
+      {
+       "text": "printed from a negative",
+       "textEs": "revelado de un negativo",
+       "correct": false
+      },
+      {
+       "text": "left without any shelter",
+       "textEs": "dejado sin ningún refugio",
+       "correct": false
+      },
+      {
+       "text": "brought into contact with",
+       "textEs": "puesto en contacto con",
+       "correct": true
+      }
+     ],
+     "question": "What does \"exposed\" mean in the third paragraph?",
+     "questionEs": "¿Qué significa \"exposed\" en el tercer párrafo?",
+     "why": "In medicine, being exposed to something means meeting it. These germs never met the drug.",
+     "whyEs": "En medicina, estar expuesto a algo es tener contacto con ello. Esos gérmenes nunca lo tuvieron."
+    }
+   ]
+  },
+  {
+   "id": "r.g09.shared.p02",
+   "grade": 9,
+   "audience": "shared",
+   "title": "The Marguerite",
+   "kind": "story",
+   "source": "made up",
+   "text": "The boat had been sitting under a blue tarp in the side yard for eleven years, and Renata, who had listened to her father discuss it in the future tense for most of her childhood, meant to be rid of it by the end of the month.\nA buyer had offered nine hundred dollars on the condition that the hull was sound, so on Saturday she crawled underneath with a flashlight, expecting to discover rot. What she discovered instead was row after row of small brass screws, each one turned so carefully that its slot lined up exactly with the slot of the screw beside it.\nShe mentioned this to the man at the hardware store because she thought that it would amuse him, but he only nodded. \"Your father bought those a dozen at a time, every other Friday,\" he said, \"and when I asked him why he didn't simply buy the whole box, he told me that then he would have to hurry.\"\nOn Sunday she promised herself that she would sand only the one rough board beside the bow, since a buyer would certainly notice it, and by the time it was too dark to continue she had finished four.\nThe buyer telephoned twice in October, and she let it ring. In November it was Renata who telephoned, asking the hardware store, a little stiffly, whether they still carried that particular kind of brass screw, and the man wanted to know how many she needed.\nShe looked through the kitchen window at the side yard, where the tarp was lying neatly folded on the grass.\n\"A dozen,\" she said.",
+   "questions": [
+    {
+     "id": "r.g09.shared.p02.q1",
+     "skill": "reading.g09.m2.s1",
+     "difficulty": 9,
+     "choices": [
+      {
+       "text": "Old tools and materials are made with more care than the new ones are.",
+       "textEs": "Las herramientas y los materiales viejos se hacen con más cuidado.",
+       "correct": false
+      },
+      {
+       "text": "A family should agree on a fair price before it sells an old belonging.",
+       "textEs": "Una familia debe acordar un precio justo antes de vender algo viejo.",
+       "correct": false
+      },
+      {
+       "text": "Taking up someone's unfinished work can bring us closer to that person.",
+       "textEs": "Continuar el trabajo inconcluso de alguien puede acercarnos a esa persona.",
+       "correct": true
+      },
+      {
+       "text": "People who never finish what they start leave trouble for their children.",
+       "textEs": "Quienes nunca terminan lo que empiezan dejan problemas a sus hijos.",
+       "correct": false
+      }
+     ],
+     "question": "Which statement best expresses a theme of the story?",
+     "questionEs": "¿Qué oración expresa mejor un tema del cuento?",
+     "why": "Renata begins by wanting the boat gone and ends by working on it the way her father did.",
+     "whyEs": "Renata empieza queriendo deshacerse del bote y termina trabajando en él como su padre."
+    },
+    {
+     "id": "r.g09.shared.p02.q2",
+     "skill": "reading.g09.m2.s2",
+     "difficulty": 9,
+     "choices": [
+      {
+       "text": "listening to her father talk about the boat",
+       "textEs": "escuchar a su padre hablar del bote",
+       "correct": false
+      },
+      {
+       "text": "getting a second call from the buyer",
+       "textEs": "recibir otra llamada del comprador",
+       "correct": false
+      },
+      {
+       "text": "hearing the offer of nine hundred dollars",
+       "textEs": "oír la oferta de novecientos dólares",
+       "correct": false
+      },
+      {
+       "text": "finding the carefully lined-up screws",
+       "textEs": "encontrar los tornillos bien alineados",
+       "correct": true
+      }
+     ],
+     "question": "Which event first begins to change how Renata sees her father's project?",
+     "questionEs": "¿Qué suceso empieza a cambiar cómo ve Renata el proyecto de su padre?",
+     "why": "She expected rot, and instead she saw how much care he had taken.",
+     "whyEs": "Esperaba madera podrida y vio cuánto cuidado puso él."
+    },
+    {
+     "id": "r.g09.shared.p02.q3",
+     "skill": "reading.g09.m2.s3",
+     "difficulty": 9.3,
+     "choices": [
+      {
+       "text": "It shows that the boat needs only a few small repairs before sale.",
+       "textEs": "Muestra que el bote solo necesita arreglos pequeños antes de venderse.",
+       "correct": false
+      },
+      {
+       "text": "It shows that she, like her father, is in no hurry to be done.",
+       "textEs": "Muestra que ella, como su padre, no tiene prisa por terminar.",
+       "correct": true
+      },
+      {
+       "text": "It shows that she does not trust the man who works at the store.",
+       "textEs": "Muestra que no confía en el hombre que trabaja en la tienda.",
+       "correct": false
+      },
+      {
+       "text": "It shows that she has too little money left to buy a whole box.",
+       "textEs": "Muestra que ya no tiene dinero para comprar una caja entera.",
+       "correct": false
+      }
+     ],
+     "question": "What does Renata's answer in the last line add to the story?",
+     "questionEs": "¿Qué agrega al cuento la respuesta de Renata en la última línea?",
+     "why": "Her father bought a dozen at a time so that he would not have to rush. She now chooses the same.",
+     "whyEs": "Su padre compraba una docena para no apurarse. Ella ahora elige lo mismo."
+    }
+   ]
+  },
+  {
+   "id": "r.g09.shared.p03",
+   "grade": 9,
+   "audience": "shared",
+   "title": "A Note Inside the New Menu",
+   "kind": "doc",
+   "source": "made up",
+   "text": "You will notice, probably before you notice anything else, that the breakfast plate now costs two dollars more than it did in the spring, and we would rather you heard the reason from us than guessed at it over your coffee.\nIn January we were paying nineteen dollars for a case of eggs, and last week we paid forty-four, while the price of butter has climbed by a third. We could have hidden these increases, as many restaurants do, by serving two eggs where there used to be three, or by trading the real maple syrup for the kind that comes from a factory. We discussed that possibility for about a minute and a half.\nWhat we decided to do instead is printed on the opposite page. The plate itself has not changed, and the bread is still baked in the back by Ofelia, who has been working here since before the stoplight was installed, and who received a raise in June for which we do not intend to apologize.\nIf the price of eggs comes down, the price of breakfast will come down with it, and we will cross out the old number by hand so that you can watch us do it. Until then, coffee refills are still free, and the corner booth still belongs to whoever arrives first, no matter what Leonard tells you.\nWe are grateful to everyone who has eaten with us during the past twenty-six years.",
+   "questions": [
+    {
+     "id": "r.g09.shared.p03.q1",
+     "skill": "reading.g09.m3.s1",
+     "difficulty": 8.7,
+     "choices": [
+      {
+       "text": "to explain a price increase before customers resent it",
+       "textEs": "para explicar un aumento antes de que moleste a los clientes",
+       "correct": true
+      },
+      {
+       "text": "to announce that the restaurant is hiring a new baker",
+       "textEs": "para anunciar que el restaurante busca otro panadero",
+       "correct": false
+      },
+      {
+       "text": "to complain that other restaurants serve smaller meals",
+       "textEs": "para quejarse de que otros restaurantes sirven menos",
+       "correct": false
+      },
+      {
+       "text": "to advertise a special discount on breakfast in the fall",
+       "textEs": "para anunciar un descuento especial en el desayuno",
+       "correct": false
+      }
+     ],
+     "question": "Why did the owners write this note?",
+     "questionEs": "¿Por qué escribieron los dueños esta nota?",
+     "why": "They say they would rather you \"heard the reason from us.\"",
+     "whyEs": "Dicen que prefieren que uno oiga la razón de ellos."
+    },
+    {
+     "id": "r.g09.shared.p03.q2",
+     "skill": "reading.g09.m3.s2",
+     "difficulty": 9,
+     "choices": [
+      {
+       "text": "the price of a case of eggs in January of this year",
+       "textEs": "el precio de una caja de huevos en enero",
+       "correct": false
+      },
+      {
+       "text": "the fact that the bread is baked inside the building",
+       "textEs": "el hecho de que el pan se hornea en el local",
+       "correct": false
+      },
+      {
+       "text": "the statement that the price of butter has gone up",
+       "textEs": "la afirmación de que subió la mantequilla",
+       "correct": false
+      },
+      {
+       "text": "the joke about what Leonard says about the booth",
+       "textEs": "la broma sobre lo que Leonard dice de la mesa",
+       "correct": true
+      }
+     ],
+     "question": "Which detail best shows that the note is written for regular customers?",
+     "questionEs": "¿Qué detalle muestra mejor que la nota es para clientes habituales?",
+     "why": "Only people who come often would know who Leonard is.",
+     "whyEs": "Solo quienes van seguido sabrían quién es Leonard."
+    },
+    {
+     "id": "r.g09.shared.p03.q3",
+     "skill": "reading.g09.m3.s3",
+     "difficulty": 9.3,
+     "choices": [
+      {
+       "text": "It proves to readers that the owners chose the wrong supplier.",
+       "textEs": "Demuestra a los lectores que eligieron mal al proveedor.",
+       "correct": false
+      },
+      {
+       "text": "It lets readers judge for themselves that the increase is fair.",
+       "textEs": "Permite que los lectores juzguen por sí mismos si el aumento es justo.",
+       "correct": true
+      },
+      {
+       "text": "It persuades readers to order something other than breakfast.",
+       "textEs": "Convence a los lectores de pedir algo que no sea desayuno.",
+       "correct": false
+      },
+      {
+       "text": "It teaches readers how to run a small restaurant of their own.",
+       "textEs": "Enseña a los lectores a manejar su propio restaurante pequeño.",
+       "correct": false
+      }
+     ],
+     "question": "How does including the exact cost of eggs help the owners' purpose?",
+     "questionEs": "¿Cómo ayuda al propósito de los dueños dar el costo exacto de los huevos?",
+     "why": "Real numbers show that costs rose; the owners are not simply asking to be trusted.",
+     "whyEs": "Las cifras reales muestran que subió el costo; no piden solo confianza."
+    }
+   ]
+  },
+  {
+   "id": "r.g09.shared.p04",
+   "grade": 9,
+   "audience": "shared",
+   "title": "Is It Fair Use?",
+   "kind": "info",
+   "source": "US Copyright Office, Fair Use Index page, read 23 Dec 2026",
+   "text": "Suppose that you want to put part of a song in a video, or a page of a novel in a class packet. The work belongs to someone else, and copying it ordinarily requires permission. There is an exception, however, called fair use, that allows some copying without it.\nMany people believe that a safe amount exists, such as thirty seconds or ten percent. The Copyright Office states that there is no such formula. Courts decide each dispute case by case after weighing four factors.\nThe first factor is the purpose of the use. Nonprofit and educational uses are more likely to be considered fair than commercial ones, and so are \"transformative\" uses, which add something new. Being nonprofit does not settle the matter, however, because a court must still balance this factor against the other three.\nThe second factor is the nature of the original, since copying from a factual work is easier to defend than copying from a novel, a movie or a song, and unpublished works are less likely to qualify. The third is the amount that was taken: a small portion usually favors fair use, unless that portion happens to be the \"heart\" of the work. The fourth is the effect on the market for the original, which is harmed, for example, when the copy takes the place of sales.\nBecause no single answer decides the question, careful people consider all four factors before they copy anything.",
+   "questions": [
+    {
+     "id": "r.g09.shared.p04.q1",
+     "skill": "reading.g09.m4.s1",
+     "difficulty": 8.7,
+     "choices": [
+      {
+       "text": "when it is the most important part of the work",
+       "textEs": "cuando es la parte más importante de la obra",
+       "correct": true
+      },
+      {
+       "text": "when it is shorter than thirty seconds in all",
+       "textEs": "cuando dura menos de treinta segundos en total",
+       "correct": false
+      },
+      {
+       "text": "when it comes from a book of facts and figures",
+       "textEs": "cuando viene de un libro de datos y cifras",
+       "correct": false
+      },
+      {
+       "text": "when it is used by a teacher with a small class",
+       "textEs": "cuando lo usa un maestro con un grupo pequeño",
+       "correct": false
+      }
+     ],
+     "question": "When might copying only a small portion still count against fair use?",
+     "questionEs": "¿Cuándo podría contar en contra del uso justo copiar solo una parte pequeña?",
+     "why": "The third factor has an exception: taking the \"heart\" of the work.",
+     "whyEs": "El tercer factor tiene una excepción: tomar el corazón de la obra."
+    },
+    {
+     "id": "r.g09.shared.p04.q2",
+     "skill": "reading.g09.m4.s2",
+     "difficulty": 9,
+     "choices": [
+      {
+       "text": "cutting the portion to ten percent of the whole work",
+       "textEs": "reducir la parte al diez por ciento de la obra",
+       "correct": false
+      },
+      {
+       "text": "asking a court to approve the use before it is made",
+       "textEs": "pedir a un tribunal que apruebe el uso antes de hacerlo",
+       "correct": false
+      },
+      {
+       "text": "copying the work, since nonprofit uses are allowed",
+       "textEs": "copiar la obra, porque esos usos están permitidos",
+       "correct": false
+      },
+      {
+       "text": "weighing that fact against the other three factors",
+       "textEs": "comparar ese hecho con los otros tres factores",
+       "correct": true
+      }
+     ],
+     "question": "A person decides that a use is nonprofit. According to the article, what comes next?",
+     "questionEs": "Una persona decide que un uso no tiene fines de lucro. Según el artículo, ¿qué sigue?",
+     "why": "The article says that being nonprofit \"does not settle the matter.\"",
+     "whyEs": "El artículo dice que no tener fines de lucro no resuelve el asunto."
+    },
+    {
+     "id": "r.g09.shared.p04.q3",
+     "skill": "reading.g09.m4.s3",
+     "difficulty": 9.3,
+     "choices": [
+      {
+       "text": "a website that posts a full new novel so that no one has to buy it",
+       "textEs": "un sitio web que publica una novela nueva para que nadie la compre",
+       "correct": false
+      },
+      {
+       "text": "a free lesson that quotes two lines of a history book to question them",
+       "textEs": "una lección gratis que cita dos líneas de un libro de historia para cuestionarlas",
+       "correct": true
+      },
+      {
+       "text": "a nonprofit show built around the ending of an unpublished story",
+       "textEs": "un espectáculo sin fines de lucro basado en el final de un cuento inédito",
+       "correct": false
+      },
+      {
+       "text": "an advertisement that plays the best-known line of a popular song",
+       "textEs": "un anuncio que usa la línea más conocida de una canción popular",
+       "correct": false
+      }
+     ],
+     "question": "Which use has the strongest case for being fair?",
+     "questionEs": "¿Qué uso tiene el argumento más fuerte para ser justo?",
+     "why": "It is educational, adds something new, uses little of a factual work and would not replace sales.",
+     "whyEs": "Es educativo, agrega algo nuevo, usa poco de una obra de hechos y no reemplaza ventas."
+    }
+   ]
+  },
+  {
+   "id": "r.g09.shared.p05",
+   "grade": 9,
+   "audience": "shared",
+   "title": "Where the Carbon Goes",
+   "kind": "info",
+   "source": "NOAA National Ocean Service, What is Ocean Acidification?, read 23 Dec 2026",
+   "text": "Since the Industrial Revolution, the amount of carbon dioxide in the air has risen, because people have burned fossil fuels and changed the way that land is used. Not all of that gas stays in the sky. The ocean takes in roughly three-tenths of the carbon dioxide that is released, and as the level in the atmosphere climbs, the level in seawater climbs with it.\nAt first this sounds like good news, as if the sea were quietly cleaning up after us. The uptake has a cost, however. When carbon dioxide dissolves in seawater, a series of chemical reactions increases the concentration of hydrogen ions, and the water becomes more acidic. Scientists call the process ocean acidification, which they define as a reduction in the pH of the ocean over an extended period of time. The uptake of carbon dioxide is its main driver.\nThe same reactions leave fewer carbonate ions in the water, and this is where living things begin to feel the change. Carbonate is a building block of shells and coral skeletons. Calcifying organisms, such as oysters, clams, sea urchins and corals, must gather it from the water around them in order to build and maintain their hard parts. When carbonate is scarce, that ordinary work becomes harder, in much the same way that a bricklayer slows down when the bricks run short.",
+   "questions": [
+    {
+     "id": "r.g09.shared.p05.q1",
+     "skill": "reading.g09.m1.s1",
+     "difficulty": 9,
+     "choices": [
+      {
+       "text": "living things that build shells or hard skeletons",
+       "textEs": "seres vivos que construyen conchas o esqueletos duros",
+       "correct": true
+      },
+      {
+       "text": "animals that release carbon dioxide into seawater",
+       "textEs": "animales que liberan dióxido de carbono en el mar",
+       "correct": false
+      },
+      {
+       "text": "plants that take the extra carbonate from the sea",
+       "textEs": "plantas que quitan el carbonato sobrante del mar",
+       "correct": false
+      },
+      {
+       "text": "creatures that can live only in very acidic water",
+       "textEs": "criaturas que solo viven en agua muy ácida",
+       "correct": false
+      }
+     ],
+     "question": "Based on the last paragraph, what are \"calcifying organisms\"?",
+     "questionEs": "Según el último párrafo, ¿qué son los \"calcifying organisms\"?",
+     "why": "The examples all have hard parts, and the sentence says that they build them.",
+     "whyEs": "Todos los ejemplos tienen partes duras y la oración dice que las construyen."
+    },
+    {
+     "id": "r.g09.shared.p05.q2",
+     "skill": "reading.g09.m1.s2",
+     "difficulty": 9,
+     "choices": [
+      {
+       "text": "a person who measures acid levels",
+       "textEs": "una persona que mide la acidez",
+       "correct": false
+      },
+      {
+       "text": "the process of turning more acidic",
+       "textEs": "el proceso de volverse más ácido",
+       "correct": true
+      },
+      {
+       "text": "a liquid that contains no acid",
+       "textEs": "un líquido que no contiene ácido",
+       "correct": false
+      },
+      {
+       "text": "the opposite of an acidic state",
+       "textEs": "lo contrario de un estado ácido",
+       "correct": false
+      }
+     ],
+     "question": "\"Acidic\" becomes \"acidification\" in the second paragraph. What does the longer form name?",
+     "questionEs": "\"Acidic\" se convierte en \"acidification\" en el segundo párrafo. ¿Qué nombra la forma larga?",
+     "why": "The ending -ification names the act or process of becoming something.",
+     "whyEs": "La terminación -ification nombra el proceso de convertirse en algo."
+    },
+    {
+     "id": "r.g09.shared.p05.q3",
+     "skill": "reading.g09.m1.s3",
+     "difficulty": 9.3,
+     "choices": [
+      {
+       "text": "The driver was late for the last bus run.",
+       "textEs": "The driver was late for the last bus run.",
+       "correct": false
+      },
+      {
+       "text": "Rising rent was the driver of the move.",
+       "textEs": "Rising rent was the driver of the move.",
+       "correct": true
+      },
+      {
+       "text": "She took a driver out of her golf bag.",
+       "textEs": "She took a driver out of her golf bag.",
+       "correct": false
+      },
+      {
+       "text": "The old printer needs a new driver.",
+       "textEs": "The old printer needs a new driver.",
+       "correct": false
+      }
+     ],
+     "question": "Which use of \"driver\" matches its meaning in the article?",
+     "questionEs": "¿Qué uso de \"driver\" coincide con su significado en el artículo?",
+     "why": "In the article a driver is a main cause, not a person or a tool.",
+     "whyEs": "En el artículo, \"driver\" es una causa principal, no una persona ni una herramienta."
+    }
+   ]
+  },
+  {
+   "id": "r.g09.shared.p06",
+   "grade": 9,
+   "audience": "shared",
+   "title": "From the Wings",
+   "kind": "story",
+   "source": "made up",
+   "text": "For seven weeks Mateo studied a part that he was never going to play, and because the innkeeper spends most of the second act arguing with the traveler, he memorized the traveler's lines as well, practicing them on the bus with his lips barely moving.\n\"You could just not bother,\" said his sister, who pointed out that Devin had never been sick in his life and that the whole business was like preparing for somebody else's examination.\nMateo had no answer to this, and as the opening drew closer he began to suspect that she was right. Nobody at rehearsal asked for his opinion about anything, and his name was printed on the last page of the program, directly below the man who had lent them the ladder.\nOn opening night Devin arrived early and in perfect health, while Mateo, dressed entirely in black, stood in the wings beside the ropes, where he could see one bright slice of the stage. Halfway through the second act the traveler opened her mouth and nothing whatever came out. Devin stared at her. Two hundred people leaned forward together, and the silence grew until it seemed to have a sound of its own.\n\"The road was longer than I remembered,\" said Mateo, just loudly enough to reach her.\n\"The road,\" said the traveler, \"was longer than I remembered,\" and the play continued as though nothing had happened.\nAfterward there were flowers, although none of them were for him, and he rode home with his forehead resting against the window. The bus had passed several stops before he noticed that his lips were moving.",
+   "questions": [
+    {
+     "id": "r.g09.shared.p06.q1",
+     "skill": "reading.g09.m2.s1",
+     "difficulty": 9,
+     "choices": [
+      {
+       "text": "Talented people should refuse to take on small roles.",
+       "textEs": "La gente con talento debe rechazar papeles pequeños.",
+       "correct": false
+      },
+      {
+       "text": "Hard work is always rewarded with praise in the end.",
+       "textEs": "El trabajo duro siempre recibe elogios al final.",
+       "correct": false
+      },
+      {
+       "text": "Preparation can matter even when almost no one sees it.",
+       "textEs": "La preparación puede importar aunque casi nadie la vea.",
+       "correct": true
+      },
+      {
+       "text": "Brothers and sisters give the most dependable advice.",
+       "textEs": "Los hermanos dan los consejos más confiables.",
+       "correct": false
+      }
+     ],
+     "question": "Which theme does the story best support?",
+     "questionEs": "¿Qué tema apoya mejor el cuento?",
+     "why": "His work saves the scene, yet the flowers go to others.",
+     "whyEs": "Su trabajo salva la escena, pero las flores son para otros."
+    },
+    {
+     "id": "r.g09.shared.p06.q2",
+     "skill": "reading.g09.m2.s2",
+     "difficulty": 9,
+     "choices": [
+      {
+       "text": "They show that the whole family is coming to opening night.",
+       "textEs": "Muestran que toda la familia irá a la noche del estreno.",
+       "correct": false
+      },
+      {
+       "text": "They explain why Mateo was not chosen to play the innkeeper.",
+       "textEs": "Explican por qué no eligieron a Mateo como el posadero.",
+       "correct": false
+      },
+      {
+       "text": "They raise the doubt that the events in act two will answer.",
+       "textEs": "Plantean la duda que los sucesos del segundo acto responderán.",
+       "correct": true
+      },
+      {
+       "text": "They warn that the actress is likely to forget all her lines.",
+       "textEs": "Advierten que la actriz probablemente olvidará sus líneas.",
+       "correct": false
+      }
+     ],
+     "question": "How do the sister's words in the second paragraph help develop the theme?",
+     "questionEs": "¿Cómo ayudan las palabras de la hermana en el segundo párrafo a desarrollar el tema?",
+     "why": "She says that the work is pointless. Later the story shows that it was not.",
+     "whyEs": "Ella dice que el trabajo no sirve. Después el cuento muestra que sí."
+    },
+    {
+     "id": "r.g09.shared.p06.q3",
+     "skill": "reading.g09.m2.s3",
+     "difficulty": 9.3,
+     "choices": [
+      {
+       "text": "The work has become something that he does for its own sake.",
+       "textEs": "El trabajo ya es algo que hace por gusto propio.",
+       "correct": true
+      },
+      {
+       "text": "He is silently complaining that he received no flowers.",
+       "textEs": "Se queja en silencio de que no recibió flores.",
+       "correct": false
+      },
+      {
+       "text": "He is planning what to tell his sister when he gets home.",
+       "textEs": "Planea qué decirle a su hermana cuando llegue.",
+       "correct": false
+      },
+      {
+       "text": "He is afraid that he will forget the lines before morning.",
+       "textEs": "Teme olvidar las líneas antes de la mañana.",
+       "correct": false
+      }
+     ],
+     "question": "What does the final image, Mateo's lips moving on the bus, suggest?",
+     "questionEs": "¿Qué sugiere la imagen final, los labios de Mateo moviéndose en el autobús?",
+     "why": "The play is over and no one asked him to practice, but he is still doing it.",
+     "whyEs": "La obra terminó y nadie le pidió practicar, pero sigue haciéndolo."
+    }
+   ]
+  },
+  {
+   "id": "r.g09.shared.p07",
+   "grade": 9,
+   "audience": "shared",
+   "title": "Before You Drop the Class",
+   "kind": "doc",
+   "source": "made up",
+   "text": "From the student newspaper of a community college:\nI should admit immediately that I am the wrong person to tell you not to quit, because I have quit twice. When I was nineteen I simply stopped attending, and when I was thirty-three, with a job and two children, I was so ashamed of failing one chemistry examination that I walked away from three other classes that I was passing.\nThis is not, therefore, a speech about believing in yourself, but a list of the things that I wish someone had told me in the parking lot.\nThe first is that the fifth week is terrible for nearly everybody, because the excitement has worn off, the first grades have come back, and the end of the term is still too far away to see. A great many people decide in that week that they do not belong here, when the truth is that they are tired.\nThe second is that dropping one class is entirely different from dropping out. You can do it on purpose, with a form, before a date that is printed on the college calendar, whereas what I did, which was to vanish, left me with failing grades that took two years to repair.\nThe third is that the woman at the advising desk has heard your story before and will not be shocked by it, so you should go and tell her anyway, which takes about fifteen minutes.\nI graduate in May, and if you happen to be sitting in your car right now, I know which row you are parked in.",
+   "questions": [
+    {
+     "id": "r.g09.shared.p07.q1",
+     "skill": "reading.g09.m3.s1",
+     "difficulty": 8.7,
+     "choices": [
+      {
+       "text": "describe the steps that she followed in order to graduate early",
+       "textEs": "describir los pasos que siguió para graduarse antes de tiempo",
+       "correct": false
+      },
+      {
+       "text": "prove that chemistry is too hard for students who have jobs",
+       "textEs": "probar que la química es muy difícil para quienes trabajan",
+       "correct": false
+      },
+      {
+       "text": "urge struggling students to get advice before they disappear",
+       "textEs": "animar a estudiantes con dificultades a pedir consejo antes de desaparecer",
+       "correct": true
+      },
+      {
+       "text": "persuade the college to move its first tests to a later week",
+       "textEs": "convencer a la universidad de pasar los exámenes a otra semana",
+       "correct": false
+      }
+     ],
+     "question": "What is the writer mainly trying to do?",
+     "questionEs": "¿Qué intenta hacer principalmente la autora?",
+     "why": "Each point leads toward dropping a class properly or talking to an adviser.",
+     "whyEs": "Cada punto lleva a dejar una clase como se debe o hablar con una consejera."
+    },
+    {
+     "id": "r.g09.shared.p07.q2",
+     "skill": "reading.g09.m3.s2",
+     "difficulty": 9,
+     "choices": [
+      {
+       "text": "a teacher who wants to write a better chemistry test",
+       "textEs": "un maestro que quiere escribir un mejor examen",
+       "correct": false
+      },
+      {
+       "text": "a parent who is choosing a college for an older child",
+       "textEs": "un padre que elige universidad para un hijo mayor",
+       "correct": false
+      },
+      {
+       "text": "a student in the first weeks who is thinking of leaving",
+       "textEs": "un estudiante en las primeras semanas que piensa irse",
+       "correct": true
+      },
+      {
+       "text": "an adviser who is new to the work of helping students",
+       "textEs": "una consejera nueva en el trabajo de ayudar",
+       "correct": false
+      }
+     ],
+     "question": "Which reader does the writer seem to have most in mind?",
+     "questionEs": "¿En qué lector parece pensar más la autora?",
+     "why": "She speaks to someone who may be sitting in the car, deciding whether to go in.",
+     "whyEs": "Le habla a alguien que quizá está en su auto, decidiendo si entra."
+    },
+    {
+     "id": "r.g09.shared.p07.q3",
+     "skill": "reading.g09.m3.s3",
+     "difficulty": 9.3,
+     "choices": [
+      {
+       "text": "so that readers will see that leaving college does no harm",
+       "textEs": "para que los lectores vean que dejar la universidad no hace daño",
+       "correct": false
+      },
+      {
+       "text": "so that readers will blame the college for her poor grades",
+       "textEs": "para que los lectores culpen a la universidad de sus notas",
+       "correct": false
+      },
+      {
+       "text": "so that readers will trust her as someone who has been there",
+       "textEs": "para que los lectores confíen en ella como alguien que lo vivió",
+       "correct": true
+      },
+      {
+       "text": "so that readers will feel sorry for her and offer some help",
+       "textEs": "para que los lectores sientan pena y le ofrezcan ayuda",
+       "correct": false
+      }
+     ],
+     "question": "Why does the writer begin by saying that she quit twice?",
+     "questionEs": "¿Por qué empieza la autora diciendo que renunció dos veces?",
+     "why": "Admitting her own failures keeps the advice from sounding like a lecture.",
+     "whyEs": "Admitir sus propios fracasos evita que el consejo suene a sermón."
+    }
+   ]
+  },
+  {
+   "id": "r.g09.shared.p08",
+   "grade": 9,
+   "audience": "shared",
+   "title": "How to Enter the Electrical Apprenticeship",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Riverbend Training Center accepts applications for its electrical apprenticeship from the first of March through the last day of April. Applicants must be at least eighteen years old on the day that instruction begins, although they may be younger on the day that they apply.\nStep 1. Submit the application together with evidence that you finished high school or earned an equivalent certificate. If you have not finished but expect to do so by June, you may submit a letter from your school or program instead, and your place will be held until the certificate arrives.\nStep 2. Demonstrate that you are prepared for the mathematics. Applicants who earned a C or better in an algebra course within the past five years may submit a transcript and continue directly to Step 3, while all others must take the center's placement examination, which is offered every Tuesday evening. Anyone who scores below 70 may repeat the examination once, after waiting at least two weeks.\nStep 3. Attend an interview. Applicants who have been employed in construction for one year or longer should bring a letter from an employer, since each complete year of experience adds five points to the interview score, up to a maximum of fifteen.\nStep 4. Applicants are ranked according to their interview scores, and the highest thirty are offered places immediately. The next ten are put on a waiting list that expires at the end of September, after which anyone who is still interested must submit a new application.",
+   "questions": [
+    {
+     "id": "r.g09.shared.p08.q1",
+     "skill": "reading.g09.m4.s1",
+     "difficulty": 8.7,
+     "choices": [
+      {
+       "text": "someone who scores at least 70 on the placement test",
+       "textEs": "alguien que saca al menos 70 en el examen",
+       "correct": false
+      },
+      {
+       "text": "someone who expects to finish by June and has a letter",
+       "textEs": "alguien que espera terminar en junio y tiene una carta",
+       "correct": true
+      },
+      {
+       "text": "someone who has worked for a year in construction jobs",
+       "textEs": "alguien que ha trabajado un año en construcción",
+       "correct": false
+      },
+      {
+       "text": "someone who was put on the waiting list the year before",
+       "textEs": "alguien que estuvo en la lista de espera el año anterior",
+       "correct": false
+      }
+     ],
+     "question": "Who may apply without having finished high school yet?",
+     "questionEs": "¿Quién puede solicitar sin haber terminado todavía la secundaria?",
+     "why": "Step 1 allows a letter from the school or program in place of the certificate.",
+     "whyEs": "El paso 1 permite una carta de la escuela en lugar del certificado."
+    },
+    {
+     "id": "r.g09.shared.p08.q2",
+     "skill": "reading.g09.m4.s2",
+     "difficulty": 9,
+     "choices": [
+      {
+       "text": "take the placement test on a Tuesday",
+       "textEs": "tomar el examen un martes",
+       "correct": true
+      },
+      {
+       "text": "bring a letter from a past employer",
+       "textEs": "llevar una carta de un empleador",
+       "correct": false
+      },
+      {
+       "text": "wait two weeks and then apply again",
+       "textEs": "esperar dos semanas y solicitar otra vez",
+       "correct": false
+      },
+      {
+       "text": "send the transcript and go to Step 3",
+       "textEs": "enviar las notas e ir al paso 3",
+       "correct": false
+      }
+     ],
+     "question": "An applicant earned a B in algebra nine years ago. What must the applicant do in Step 2?",
+     "questionEs": "Un solicitante sacó B en álgebra hace nueve años. ¿Qué debe hacer en el paso 2?",
+     "why": "The grade is high enough, but the course was more than five years ago.",
+     "whyEs": "La nota basta, pero el curso fue hace más de cinco años."
+    },
+    {
+     "id": "r.g09.shared.p08.q3",
+     "skill": "reading.g09.m4.s3",
+     "difficulty": 9.3,
+     "choices": [
+      {
+       "text": "6",
+       "textEs": "6",
+       "correct": false
+      },
+      {
+       "text": "30",
+       "textEs": "30",
+       "correct": false
+      },
+      {
+       "text": "15",
+       "textEs": "15",
+       "correct": true
+      },
+      {
+       "text": "5",
+       "textEs": "5",
+       "correct": false
+      }
+     ],
+     "question": "An applicant has worked in construction for six full years. How many points does this add to the interview score?",
+     "questionEs": "Un solicitante ha trabajado seis años completos en construcción. ¿Cuántos puntos agrega esto a la entrevista?",
+     "why": "Six years at five points each would be 30, but the rule sets a limit of fifteen.",
+     "whyEs": "Seis años a cinco puntos serían 30, pero la regla pone un límite de quince."
+    }
+   ]
+  },
+  {
+   "id": "r.g09.shared.p09",
+   "grade": 9,
+   "audience": "shared",
+   "title": "The Water Beneath the Field",
+   "kind": "info",
+   "source": "US Geological Survey Water Science School, Aquifers and Groundwater, read 23 Dec 2026",
+   "text": "It is easy to imagine the water beneath a farm as a hidden lake, but most groundwater is held inside the rock itself, in spaces that may be too small to see. If you have ever dug a hole at the beach and watched the bottom fill, you have already found the water table, which is the upper surface of the ground that is completely full of water. Everything below that level belongs to what scientists call the zone of saturation.\nA body of rock that readily gives water to wells and springs is called an aquifer. Two qualities make a good one. The rock needs porosity, meaning that it contains plenty of empty space, and it needs permeability as well. A rock may be full of tiny holes and still make a poor aquifer if the holes do not connect, because the water has no path from one to the next. Both qualities generally decrease with depth.\nGroundwater is patient. It moves slowly downward and sideways, in some places only a few centimeters in a century. A pump is not patient at all. When a well draws water out faster than it is replaced, the water table around the well sinks into a shape called a cone of depression. If the pumping continues, the well can go dry, and so can a neighbor's, because property lines on the surface mean nothing to the water underneath.",
+   "questions": [
+    {
+     "id": "r.g09.shared.p09.q1",
+     "skill": "reading.g09.m1.s1",
+     "difficulty": 9,
+     "choices": [
+      {
+       "text": "how easily water can move through a rock",
+       "textEs": "la facilidad con que el agua pasa por la roca",
+       "correct": true
+      },
+      {
+       "text": "how much empty space a rock contains",
+       "textEs": "cuánto espacio vacío contiene la roca",
+       "correct": false
+      },
+      {
+       "text": "how far below the surface a rock lies",
+       "textEs": "a qué profundidad se encuentra la roca",
+       "correct": false
+      },
+      {
+       "text": "how long a rock can last before it wears",
+       "textEs": "cuánto dura la roca antes de desgastarse",
+       "correct": false
+      }
+     ],
+     "question": "Which definition of \"permeability\" fits the second paragraph?",
+     "questionEs": "¿Qué definición de \"permeability\" corresponde al segundo párrafo?",
+     "why": "When the holes do not connect, water \"has no path,\" so the word is about movement.",
+     "whyEs": "Si los huecos no se conectan, el agua no tiene camino; la palabra trata del movimiento."
+    },
+    {
+     "id": "r.g09.shared.p09.q2",
+     "skill": "reading.g09.m1.s2",
+     "difficulty": 9,
+     "choices": [
+      {
+       "text": "It shows that the ground was full of water in the past.",
+       "textEs": "Muestra que el suelo estuvo lleno de agua en el pasado.",
+       "correct": false
+      },
+      {
+       "text": "It compares one zone of rock with another, wetter zone.",
+       "textEs": "Compara una zona de roca con otra más húmeda.",
+       "correct": false
+      },
+      {
+       "text": "It turns the verb \"saturate\" into the name of a condition.",
+       "textEs": "Convierte el verbo \"saturate\" en el nombre de una condición.",
+       "correct": true
+      },
+      {
+       "text": "It turns the noun \"saturate\" into a word for an action.",
+       "textEs": "Convierte el sustantivo \"saturate\" en una palabra de acción.",
+       "correct": false
+      }
+     ],
+     "question": "What does the form \"saturation\" do in \"zone of saturation\"?",
+     "questionEs": "¿Qué hace la forma \"saturation\" en \"zone of saturation\"?",
+     "why": "\"Saturate\" is something that water does; \"saturation\" names the state of being full.",
+     "whyEs": "\"Saturate\" es lo que hace el agua; \"saturation\" nombra el estado de estar lleno."
+    },
+    {
+     "id": "r.g09.shared.p09.q3",
+     "skill": "reading.g09.m1.s3",
+     "difficulty": 9.3,
+     "choices": [
+      {
+       "text": "a time when business is weak",
+       "textEs": "una época de negocios débiles",
+       "correct": false
+      },
+      {
+       "text": "the act of pushing a button",
+       "textEs": "la acción de apretar un botón",
+       "correct": false
+      },
+      {
+       "text": "an area that has sunk lower",
+       "textEs": "un área que se ha hundido",
+       "correct": true
+      },
+      {
+       "text": "a long period of deep sadness",
+       "textEs": "un largo periodo de tristeza",
+       "correct": false
+      }
+     ],
+     "question": "What does \"depression\" mean in \"cone of depression\"?",
+     "questionEs": "¿Qué significa \"depression\" en \"cone of depression\"?",
+     "why": "The water table \"sinks\" around the well, which leaves a low place.",
+     "whyEs": "El nivel del agua baja alrededor del pozo y deja un lugar hundido."
+    }
+   ]
+  },
+  {
+   "id": "r.g09.shared.p10",
+   "grade": 9,
+   "audience": "shared",
+   "title": "What Mrs. Abara Charged",
+   "kind": "story",
+   "source": "made up",
+   "text": "Mrs. Abara altered clothing in a shop so narrow that her customers had to turn sideways in order to leave, and on Saturdays I worked for her, although my only important responsibility was to record what each person owed in a green notebook.\nIt did not take me long to discover that the notebook made no sense. She charged a dentist fourteen dollars for shortening a pair of trousers, and an hour later, for exactly the same alteration, she charged a man in a security guard's uniform four, explaining to him that it had been a simple one, although I had watched her pick out the old stitches individually.\nI was sixteen and cared a great deal about fairness, so I informed her that it was wrong to charge two prices for identical work. \"Then don't tell them,\" she said, without looking up from the machine.\nThat winter the man in the uniform lost his position. When he came to collect a jacket and began counting coins onto the counter, I could see that he was going to be short, and I was already reaching for the notebook when Mrs. Abara sighed loudly.\n\"I made a mistake in this lining, and I was hoping that you wouldn't notice,\" she told him, \"so please take it for two dollars, and don't mention it to anybody.\"\nHe put on the jacket, examined the lining with a serious expression, and forgave her.\nAfter he had turned sideways and gone, I thought for a long time about that lining, which I had pressed myself, and tried to remember where the mistake had been. Then I opened the notebook and wrote down fourteen dollars, and beside it, Paid.",
+   "questions": [
+    {
+     "id": "r.g09.shared.p10.q1",
+     "skill": "reading.g09.m2.s1",
+     "difficulty": 9,
+     "choices": [
+      {
+       "text": "Real kindness can protect a person's pride as well as his purse.",
+       "textEs": "La verdadera bondad puede cuidar el orgullo de alguien, no solo su bolsillo.",
+       "correct": true
+      },
+      {
+       "text": "A business will fail if it does not charge everyone the same price.",
+       "textEs": "Un negocio fracasa si no cobra a todos el mismo precio.",
+       "correct": false
+      },
+      {
+       "text": "Young workers should not question the decisions of an employer.",
+       "textEs": "Los jóvenes no deben cuestionar las decisiones de su jefe.",
+       "correct": false
+      },
+      {
+       "text": "Honest people admit their mistakes even when it costs them money.",
+       "textEs": "La gente honesta admite sus errores aunque le cueste dinero.",
+       "correct": false
+      }
+     ],
+     "question": "Which theme is developed in the story?",
+     "questionEs": "¿Qué tema se desarrolla en el cuento?",
+     "why": "Mrs. Abara lowers the price in a way that lets the man feel generous, not pitied.",
+     "whyEs": "La señora Abara baja el precio de modo que él se siente generoso y no compadecido."
+    },
+    {
+     "id": "r.g09.shared.p10.q2",
+     "skill": "reading.g09.m2.s2",
+     "difficulty": 9,
+     "choices": [
+      {
+       "text": "from pity for poor customers to respect for the wealthy ones",
+       "textEs": "de compadecer a clientes pobres a respetar a los ricos",
+       "correct": false
+      },
+      {
+       "text": "from interest in the work to boredom with the green notebook",
+       "textEs": "del interés por el trabajo al aburrimiento con el cuaderno verde",
+       "correct": false
+      },
+      {
+       "text": "from trust in Mrs. Abara to anger that she has hidden mistakes",
+       "textEs": "de confiar en la señora Abara a enojarse porque oculta errores",
+       "correct": false
+      },
+      {
+       "text": "from equal prices for all to care for what each person can bear",
+       "textEs": "de precios iguales para todos a pensar en lo que cada uno puede pagar",
+       "correct": true
+      }
+     ],
+     "question": "How does the narrator's idea of fairness develop?",
+     "questionEs": "¿Cómo se desarrolla la idea de justicia de quien narra?",
+     "why": "At first the narrator objects to two prices; at the end the narrator joins in the kindness.",
+     "whyEs": "Al principio se opone a dos precios; al final participa en la bondad."
+    },
+    {
+     "id": "r.g09.shared.p10.q3",
+     "skill": "reading.g09.m2.s3",
+     "difficulty": 9.3,
+     "choices": [
+      {
+       "text": "There was no mistake in the lining to be found.",
+       "textEs": "No había ningún error en el forro.",
+       "correct": true
+      },
+      {
+       "text": "The notebook had been damaged during the winter.",
+       "textEs": "El cuaderno se había dañado en el invierno.",
+       "correct": false
+      },
+      {
+       "text": "The man had fixed the lining before he paid.",
+       "textEs": "El hombre arregló el forro antes de pagar.",
+       "correct": false
+      },
+      {
+       "text": "The narrator had never learned to sew properly.",
+       "textEs": "Quien narra nunca aprendió a coser bien.",
+       "correct": false
+      }
+     ],
+     "question": "What is suggested when the narrator tries \"for a long time\" to remember where the mistake was?",
+     "questionEs": "¿Qué se sugiere cuando quien narra intenta \"for a long time\" recordar dónde estaba el error?",
+     "why": "The narrator had pressed the lining and saw no mistake. Mrs. Abara invented one so that the man could save face.",
+     "whyEs": "Quien narra había planchado el forro y no vio ningún error. La señora Abara lo inventó para cuidar la dignidad del hombre."
+    }
+   ]
+  },
+  {
+   "id": "r.g09.shared.p11",
+   "grade": 9,
+   "audience": "shared",
+   "title": "How to Enjoy Nature Correctly",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Posted on the board at the Pine Hollow campground:\nIn order that you may enjoy your visit in the same manner as last weekend's guests, the management respectfully asks you to observe the following instructions.\n1. Bring the largest speaker that you own, because the birds have been performing the same songs for thousands of years and will be grateful for the opportunity to rest.\n2. Leave your cooler open overnight, since the raccoons of Pine Hollow, although they are a proud people, are not too proud for potato salad.\n3. When you see a sign that says STAY ON THE TRAIL, assume that it was meant for somebody else. The wildflowers on the hillside needed only six years to recover the last time.\n4. Photograph the sunset continuously until it is finished, so that you will have something to look at on the way home.\n5. If you were strong enough to carry a full bottle into the forest, you will naturally be too tired to carry an empty one out. Leave it beside the creek, where the rest of us can admire it.\n6. Finally, do not under any circumstances begin a conversation with the ranger, who would only tell you where the owls are.\nThe management wishes to thank the forty volunteers who spent Monday collecting two hundred pounds of enjoyment. They will gather again on the ninth, at eight in the morning. There will be plenty of coffee and, if everybody has read this sign, very little else to do.",
+   "questions": [
+    {
+     "id": "r.g09.shared.p11.q1",
+     "skill": "reading.g09.m3.s1",
+     "difficulty": 9,
+     "choices": [
+      {
+       "text": "to make campers behave better by joking about bad behavior",
+       "textEs": "lograr que los campistas se porten mejor bromeando sobre el mal comportamiento",
+       "correct": true
+      },
+      {
+       "text": "to give first-time campers a set of instructions to follow",
+       "textEs": "dar a los campistas nuevos instrucciones que deben seguir",
+       "correct": false
+      },
+      {
+       "text": "to invite campers to a concert that volunteers are planning",
+       "textEs": "invitar a los campistas a un concierto que planean los voluntarios",
+       "correct": false
+      },
+      {
+       "text": "to warn campers that dangerous animals live close to the creek",
+       "textEs": "advertir que viven animales peligrosos cerca del arroyo",
+       "correct": false
+      }
+     ],
+     "question": "What is the real purpose of the sign?",
+     "questionEs": "¿Cuál es el verdadero propósito del letrero?",
+     "why": "The \"instructions\" describe harm, so readers understand that they should do the opposite.",
+     "whyEs": "Las \"instrucciones\" describen daños, así que se entiende que hay que hacer lo contrario."
+    },
+    {
+     "id": "r.g09.shared.p11.q2",
+     "skill": "reading.g09.m3.s2",
+     "difficulty": 9,
+     "choices": [
+      {
+       "text": "rangers who have not learned where the owls make their nests",
+       "textEs": "guardabosques que no saben dónde anidan los búhos",
+       "correct": false
+      },
+      {
+       "text": "scientists who study how long it takes wildflowers to return",
+       "textEs": "científicos que estudian cuánto tardan en volver las flores",
+       "correct": false
+      },
+      {
+       "text": "visitors who are careless but could be shamed into laughing",
+       "textEs": "visitantes descuidados que quizá se rían con algo de vergüenza",
+       "correct": true
+      },
+      {
+       "text": "volunteers who are upset about the early hour of the cleanup",
+       "textEs": "voluntarios molestos por la hora temprana de la limpieza",
+       "correct": false
+      }
+     ],
+     "question": "Whom does the writer most want to reach?",
+     "questionEs": "¿A quién quiere llegar sobre todo quien escribe?",
+     "why": "The sign is posted where campers read it, and it teases what they do.",
+     "whyEs": "El letrero está donde lo leen los campistas y se burla de lo que hacen."
+    },
+    {
+     "id": "r.g09.shared.p11.q3",
+     "skill": "reading.g09.m3.s3",
+     "difficulty": 9.3,
+     "choices": [
+      {
+       "text": "The phrase hides how much garbage was found near the campsites.",
+       "textEs": "La frase oculta cuánta basura se encontró cerca del campamento.",
+       "correct": false
+      },
+      {
+       "text": "The phrase suggests that most of what was found could be reused.",
+       "textEs": "La frase sugiere que casi todo lo encontrado podía reutilizarse.",
+       "correct": false
+      },
+      {
+       "text": "The phrase links the campers' fun to the mess that others must clean.",
+       "textEs": "La frase une la diversión de los campistas con la suciedad que otros limpian.",
+       "correct": true
+      },
+      {
+       "text": "The phrase shows that the volunteers had a good time on Monday.",
+       "textEs": "La frase muestra que los voluntarios se divirtieron el lunes.",
+       "correct": false
+      }
+     ],
+     "question": "What does the writer gain by calling the trash \"two hundred pounds of enjoyment\"?",
+     "questionEs": "¿Qué logra quien escribe al llamar a la basura \"two hundred pounds of enjoyment\"?",
+     "why": "The happy word in place of \"trash\" makes the reader feel who paid for the fun.",
+     "whyEs": "La palabra alegre en lugar de \"basura\" hace sentir quién pagó la diversión."
+    }
+   ]
+  },
+  {
+   "id": "r.g09.shared.p12",
+   "grade": 9,
+   "audience": "shared",
+   "title": "Trading a Shift at Harbor Clinic",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Employees may trade shifts with one another as long as patients are not left waiting, but please remember that a trade does not exist until it has been approved.\nFinding a partner. You may trade only with someone who holds the same job title, with one exception: a front-desk clerk may trade with a records clerk, provided that the records clerk has completed front-desk training within the past year.\nAsking for approval. Both employees must sign the request. If the shift is at least three days away, the form goes to your supervisor, who will answer within one day, but if it is less than three days away, you must telephone the shift manager instead, because a form may not be seen in time.\nLimits. No trade may cause an employee to work more than twelve hours in one day or more than six days in a row. A trade that involves a holiday must be approved by the clinic director, even if the supervisor has already agreed to it.\nIf something goes wrong. Once a trade is approved, the employee who accepted the shift is responsible for it, and if that employee becomes ill, he or she must report the absence in the usual manner, while the employee who gave the shift away is not required to return. If the trade was never approved, however, the shift still belongs to the employee whose name appears on the original schedule.",
+   "questions": [
+    {
+     "id": "r.g09.shared.p12.q1",
+     "skill": "reading.g09.m4.s1",
+     "difficulty": 8.7,
+     "choices": [
+      {
+       "text": "if the front-desk clerk has already worked for six days in a row",
+       "textEs": "si el recepcionista ya trabajó seis días seguidos",
+       "correct": false
+      },
+      {
+       "text": "if the clinic director has signed the request before anyone else",
+       "textEs": "si la directora firmó la solicitud antes que nadie",
+       "correct": false
+      },
+      {
+       "text": "if the records clerk was trained for the front desk in the past year",
+       "textEs": "si el empleado de archivo se capacitó para recepción en el último año",
+       "correct": true
+      },
+      {
+       "text": "if the two clerks agree on it at least three days before the shift",
+       "textEs": "si los dos se ponen de acuerdo al menos tres días antes",
+       "correct": false
+      }
+     ],
+     "question": "When may a front-desk clerk trade with a records clerk?",
+     "questionEs": "¿Cuándo puede un recepcionista cambiar turno con un empleado de archivo?",
+     "why": "The words \"provided that\" introduce the condition.",
+     "whyEs": "Las palabras \"provided that\" presentan la condición."
+    },
+    {
+     "id": "r.g09.shared.p12.q2",
+     "skill": "reading.g09.m4.s2",
+     "difficulty": 9,
+     "choices": [
+      {
+       "text": "wait one day for a clear answer",
+       "textEs": "esperar un día para tener respuesta",
+       "correct": false
+      },
+      {
+       "text": "telephone the shift manager",
+       "textEs": "llamar por teléfono al encargado de turno",
+       "correct": true
+      },
+      {
+       "text": "give the form to a supervisor",
+       "textEs": "dar el formulario a un supervisor",
+       "correct": false
+      },
+      {
+       "text": "ask the clinic director to agree",
+       "textEs": "pedir el acuerdo de la directora",
+       "correct": false
+      }
+     ],
+     "question": "On Monday a nurse wants to trade away a Wednesday shift that is not on a holiday. What should the nurse do?",
+     "questionEs": "El lunes una enfermera quiere cambiar un turno del miércoles que no es feriado. ¿Qué debe hacer?",
+     "why": "Wednesday is only two days away, so the form might not be seen in time.",
+     "whyEs": "Faltan solo dos días para el miércoles, así que el formulario podría no verse a tiempo."
+    },
+    {
+     "id": "r.g09.shared.p12.q3",
+     "skill": "reading.g09.m4.s3",
+     "difficulty": 9.3,
+     "choices": [
+      {
+       "text": "Ana, because her name is still on the schedule",
+       "textEs": "Ana, porque su nombre sigue en el horario",
+       "correct": true
+      },
+      {
+       "text": "Joy, because she agreed to work in Ana's place",
+       "textEs": "Joy, porque aceptó trabajar en lugar de Ana",
+       "correct": false
+      },
+      {
+       "text": "both of them, because they made a promise",
+       "textEs": "las dos, porque hicieron una promesa",
+       "correct": false
+      },
+      {
+       "text": "the shift manager, because no one telephoned",
+       "textEs": "el encargado de turno, porque nadie llamó",
+       "correct": false
+      }
+     ],
+     "question": "Ana and Joy agree in the hallway that Joy will take Ana's shift, but they never ask for approval. Joy does not appear. Who is responsible for the shift?",
+     "questionEs": "Ana y Joy acuerdan en el pasillo que Joy tomará el turno de Ana, pero nunca piden aprobación. Joy no llega. ¿Quién es responsable del turno?",
+     "why": "Without approval the trade does not exist, so the original schedule holds.",
+     "whyEs": "Sin aprobación el cambio no existe, así que vale el horario original."
+    }
+   ]
+  }
+ ]
+}

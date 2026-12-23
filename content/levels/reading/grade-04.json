@@ -1,0 +1,2503 @@
+{
+ "spanishStatus": "needs a fluent reader before release",
+ "difficultyNote": "Question difficulty is an author estimate. Passage readability is an estimate from the Flesch-Kincaid grade formula (see check.mjs). Neither has been tried with learners.",
+ "grade": 4,
+ "passages": [
+  {
+   "id": "r.g04.adult.p01",
+   "grade": 4,
+   "audience": "adult",
+   "title": "The Shift Swap",
+   "kind": "story",
+   "source": "made up",
+   "text": "Marisol had asked for Tuesday off a month ago. Her daughter had a school concert at six, and she had promised to be in the second row. Then on Monday night her phone buzzed. A coworker, Dee, had a sick child and no one to watch him. Could Marisol take the Tuesday shift?\nMarisol stared at the message for a long time. She typed \"I can't\" and erased it. She remembered the week her own car broke down, when Dee drove across town to pick her up three mornings in a row.\n\"I can work until five,\" Marisol wrote back. \"Ask Luis to cover the last hours, and I will take his Saturday.\" Luis agreed. On Tuesday she reached the school with ten minutes to spare, still wearing her work shoes.",
+   "questions": [
+    {
+     "id": "r.g04.adult.p01.q1",
+     "skill": "reading.g04.m4.s1",
+     "difficulty": 3.7,
+     "choices": [
+      {
+       "text": "She had promised to be at the concert at six.",
+       "textEs": "Había prometido estar en el concierto a las seis.",
+       "correct": true
+      },
+      {
+       "text": "Her car was still being fixed that week.",
+       "textEs": "Todavía estaban arreglando su carro.",
+       "correct": false
+      },
+      {
+       "text": "She did not work on Saturdays.",
+       "textEs": "Ella no trabajaba los sábados.",
+       "correct": false
+      },
+      {
+       "text": "Dee only needed help for part of the day.",
+       "textEs": "Dee solo necesitaba ayuda parte del día.",
+       "correct": false
+      }
+     ],
+     "question": "Why did Marisol offer to work only until five?",
+     "questionEs": "¿Por qué Marisol ofreció trabajar solo hasta las cinco?",
+     "why": "The concert was at six, and she had promised her daughter.",
+     "whyEs": "El concierto era a las seis y se lo había prometido a su hija."
+    },
+    {
+     "id": "r.g04.adult.p01.q2",
+     "skill": "reading.g04.m4.s2",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "sure of what she would say",
+       "textEs": "segura de lo que iba a decir",
+       "correct": false
+      },
+      {
+       "text": "torn between two duties",
+       "textEs": "dividida entre dos compromisos",
+       "correct": true
+      },
+      {
+       "text": "angry that Dee had asked",
+       "textEs": "enojada porque Dee se lo pidió",
+       "correct": false
+      },
+      {
+       "text": "glad to earn more money",
+       "textEs": "contenta de ganar más dinero",
+       "correct": false
+      }
+     ],
+     "question": "How did Marisol feel when she first read the message?",
+     "questionEs": "¿Cómo se sintió Marisol al leer el mensaje?",
+     "why": "She stared a long time, typed \"I can't\" and erased it.",
+     "whyEs": "Miró mucho rato, escribió \"no puedo\" y lo borró."
+    },
+    {
+     "id": "r.g04.adult.p01.q3",
+     "skill": "reading.g04.m4.s3",
+     "difficulty": 4.3,
+     "choices": [
+      {
+       "text": "Luis asked her to take his Saturday.",
+       "textEs": "Luis le pidió que tomara su sábado.",
+       "correct": false
+      },
+      {
+       "text": "Her boss told her she had to say yes.",
+       "textEs": "Su jefe le dijo que tenía que aceptar.",
+       "correct": false
+      },
+      {
+       "text": "She wanted to avoid the school concert.",
+       "textEs": "Quería evitar el concierto escolar.",
+       "correct": false
+      },
+      {
+       "text": "Dee had helped her when she needed it.",
+       "textEs": "Dee la había ayudado cuando lo necesitó.",
+       "correct": true
+      }
+     ],
+     "question": "Why did Marisol decide to help?",
+     "questionEs": "¿Por qué decidió ayudar Marisol?",
+     "why": "The story turns to the week Dee drove her three mornings in a row.",
+     "whyEs": "El cuento recuerda la semana en que Dee la llevó tres mañanas seguidas."
+    }
+   ]
+  },
+  {
+   "id": "r.g04.adult.p02",
+   "grade": 4,
+   "audience": "adult",
+   "title": "Evening Classes at the Center",
+   "kind": "doc",
+   "source": "made up",
+   "text": "The Eastside Community Center offers low-cost classes for adults this spring. Each class meets once a week for eight weeks. You can sign up at the front desk or by phone. Bring your own notebook. All other supplies are provided.\nClass - Day - Time - Fee\nBasic Computers - Monday - 6:00 - $20\nHome Repair - Tuesday - 6:30 - $35\nBudget Cooking - Wednesday - 5:30 - $40\nConversation English - Thursday - 7:00 - free\nA class needs at least six people, or it will not run. If a class is canceled, you get all of your money back. Free child care is offered on Wednesday and Thursday evenings only. Please tell the desk how many children you will bring so there are enough helpers.",
+   "questions": [
+    {
+     "id": "r.g04.adult.p02.q1",
+     "skill": "reading.g04.m3.s1",
+     "difficulty": 3.7,
+     "choices": [
+      {
+       "text": "Wednesday",
+       "textEs": "miércoles",
+       "correct": false
+      },
+      {
+       "text": "Monday",
+       "textEs": "lunes",
+       "correct": false
+      },
+      {
+       "text": "Tuesday",
+       "textEs": "martes",
+       "correct": true
+      },
+      {
+       "text": "Thursday",
+       "textEs": "jueves",
+       "correct": false
+      }
+     ],
+     "question": "What day is the Home Repair class?",
+     "questionEs": "¿Qué día es la clase de reparaciones del hogar?",
+     "why": "The Home Repair row says Tuesday.",
+     "whyEs": "La fila de reparaciones dice martes."
+    },
+    {
+     "id": "r.g04.adult.p02.q2",
+     "skill": "reading.g04.m3.s2",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "$20",
+       "textEs": "$20",
+       "correct": true
+      },
+      {
+       "text": "$5",
+       "textEs": "$5",
+       "correct": false
+      },
+      {
+       "text": "$15",
+       "textEs": "$15",
+       "correct": false
+      },
+      {
+       "text": "$40",
+       "textEs": "$40",
+       "correct": false
+      }
+     ],
+     "question": "How much more does Budget Cooking cost than Basic Computers?",
+     "questionEs": "¿Cuánto más cuesta la cocina económica que las computadoras básicas?",
+     "why": "Cooking is $40 and computers is $20. 40 minus 20 is 20.",
+     "whyEs": "Cocina cuesta $40 y computadoras $20. 40 menos 20 es 20."
+    },
+    {
+     "id": "r.g04.adult.p02.q3",
+     "skill": "reading.g04.m3.s3",
+     "difficulty": 4.3,
+     "choices": [
+      {
+       "text": "Conversation English",
+       "textEs": "Conversation English",
+       "correct": true
+      },
+      {
+       "text": "Home Repair",
+       "textEs": "Home Repair",
+       "correct": false
+      },
+      {
+       "text": "Budget Cooking",
+       "textEs": "Budget Cooking",
+       "correct": false
+      },
+      {
+       "text": "Basic Computers",
+       "textEs": "Basic Computers",
+       "correct": false
+      }
+     ],
+     "question": "A parent needs child care and has $30. Which class fits?",
+     "questionEs": "Un padre necesita cuidado de niños y tiene $30. ¿Qué clase le sirve?",
+     "why": "Care is only Wednesday and Thursday. Cooking costs $40, so the free Thursday class fits.",
+     "whyEs": "Solo hay cuidado miércoles y jueves. Cocina cuesta $40, así que sirve la clase gratis del jueves."
+    }
+   ]
+  },
+  {
+   "id": "r.g04.adult.p03",
+   "grade": 4,
+   "audience": "adult",
+   "title": "Why Soap Works",
+   "kind": "info",
+   "source": "US Centers for Disease Control and Prevention, handwashing",
+   "text": "Plain water can rinse away some dirt, but it often leaves germs behind. Germs cling to the natural oils on your skin, and oil and water do not mix well. That is where soap helps.\nSoap is made of tiny parts with two ends. One end grabs oil. The other end holds on to water. When you rub your hands together, the soap surrounds the oil and germs and lifts them off. Then the running water carries them down the drain.\nThe rubbing matters as much as the soap. Health experts advise scrubbing for at least 20 seconds. Get the backs of your hands, between your fingers and under your nails. These spots are easy to neglect, and germs like to hide there. Finish by drying with a clean towel.",
+   "questions": [
+    {
+     "id": "r.g04.adult.p03.q1",
+     "skill": "reading.g04.m1.s1",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "dry with a towel",
+       "textEs": "secar con una toalla",
+       "correct": false
+      },
+      {
+       "text": "forget to take care of",
+       "textEs": "olvidarse de atender",
+       "correct": true
+      },
+      {
+       "text": "rinse two times",
+       "textEs": "enjuagar dos veces",
+       "correct": false
+      },
+      {
+       "text": "scrub very hard",
+       "textEs": "frotar muy fuerte",
+       "correct": false
+      }
+     ],
+     "question": "In this text, what does \"neglect\" mean?",
+     "questionEs": "En este texto, ¿qué significa \"neglect\"?",
+     "why": "These are spots people easily miss, so germs stay there.",
+     "whyEs": "Son lugares que la gente suele pasar por alto y allí quedan gérmenes."
+    },
+    {
+     "id": "r.g04.adult.p03.q2",
+     "skill": "reading.g04.m2.s1",
+     "difficulty": 3.7,
+     "choices": [
+      {
+       "text": "how to unclog a bathroom drain",
+       "textEs": "cómo destapar el desagüe del baño",
+       "correct": false
+      },
+      {
+       "text": "why the skin makes its own oils",
+       "textEs": "por qué la piel produce su propio aceite",
+       "correct": false
+      },
+      {
+       "text": "how soap and scrubbing remove germs",
+       "textEs": "cómo el jabón y el frotado quitan gérmenes",
+       "correct": true
+      },
+      {
+       "text": "how to choose a brand of soap",
+       "textEs": "cómo escoger una marca de jabón",
+       "correct": false
+      }
+     ],
+     "question": "What is this text mostly about?",
+     "questionEs": "¿De qué trata sobre todo este texto?",
+     "why": "Each part explains how germs come off your hands.",
+     "whyEs": "Cada parte explica cómo se quitan los gérmenes de las manos."
+    },
+    {
+     "id": "r.g04.adult.p03.q3",
+     "skill": "reading.g04.m2.s2",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "Running water carries the soap down the drain.",
+       "textEs": "El agua corriente se lleva el jabón por el desagüe.",
+       "correct": false
+      },
+      {
+       "text": "You should finish by drying with a clean towel.",
+       "textEs": "Al final hay que secarse con una toalla limpia.",
+       "correct": false
+      },
+      {
+       "text": "Germs cling to oils, and oil and water do not mix well.",
+       "textEs": "Los gérmenes se pegan al aceite, y el aceite no se mezcla con el agua.",
+       "correct": true
+      },
+      {
+       "text": "Experts advise scrubbing for at least 20 seconds.",
+       "textEs": "Los expertos aconsejan frotar al menos 20 segundos.",
+       "correct": false
+      }
+     ],
+     "question": "Which detail explains why water alone is often not enough?",
+     "questionEs": "¿Qué detalle explica por qué el agua sola no suele bastar?",
+     "why": "The oil holds the germs, and water cannot lift oil well by itself.",
+     "whyEs": "El aceite retiene los gérmenes y el agua sola no lo levanta bien."
+    }
+   ]
+  },
+  {
+   "id": "r.g04.adult.p04",
+   "grade": 4,
+   "audience": "adult",
+   "title": "Before You Sign a Lease",
+   "kind": "info",
+   "source": "general renter guidance; no legal claim about any state",
+   "text": "A lease is a written agreement between a renter and an owner. Read every page before you sign it. Look for the monthly rent, the date it is due and any late fee.\nMost owners ask for a deposit. This is money held in case of damage. It is different from rent. If you leave the home in good shape, you may get some or all of it back. Rules about this are not the same in every state.\nWalk through the home before you move in. Make the condition clear and undeniable: take dated photos of each stain, crack and broken part. A photo is much harder to argue with than a memory. Send copies to the owner and keep your own set in a safe place, along with a copy of the signed lease.",
+   "questions": [
+    {
+     "id": "r.g04.adult.p04.q1",
+     "skill": "reading.g04.m1.s2",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "Rules about deposits are not the same in every state.",
+       "textEs": "Las reglas sobre depósitos cambian según el estado.",
+       "correct": false
+      },
+      {
+       "text": "Most owners ask for a deposit before you move in.",
+       "textEs": "Casi todos los dueños piden un depósito antes de mudarse.",
+       "correct": false
+      },
+      {
+       "text": "Read every page of the lease before you sign it.",
+       "textEs": "Lea todas las páginas antes de firmar.",
+       "correct": false
+      },
+      {
+       "text": "A photo is much harder to argue with than a memory.",
+       "textEs": "Es mucho más difícil discutir una foto que un recuerdo.",
+       "correct": true
+      }
+     ],
+     "question": "The text says photos make the condition \"undeniable.\" Which clue explains that word?",
+     "questionEs": "El texto dice que las fotos hacen el estado \"undeniable\" (innegable). ¿Qué pista lo explica?",
+     "why": "Something hard to argue with is hard to deny.",
+     "whyEs": "Algo difícil de discutir es difícil de negar."
+    },
+    {
+     "id": "r.g04.adult.p04.q2",
+     "skill": "reading.g04.m1.s3",
+     "difficulty": 3.7,
+     "choices": [
+      {
+       "text": "a layer of dirt left by water",
+       "textEs": "una capa de tierra que deja el agua",
+       "correct": false
+      },
+      {
+       "text": "the rent you pay each month",
+       "textEs": "la renta que paga cada mes",
+       "correct": false
+      },
+      {
+       "text": "money held in case of damage",
+       "textEs": "dinero guardado por si hay daños",
+       "correct": true
+      },
+      {
+       "text": "money you put into your bank",
+       "textEs": "dinero que usted pone en su banco",
+       "correct": false
+      }
+     ],
+     "question": "What does \"deposit\" mean in this text?",
+     "questionEs": "¿Qué significa \"deposit\" en este texto?",
+     "why": "The text defines it right after the word: money held in case of damage.",
+     "whyEs": "El texto lo define enseguida: dinero guardado por si hay daños."
+    },
+    {
+     "id": "r.g04.adult.p04.q3",
+     "skill": "reading.g04.m2.s3",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "Take photos of stains and cracks and send copies to the owner.",
+       "textEs": "Tome fotos de manchas y grietas y envíelas al dueño.",
+       "correct": false
+      },
+      {
+       "text": "Owners ask for a deposit, which is not the same as rent.",
+       "textEs": "Los dueños piden un depósito, que no es lo mismo que la renta.",
+       "correct": false
+      },
+      {
+       "text": "Look for the due date of the rent and the size of the late fee.",
+       "textEs": "Busque la fecha de pago y el cargo por atraso.",
+       "correct": false
+      },
+      {
+       "text": "Know what the lease says and record the home's condition.",
+       "textEs": "Sepa lo que dice el contrato y deje constancia del estado de la casa.",
+       "correct": true
+      }
+     ],
+     "question": "Which is the best summary?",
+     "questionEs": "¿Cuál es el mejor resumen?",
+     "why": "It joins both halves of the text; the others give only one detail.",
+     "whyEs": "Une las dos partes del texto; las otras dan solo un detalle."
+    }
+   ]
+  },
+  {
+   "id": "r.g04.adult.p05",
+   "grade": 4,
+   "audience": "adult",
+   "title": "The Recipe Card",
+   "kind": "story",
+   "source": "made up",
+   "text": "The card was stained with oil, and the last line had faded to nothing. Andre knew his mother's pepper soup by taste, but he had never made it. She had always shooed him out of the kitchen with a wooden spoon.\nHis first pot was too thin. The second was so salty that he poured it out. After that one he sat at the table and put his head in his hands. His sister called from two states away, and he almost did not answer.\n\"Did she put the tomatoes in first?\" he asked. There was a pause. \"Last,\" his sister said. \"Always last. And she never salted it until the end.\" Andre wrote both things on the card in blue ink, under his mother's writing, and filled the pot with water again.",
+   "questions": [
+    {
+     "id": "r.g04.adult.p05.q1",
+     "skill": "reading.g04.m4.s1",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "The recipe card got wet.",
+       "textEs": "La tarjeta de la receta se mojó.",
+       "correct": false
+      },
+      {
+       "text": "The soup was far too salty.",
+       "textEs": "La sopa estaba demasiado salada.",
+       "correct": true
+      },
+      {
+       "text": "The soup was much too thin.",
+       "textEs": "La sopa estaba muy aguada.",
+       "correct": false
+      },
+      {
+       "text": "His sister told him to start over.",
+       "textEs": "Su hermana le dijo que empezara de nuevo.",
+       "correct": false
+      }
+     ],
+     "question": "Why did Andre pour out the second pot?",
+     "questionEs": "¿Por qué Andre tiró la segunda olla?",
+     "why": "The story says it was so salty that he poured it out.",
+     "whyEs": "El cuento dice que estaba tan salada que la tiró."
+    },
+    {
+     "id": "r.g04.adult.p05.q2",
+     "skill": "reading.g04.m4.s2",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "discouraged",
+       "textEs": "desanimado",
+       "correct": true
+      },
+      {
+       "text": "amused",
+       "textEs": "divertido",
+       "correct": false
+      },
+      {
+       "text": "relieved",
+       "textEs": "aliviado",
+       "correct": false
+      },
+      {
+       "text": "proud",
+       "textEs": "orgulloso",
+       "correct": false
+      }
+     ],
+     "question": "How did Andre feel after the second pot?",
+     "questionEs": "¿Cómo se sintió Andre después de la segunda olla?",
+     "why": "He sat down with his head in his hands and nearly ignored the phone.",
+     "whyEs": "Se sentó con la cabeza entre las manos y casi no contestó."
+    },
+    {
+     "id": "r.g04.adult.p05.q3",
+     "skill": "reading.g04.m4.s3",
+     "difficulty": 4.3,
+     "choices": [
+      {
+       "text": "to change his mother's soup into a new dish",
+       "textEs": "para convertir la sopa en un plato nuevo",
+       "correct": false
+      },
+      {
+       "text": "to cover the oil stains that were on the card",
+       "textEs": "para tapar las manchas de aceite de la tarjeta",
+       "correct": false
+      },
+      {
+       "text": "to keep the missing steps so the soup is not lost",
+       "textEs": "para guardar los pasos que faltaban y no perder la sopa",
+       "correct": true
+      },
+      {
+       "text": "to show his sister that her advice was wrong",
+       "textEs": "para mostrarle a su hermana que se equivocaba",
+       "correct": false
+      }
+     ],
+     "question": "Why did Andre write on the card under his mother's words?",
+     "questionEs": "¿Por qué Andre escribió en la tarjeta, debajo de las palabras de su madre?",
+     "why": "The last line had faded, and he adds what was missing before trying again.",
+     "whyEs": "La última línea se había borrado y él agrega lo que faltaba."
+    }
+   ]
+  },
+  {
+   "id": "r.g04.adult.p06",
+   "grade": 4,
+   "audience": "adult",
+   "title": "Your Pay This Period",
+   "kind": "doc",
+   "source": "made up sample pay summary",
+   "text": "A pay summary shows what you earned and what was taken out. Read it each time you are paid, and keep it. This sample covers two weeks of work for one worker.\nLine - Hours - Rate - Amount\nRegular pay - 70 - $14 - $980\nOvertime pay - 4 - $21 - $84\nTaxes taken out - none listed - none listed - $160\nBus pass - none listed - none listed - $30\nTake-home pay - none listed - none listed - $874\nGross pay is regular pay plus overtime, before anything is taken out. Here it is $1,064. Take-home pay is what reaches your bank account. If your hours look wrong, write down the days you worked and talk to the office soon. Mistakes are easier to fix while everyone still remembers the week.",
+   "questions": [
+    {
+     "id": "r.g04.adult.p06.q1",
+     "skill": "reading.g04.m3.s1",
+     "difficulty": 3.7,
+     "choices": [
+      {
+       "text": "$84",
+       "textEs": "$84",
+       "correct": false
+      },
+      {
+       "text": "$14",
+       "textEs": "$14",
+       "correct": false
+      },
+      {
+       "text": "$21",
+       "textEs": "$21",
+       "correct": true
+      },
+      {
+       "text": "$30",
+       "textEs": "$30",
+       "correct": false
+      }
+     ],
+     "question": "What is the hourly rate for overtime on this summary?",
+     "questionEs": "¿Cuánto se paga por hora extra en este resumen?",
+     "why": "The Overtime row shows a rate of $21.",
+     "whyEs": "La fila de horas extra muestra $21."
+    },
+    {
+     "id": "r.g04.adult.p06.q2",
+     "skill": "reading.g04.m3.s2",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "taxes, by $190",
+       "textEs": "los impuestos, por $190",
+       "correct": false
+      },
+      {
+       "text": "taxes, by $130",
+       "textEs": "los impuestos, por $130",
+       "correct": true
+      },
+      {
+       "text": "bus pass, by $130",
+       "textEs": "el pase, por $130",
+       "correct": false
+      },
+      {
+       "text": "taxes, by $160",
+       "textEs": "los impuestos, por $160",
+       "correct": false
+      }
+     ],
+     "question": "Which is larger: the taxes or the bus pass, and by how much?",
+     "questionEs": "¿Qué es mayor, los impuestos o el pase de autobús, y por cuánto?",
+     "why": "Taxes are $160 and the pass is $30. 160 minus 30 is 130.",
+     "whyEs": "Los impuestos son $160 y el pase $30. 160 menos 30 es 130."
+    },
+    {
+     "id": "r.g04.adult.p06.q3",
+     "skill": "reading.g04.m3.s3",
+     "difficulty": 4.3,
+     "choices": [
+      {
+       "text": "Only one of the two weeks was counted.",
+       "textEs": "Solo se contó una de las dos semanas.",
+       "correct": false
+      },
+      {
+       "text": "Taxes and a bus pass were taken out.",
+       "textEs": "Se descontaron impuestos y un pase de autobús.",
+       "correct": true
+      },
+      {
+       "text": "The overtime hours were not paid.",
+       "textEs": "No se pagaron las horas extra.",
+       "correct": false
+      },
+      {
+       "text": "The regular rate was lowered this time.",
+       "textEs": "Esta vez bajó la tarifa regular.",
+       "correct": false
+      }
+     ],
+     "question": "Why is take-home pay less than gross pay here?",
+     "questionEs": "¿Por qué el pago neto es menor que el pago bruto?",
+     "why": "$160 and $30 come out of $1,064, which leaves $874.",
+     "whyEs": "De $1,064 salen $160 y $30, y quedan $874."
+    }
+   ]
+  },
+  {
+   "id": "r.g04.adult.p07",
+   "grade": 4,
+   "audience": "adult",
+   "title": "Testing the Smoke Alarm",
+   "kind": "info",
+   "source": "US Fire Administration, home smoke alarms",
+   "text": "A smoke alarm can give you the seconds you need to get out of a fire. It only helps if it works. Fire safety officials advise testing each alarm once a month. Press the test button and listen for a loud beep.\nPut alarms on every level of the home, inside bedrooms and outside sleeping areas. Smoke rises, so alarms belong on the ceiling or high on a wall.\nA chirp every minute or so usually signals a low battery. Do not take the battery out to stop the noise and leave the alarm vacant. Put a fresh one in right away. Alarms also wear out with age. Replace any alarm that is ten years old or more, even if it still beeps when you test it.",
+   "questions": [
+    {
+     "id": "r.g04.adult.p07.q1",
+     "skill": "reading.g04.m1.s1",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "cleans the inside of something",
+       "textEs": "limpia algo por dentro",
+       "correct": false
+      },
+      {
+       "text": "lets you know about something",
+       "textEs": "avisa de algo",
+       "correct": true
+      },
+      {
+       "text": "makes something last longer",
+       "textEs": "hace que algo dure más",
+       "correct": false
+      },
+      {
+       "text": "stops something from working",
+       "textEs": "impide que algo funcione",
+       "correct": false
+      }
+     ],
+     "question": "What does \"signals\" mean in this text?",
+     "questionEs": "¿Qué significa \"signals\" en este texto?",
+     "why": "The chirp tells you the battery is low.",
+     "whyEs": "El pitido le avisa que la pila está baja."
+    },
+    {
+     "id": "r.g04.adult.p07.q2",
+     "skill": "reading.g04.m2.s1",
+     "difficulty": 3.7,
+     "choices": [
+      {
+       "text": "A low battery makes an alarm chirp now and then.",
+       "textEs": "Una pila baja hace que la alarma pite.",
+       "correct": false
+      },
+      {
+       "text": "Fires at home most often start in the bedroom.",
+       "textEs": "Los incendios en casa suelen empezar en el dormitorio.",
+       "correct": false
+      },
+      {
+       "text": "A smoke alarm must be placed well and kept working.",
+       "textEs": "Una alarma de humo debe estar bien puesta y funcionar.",
+       "correct": true
+      },
+      {
+       "text": "Smoke from a fire rises toward the ceiling of a room.",
+       "textEs": "El humo de un incendio sube hacia el techo.",
+       "correct": false
+      }
+     ],
+     "question": "What is the main idea?",
+     "questionEs": "¿Cuál es la idea principal?",
+     "why": "The whole text is about where to put alarms and how to keep them ready.",
+     "whyEs": "Todo el texto trata de dónde ponerlas y cómo mantenerlas listas."
+    },
+    {
+     "id": "r.g04.adult.p07.q3",
+     "skill": "reading.g04.m2.s2",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "Alarms belong on the ceiling or high on a wall.",
+       "textEs": "Las alarmas van en el techo o en lo alto de la pared.",
+       "correct": false
+      },
+      {
+       "text": "Test each alarm in the home once a month.",
+       "textEs": "Pruebe cada alarma una vez al mes.",
+       "correct": false
+      },
+      {
+       "text": "Replace any alarm ten years old, even if it still beeps.",
+       "textEs": "Cambie toda alarma de diez años, aunque todavía pite.",
+       "correct": true
+      },
+      {
+       "text": "Press the test button and listen for a loud beep.",
+       "textEs": "Presione el botón de prueba y escuche el pitido.",
+       "correct": false
+      }
+     ],
+     "question": "Which detail shows that a test beep is not enough for an old alarm?",
+     "questionEs": "¿Qué detalle muestra que el pitido de prueba no basta en una alarma vieja?",
+     "why": "Age wears an alarm out even when the button still works.",
+     "whyEs": "La edad la desgasta aunque el botón funcione."
+    }
+   ]
+  },
+  {
+   "id": "r.g04.adult.p08",
+   "grade": 4,
+   "audience": "adult",
+   "title": "A Visit to the Clinic",
+   "kind": "info",
+   "source": "general guidance on preparing for a visit; no medical advice",
+   "text": "A short visit goes better when you prepare. The night before, write down what has been bothering you and when it began. Put your most pressing worry at the top. Do not save it for the end, when the minutes are almost gone.\nBring your medicines in a bag, or make a list of them. Include vitamins.\nDuring the visit, speak plainly. If a word is new to you, ask what it means. Many people feel shy about this, but asking is sensible, not foolish. Then repeat the plan in your own words: \"So I take this one with breakfast, and I come back in a month?\" If you got it wrong, the nurse or doctor can correct you before you leave. Ask for the plan in writing, and put the sheet where you will see it.",
+   "questions": [
+    {
+     "id": "r.g04.adult.p08.q1",
+     "skill": "reading.g04.m1.s2",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "easy to hurt",
+       "textEs": "fácil de herir",
+       "correct": false
+      },
+      {
+       "text": "showing good judgment",
+       "textEs": "que muestra buen juicio",
+       "correct": true
+      },
+      {
+       "text": "shy around others",
+       "textEs": "tímido ante otros",
+       "correct": false
+      },
+      {
+       "text": "slow to finish",
+       "textEs": "lento para terminar",
+       "correct": false
+      }
+     ],
+     "question": "Asking is \"sensible, not foolish.\" What does \"sensible\" mean?",
+     "questionEs": "Preguntar es \"sensible\", no tonto. ¿Qué significa \"sensible\" en inglés aquí?",
+     "why": "It is set against \"foolish,\" so it means the opposite: wise.",
+     "whyEs": "Se opone a \"foolish\" (tonto), así que significa prudente."
+    },
+    {
+     "id": "r.g04.adult.p08.q2",
+     "skill": "reading.g04.m1.s3",
+     "difficulty": 3.7,
+     "choices": [
+      {
+       "text": "a drawing of the rooms in a building",
+       "textEs": "un dibujo de los cuartos de un edificio",
+       "correct": false
+      },
+      {
+       "text": "the steps to follow after the visit",
+       "textEs": "los pasos a seguir después de la visita",
+       "correct": true
+      },
+      {
+       "text": "a phone contract paid each month",
+       "textEs": "un contrato de teléfono mensual",
+       "correct": false
+      },
+      {
+       "text": "a type of health insurance",
+       "textEs": "un tipo de seguro médico",
+       "correct": false
+      }
+     ],
+     "question": "In this text, what does \"plan\" mean?",
+     "questionEs": "En este texto, ¿qué significa \"plan\"?",
+     "why": "The example plan is when to take medicine and when to return.",
+     "whyEs": "El ejemplo del plan es cuándo tomar la medicina y cuándo volver."
+    },
+    {
+     "id": "r.g04.adult.p08.q3",
+     "skill": "reading.g04.m2.s3",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "Many people feel shy about asking what a new word means.",
+       "textEs": "A muchas personas les da pena preguntar una palabra nueva.",
+       "correct": false
+      },
+      {
+       "text": "Write down your most pressing worry at the top of your list.",
+       "textEs": "Anote primero lo que más le preocupa.",
+       "correct": false
+      },
+      {
+       "text": "Prepare notes and medicines, ask questions and check the plan.",
+       "textEs": "Prepare notas y medicinas, pregunte y confirme el plan.",
+       "correct": true
+      },
+      {
+       "text": "Put the written plan somewhere at home where you will see it.",
+       "textEs": "Ponga el plan escrito donde lo vea.",
+       "correct": false
+      }
+     ],
+     "question": "Which is the best summary?",
+     "questionEs": "¿Cuál es el mejor resumen?",
+     "why": "It covers before, during and after the visit.",
+     "whyEs": "Abarca antes, durante y después de la visita."
+    }
+   ]
+  },
+  {
+   "id": "r.g04.adult.p09",
+   "grade": 4,
+   "audience": "adult",
+   "title": "The Double Charge",
+   "kind": "story",
+   "source": "made up",
+   "text": "Mr. Bell read the phone bill twice. He had been charged for two lines, and he owned one phone. For two months he had paid it, thinking the price had simply gone up. His neighbor said to let it go. \"You can't fight those people,\" she said.\nHe set the bill on the table next to a pencil and wrote down the dates, the amounts and what he wanted to say. Then he called. The first person put him on hold for twenty minutes. His ear grew warm. He almost hung up, but he looked at his notes and stayed.\nWhen a second person came on, he read his list slowly. She typed for a while. \"You're right,\" she said. \"We'll credit both months.\" He wrote down her answer, the date and the time.",
+   "questions": [
+    {
+     "id": "r.g04.adult.p09.q1",
+     "skill": "reading.g04.m4.s1",
+     "difficulty": 3.7,
+     "choices": [
+      {
+       "text": "He wrote down dates, amounts and what to say.",
+       "textEs": "Anotó fechas, cantidades y lo que iba a decir.",
+       "correct": true
+      },
+      {
+       "text": "He bought a second phone line.",
+       "textEs": "Compró una segunda línea.",
+       "correct": false
+      },
+      {
+       "text": "He asked his neighbor to call for him.",
+       "textEs": "Le pidió a su vecina que llamara por él.",
+       "correct": false
+      },
+      {
+       "text": "He paid the bill for a third month.",
+       "textEs": "Pagó la factura un tercer mes.",
+       "correct": false
+      }
+     ],
+     "question": "What did Mr. Bell do before he made the call?",
+     "questionEs": "¿Qué hizo el señor Bell antes de llamar?",
+     "why": "The story says he wrote these down and then called.",
+     "whyEs": "El cuento dice que lo anotó y luego llamó."
+    },
+    {
+     "id": "r.g04.adult.p09.q2",
+     "skill": "reading.g04.m4.s2",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "calm and very cheerful",
+       "textEs": "tranquilo y muy alegre",
+       "correct": false
+      },
+      {
+       "text": "ashamed of his mistake",
+       "textEs": "avergonzado de su error",
+       "correct": false
+      },
+      {
+       "text": "impatient but determined",
+       "textEs": "impaciente pero decidido",
+       "correct": true
+      },
+      {
+       "text": "certain he would lose",
+       "textEs": "seguro de que perdería",
+       "correct": false
+      }
+     ],
+     "question": "How did Mr. Bell most likely feel while he was on hold?",
+     "questionEs": "¿Cómo se sintió, probablemente, mientras esperaba en la línea?",
+     "why": "He almost hung up, then looked at his notes and stayed.",
+     "whyEs": "Casi colgó, pero miró sus notas y siguió esperando."
+    },
+    {
+     "id": "r.g04.adult.p09.q3",
+     "skill": "reading.g04.m4.s3",
+     "difficulty": 4.3,
+     "choices": [
+      {
+       "text": "to have proof if the credit did not show up",
+       "textEs": "para tener constancia si el crédito no aparecía",
+       "correct": true
+      },
+      {
+       "text": "to decide whether to pay for two lines",
+       "textEs": "para decidir si pagaba dos líneas",
+       "correct": false
+      },
+      {
+       "text": "to tell the company how long he had waited",
+       "textEs": "para decirle a la compañía cuánto esperó",
+       "correct": false
+      },
+      {
+       "text": "to remember the name of his neighbor",
+       "textEs": "para recordar el nombre de su vecina",
+       "correct": false
+      }
+     ],
+     "question": "Why did Mr. Bell write down the answer, date and time at the end?",
+     "questionEs": "¿Por qué anotó al final la respuesta, la fecha y la hora?",
+     "why": "He had already used written notes to make his case; this keeps a record of the promise.",
+     "whyEs": "Ya había usado notas para reclamar; así guarda constancia de la promesa."
+    }
+   ]
+  },
+  {
+   "id": "r.g04.adult.p10",
+   "grade": 4,
+   "audience": "adult",
+   "title": "Bus Route 7 Weekday Times",
+   "kind": "doc",
+   "source": "made up timetable",
+   "text": "The new weekday times for Route 7 start on the first of the month. Arrive at your stop a few minutes early. Buses may run late in bad weather.\nTrip - Oak Street - City Clinic - Warehouse Road\nFirst - 5:40 - 5:55 - 6:15\nSecond - 6:40 - 6:55 - 7:15\nThird - 7:40 - 8:00 - 8:25\nFourth - 8:40 - 8:55 - 9:15\nThe third trip takes longer because of school traffic. Riders who start work at 7:30 should plan on the second trip. A single ride costs $2. A day pass costs $5 and pays for itself if you ride three times. Drivers cannot make change, so bring exact money or buy a pass card at the grocery store on Oak Street.",
+   "questions": [
+    {
+     "id": "r.g04.adult.p10.q1",
+     "skill": "reading.g04.m3.s1",
+     "difficulty": 3.7,
+     "choices": [
+      {
+       "text": "5:55",
+       "textEs": "5:55",
+       "correct": false
+      },
+      {
+       "text": "6:40",
+       "textEs": "6:40",
+       "correct": false
+      },
+      {
+       "text": "6:55",
+       "textEs": "6:55",
+       "correct": true
+      },
+      {
+       "text": "7:15",
+       "textEs": "7:15",
+       "correct": false
+      }
+     ],
+     "question": "When does the second trip reach City Clinic?",
+     "questionEs": "¿A qué hora llega el segundo viaje a City Clinic?",
+     "why": "The Second row, City Clinic column, says 6:55.",
+     "whyEs": "La fila del segundo viaje dice 6:55 en City Clinic."
+    },
+    {
+     "id": "r.g04.adult.p10.q2",
+     "skill": "reading.g04.m3.s2",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "5 minutes",
+       "textEs": "5 minutos",
+       "correct": false
+      },
+      {
+       "text": "10 minutes",
+       "textEs": "10 minutos",
+       "correct": true
+      },
+      {
+       "text": "20 minutes",
+       "textEs": "20 minutos",
+       "correct": false
+      },
+      {
+       "text": "15 minutes",
+       "textEs": "15 minutos",
+       "correct": false
+      }
+     ],
+     "question": "How much longer is the third trip than the first, from Oak Street to Warehouse Road?",
+     "questionEs": "¿Cuánto más tarda el tercer viaje que el primero, de Oak Street a Warehouse Road?",
+     "why": "The first takes 35 minutes and the third takes 45.",
+     "whyEs": "El primero tarda 35 minutos y el tercero 45."
+    },
+    {
+     "id": "r.g04.adult.p10.q3",
+     "skill": "reading.g04.m3.s3",
+     "difficulty": 4.3,
+     "choices": [
+      {
+       "text": "7:15",
+       "textEs": "7:15",
+       "correct": false
+      },
+      {
+       "text": "7:40",
+       "textEs": "7:40",
+       "correct": false
+      },
+      {
+       "text": "5:55",
+       "textEs": "5:55",
+       "correct": false
+      },
+      {
+       "text": "6:40",
+       "textEs": "6:40",
+       "correct": true
+      }
+     ],
+     "question": "A rider starts work at 7:30 near Warehouse Road. What is the latest Oak Street time that works?",
+     "questionEs": "Alguien entra a trabajar a las 7:30 cerca de Warehouse Road. ¿Cuál es la última salida de Oak Street que le sirve?",
+     "why": "The text says to take the second trip, which leaves Oak Street at 6:40 and arrives 7:15.",
+     "whyEs": "El texto dice tomar el segundo viaje, que sale a las 6:40 y llega a las 7:15."
+    }
+   ]
+  },
+  {
+   "id": "r.g04.adult.p11",
+   "grade": 4,
+   "audience": "adult",
+   "title": "Keeping Food Cold",
+   "kind": "info",
+   "source": "US Food and Drug Administration and USDA, refrigerator food safety",
+   "text": "Germs that cause illness grow quickly in warm food. Cold slows them down. A refrigerator should be at 40 degrees Fahrenheit or colder, and a freezer at 0 degrees. A small thermometer can tell you the true temperature, since the dial on many fridges shows only a setting.\nDo not leave food that can spoil on the counter for more than two hours. On a very hot day, above 90 degrees, the limit is one hour.\nSome foods are perishable, such as milk, fresh meat and cooked rice. Others, like dry beans or flour, keep for a long time in the cupboard. Do not trust your nose alone. Food can carry harmful germs and still smell fine. When you are not sure how long it sat out, throw it away.",
+   "questions": [
+    {
+     "id": "r.g04.adult.p11.q1",
+     "skill": "reading.g04.m1.s1",
+     "difficulty": 3.7,
+     "choices": [
+      {
+       "text": "the one printed on the dial",
+       "textEs": "la que marca la perilla",
+       "correct": false
+      },
+      {
+       "text": "the coldest possible one",
+       "textEs": "la más fría posible",
+       "correct": false
+      },
+      {
+       "text": "the one the maker prefers",
+       "textEs": "la que prefiere el fabricante",
+       "correct": false
+      },
+      {
+       "text": "the real, actual one",
+       "textEs": "la real, la que es",
+       "correct": true
+      }
+     ],
+     "question": "What does \"true\" mean in \"the true temperature\"?",
+     "questionEs": "¿Qué significa \"true\" en \"the true temperature\"?",
+     "why": "A thermometer shows the actual temperature, while the dial shows only a setting.",
+     "whyEs": "El termómetro muestra la temperatura real; la perilla solo un ajuste."
+    },
+    {
+     "id": "r.g04.adult.p11.q2",
+     "skill": "reading.g04.m2.s1",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "choosing which refrigerator to buy for a home",
+       "textEs": "escoger qué refrigerador comprar",
+       "correct": false
+      },
+      {
+       "text": "saving money on milk and fresh meat",
+       "textEs": "ahorrar en leche y carne fresca",
+       "correct": false
+      },
+      {
+       "text": "cooking rice and dry beans the right way",
+       "textEs": "cocinar bien el arroz y los frijoles",
+       "correct": false
+      },
+      {
+       "text": "storing food so germs do not make you sick",
+       "textEs": "guardar la comida para que los gérmenes no enfermen",
+       "correct": true
+      }
+     ],
+     "question": "What is this text mostly about?",
+     "questionEs": "¿De qué trata sobre todo este texto?",
+     "why": "Temperature, time limits and throwing food away are all about safety.",
+     "whyEs": "La temperatura, el tiempo límite y botar comida tratan de seguridad."
+    },
+    {
+     "id": "r.g04.adult.p11.q3",
+     "skill": "reading.g04.m2.s2",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "Dry beans and flour keep a long time in the cupboard.",
+       "textEs": "Los frijoles secos y la harina duran mucho.",
+       "correct": false
+      },
+      {
+       "text": "On a very hot day the limit drops to one hour.",
+       "textEs": "En un día muy caluroso el límite es una hora.",
+       "correct": false
+      },
+      {
+       "text": "Food can carry harmful germs and still smell fine.",
+       "textEs": "La comida puede tener gérmenes y aun así oler bien.",
+       "correct": true
+      },
+      {
+       "text": "A freezer should be kept at 0 degrees Fahrenheit.",
+       "textEs": "El congelador debe estar a 0 grados Fahrenheit.",
+       "correct": false
+      }
+     ],
+     "question": "Which detail shows why smelling food is not a good test?",
+     "questionEs": "¿Qué detalle muestra por qué oler la comida no es buena prueba?",
+     "why": "If bad germs have no smell, your nose cannot find them.",
+     "whyEs": "Si los gérmenes no huelen, la nariz no los detecta."
+    }
+   ]
+  },
+  {
+   "id": "r.g04.adult.p12",
+   "grade": 4,
+   "audience": "adult",
+   "title": "Two Words for the New Cook",
+   "kind": "story",
+   "source": "made up",
+   "text": "On Rosa's first night in the diner kitchen, the head cook handed her an apron and said, \"Stay sharp and stay clean.\" Then the orders began to print. Rosa was slow at first. Lu, who had worked there nine years, moved with a nimble ease, turning eggs with one hand and grabbing plates with the other.\nAround eight o'clock, Rosa dropped a full pan of potatoes. Nobody yelled. Lu handed her a broom. \"Everyone drops one,\" she said. \"Now you've had your turn.\"\nBy closing, Rosa could read a ticket and start the toast without being told. The head cook checked the clock. \"Same time tomorrow?\" he asked. Rosa was tired to the bone, and her feet hurt. She hung the apron on the hook by the door, where she would find it again. \"Same time,\" she said.",
+   "questions": [
+    {
+     "id": "r.g04.adult.p12.q1",
+     "skill": "reading.g04.m1.s2",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "turning eggs with one hand while grabbing plates",
+       "textEs": "voltear huevos con una mano y tomar platos con la otra",
+       "correct": true
+      },
+      {
+       "text": "handing Rosa a broom when the pan fell",
+       "textEs": "darle a Rosa una escoba cuando cayó la sartén",
+       "correct": false
+      },
+      {
+       "text": "having worked in that kitchen for nine years",
+       "textEs": "haber trabajado nueve años en esa cocina",
+       "correct": false
+      },
+      {
+       "text": "saying that everyone drops a pan once",
+       "textEs": "decir que a todos se les cae una sartén",
+       "correct": false
+      }
+     ],
+     "question": "Lu moves with a \"nimble\" ease. Which example shows what \"nimble\" means?",
+     "questionEs": "Lu se mueve con soltura \"nimble\" (ágil). ¿Qué ejemplo lo muestra?",
+     "why": "Doing two quick tasks at once shows quick, easy movement.",
+     "whyEs": "Hacer dos tareas rápidas a la vez muestra agilidad."
+    },
+    {
+     "id": "r.g04.adult.p12.q2",
+     "skill": "reading.g04.m1.s3",
+     "difficulty": 4.3,
+     "choices": [
+      {
+       "text": "a fine for parking in the wrong spot",
+       "textEs": "una multa por estacionar mal",
+       "correct": false
+      },
+      {
+       "text": "a slip that lists a food order",
+       "textEs": "un papel con el pedido de comida",
+       "correct": true
+      },
+      {
+       "text": "a paper that lets you ride a train",
+       "textEs": "un papel para viajar en tren",
+       "correct": false
+      },
+      {
+       "text": "a pass to get into a show",
+       "textEs": "un boleto para un espectáculo",
+       "correct": false
+      }
+     ],
+     "question": "What does \"ticket\" mean in this story?",
+     "questionEs": "¿Qué significa \"ticket\" en este cuento?",
+     "why": "Orders print, and Rosa reads a ticket to know what to start.",
+     "whyEs": "Los pedidos se imprimen y Rosa lee el ticket para saber qué preparar."
+    },
+    {
+     "id": "r.g04.adult.p12.q3",
+     "skill": "reading.g04.m2.s3",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "Rosa drops a pan of potatoes and Lu gives her a broom to clean up.",
+       "textEs": "A Rosa se le cae una sartén y Lu le da una escoba.",
+       "correct": false
+      },
+      {
+       "text": "Lu has worked in the diner for nine years and moves very fast.",
+       "textEs": "Lu lleva nueve años allí y se mueve muy rápido.",
+       "correct": false
+      },
+      {
+       "text": "Rosa has a hard first night, learns quickly and chooses to return.",
+       "textEs": "Rosa tiene una primera noche difícil, aprende y decide volver.",
+       "correct": true
+      },
+      {
+       "text": "The head cook tells every new worker to stay sharp and clean.",
+       "textEs": "El cocinero dice a cada nuevo que esté atento y limpio.",
+       "correct": false
+      }
+     ],
+     "question": "Which is the best summary?",
+     "questionEs": "¿Cuál es el mejor resumen?",
+     "why": "It follows the whole night from start to finish.",
+     "whyEs": "Sigue toda la noche de principio a fin."
+    }
+   ]
+  },
+  {
+   "id": "r.g04.child.p01",
+   "grade": 4,
+   "audience": "child",
+   "title": "The Seat by the Window",
+   "kind": "story",
+   "source": "made up",
+   "text": "On the first day of the trip to the science museum, Dario ran to get on the bus early. He wanted the window seat behind the driver. From there you could see the whole road.\nHe had just sat down when a new boy, Tomas, climbed the steps. Tomas held his lunch bag tightly against his chest. He looked at every row, but each one was full of friends who were already talking. He stopped in the aisle and stared at the floor.\nDario looked out his window. Then he looked at Tomas again. He slid over to the middle of the seat and patted the spot by the glass. \"You can have this side,\" he said. \"You have not seen our town yet.\"\nTomas sat down. By the second stoplight, he was asking about every building.",
+   "questions": [
+    {
+     "id": "r.g04.child.p01.q1",
+     "skill": "reading.g04.m4.s1",
+     "difficulty": 3.7,
+     "choices": [
+      {
+       "text": "Tomas had not seen the town yet.",
+       "textEs": "Tomás todavía no había visto el pueblo.",
+       "correct": true
+      },
+      {
+       "text": "Tomas asked him for that seat.",
+       "textEs": "Tomás le pidió ese asiento.",
+       "correct": false
+      },
+      {
+       "text": "The driver told Dario to move.",
+       "textEs": "El conductor le dijo a Darío que se moviera.",
+       "correct": false
+      },
+      {
+       "text": "Dario did not like looking outside.",
+       "textEs": "A Darío no le gustaba mirar afuera.",
+       "correct": false
+      }
+     ],
+     "question": "Why did Dario give Tomas the window side?",
+     "questionEs": "¿Por qué Darío le dio a Tomás el lado de la ventana?",
+     "why": "Dario says it: \"You have not seen our town yet.\"",
+     "whyEs": "Darío lo dice: \"Todavía no has visto nuestro pueblo\"."
+    },
+    {
+     "id": "r.g04.child.p01.q2",
+     "skill": "reading.g04.m4.s2",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "proud and excited",
+       "textEs": "orgulloso y emocionado",
+       "correct": false
+      },
+      {
+       "text": "bored and sleepy",
+       "textEs": "aburrido y con sueño",
+       "correct": false
+      },
+      {
+       "text": "angry at the driver",
+       "textEs": "enojado con el conductor",
+       "correct": false
+      },
+      {
+       "text": "nervous and left out",
+       "textEs": "nervioso y excluido",
+       "correct": true
+      }
+     ],
+     "question": "How did Tomas most likely feel as he stood in the aisle?",
+     "questionEs": "¿Cómo se sentía Tomás, probablemente, de pie en el pasillo?",
+     "why": "He held his bag tightly, found no open row and stared at the floor.",
+     "whyEs": "Apretaba su bolsa, no hallaba una fila libre y miraba al suelo."
+    },
+    {
+     "id": "r.g04.child.p01.q3",
+     "skill": "reading.g04.m4.s3",
+     "difficulty": 4.3,
+     "choices": [
+      {
+       "text": "He had run to get on early for that seat.",
+       "textEs": "Había corrido a subir temprano por ese asiento.",
+       "correct": true
+      },
+      {
+       "text": "He patted the seat next to him.",
+       "textEs": "Dio palmaditas en el asiento de al lado.",
+       "correct": false
+      },
+      {
+       "text": "The bus stopped at two stoplights.",
+       "textEs": "El autobús paró en dos semáforos.",
+       "correct": false
+      },
+      {
+       "text": "Tomas carried his own lunch bag.",
+       "textEs": "Tomás llevaba su propia bolsa de almuerzo.",
+       "correct": false
+      }
+     ],
+     "question": "What clue shows that giving up the best spot was a real choice for Dario?",
+     "questionEs": "¿Qué pista muestra que dar el mejor lugar fue una decisión difícil para Darío?",
+     "why": "Dario wanted that window enough to hurry for it, and he still shared it.",
+     "whyEs": "Darío quería tanto esa ventana que se apuró, y aun así la compartió."
+    }
+   ]
+  },
+  {
+   "id": "r.g04.child.p02",
+   "grade": 4,
+   "audience": "child",
+   "title": "The Class Bean Race",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Room 12 planted bean seeds in four cups. Each cup got the same soil and the same amount of water. The only difference was where the cup sat. After two weeks, the class measured each plant with a ruler and wrote the results in a table.\nCup - Place - Height - Leaves\nA - sunny window - 14 cm - 6\nB - teacher's desk - 9 cm - 4\nC - dark closet - 17 cm - 2\nD - shelf by the door - 7 cm - 4\nThe class was surprised. The closet plant was the tallest of all, but its stem was thin and pale, and it had only two small leaves. The students decided that a tall plant is not always a healthy plant. They moved all four cups to the window.",
+   "questions": [
+    {
+     "id": "r.g04.child.p02.q1",
+     "skill": "reading.g04.m3.s1",
+     "difficulty": 3.7,
+     "choices": [
+      {
+       "text": "4",
+       "textEs": "4",
+       "correct": true
+      },
+      {
+       "text": "2",
+       "textEs": "2",
+       "correct": false
+      },
+      {
+       "text": "6",
+       "textEs": "6",
+       "correct": false
+      },
+      {
+       "text": "9",
+       "textEs": "9",
+       "correct": false
+      }
+     ],
+     "question": "How many leaves did the plant on the teacher's desk have?",
+     "questionEs": "¿Cuántas hojas tenía la planta del escritorio de la maestra?",
+     "why": "Row B is the teacher's desk, and its Leaves number is 4.",
+     "whyEs": "La fila B es el escritorio de la maestra y su número de hojas es 4."
+    },
+    {
+     "id": "r.g04.child.p02.q2",
+     "skill": "reading.g04.m3.s2",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "2 cm",
+       "textEs": "2 cm",
+       "correct": false
+      },
+      {
+       "text": "5 cm",
+       "textEs": "5 cm",
+       "correct": false
+      },
+      {
+       "text": "7 cm",
+       "textEs": "7 cm",
+       "correct": true
+      },
+      {
+       "text": "3 cm",
+       "textEs": "3 cm",
+       "correct": false
+      }
+     ],
+     "question": "How much taller was the plant in the window than the plant by the door?",
+     "questionEs": "¿Cuánto más alta era la planta de la ventana que la de la puerta?",
+     "why": "The window plant was 14 cm and the door plant was 7 cm. 14 minus 7 is 7.",
+     "whyEs": "La de la ventana medía 14 cm y la de la puerta 7 cm. 14 menos 7 es 7."
+    },
+    {
+     "id": "r.g04.child.p02.q3",
+     "skill": "reading.g04.m3.s3",
+     "difficulty": 4.3,
+     "choices": [
+      {
+       "text": "It had six leaves that were too heavy.",
+       "textEs": "Tenía seis hojas demasiado pesadas.",
+       "correct": false
+      },
+      {
+       "text": "It got less water than the other cups.",
+       "textEs": "Recibió menos agua que los otros vasos.",
+       "correct": false
+      },
+      {
+       "text": "It was thin and pale, with only two leaves.",
+       "textEs": "Era delgada y pálida, con solo dos hojas.",
+       "correct": true
+      },
+      {
+       "text": "It was shorter than the window plant.",
+       "textEs": "Era más baja que la planta de la ventana.",
+       "correct": false
+      }
+     ],
+     "question": "Why did the class say the tallest plant was not the healthiest?",
+     "questionEs": "¿Por qué dijo la clase que la planta más alta no era la más sana?",
+     "why": "The table shows 2 leaves for cup C, and the text says its stem was thin and pale.",
+     "whyEs": "La tabla muestra 2 hojas para el vaso C y el texto dice que su tallo era delgado y pálido."
+    }
+   ]
+  },
+  {
+   "id": "r.g04.child.p03",
+   "grade": 4,
+   "audience": "child",
+   "title": "Three Hearts in the Sea",
+   "kind": "info",
+   "source": "Smithsonian Ocean, octopus biology",
+   "text": "An octopus is an unusual animal. It has no bones at all, so it can squeeze through a very small gap. It also has three hearts. Two of them push blood through the gills, where the blood picks up oxygen. The third sends that blood to the rest of the body.\nAn octopus is also a master of disguise. It has tiny sacs of color in its skin. By opening and closing these sacs, it can change its color in less than a second. It can even make its smooth skin look bumpy, like a rock or a clump of seaweed. A hungry shark may swim right past it.\nWhen hiding does not work, the octopus has one more trick. It squirts a dark cloud of ink and jets away.",
+   "questions": [
+    {
+     "id": "r.g04.child.p03.q1",
+     "skill": "reading.g04.m1.s1",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "a way of catching small fish",
+       "textEs": "una forma de atrapar peces pequeños",
+       "correct": false
+      },
+      {
+       "text": "a way of breathing under water",
+       "textEs": "una forma de respirar bajo el agua",
+       "correct": false
+      },
+      {
+       "text": "a way of looking like something else",
+       "textEs": "una forma de parecer otra cosa",
+       "correct": true
+      },
+      {
+       "text": "a way of swimming very fast",
+       "textEs": "una forma de nadar muy rápido",
+       "correct": false
+      }
+     ],
+     "question": "In this text, what does \"disguise\" mean?",
+     "questionEs": "En este texto, ¿qué significa \"disguise\"?",
+     "why": "The next sentences show it changing color and shape to look like rocks or seaweed.",
+     "whyEs": "Las oraciones siguientes muestran que cambia de color y forma para parecer roca o alga."
+    },
+    {
+     "id": "r.g04.child.p03.q2",
+     "skill": "reading.g04.m2.s1",
+     "difficulty": 3.7,
+     "choices": [
+      {
+       "text": "why seaweed grows on bumpy rocks",
+       "textEs": "por qué crecen algas en las rocas",
+       "correct": false
+      },
+      {
+       "text": "how sharks hunt for food in the sea",
+       "textEs": "cómo cazan su comida los tiburones",
+       "correct": false
+      },
+      {
+       "text": "how an octopus's body helps it live and hide",
+       "textEs": "cómo el cuerpo del pulpo le ayuda a vivir y esconderse",
+       "correct": true
+      },
+      {
+       "text": "how to keep an octopus as a pet",
+       "textEs": "cómo tener un pulpo de mascota",
+       "correct": false
+      }
+     ],
+     "question": "What is this text mostly about?",
+     "questionEs": "¿De qué trata sobre todo este texto?",
+     "why": "Every part tells about the octopus's body and the tricks it uses.",
+     "whyEs": "Todas las partes hablan del cuerpo del pulpo y de sus trucos."
+    },
+    {
+     "id": "r.g04.child.p03.q3",
+     "skill": "reading.g04.m2.s2",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "It can change color in less than a second.",
+       "textEs": "Puede cambiar de color en menos de un segundo.",
+       "correct": true
+      },
+      {
+       "text": "It is an animal with no bones at all.",
+       "textEs": "Es un animal sin ningún hueso.",
+       "correct": false
+      },
+      {
+       "text": "It has three hearts that move its blood.",
+       "textEs": "Tiene tres corazones que mueven su sangre.",
+       "correct": false
+      },
+      {
+       "text": "Its blood picks up oxygen in the gills.",
+       "textEs": "Su sangre toma oxígeno en las branquias.",
+       "correct": false
+      }
+     ],
+     "question": "Which detail shows that an octopus is good at hiding?",
+     "questionEs": "¿Qué detalle muestra que el pulpo se esconde bien?",
+     "why": "Changing color quickly helps it match what is around it.",
+     "whyEs": "Cambiar de color rápido le ayuda a verse igual que lo que lo rodea."
+    }
+   ]
+  },
+  {
+   "id": "r.g04.child.p04",
+   "grade": 4,
+   "audience": "child",
+   "title": "The Walk in Cedar Woods",
+   "kind": "story",
+   "source": "made up",
+   "text": "Grandpa stopped beside a tall tree. \"Feel the bark,\" he said. Priya pressed her hand against it. It was rough and cracked, like dry mud.\n\"This old tree is sturdy,\" Grandpa went on. \"That little one over there is flimsy. A strong wind could snap it, but this one will not budge.\"\nThey walked on. Grandpa showed her how to tell trees apart. An oak leaf has rounded or pointed bumps along its edge. A pine has long, thin needles. A maple leaf looks a bit like an open hand.\nBy the end of the path, Priya could name all three. She picked up one leaf from each and tucked them inside her book. At home, she taped them to a page and wrote the names underneath.",
+   "questions": [
+    {
+     "id": "r.g04.child.p04.q1",
+     "skill": "reading.g04.m1.s2",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "weak and easy to break",
+       "textEs": "débil y fácil de romper",
+       "correct": true
+      },
+      {
+       "text": "full of green leaves",
+       "textEs": "lleno de hojas verdes",
+       "correct": false
+      },
+      {
+       "text": "old and very wide",
+       "textEs": "viejo y muy ancho",
+       "correct": false
+      },
+      {
+       "text": "rough and cracked",
+       "textEs": "áspero y agrietado",
+       "correct": false
+      }
+     ],
+     "question": "Grandpa says the little tree is \"flimsy.\" What does \"flimsy\" mean?",
+     "questionEs": "El abuelo dice que el árbol pequeño es \"flimsy\". ¿Qué significa?",
+     "why": "It is the opposite of \"sturdy,\" and a strong wind could snap it.",
+     "whyEs": "Es lo contrario de \"sturdy\" (resistente) y un viento fuerte podría partirlo."
+    },
+    {
+     "id": "r.g04.child.p04.q2",
+     "skill": "reading.g04.m1.s3",
+     "difficulty": 3.7,
+     "choices": [
+      {
+       "text": "the outer covering of a tree",
+       "textEs": "la capa de afuera de un árbol",
+       "correct": true
+      },
+      {
+       "text": "the sound that a dog makes",
+       "textEs": "el sonido que hace un perro",
+       "correct": false
+      },
+      {
+       "text": "a small boat with sails",
+       "textEs": "un barco pequeño con velas",
+       "correct": false
+      },
+      {
+       "text": "a sharp shout at someone",
+       "textEs": "un grito fuerte a alguien",
+       "correct": false
+      }
+     ],
+     "question": "In this story, what is \"bark\"?",
+     "questionEs": "En este cuento, ¿qué es \"bark\"?",
+     "why": "Priya presses her hand on the tree and feels it, so it is the tree's covering.",
+     "whyEs": "Priya pone la mano en el árbol y la toca, así que es la capa del árbol."
+    },
+    {
+     "id": "r.g04.child.p04.q3",
+     "skill": "reading.g04.m2.s3",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "On a walk, Grandpa teaches Priya about trees, and she saves leaves.",
+       "textEs": "En un paseo, el abuelo le enseña sobre árboles y ella guarda hojas.",
+       "correct": true
+      },
+      {
+       "text": "A strong wind snaps a little tree while Priya and Grandpa watch it.",
+       "textEs": "Un viento fuerte parte un árbol pequeño mientras Priya y su abuelo miran.",
+       "correct": false
+      },
+      {
+       "text": "Priya tapes a maple leaf to a page because it looks like a hand.",
+       "textEs": "Priya pega una hoja de arce porque parece una mano.",
+       "correct": false
+      },
+      {
+       "text": "Priya presses her hand on a tree and finds that it feels like mud.",
+       "textEs": "Priya toca un árbol y descubre que se siente como lodo.",
+       "correct": false
+      }
+     ],
+     "question": "Which is the best summary of the story?",
+     "questionEs": "¿Cuál es el mejor resumen del cuento?",
+     "why": "It covers the whole walk and what Priya did, not just one moment.",
+     "whyEs": "Abarca todo el paseo y lo que hizo Priya, no solo un momento."
+    }
+   ]
+  },
+  {
+   "id": "r.g04.child.p05",
+   "grade": 4,
+   "audience": "child",
+   "title": "The Drum That Waited",
+   "kind": "story",
+   "source": "made up",
+   "text": "Kenji's aunt left her hand drum at his house for the summer. \"Play it whenever you like,\" she said. Kenji hit it once. The sound was flat and dull, not deep and round like hers. He put a towel over the drum and did not touch it for a week.\nOne evening he heard a video of a drum circle from the next room. His foot began to tap. He took off the towel, shut his door and tried again. This time he watched how the player in the video let his hand bounce off the drum. Kenji stopped pressing down. Boom. The note rang out.\nHe played it again and again. When his aunt came back in August, the towel was in the wash, and Kenji asked if she would teach him a second beat.",
+   "questions": [
+    {
+     "id": "r.g04.child.p05.q1",
+     "skill": "reading.g04.m4.s1",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "The drum was too loud for the house.",
+       "textEs": "El tambor era demasiado fuerte para la casa.",
+       "correct": false
+      },
+      {
+       "text": "He wanted to keep the drum warm.",
+       "textEs": "Quería mantener caliente el tambor.",
+       "correct": false
+      },
+      {
+       "text": "His aunt asked him not to play it.",
+       "textEs": "Su tía le pidió que no lo tocara.",
+       "correct": false
+      },
+      {
+       "text": "His first hit sounded flat and dull.",
+       "textEs": "Su primer golpe sonó apagado y sin fuerza.",
+       "correct": true
+      }
+     ],
+     "question": "Why did Kenji cover the drum with a towel?",
+     "questionEs": "¿Por qué Kenji tapó el tambor con una toalla?",
+     "why": "Right after the dull sound, he put the towel over the drum.",
+     "whyEs": "Justo después del sonido apagado, puso la toalla sobre el tambor."
+    },
+    {
+     "id": "r.g04.child.p05.q2",
+     "skill": "reading.g04.m4.s2",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "worried he broke it",
+       "textEs": "preocupado por haberlo roto",
+       "correct": false
+      },
+      {
+       "text": "tired of hearing it",
+       "textEs": "cansado de escucharlo",
+       "correct": false
+      },
+      {
+       "text": "sad to give it back",
+       "textEs": "triste por devolverlo",
+       "correct": false
+      },
+      {
+       "text": "eager to learn more",
+       "textEs": "con muchas ganas de aprender más",
+       "correct": true
+      }
+     ],
+     "question": "How did Kenji feel about the drum by August?",
+     "questionEs": "¿Qué sentía Kenji por el tambor en agosto?",
+     "why": "He played again and again and asked for a second beat.",
+     "whyEs": "Tocó una y otra vez y pidió aprender otro ritmo."
+    },
+    {
+     "id": "r.g04.child.p05.q3",
+     "skill": "reading.g04.m4.s3",
+     "difficulty": 4.3,
+     "choices": [
+      {
+       "text": "He let his hand bounce instead of pressing down.",
+       "textEs": "Dejó que la mano rebotara en vez de presionar.",
+       "correct": true
+      },
+      {
+       "text": "The towel had made the drum sound deeper.",
+       "textEs": "La toalla había hecho que sonara más grave.",
+       "correct": false
+      },
+      {
+       "text": "His aunt held his hand and showed him.",
+       "textEs": "Su tía le tomó la mano y le mostró.",
+       "correct": false
+      },
+      {
+       "text": "He hit the drum much harder than before.",
+       "textEs": "Golpeó el tambor mucho más fuerte que antes.",
+       "correct": false
+      }
+     ],
+     "question": "Why did Kenji's second try go better than his first?",
+     "questionEs": "¿Por qué el segundo intento de Kenji salió mejor que el primero?",
+     "why": "He copied the player in the video and stopped pressing, and then the note rang.",
+     "whyEs": "Imitó al del video, dejó de presionar y entonces la nota sonó."
+    }
+   ]
+  },
+  {
+   "id": "r.g04.child.p06",
+   "grade": 4,
+   "audience": "child",
+   "title": "Friday Game Night",
+   "kind": "doc",
+   "source": "made up",
+   "text": "The Ortiz family plays board games on Fridays. This month they kept score to see who won the most. Each win is worth one point. Here are the points after four weeks.\nPlayer - Checkers - Memory Cards - Word Game - Total\nMom - 2 - 0 - 3 - 5\nDad - 1 - 1 - 1 - 3\nLucia - 1 - 2 - 0 - 3\nMateo - 0 - 1 - 0 - 1\nLucia says she is the memory champion of the house. Mateo is only five, so the family lets him have two turns in a row. His one point was his first win ever, and he asked everyone to clap twice. Next month they plan to add a puzzle race, where all four work as one team.",
+   "questions": [
+    {
+     "id": "r.g04.child.p06.q1",
+     "skill": "reading.g04.m3.s1",
+     "difficulty": 3.7,
+     "choices": [
+      {
+       "text": "2",
+       "textEs": "2",
+       "correct": false
+      },
+      {
+       "text": "5",
+       "textEs": "5",
+       "correct": false
+      },
+      {
+       "text": "1",
+       "textEs": "1",
+       "correct": false
+      },
+      {
+       "text": "3",
+       "textEs": "3",
+       "correct": true
+      }
+     ],
+     "question": "How many Word Game points did Mom get?",
+     "questionEs": "¿Cuántos puntos sacó mamá en el juego de palabras?",
+     "why": "The Mom row shows 3 under Word Game.",
+     "whyEs": "La fila de mamá muestra 3 en el juego de palabras."
+    },
+    {
+     "id": "r.g04.child.p06.q2",
+     "skill": "reading.g04.m3.s2",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "Lucia and Mateo",
+       "textEs": "Lucía y Mateo",
+       "correct": false
+      },
+      {
+       "text": "Mom and Lucia",
+       "textEs": "Mamá y Lucía",
+       "correct": false
+      },
+      {
+       "text": "Dad and Lucia",
+       "textEs": "Papá y Lucía",
+       "correct": true
+      },
+      {
+       "text": "Mom and Dad",
+       "textEs": "Mamá y papá",
+       "correct": false
+      }
+     ],
+     "question": "Which two players have the same total?",
+     "questionEs": "¿Qué dos jugadores tienen el mismo total?",
+     "why": "Dad and Lucia both have a total of 3.",
+     "whyEs": "Papá y Lucía tienen 3 en total."
+    },
+    {
+     "id": "r.g04.child.p06.q3",
+     "skill": "reading.g04.m3.s3",
+     "difficulty": 4.3,
+     "choices": [
+      {
+       "text": "She has the most Memory Cards points.",
+       "textEs": "Tiene más puntos en las cartas de memoria.",
+       "correct": true
+      },
+      {
+       "text": "She has more Word Game points than Dad.",
+       "textEs": "Tiene más puntos que papá en palabras.",
+       "correct": false
+      },
+      {
+       "text": "She has one point in Checkers.",
+       "textEs": "Tiene un punto en las damas.",
+       "correct": false
+      },
+      {
+       "text": "She has the highest total of anyone.",
+       "textEs": "Tiene el total más alto de todos.",
+       "correct": false
+      }
+     ],
+     "question": "Which fact from the table backs up what Lucia says about herself?",
+     "questionEs": "¿Qué dato de la tabla apoya lo que Lucía dice de sí misma?",
+     "why": "Lucia has 2 memory points, more than any other player.",
+     "whyEs": "Lucía tiene 2 puntos de memoria, más que nadie."
+    }
+   ]
+  },
+  {
+   "id": "r.g04.child.p07",
+   "grade": 4,
+   "audience": "child",
+   "title": "A Cactus That Drinks",
+   "kind": "info",
+   "source": "US National Park Service, saguaro cactus",
+   "text": "The saguaro is a giant cactus that grows in the Sonoran Desert. Rain does not come often there, so the saguaro must be ready when it does. Its roots spread out wide, close to the top of the ground. When a storm arrives, they soak up water quickly before it can dry away.\nThe cactus stores that water inside its thick stem. The stem has folds, like the folds of an accordion. After a heavy rain, the folds expand, and the cactus grows fatter. During long dry months, it slowly uses the water and shrinks again.\nA saguaro grows very slowly. It may be only a few centimeters tall after several years. Old ones can be taller than a house and grow arms. Birds dig holes in them and make their nests inside.",
+   "questions": [
+    {
+     "id": "r.g04.child.p07.q1",
+     "skill": "reading.g04.m1.s1",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "turn brown and dry",
+       "textEs": "ponerse café y seco",
+       "correct": false
+      },
+      {
+       "text": "close up very tightly",
+       "textEs": "cerrarse muy apretado",
+       "correct": false
+      },
+      {
+       "text": "fall off one at a time",
+       "textEs": "caerse uno por uno",
+       "correct": false
+      },
+      {
+       "text": "open out and get bigger",
+       "textEs": "abrirse y hacerse más grande",
+       "correct": true
+      }
+     ],
+     "question": "What does \"expand\" mean in this text?",
+     "questionEs": "¿Qué significa \"expand\" en este texto?",
+     "why": "The text says the folds expand and the cactus grows fatter.",
+     "whyEs": "El texto dice que los pliegues se expanden y el cactus engorda."
+    },
+    {
+     "id": "r.g04.child.p07.q2",
+     "skill": "reading.g04.m2.s1",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "An accordion has folds that open and close.",
+       "textEs": "Un acordeón tiene pliegues que se abren y cierran.",
+       "correct": false
+      },
+      {
+       "text": "The saguaro is built to live with very little rain.",
+       "textEs": "El saguaro está hecho para vivir con muy poca lluvia.",
+       "correct": true
+      },
+      {
+       "text": "Storms in the desert can be loud and very sudden.",
+       "textEs": "Las tormentas del desierto pueden ser ruidosas y repentinas.",
+       "correct": false
+      },
+      {
+       "text": "Birds in the desert need a safe place for their eggs.",
+       "textEs": "Las aves del desierto necesitan un lugar seguro para sus huevos.",
+       "correct": false
+      }
+     ],
+     "question": "What is the main idea of this text?",
+     "questionEs": "¿Cuál es la idea principal de este texto?",
+     "why": "Most of the text tells how it gets water and saves it.",
+     "whyEs": "Casi todo el texto cuenta cómo consigue agua y la guarda."
+    },
+    {
+     "id": "r.g04.child.p07.q3",
+     "skill": "reading.g04.m2.s2",
+     "difficulty": 3.7,
+     "choices": [
+      {
+       "text": "It grows in the Sonoran Desert.",
+       "textEs": "Crece en el desierto de Sonora.",
+       "correct": false
+      },
+      {
+       "text": "Birds dig holes and nest inside it.",
+       "textEs": "Las aves hacen agujeros y anidan dentro.",
+       "correct": false
+      },
+      {
+       "text": "It stores water inside its thick stem.",
+       "textEs": "Guarda agua dentro de su tallo grueso.",
+       "correct": true
+      },
+      {
+       "text": "Old ones can be taller than a house.",
+       "textEs": "Los viejos pueden ser más altos que una casa.",
+       "correct": false
+      }
+     ],
+     "question": "Which detail supports the idea that the saguaro saves water?",
+     "questionEs": "¿Qué detalle apoya la idea de que el saguaro guarda agua?",
+     "why": "Storing water in the stem is how it saves water for dry months.",
+     "whyEs": "Guardar agua en el tallo es como la conserva para los meses secos."
+    }
+   ]
+  },
+  {
+   "id": "r.g04.child.p08",
+   "grade": 4,
+   "audience": "child",
+   "title": "The Elephant's Handy Nose",
+   "kind": "info",
+   "source": "Smithsonian National Zoo, elephants",
+   "text": "An elephant's trunk is its nose and upper lip joined into one long tool. It has no bones. Instead, it is packed with thousands of small bundles of muscle, so it can bend in almost any direction.\nThe trunk can be powerful enough to lift a heavy log. It can also be gentle. An elephant can pick up a single peanut with the tip of it, without crushing the shell.\nElephants use their trunks in many other ways. They do not drink through them as we drink through a straw. They suck water partway up, then spray it into their mouths. On hot days, they shower their backs with water or dust to stay cool. When an elephant swims, it can hold the trunk above the water like a snorkel and keep breathing.",
+   "questions": [
+    {
+     "id": "r.g04.child.p08.q1",
+     "skill": "reading.g04.m1.s2",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "lifting a heavy log off the ground",
+       "textEs": "levantar un tronco pesado del suelo",
+       "correct": false
+      },
+      {
+       "text": "spraying water over its back",
+       "textEs": "rociarse agua en el lomo",
+       "correct": false
+      },
+      {
+       "text": "bending in almost any direction",
+       "textEs": "doblarse en casi cualquier dirección",
+       "correct": false
+      },
+      {
+       "text": "picking up a peanut without crushing it",
+       "textEs": "recoger un cacahuate sin aplastarlo",
+       "correct": true
+      }
+     ],
+     "question": "The trunk can be \"gentle.\" Which example from the text shows what \"gentle\" means?",
+     "questionEs": "La trompa puede ser \"gentle\" (delicada). ¿Qué ejemplo del texto lo muestra?",
+     "why": "Not crushing the small shell shows soft, careful handling.",
+     "whyEs": "No romper la cáscara muestra un trato suave y cuidadoso."
+    },
+    {
+     "id": "r.g04.child.p08.q2",
+     "skill": "reading.g04.m1.s3",
+     "difficulty": 3.7,
+     "choices": [
+      {
+       "text": "the main stem of a tree",
+       "textEs": "el tallo principal de un árbol",
+       "correct": false
+      },
+      {
+       "text": "a large box for storing things",
+       "textEs": "una caja grande para guardar cosas",
+       "correct": false
+      },
+      {
+       "text": "the back space of a car",
+       "textEs": "el espacio de atrás de un carro",
+       "correct": false
+      },
+      {
+       "text": "the long nose of an elephant",
+       "textEs": "la nariz larga de un elefante",
+       "correct": true
+      }
+     ],
+     "question": "Which meaning of \"trunk\" fits this text?",
+     "questionEs": "¿Qué significado de \"trunk\" va con este texto?",
+     "why": "The first sentence says the trunk is the elephant's nose and upper lip.",
+     "whyEs": "La primera oración dice que la trompa es la nariz y el labio superior."
+    },
+    {
+     "id": "r.g04.child.p08.q3",
+     "skill": "reading.g04.m2.s3",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "An elephant's trunk is a strong, careful tool with many uses.",
+       "textEs": "La trompa es una herramienta fuerte y cuidadosa con muchos usos.",
+       "correct": true
+      },
+      {
+       "text": "Elephants stay cool on hot days by throwing dust on their backs.",
+       "textEs": "Los elefantes se refrescan echándose polvo en el lomo.",
+       "correct": false
+      },
+      {
+       "text": "Elephants can swim and breathe while most of them is under water.",
+       "textEs": "Los elefantes pueden nadar y respirar casi sumergidos.",
+       "correct": false
+      },
+      {
+       "text": "An elephant's trunk has no bones but many bundles of muscle.",
+       "textEs": "La trompa no tiene huesos, pero sí muchos músculos.",
+       "correct": false
+      }
+     ],
+     "question": "Which sentence sums up the text best?",
+     "questionEs": "¿Qué oración resume mejor el texto?",
+     "why": "The other choices are true but tell only one part.",
+     "whyEs": "Las otras opciones son ciertas, pero cuentan solo una parte."
+    }
+   ]
+  },
+  {
+   "id": "r.g04.child.p09",
+   "grade": 4,
+   "audience": "child",
+   "title": "The Last Muffin",
+   "kind": "story",
+   "source": "made up",
+   "text": "There was one blueberry muffin left on the plate. Hana had already had one, and she knew her brother Ken had not. She also knew he would not be home from practice for an hour.\nShe walked past the plate twice. The second time, she even picked the muffin up and smelled it. Then she put it in a container, snapped the lid shut and wrote KEN on a strip of tape.\nWhen Ken got home, he was muddy and quiet. His team had lost by one goal. He opened the refrigerator for some water and saw the tape. He stood there a long moment with the door open. \"You saved this?\" he asked. Hana shrugged and kept drawing, but she was smiling at her paper.",
+   "questions": [
+    {
+     "id": "r.g04.child.p09.q1",
+     "skill": "reading.g04.m4.s1",
+     "difficulty": 3.7,
+     "choices": [
+      {
+       "text": "She ate it after smelling it.",
+       "textEs": "Se lo comió después de olerlo.",
+       "correct": false
+      },
+      {
+       "text": "She split it into two halves.",
+       "textEs": "Lo partió en dos mitades.",
+       "correct": false
+      },
+      {
+       "text": "She saved it for her brother.",
+       "textEs": "Lo guardó para su hermano.",
+       "correct": true
+      },
+      {
+       "text": "She took it to his practice.",
+       "textEs": "Lo llevó a su práctica.",
+       "correct": false
+      }
+     ],
+     "question": "What did Hana do with the last muffin?",
+     "questionEs": "¿Qué hizo Hana con el último panecillo?",
+     "why": "She shut it in a container and wrote Ken's name on it.",
+     "whyEs": "Lo cerró en un recipiente y escribió el nombre de Ken."
+    },
+    {
+     "id": "r.g04.child.p09.q2",
+     "skill": "reading.g04.m4.s2",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "sorry that she saved it",
+       "textEs": "arrepentida de haberlo guardado",
+       "correct": false
+      },
+      {
+       "text": "pleased that he noticed",
+       "textEs": "contenta de que él lo notara",
+       "correct": true
+      },
+      {
+       "text": "upset that he was muddy",
+       "textEs": "molesta porque venía lleno de lodo",
+       "correct": false
+      },
+      {
+       "text": "afraid he would be angry",
+       "textEs": "con miedo de que se enojara",
+       "correct": false
+      }
+     ],
+     "question": "How did Hana most likely feel when Ken found the muffin?",
+     "questionEs": "¿Cómo se sintió Hana, probablemente, cuando Ken halló el panecillo?",
+     "why": "She shrugged, but she was smiling at her paper.",
+     "whyEs": "Se encogió de hombros, pero sonreía mirando su papel."
+    },
+    {
+     "id": "r.g04.child.p09.q3",
+     "skill": "reading.g04.m4.s3",
+     "difficulty": 4.3,
+     "choices": [
+      {
+       "text": "to show that she could not find a container",
+       "textEs": "para mostrar que no hallaba un recipiente",
+       "correct": false
+      },
+      {
+       "text": "to show that she was waiting for practice to end",
+       "textEs": "para mostrar que esperaba el fin de la práctica",
+       "correct": false
+      },
+      {
+       "text": "to show that she wanted it and had to decide",
+       "textEs": "para mostrar que lo quería y tuvo que decidir",
+       "correct": true
+      },
+      {
+       "text": "to show that the muffin had started to smell bad",
+       "textEs": "para mostrar que el panecillo ya olía mal",
+       "correct": false
+      }
+     ],
+     "question": "Why does the writer tell us Hana walked past the plate twice?",
+     "questionEs": "¿Por qué dice el autor que Hana pasó dos veces junto al plato?",
+     "why": "Going back and smelling it shows it was hard to leave it.",
+     "whyEs": "Volver y olerlo muestra que le costó dejarlo."
+    }
+   ]
+  },
+  {
+   "id": "r.g04.child.p10",
+   "grade": 4,
+   "audience": "child",
+   "title": "The Helpers' Chart",
+   "kind": "doc",
+   "source": "made up",
+   "text": "At the Green Street Animal Club, children help care for the club's pets on Saturday mornings. A grown-up leader checks each job. The chart on the wall shows who does what and when.\nTime - Job - Animal - Helpers needed\n9:00 - fill water bowls - rabbits - 2\n9:30 - wash food dishes - guinea pigs - 3\n10:00 - clean the tank - turtle - 1\n10:30 - brush fur - rabbits - 4\nEveryone must wash their hands before and after each job. The turtle job needs only one helper, because the tank sits in a small corner. That helper works slowly and never taps on the glass. At 11:00, the whole group meets on the rug to share one thing they noticed about an animal.",
+   "questions": [
+    {
+     "id": "r.g04.child.p10.q1",
+     "skill": "reading.g04.m3.s1",
+     "difficulty": 3.7,
+     "choices": [
+      {
+       "text": "cleaning the tank",
+       "textEs": "limpiar la pecera",
+       "correct": false
+      },
+      {
+       "text": "filling water bowls",
+       "textEs": "llenar los tazones de agua",
+       "correct": false
+      },
+      {
+       "text": "washing food dishes",
+       "textEs": "lavar los platos de comida",
+       "correct": true
+      },
+      {
+       "text": "brushing fur",
+       "textEs": "cepillar el pelo",
+       "correct": false
+      }
+     ],
+     "question": "What job starts at 9:30?",
+     "questionEs": "¿Qué trabajo empieza a las 9:30?",
+     "why": "The 9:30 row says wash food dishes.",
+     "whyEs": "La fila de las 9:30 dice lavar platos."
+    },
+    {
+     "id": "r.g04.child.p10.q2",
+     "skill": "reading.g04.m3.s2",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "washing the food dishes",
+       "textEs": "lavar los platos de comida",
+       "correct": false
+      },
+      {
+       "text": "brushing the rabbits",
+       "textEs": "cepillar a los conejos",
+       "correct": true
+      },
+      {
+       "text": "filling the water bowls",
+       "textEs": "llenar los tazones de agua",
+       "correct": false
+      },
+      {
+       "text": "cleaning the turtle tank",
+       "textEs": "limpiar la pecera de la tortuga",
+       "correct": false
+      }
+     ],
+     "question": "Which job needs the most helpers?",
+     "questionEs": "¿Qué trabajo necesita más ayudantes?",
+     "why": "Brushing fur needs 4 helpers, more than any other row.",
+     "whyEs": "Cepillar el pelo necesita 4 ayudantes, más que cualquier otra fila."
+    },
+    {
+     "id": "r.g04.child.p10.q3",
+     "skill": "reading.g04.m3.s3",
+     "difficulty": 4.3,
+     "choices": [
+      {
+       "text": "11:00",
+       "textEs": "11:00",
+       "correct": false
+      },
+      {
+       "text": "9:30",
+       "textEs": "9:30",
+       "correct": false
+      },
+      {
+       "text": "10:00",
+       "textEs": "10:00",
+       "correct": true
+      },
+      {
+       "text": "9:00",
+       "textEs": "9:00",
+       "correct": false
+      }
+     ],
+     "question": "A helper wants a quiet job done alone. What time should that helper start?",
+     "questionEs": "Un ayudante quiere un trabajo tranquilo y solo. ¿A qué hora debe empezar?",
+     "why": "The text says the turtle job needs one helper who works slowly; the chart puts it at 10:00.",
+     "whyEs": "El texto dice que el trabajo de la tortuga lo hace una persona con calma; la tabla lo pone a las 10:00."
+    }
+   ]
+  },
+  {
+   "id": "r.g04.child.p11",
+   "grade": 4,
+   "audience": "child",
+   "title": "Footprints That Stay",
+   "kind": "info",
+   "source": "NASA, Apollo landings and the Moon's surface",
+   "text": "In 1969, people walked on the Moon for the first time. Their boots left deep prints in the gray dust. Scientists think those prints could last for millions of years.\nOn Earth, a footprint on a beach vanishes fast. Waves wash over it, wind blows sand into it and rain smooths it out. The Moon has no rain and no blowing wind, because it has almost no air around it. There is nothing to sweep the dust back into place.\nThat does not mean the Moon never changes. Tiny bits of rock from space hit it all the time. Each one stirs up a little dust. The work is very slow, though. It would take far longer than your whole life to erase a single boot print.",
+   "questions": [
+    {
+     "id": "r.g04.child.p11.q1",
+     "skill": "reading.g04.m1.s1",
+     "difficulty": 3.7,
+     "choices": [
+      {
+       "text": "goes away and cannot be seen",
+       "textEs": "desaparece y ya no se ve",
+       "correct": true
+      },
+      {
+       "text": "turns as hard as a rock",
+       "textEs": "se pone duro como piedra",
+       "correct": false
+      },
+      {
+       "text": "fills up with gray dust",
+       "textEs": "se llena de polvo gris",
+       "correct": false
+      },
+      {
+       "text": "grows deeper and wider",
+       "textEs": "se hace más hondo y ancho",
+       "correct": false
+      }
+     ],
+     "question": "What does \"vanishes\" mean in this text?",
+     "questionEs": "¿Qué significa \"vanishes\" en este texto?",
+     "why": "Waves, wind and rain wipe out a beach footprint.",
+     "whyEs": "Las olas, el viento y la lluvia borran la huella en la playa."
+    },
+    {
+     "id": "r.g04.child.p11.q2",
+     "skill": "reading.g04.m2.s1",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "how waves and rain change a sandy beach",
+       "textEs": "cómo las olas y la lluvia cambian la playa",
+       "correct": false
+      },
+      {
+       "text": "how people first flew a ship to the Moon",
+       "textEs": "cómo llegó la gente por primera vez a la Luna",
+       "correct": false
+      },
+      {
+       "text": "why footprints on the Moon last so long",
+       "textEs": "por qué las huellas en la Luna duran tanto",
+       "correct": true
+      },
+      {
+       "text": "why rocks from space sometimes hit Earth",
+       "textEs": "por qué rocas del espacio golpean la Tierra",
+       "correct": false
+      }
+     ],
+     "question": "What is this text mostly about?",
+     "questionEs": "¿De qué trata sobre todo este texto?",
+     "why": "The text compares the Moon with a beach to explain why the prints stay.",
+     "whyEs": "El texto compara la Luna con una playa para explicar por qué quedan las huellas."
+    },
+    {
+     "id": "r.g04.child.p11.q3",
+     "skill": "reading.g04.m2.s2",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "People first walked on the Moon in 1969.",
+       "textEs": "La gente caminó en la Luna por primera vez en 1969.",
+       "correct": false
+      },
+      {
+       "text": "The dust on the Moon is a gray color.",
+       "textEs": "El polvo de la Luna es de color gris.",
+       "correct": false
+      },
+      {
+       "text": "The Moon has no rain and no blowing wind.",
+       "textEs": "La Luna no tiene lluvia ni viento.",
+       "correct": true
+      },
+      {
+       "text": "The boots of the walkers left deep prints.",
+       "textEs": "Las botas dejaron huellas hondas.",
+       "correct": false
+      }
+     ],
+     "question": "Which detail helps explain why the prints stay?",
+     "questionEs": "¿Qué detalle ayuda a explicar por qué quedan las huellas?",
+     "why": "With no rain or wind, nothing moves the dust back.",
+     "whyEs": "Sin lluvia ni viento, nada vuelve a mover el polvo."
+    }
+   ]
+  },
+  {
+   "id": "r.g04.child.p12",
+   "grade": 4,
+   "audience": "child",
+   "title": "The Paper Bridge Test",
+   "kind": "story",
+   "source": "made up",
+   "text": "Our club had one rule for the bridge test: use two sheets of paper and nothing else. The winner would be the bridge that held the most pennies. I laid one sheet flat between two stacks of books. It sagged under three coins. Flat paper is feeble, I decided.\nMy partner, Noor, did not give up so fast. She folded the second sheet back and forth, like a paper fan. The ridges made it stiff and strong. We set it across the gap and began to count. Ten pennies. Twenty. Thirty-one!\nNoor wanted to pitch the idea to the whole club at once, but I asked her to wait until everyone had tried. Later, each team showed its bridge. Ours was not the prettiest one on the table, but it held the most.",
+   "questions": [
+    {
+     "id": "r.g04.child.p12.q1",
+     "skill": "reading.g04.m1.s2",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "It was laid between two stacks of books.",
+       "textEs": "Se puso entre dos pilas de libros.",
+       "correct": false
+      },
+      {
+       "text": "It sagged under only three coins.",
+       "textEs": "Se hundió con solo tres monedas.",
+       "correct": true
+      },
+      {
+       "text": "It was one of the two sheets allowed.",
+       "textEs": "Era una de las dos hojas permitidas.",
+       "correct": false
+      },
+      {
+       "text": "It was not the prettiest on the table.",
+       "textEs": "No era el más bonito de la mesa.",
+       "correct": false
+      }
+     ],
+     "question": "The writer calls flat paper \"feeble.\" Which clue shows what \"feeble\" means?",
+     "questionEs": "El autor dice que el papel plano es \"feeble\". ¿Qué pista muestra su significado?",
+     "why": "Sagging under so little shows that \"feeble\" means weak.",
+     "whyEs": "Hundirse con tan poco muestra que \"feeble\" significa débil."
+    },
+    {
+     "id": "r.g04.child.p12.q2",
+     "skill": "reading.g04.m1.s3",
+     "difficulty": 4.3,
+     "choices": [
+      {
+       "text": "throw it through the air",
+       "textEs": "lanzarla por el aire",
+       "correct": false
+      },
+      {
+       "text": "present it to win people over",
+       "textEs": "presentarla para convencer a otros",
+       "correct": true
+      },
+      {
+       "text": "make a high or low sound",
+       "textEs": "hacer un sonido agudo o grave",
+       "correct": false
+      },
+      {
+       "text": "set up a tent on the ground",
+       "textEs": "armar una carpa en el suelo",
+       "correct": false
+      }
+     ],
+     "question": "What does \"pitch\" mean in \"Noor wanted to pitch the idea\"?",
+     "questionEs": "¿Qué significa \"pitch\" en \"Noor wanted to pitch the idea\"?",
+     "why": "She wants to tell the club about the idea, not throw anything.",
+     "whyEs": "Quiere contarle la idea al club, no lanzar nada."
+    },
+    {
+     "id": "r.g04.child.p12.q3",
+     "skill": "reading.g04.m2.s3",
+     "difficulty": 4,
+     "choices": [
+      {
+       "text": "The writer asked Noor to wait before telling the other teams.",
+       "textEs": "El autor le pidió a Noor que esperara para contarlo.",
+       "correct": false
+      },
+      {
+       "text": "A flat sheet of paper sagged when three coins were set on it.",
+       "textEs": "Una hoja plana se hundió al ponerle tres monedas.",
+       "correct": false
+      },
+      {
+       "text": "Folding the paper like a fan made a bridge that held the most.",
+       "textEs": "Doblar el papel como abanico hizo el puente que más aguantó.",
+       "correct": true
+      },
+      {
+       "text": "Every club team had to use two sheets of paper for its bridge.",
+       "textEs": "Cada equipo tenía que usar dos hojas para su puente.",
+       "correct": false
+      }
+     ],
+     "question": "Which is the best summary?",
+     "questionEs": "¿Cuál es el mejor resumen?",
+     "why": "It tells what they changed and how it turned out.",
+     "whyEs": "Dice qué cambiaron y cómo terminó."
+    }
+   ]
+  }
+ ]
+}

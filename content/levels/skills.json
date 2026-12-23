@@ -1,0 +1,4231 @@
+{
+ "spanishStatus": "needs a fluent reader before release",
+ "note": "Skill order is a draft for a specialist to check before release. Not an official standards alignment.",
+ "levels": [
+  {
+   "grade": 1,
+   "label": "Grade 1",
+   "readingBand": "early-elementary",
+   "doors": {
+    "reading": [
+     {
+      "id": "reading.g01.m1",
+      "title": "Short Words",
+      "titleEs": "Palabras cortas",
+      "skills": [
+       {
+        "id": "reading.g01.m1.s1",
+        "can": "I can read words with a short vowel, like cat and pig.",
+        "canEs": "Puedo leer palabras con vocal corta, como cat y pig."
+       },
+       {
+        "id": "reading.g01.m1.s2",
+        "can": "I can read words that start or end with two letter sounds, like stop and hand.",
+        "canEs": "Puedo leer palabras que empiezan o terminan con dos sonidos, como stop y hand."
+       },
+       {
+        "id": "reading.g01.m1.s3",
+        "can": "I can read a short sentence made of short words.",
+        "canEs": "Puedo leer una oración corta de palabras cortas."
+       }
+      ],
+      "instruction": "Say each sound, then put the sounds together.",
+      "instructionEs": "Di cada sonido y luego júntalos.",
+      "ifHard": "Point under each letter as you say it. Go slowly, then say the word fast.",
+      "ifHardEs": "Señala cada letra al decirla. Ve despacio y luego di la palabra rápido."
+     },
+     {
+      "id": "reading.g01.m2",
+      "title": "Common Words",
+      "titleEs": "Palabras comunes",
+      "skills": [
+       {
+        "id": "reading.g01.m2.s1",
+        "can": "I can read common words like the, and, is and you.",
+        "canEs": "Puedo leer palabras comunes como the, and, is y you."
+       },
+       {
+        "id": "reading.g01.m2.s2",
+        "can": "I can read common words that do not sound the way they look, like said and was.",
+        "canEs": "Puedo leer palabras comunes que no suenan como se ven, como said y was."
+       },
+       {
+        "id": "reading.g01.m2.s3",
+        "can": "I can read common words inside a sentence without stopping.",
+        "canEs": "Puedo leer palabras comunes dentro de una oración sin detenerme."
+       }
+      ],
+      "instruction": "Learn these words by sight.",
+      "instructionEs": "Aprende estas palabras a simple vista.",
+      "ifHard": "Practice three words at a time. Find each one in a sentence.",
+      "ifHardEs": "Practica tres palabras a la vez. Busca cada una en una oración."
+     },
+     {
+      "id": "reading.g01.m3",
+      "title": "Who and What",
+      "titleEs": "Quién y qué",
+      "skills": [
+       {
+        "id": "reading.g01.m3.s1",
+        "can": "I can say who a story or text is about.",
+        "canEs": "Puedo decir de quién trata un cuento o texto."
+       },
+       {
+        "id": "reading.g01.m3.s2",
+        "can": "I can say what happened.",
+        "canEs": "Puedo decir qué pasó."
+       },
+       {
+        "id": "reading.g01.m3.s3",
+        "can": "I can find where or when it happens.",
+        "canEs": "Puedo encontrar dónde o cuándo pasa."
+       }
+      ],
+      "instruction": "Read. Then say who it is about and what happens.",
+      "instructionEs": "Lee. Luego di de quién trata y qué pasa.",
+      "ifHard": "Read one sentence at a time and ask \"Who?\" then \"Did what?\"",
+      "ifHardEs": "Lee una oración a la vez y pregunta: \"¿Quién?\" y \"¿Qué hizo?\""
+     },
+     {
+      "id": "reading.g01.m4",
+      "title": "Tell It Back",
+      "titleEs": "Contarlo de nuevo",
+      "skills": [
+       {
+        "id": "reading.g01.m4.s1",
+        "can": "I can tell what happened first.",
+        "canEs": "Puedo decir qué pasó primero."
+       },
+       {
+        "id": "reading.g01.m4.s2",
+        "can": "I can tell what happened next and last.",
+        "canEs": "Puedo decir qué pasó después y al final."
+       },
+       {
+        "id": "reading.g01.m4.s3",
+        "can": "I can pick the sentence that tells the whole thing.",
+        "canEs": "Puedo elegir la oración que cuenta todo."
+       }
+      ],
+      "instruction": "Read, then tell it again in order.",
+      "instructionEs": "Lee y luego cuéntalo en orden.",
+      "ifHard": "Cover the text. Say what came first, then look and check.",
+      "ifHardEs": "Tapa el texto. Di qué pasó primero, luego mira y revisa."
+     }
+    ],
+    "writing": [
+     {
+      "id": "writing.g01.m1",
+      "title": "Build a Sentence",
+      "titleEs": "Armar una oración",
+      "skills": [
+       {
+        "id": "writing.g01.m1.s1",
+        "can": "I can put words in order to make a sentence.",
+        "canEs": "Puedo ordenar palabras para formar una oración."
+       },
+       {
+        "id": "writing.g01.m1.s2",
+        "can": "I can tell a whole sentence from a part of one.",
+        "canEs": "Puedo distinguir una oración completa de una parte."
+       },
+       {
+        "id": "writing.g01.m1.s3",
+        "can": "I can write a sentence that says who and what.",
+        "canEs": "Puedo escribir una oración que dice quién y qué."
+       }
+      ],
+      "instruction": "Put the words in an order that makes sense.",
+      "instructionEs": "Pon las palabras en un orden que tenga sentido.",
+      "ifHard": "Say it aloud first. Find who it is about and put that near the start.",
+      "ifHardEs": "Dilo en voz alta primero. Busca de quién trata y ponlo cerca del principio."
+     },
+     {
+      "id": "writing.g01.m2",
+      "title": "Capitals and Stops",
+      "titleEs": "Mayúsculas y puntos",
+      "skills": [
+       {
+        "id": "writing.g01.m2.s1",
+        "can": "I can start a sentence with a capital letter.",
+        "canEs": "Puedo empezar una oración con mayúscula."
+       },
+       {
+        "id": "writing.g01.m2.s2",
+        "can": "I can end a sentence with a period or a question mark.",
+        "canEs": "Puedo terminar una oración con punto o signo de pregunta."
+       },
+       {
+        "id": "writing.g01.m2.s3",
+        "can": "I can write the word I and names with capitals.",
+        "canEs": "Puedo escribir la palabra I y los nombres con mayúscula."
+       }
+      ],
+      "instruction": "Start with a capital letter and end with a mark.",
+      "instructionEs": "Empieza con mayúscula y termina con un signo.",
+      "ifHard": "Touch the first letter and the last mark of each sentence.",
+      "ifHardEs": "Toca la primera letra y el último signo de cada oración."
+     },
+     {
+      "id": "writing.g01.m3",
+      "title": "Spell It",
+      "titleEs": "Deletrear",
+      "skills": [
+       {
+        "id": "writing.g01.m3.s1",
+        "can": "I can spell words with a short vowel.",
+        "canEs": "Puedo deletrear palabras con vocal corta."
+       },
+       {
+        "id": "writing.g01.m3.s2",
+        "can": "I can spell common words I see often.",
+        "canEs": "Puedo deletrear palabras comunes que veo a menudo."
+       },
+       {
+        "id": "writing.g01.m3.s3",
+        "can": "I can check a word against how it sounds.",
+        "canEs": "Puedo revisar una palabra según cómo suena."
+       }
+      ],
+      "instruction": "Say the word slowly and write each sound.",
+      "instructionEs": "Di la palabra despacio y escribe cada sonido.",
+      "ifHard": "Stretch the word and count its sounds on your fingers.",
+      "ifHardEs": "Alarga la palabra y cuenta sus sonidos con los dedos."
+     },
+     {
+      "id": "writing.g01.m4",
+      "title": "Tell What Happened",
+      "titleEs": "Contar lo que pasó",
+      "skills": [
+       {
+        "id": "writing.g01.m4.s1",
+        "can": "I can write what happened first and next.",
+        "canEs": "Puedo escribir qué pasó primero y después."
+       },
+       {
+        "id": "writing.g01.m4.s2",
+        "can": "I can add one detail.",
+        "canEs": "Puedo agregar un detalle."
+       },
+       {
+        "id": "writing.g01.m4.s3",
+        "can": "I can read my writing back and fix a mistake.",
+        "canEs": "Puedo releer lo que escribí y corregir un error."
+       }
+      ],
+      "instruction": "Write two or three short sentences in order.",
+      "instructionEs": "Escribe dos o tres oraciones cortas en orden.",
+      "ifHard": "Say what happened out loud first, then write one sentence at a time.",
+      "ifHardEs": "Cuéntalo primero en voz alta y escribe una oración a la vez."
+     }
+    ],
+    "math": [
+     {
+      "id": "math.g01.m1",
+      "title": "Add and Subtract to 20",
+      "titleEs": "Sumar y restar hasta 20",
+      "skills": [
+       {
+        "id": "math.g01.m1.s1",
+        "can": "I can add two numbers with a total up to 20.",
+        "canEs": "Puedo sumar dos números con total hasta 20."
+       },
+       {
+        "id": "math.g01.m1.s2",
+        "can": "I can subtract within 20.",
+        "canEs": "Puedo restar hasta 20."
+       },
+       {
+        "id": "math.g01.m1.s3",
+        "can": "I can find the missing number, like 8 + ? = 13.",
+        "canEs": "Puedo hallar el número que falta, como 8 + ? = 13."
+       }
+      ],
+      "instruction": "Count, join or take away.",
+      "instructionEs": "Cuenta, junta o quita.",
+      "ifHard": "Use coins or beans and move them as you count.",
+      "ifHardEs": "Usa monedas o frijoles y muévelos al contar."
+     },
+     {
+      "id": "math.g01.m2",
+      "title": "Tens and Ones",
+      "titleEs": "Decenas y unidades",
+      "skills": [
+       {
+        "id": "math.g01.m2.s1",
+        "can": "I can tell how many tens and ones a number has.",
+        "canEs": "Puedo decir cuántas decenas y unidades tiene un número."
+       },
+       {
+        "id": "math.g01.m2.s2",
+        "can": "I can build a number from tens and ones.",
+        "canEs": "Puedo formar un número con decenas y unidades."
+       },
+       {
+        "id": "math.g01.m2.s3",
+        "can": "I can compare two numbers up to 100.",
+        "canEs": "Puedo comparar dos números hasta 100."
+       }
+      ],
+      "instruction": "Make groups of ten, then count the extras.",
+      "instructionEs": "Haz grupos de diez y cuenta lo que sobra.",
+      "ifHard": "Bundle ten small things together and count bundles first.",
+      "ifHardEs": "Junta diez cosas pequeñas y cuenta primero los grupos."
+     },
+     {
+      "id": "math.g01.m3",
+      "title": "Compare and Measure",
+      "titleEs": "Comparar y medir",
+      "skills": [
+       {
+        "id": "math.g01.m3.s1",
+        "can": "I can tell which object is longer or shorter.",
+        "canEs": "Puedo decir qué objeto es más largo o más corto."
+       },
+       {
+        "id": "math.g01.m3.s2",
+        "can": "I can measure length by counting equal units.",
+        "canEs": "Puedo medir el largo contando unidades iguales."
+       },
+       {
+        "id": "math.g01.m3.s3",
+        "can": "I can find how much longer one thing is.",
+        "canEs": "Puedo hallar cuánto más larga es una cosa."
+       }
+      ],
+      "instruction": "Line things up and count equal units.",
+      "instructionEs": "Alinea las cosas y cuenta unidades iguales.",
+      "ifHard": "Start both things at the same line before you compare.",
+      "ifHardEs": "Empieza las dos cosas en la misma línea antes de comparar."
+     },
+     {
+      "id": "math.g01.m4",
+      "title": "Shapes and Time",
+      "titleEs": "Figuras y la hora",
+      "skills": [
+       {
+        "id": "math.g01.m4.s1",
+        "can": "I can name circles, triangles, squares and rectangles.",
+        "canEs": "Puedo nombrar círculos, triángulos, cuadrados y rectángulos."
+       },
+       {
+        "id": "math.g01.m4.s2",
+        "can": "I can count the sides and corners of a shape.",
+        "canEs": "Puedo contar los lados y esquinas de una figura."
+       },
+       {
+        "id": "math.g01.m4.s3",
+        "can": "I can tell time to the hour and half hour.",
+        "canEs": "Puedo decir la hora en punto y la media hora."
+       }
+      ],
+      "instruction": "Count sides and corners, and read the clock.",
+      "instructionEs": "Cuenta lados y esquinas, y lee el reloj.",
+      "ifHard": "Trace each side with a finger. On a clock, find the short hand first.",
+      "ifHardEs": "Recorre cada lado con el dedo. En el reloj, busca primero la manecilla corta."
+     }
+    ]
+   }
+  },
+  {
+   "grade": 2,
+   "label": "Grade 2",
+   "readingBand": "early-elementary",
+   "doors": {
+    "reading": [
+     {
+      "id": "reading.g02.m1",
+      "title": "Longer Vowels",
+      "titleEs": "Vocales largas",
+      "skills": [
+       {
+        "id": "reading.g02.m1.s1",
+        "can": "I can read words with a silent e, like cake and ride.",
+        "canEs": "Puedo leer palabras con e muda, como cake y ride."
+       },
+       {
+        "id": "reading.g02.m1.s2",
+        "can": "I can read vowel teams, like rain, boat and seed.",
+        "canEs": "Puedo leer parejas de vocales, como rain, boat y seed."
+       },
+       {
+        "id": "reading.g02.m1.s3",
+        "can": "I can read words where r changes the vowel, like car and bird.",
+        "canEs": "Puedo leer palabras donde la r cambia la vocal, como car y bird."
+       }
+      ],
+      "instruction": "Look for silent e and vowel teams.",
+      "instructionEs": "Busca la e muda y las parejas de vocales.",
+      "ifHard": "Cover the silent e and read the short word, then uncover it and change the vowel.",
+      "ifHardEs": "Tapa la e muda y lee la palabra corta; destápala y cambia la vocal."
+     },
+     {
+      "id": "reading.g02.m2",
+      "title": "Two-Part Words",
+      "titleEs": "Palabras de dos partes",
+      "skills": [
+       {
+        "id": "reading.g02.m2.s1",
+        "can": "I can read two words joined together, like sunset.",
+        "canEs": "Puedo leer dos palabras unidas, como sunset."
+       },
+       {
+        "id": "reading.g02.m2.s2",
+        "can": "I can break a two-part word into parts I can read.",
+        "canEs": "Puedo dividir una palabra de dos partes en partes que puedo leer."
+       },
+       {
+        "id": "reading.g02.m2.s3",
+        "can": "I can read words that end in -ing and -ed.",
+        "canEs": "Puedo leer palabras que terminan en -ing y -ed."
+       }
+      ],
+      "instruction": "Break a long word into parts, then join them.",
+      "instructionEs": "Divide la palabra larga en partes y luego júntalas.",
+      "ifHard": "Clap the parts. Read each part, then say them together.",
+      "ifHardEs": "Aplaude las partes. Lee cada una y luego dilas juntas."
+     },
+     {
+      "id": "reading.g02.m3",
+      "title": "Main Idea",
+      "titleEs": "Idea principal",
+      "skills": [
+       {
+        "id": "reading.g02.m3.s1",
+        "can": "I can say the topic of a short text.",
+        "canEs": "Puedo decir el tema de un texto corto."
+       },
+       {
+        "id": "reading.g02.m3.s2",
+        "can": "I can say the main idea in one sentence.",
+        "canEs": "Puedo decir la idea principal en una oración."
+       },
+       {
+        "id": "reading.g02.m3.s3",
+        "can": "I can find a detail that goes with the main idea.",
+        "canEs": "Puedo hallar un detalle que va con la idea principal."
+       }
+      ],
+      "instruction": "Find what the text is mostly about.",
+      "instructionEs": "Busca de qué trata sobre todo el texto.",
+      "ifHard": "Ask what most of the sentences talk about.",
+      "ifHardEs": "Pregunta de qué hablan la mayoría de las oraciones."
+     },
+     {
+      "id": "reading.g02.m4",
+      "title": "Story Order",
+      "titleEs": "Orden del cuento",
+      "skills": [
+       {
+        "id": "reading.g02.m4.s1",
+        "can": "I can tell the order things happen in.",
+        "canEs": "Puedo decir en qué orden pasan las cosas."
+       },
+       {
+        "id": "reading.g02.m4.s2",
+        "can": "I can find the problem in a story.",
+        "canEs": "Puedo hallar el problema de un cuento."
+       },
+       {
+        "id": "reading.g02.m4.s3",
+        "can": "I can tell how the problem is solved.",
+        "canEs": "Puedo decir cómo se resuelve el problema."
+       }
+      ],
+      "instruction": "Keep track of the beginning, middle and end.",
+      "instructionEs": "Sigue el principio, el medio y el final.",
+      "ifHard": "Number three fingers: first, then, last.",
+      "ifHardEs": "Usa tres dedos: primero, luego, al final."
+     }
+    ],
+    "writing": [
+     {
+      "id": "writing.g02.m1",
+      "title": "Complete Sentences",
+      "titleEs": "Oraciones completas",
+      "skills": [
+       {
+        "id": "writing.g02.m1.s1",
+        "can": "I can tell if a sentence is complete.",
+        "canEs": "Puedo saber si una oración está completa."
+       },
+       {
+        "id": "writing.g02.m1.s2",
+        "can": "I can fix a sentence that is missing a part.",
+        "canEs": "Puedo corregir una oración a la que le falta una parte."
+       },
+       {
+        "id": "writing.g02.m1.s3",
+        "can": "I can write telling and asking sentences.",
+        "canEs": "Puedo escribir oraciones que dicen y que preguntan."
+       }
+      ],
+      "instruction": "A sentence needs who or what, and what happens.",
+      "instructionEs": "Una oración necesita quién o qué, y qué pasa.",
+      "ifHard": "Read it aloud and ask: who, and did what?",
+      "ifHardEs": "Léela en voz alta y pregunta: ¿quién y qué hizo?"
+     },
+     {
+      "id": "writing.g02.m2",
+      "title": "Describing Words",
+      "titleEs": "Palabras que describen",
+      "skills": [
+       {
+        "id": "writing.g02.m2.s1",
+        "can": "I can add a describing word to a sentence.",
+        "canEs": "Puedo agregar una palabra que describe a una oración."
+       },
+       {
+        "id": "writing.g02.m2.s2",
+        "can": "I can choose the describing word that fits.",
+        "canEs": "Puedo elegir la palabra que mejor describe."
+       },
+       {
+        "id": "writing.g02.m2.s3",
+        "can": "I can describe how something is done, like slowly.",
+        "canEs": "Puedo describir cómo se hace algo, como slowly."
+       }
+      ],
+      "instruction": "Add a word that tells color, size, sound or feeling.",
+      "instructionEs": "Agrega una palabra que diga color, tamaño, sonido o sentimiento.",
+      "ifHard": "Close your eyes and name one thing you see and one you hear.",
+      "ifHardEs": "Cierra los ojos y nombra algo que ves y algo que oyes."
+     },
+     {
+      "id": "writing.g02.m3",
+      "title": "Joining Ideas",
+      "titleEs": "Unir ideas",
+      "skills": [
+       {
+        "id": "writing.g02.m3.s1",
+        "can": "I can join two ideas with and.",
+        "canEs": "Puedo unir dos ideas con and."
+       },
+       {
+        "id": "writing.g02.m3.s2",
+        "can": "I can use but to show a difference.",
+        "canEs": "Puedo usar but para mostrar una diferencia."
+       },
+       {
+        "id": "writing.g02.m3.s3",
+        "can": "I can use so and because to show a reason.",
+        "canEs": "Puedo usar so y because para mostrar una razón."
+       }
+      ],
+      "instruction": "Join two short sentences with and, but or so.",
+      "instructionEs": "Une dos oraciones cortas con and, but o so.",
+      "ifHard": "Ask if the second idea adds, differs or results.",
+      "ifHardEs": "Pregunta si la segunda idea suma, contrasta o es resultado."
+     },
+     {
+      "id": "writing.g02.m4",
+      "title": "Write Three Sentences",
+      "titleEs": "Escribir tres oraciones",
+      "skills": [
+       {
+        "id": "writing.g02.m4.s1",
+        "can": "I can write three sentences on one topic.",
+        "canEs": "Puedo escribir tres oraciones sobre un tema."
+       },
+       {
+        "id": "writing.g02.m4.s2",
+        "can": "I can put them in a sensible order.",
+        "canEs": "Puedo ponerlas en un orden lógico."
+       },
+       {
+        "id": "writing.g02.m4.s3",
+        "can": "I can check capitals and end marks.",
+        "canEs": "Puedo revisar mayúsculas y puntos."
+       }
+      ],
+      "instruction": "Write three sentences about one thing.",
+      "instructionEs": "Escribe tres oraciones sobre una sola cosa.",
+      "ifHard": "Write first, next and last on three lines and fill each one.",
+      "ifHardEs": "Escribe primero, luego y al final en tres líneas y llena cada una."
+     }
+    ],
+    "math": [
+     {
+      "id": "math.g02.m1",
+      "title": "Add and Subtract to 100",
+      "titleEs": "Sumar y restar hasta 100",
+      "skills": [
+       {
+        "id": "math.g02.m1.s1",
+        "can": "I can add two-digit numbers.",
+        "canEs": "Puedo sumar números de dos cifras."
+       },
+       {
+        "id": "math.g02.m1.s2",
+        "can": "I can subtract two-digit numbers.",
+        "canEs": "Puedo restar números de dos cifras."
+       },
+       {
+        "id": "math.g02.m1.s3",
+        "can": "I can solve a one-step word problem within 100.",
+        "canEs": "Puedo resolver un problema de un paso hasta 100."
+       }
+      ],
+      "instruction": "Work with tens and ones. Regroup when you need to.",
+      "instructionEs": "Trabaja con decenas y unidades. Reagrupa cuando haga falta.",
+      "ifHard": "Draw tens as lines and ones as dots.",
+      "ifHardEs": "Dibuja las decenas como líneas y las unidades como puntos."
+     },
+     {
+      "id": "math.g02.m2",
+      "title": "Hundreds",
+      "titleEs": "Centenas",
+      "skills": [
+       {
+        "id": "math.g02.m2.s1",
+        "can": "I can read and build numbers up to 1,000.",
+        "canEs": "Puedo leer y formar números hasta 1,000."
+       },
+       {
+        "id": "math.g02.m2.s2",
+        "can": "I can compare three-digit numbers.",
+        "canEs": "Puedo comparar números de tres cifras."
+       },
+       {
+        "id": "math.g02.m2.s3",
+        "can": "I can count by 5s, 10s and 100s.",
+        "canEs": "Puedo contar de 5 en 5, de 10 en 10 y de 100 en 100."
+       }
+      ],
+      "instruction": "Read numbers as hundreds, tens and ones.",
+      "instructionEs": "Lee los números como centenas, decenas y unidades.",
+      "ifHard": "Say each place aloud: how many hundreds, tens, ones.",
+      "ifHardEs": "Di cada posición: cuántas centenas, decenas y unidades."
+     },
+     {
+      "id": "math.g02.m3",
+      "title": "Money and Time",
+      "titleEs": "Dinero y hora",
+      "skills": [
+       {
+        "id": "math.g02.m3.s1",
+        "can": "I can count a group of coins.",
+        "canEs": "Puedo contar un grupo de monedas."
+       },
+       {
+        "id": "math.g02.m3.s2",
+        "can": "I can make change from a dollar.",
+        "canEs": "Puedo dar el cambio de un dólar."
+       },
+       {
+        "id": "math.g02.m3.s3",
+        "can": "I can tell time to five minutes.",
+        "canEs": "Puedo decir la hora de cinco en cinco minutos."
+       }
+      ],
+      "instruction": "Count coins from largest to smallest, and read the clock in fives.",
+      "instructionEs": "Cuenta las monedas de mayor a menor y lee el reloj de cinco en cinco.",
+      "ifHard": "Sort the coins first. On the clock, count by 5 from the 12.",
+      "ifHardEs": "Ordena las monedas primero. En el reloj, cuenta de 5 en 5 desde el 12."
+     },
+     {
+      "id": "math.g02.m4",
+      "title": "Length and Graphs",
+      "titleEs": "Longitud y gráficas",
+      "skills": [
+       {
+        "id": "math.g02.m4.s1",
+        "can": "I can measure length with a ruler.",
+        "canEs": "Puedo medir el largo con una regla."
+       },
+       {
+        "id": "math.g02.m4.s2",
+        "can": "I can read a bar graph.",
+        "canEs": "Puedo leer una gráfica de barras."
+       },
+       {
+        "id": "math.g02.m4.s3",
+        "can": "I can find how many more one bar shows than another.",
+        "canEs": "Puedo hallar cuánto más muestra una barra que otra."
+       }
+      ],
+      "instruction": "Measure from zero and read each bar.",
+      "instructionEs": "Mide desde cero y lee cada barra.",
+      "ifHard": "Put your finger at the top of a bar and slide to the number.",
+      "ifHardEs": "Pon el dedo arriba de la barra y ve hasta el número."
+     }
+    ]
+   }
+  },
+  {
+   "grade": 3,
+   "label": "Grade 3",
+   "readingBand": "upper-elementary",
+   "doors": {
+    "reading": [
+     {
+      "id": "reading.g03.m1",
+      "title": "Word Parts",
+      "titleEs": "Partes de palabras",
+      "skills": [
+       {
+        "id": "reading.g03.m1.s1",
+        "can": "I can find the base word inside a longer word.",
+        "canEs": "Puedo hallar la palabra base dentro de una palabra más larga."
+       },
+       {
+        "id": "reading.g03.m1.s2",
+        "can": "I can use a beginning like un- or re- to work out meaning.",
+        "canEs": "Puedo usar un prefijo como un- o re- para saber el significado."
+       },
+       {
+        "id": "reading.g03.m1.s3",
+        "can": "I can use an ending like -ful or -less to work out meaning.",
+        "canEs": "Puedo usar un final como -ful o -less para saber el significado."
+       }
+      ],
+      "instruction": "Look for a base word and the parts added to it.",
+      "instructionEs": "Busca la palabra base y las partes que se le agregan.",
+      "ifHard": "Cover the beginning or ending and read what is left.",
+      "ifHardEs": "Tapa el principio o el final y lee lo que queda."
+     },
+     {
+      "id": "reading.g03.m2",
+      "title": "Smooth Reading",
+      "titleEs": "Lectura fluida",
+      "skills": [
+       {
+        "id": "reading.g03.m2.s1",
+        "can": "I can use commas and periods to know when to pause.",
+        "canEs": "Puedo usar comas y puntos para saber cuándo pausar."
+       },
+       {
+        "id": "reading.g03.m2.s2",
+        "can": "I can tell who is speaking and how they would sound.",
+        "canEs": "Puedo saber quién habla y cómo sonaría."
+       },
+       {
+        "id": "reading.g03.m2.s3",
+        "can": "I can reread to fix a sentence that did not make sense.",
+        "canEs": "Puedo releer para corregir una oración que no tuvo sentido."
+       }
+      ],
+      "instruction": "Read in phrases and pause at marks.",
+      "instructionEs": "Lee por frases y haz pausa en los signos.",
+      "ifHard": "Read the same short part three times, a little smoother each time.",
+      "ifHardEs": "Lee la misma parte tres veces, cada vez más fluida."
+     },
+     {
+      "id": "reading.g03.m3",
+      "title": "Find the Proof",
+      "titleEs": "Buscar la prueba",
+      "skills": [
+       {
+        "id": "reading.g03.m3.s1",
+        "can": "I can find a fact that is stated in the text.",
+        "canEs": "Puedo hallar un dato que dice el texto."
+       },
+       {
+        "id": "reading.g03.m3.s2",
+        "can": "I can pick the sentence that proves an answer.",
+        "canEs": "Puedo elegir la oración que demuestra una respuesta."
+       },
+       {
+        "id": "reading.g03.m3.s3",
+        "can": "I can work out something the text shows but does not say.",
+        "canEs": "Puedo deducir algo que el texto muestra pero no dice."
+       }
+      ],
+      "instruction": "Answer from the text and find the sentence that shows it.",
+      "instructionEs": "Responde según el texto y busca la oración que lo muestra.",
+      "ifHard": "Go back and put a finger on the sentence before you answer.",
+      "ifHardEs": "Vuelve y pon el dedo en la oración antes de responder."
+     },
+     {
+      "id": "reading.g03.m4",
+      "title": "Compare Two Texts",
+      "titleEs": "Comparar dos textos",
+      "skills": [
+       {
+        "id": "reading.g03.m4.s1",
+        "can": "I can tell how two texts are alike.",
+        "canEs": "Puedo decir en qué se parecen dos textos."
+       },
+       {
+        "id": "reading.g03.m4.s2",
+        "can": "I can tell how two texts differ.",
+        "canEs": "Puedo decir en qué se diferencian dos textos."
+       },
+       {
+        "id": "reading.g03.m4.s3",
+        "can": "I can use facts from both texts to answer.",
+        "canEs": "Puedo usar datos de los dos textos para responder."
+       }
+      ],
+      "instruction": "Read two short parts. Find what is the same and what differs.",
+      "instructionEs": "Lee dos partes cortas. Halla en qué se parecen y en qué no.",
+      "ifHard": "Make two lists, one for each part, then circle what matches.",
+      "ifHardEs": "Haz dos listas, una por parte, y marca lo que coincide."
+     }
+    ],
+    "writing": [
+     {
+      "id": "writing.g03.m1",
+      "title": "Nouns and Verbs Agree",
+      "titleEs": "Concordancia de sujeto y verbo",
+      "skills": [
+       {
+        "id": "writing.g03.m1.s1",
+        "can": "I can match a verb to one person or thing.",
+        "canEs": "Puedo concordar un verbo con una persona o cosa."
+       },
+       {
+        "id": "writing.g03.m1.s2",
+        "can": "I can match a verb to more than one.",
+        "canEs": "Puedo concordar un verbo con varios."
+       },
+       {
+        "id": "writing.g03.m1.s3",
+        "can": "I can use is, are, was and were correctly.",
+        "canEs": "Puedo usar bien is, are, was y were."
+       }
+      ],
+      "instruction": "Match the verb to who is doing it.",
+      "instructionEs": "Haz que el verbo concuerde con quien hace la acción.",
+      "ifHard": "Find who or what first. Is it one or more than one?",
+      "ifHardEs": "Busca primero quién o qué. ¿Es uno o más de uno?"
+     },
+     {
+      "id": "writing.g03.m2",
+      "title": "Better Sentences",
+      "titleEs": "Mejores oraciones",
+      "skills": [
+       {
+        "id": "writing.g03.m2.s1",
+        "can": "I can add when or where to a sentence.",
+        "canEs": "Puedo agregar cuándo o dónde a una oración."
+       },
+       {
+        "id": "writing.g03.m2.s2",
+        "can": "I can swap a plain word for an exact one.",
+        "canEs": "Puedo cambiar una palabra simple por una exacta."
+       },
+       {
+        "id": "writing.g03.m2.s3",
+        "can": "I can join short sentences so they read well.",
+        "canEs": "Puedo unir oraciones cortas para que se lean bien."
+       }
+      ],
+      "instruction": "Add when, where or why, and use exact words.",
+      "instructionEs": "Agrega cuándo, dónde o por qué, y usa palabras exactas.",
+      "ifHard": "Ask when, where and why about your sentence, and answer one.",
+      "ifHardEs": "Pregunta cuándo, dónde y por qué, y responde una."
+     },
+     {
+      "id": "writing.g03.m3",
+      "title": "One Clear Paragraph",
+      "titleEs": "Un párrafo claro",
+      "skills": [
+       {
+        "id": "writing.g03.m3.s1",
+        "can": "I can write a sentence that names my topic.",
+        "canEs": "Puedo escribir una oración que nombra mi tema."
+       },
+       {
+        "id": "writing.g03.m3.s2",
+        "can": "I can give three details that fit the topic.",
+        "canEs": "Puedo dar tres detalles que van con el tema."
+       },
+       {
+        "id": "writing.g03.m3.s3",
+        "can": "I can end with a closing sentence.",
+        "canEs": "Puedo terminar con una oración de cierre."
+       }
+      ],
+      "instruction": "Start with a topic sentence, give details and close.",
+      "instructionEs": "Empieza con la idea, da detalles y cierra.",
+      "ifHard": "Say your main point in one sentence before you write anything else.",
+      "ifHardEs": "Di tu idea principal en una oración antes de escribir lo demás."
+     },
+     {
+      "id": "writing.g03.m4",
+      "title": "Write a Letter",
+      "titleEs": "Escribir una carta",
+      "skills": [
+       {
+        "id": "writing.g03.m4.s1",
+        "can": "I can write a greeting and a sign-off.",
+        "canEs": "Puedo escribir un saludo y una despedida."
+       },
+       {
+        "id": "writing.g03.m4.s2",
+        "can": "I can say clearly why I am writing.",
+        "canEs": "Puedo decir claramente por qué escribo."
+       },
+       {
+        "id": "writing.g03.m4.s3",
+        "can": "I can ask politely for something.",
+        "canEs": "Puedo pedir algo con cortesía."
+       }
+      ],
+      "instruction": "Use a greeting, a message and a sign-off.",
+      "instructionEs": "Usa un saludo, un mensaje y una despedida.",
+      "ifHard": "Say who it is for and what you want them to know.",
+      "ifHardEs": "Di para quién es y qué quieres que sepa."
+     }
+    ],
+    "math": [
+     {
+      "id": "math.g03.m1",
+      "title": "Multiply",
+      "titleEs": "Multiplicar",
+      "skills": [
+       {
+        "id": "math.g03.m1.s1",
+        "can": "I can show multiplication as equal groups.",
+        "canEs": "Puedo mostrar la multiplicación como grupos iguales."
+       },
+       {
+        "id": "math.g03.m1.s2",
+        "can": "I can multiply facts up to 10 by 10.",
+        "canEs": "Puedo multiplicar hasta 10 por 10."
+       },
+       {
+        "id": "math.g03.m1.s3",
+        "can": "I can solve a multiplication word problem.",
+        "canEs": "Puedo resolver un problema de multiplicación."
+       }
+      ],
+      "instruction": "Think of equal groups or rows.",
+      "instructionEs": "Piensa en grupos iguales o filas.",
+      "ifHard": "Draw the rows as dots and count by one row at a time.",
+      "ifHardEs": "Dibuja las filas con puntos y cuenta una fila a la vez."
+     },
+     {
+      "id": "math.g03.m2",
+      "title": "Divide",
+      "titleEs": "Dividir",
+      "skills": [
+       {
+        "id": "math.g03.m2.s1",
+        "can": "I can share a number into equal groups.",
+        "canEs": "Puedo repartir un número en grupos iguales."
+       },
+       {
+        "id": "math.g03.m2.s2",
+        "can": "I can use a multiplication fact to divide.",
+        "canEs": "Puedo usar una tabla de multiplicar para dividir."
+       },
+       {
+        "id": "math.g03.m2.s3",
+        "can": "I can solve a division word problem.",
+        "canEs": "Puedo resolver un problema de división."
+       }
+      ],
+      "instruction": "Share into equal groups.",
+      "instructionEs": "Reparte en grupos iguales.",
+      "ifHard": "Deal items one at a time into the groups.",
+      "ifHardEs": "Reparte las cosas una por una en los grupos."
+     },
+     {
+      "id": "math.g03.m3",
+      "title": "Meet Fractions",
+      "titleEs": "Conocer las fracciones",
+      "skills": [
+       {
+        "id": "math.g03.m3.s1",
+        "can": "I can name a fraction of a shape.",
+        "canEs": "Puedo nombrar la fracción de una figura."
+       },
+       {
+        "id": "math.g03.m3.s2",
+        "can": "I can place a fraction on a number line.",
+        "canEs": "Puedo ubicar una fracción en una recta numérica."
+       },
+       {
+        "id": "math.g03.m3.s3",
+        "can": "I can compare fractions with the same bottom number.",
+        "canEs": "Puedo comparar fracciones con el mismo denominador."
+       }
+      ],
+      "instruction": "Count the equal parts, then the shaded ones.",
+      "instructionEs": "Cuenta las partes iguales y luego las sombreadas.",
+      "ifHard": "Check that every part is the same size first.",
+      "ifHardEs": "Revisa primero que todas las partes sean del mismo tamaño."
+     },
+     {
+      "id": "math.g03.m4",
+      "title": "Area and Perimeter",
+      "titleEs": "Área y perímetro",
+      "skills": [
+       {
+        "id": "math.g03.m4.s1",
+        "can": "I can find area by counting or multiplying.",
+        "canEs": "Puedo hallar el área contando o multiplicando."
+       },
+       {
+        "id": "math.g03.m4.s2",
+        "can": "I can find the perimeter of a shape.",
+        "canEs": "Puedo hallar el perímetro de una figura."
+       },
+       {
+        "id": "math.g03.m4.s3",
+        "can": "I can choose whether a problem needs area or perimeter.",
+        "canEs": "Puedo decidir si un problema pide área o perímetro."
+       }
+      ],
+      "instruction": "Area counts squares inside. Perimeter is the distance around.",
+      "instructionEs": "El área cuenta los cuadros de adentro. El perímetro es la distancia alrededor.",
+      "ifHard": "Color the inside for area and trace the edge for perimeter.",
+      "ifHardEs": "Colorea adentro para el área y repasa el borde para el perímetro."
+     }
+    ]
+   }
+  },
+  {
+   "grade": 4,
+   "label": "Grade 4",
+   "readingBand": "upper-elementary",
+   "doors": {
+    "reading": [
+     {
+      "id": "reading.g04.m1",
+      "title": "Word Clues",
+      "titleEs": "Pistas de palabras",
+      "skills": [
+       {
+        "id": "reading.g04.m1.s1",
+        "can": "I can use the sentences around a new word to work out its meaning.",
+        "canEs": "Puedo usar las oraciones cercanas para saber qué significa una palabra nueva."
+       },
+       {
+        "id": "reading.g04.m1.s2",
+        "can": "I can use an example or an opposite in the text to work out a word.",
+        "canEs": "Puedo usar un ejemplo o un contrario del texto para entender una palabra."
+       },
+       {
+        "id": "reading.g04.m1.s3",
+        "can": "I can pick the right meaning of a word that has more than one.",
+        "canEs": "Puedo elegir el significado correcto de una palabra que tiene varios."
+       }
+      ],
+      "instruction": "Read. Use the words around a new word to work out what it means.",
+      "instructionEs": "Lee. Usa las palabras cercanas para saber qué significa una palabra nueva.",
+      "ifHard": "Read the sentence before and after the new word. Say what would make sense there.",
+      "ifHardEs": "Lee la oración de antes y la de después. Di qué tendría sentido allí."
+     },
+     {
+      "id": "reading.g04.m2",
+      "title": "Summing Up",
+      "titleEs": "Resumir",
+      "skills": [
+       {
+        "id": "reading.g04.m2.s1",
+        "can": "I can say what a text is mostly about.",
+        "canEs": "Puedo decir de qué trata sobre todo un texto."
+       },
+       {
+        "id": "reading.g04.m2.s2",
+        "can": "I can pick the details that support the main idea.",
+        "canEs": "Puedo elegir los detalles que apoyan la idea principal."
+       },
+       {
+        "id": "reading.g04.m2.s3",
+        "can": "I can choose the best short summary.",
+        "canEs": "Puedo elegir el mejor resumen corto."
+       }
+      ],
+      "instruction": "Read. Find what the whole text is mostly about.",
+      "instructionEs": "Lee. Busca de qué trata sobre todo el texto.",
+      "ifHard": "Stop after each part and say it in one short sentence. Then join them.",
+      "ifHardEs": "Detente en cada parte y dila en una oración corta. Luego únelas."
+     },
+     {
+      "id": "reading.g04.m3",
+      "title": "Reading Charts",
+      "titleEs": "Leer tablas",
+      "skills": [
+       {
+        "id": "reading.g04.m3.s1",
+        "can": "I can find a fact in a table or list.",
+        "canEs": "Puedo encontrar un dato en una tabla o lista."
+       },
+       {
+        "id": "reading.g04.m3.s2",
+        "can": "I can compare two rows of a table.",
+        "canEs": "Puedo comparar dos filas de una tabla."
+       },
+       {
+        "id": "reading.g04.m3.s3",
+        "can": "I can use the text and the table together to answer a question.",
+        "canEs": "Puedo usar el texto y la tabla juntos para responder una pregunta."
+       }
+      ],
+      "instruction": "Read the text and the table. Find the row you need.",
+      "instructionEs": "Lee el texto y la tabla. Busca la fila que necesitas.",
+      "ifHard": "Put a finger on the row name and slide across to the number.",
+      "ifHardEs": "Pon el dedo en el nombre de la fila y deslízalo hasta el número."
+     },
+     {
+      "id": "reading.g04.m4",
+      "title": "Why Characters Act",
+      "titleEs": "Por qué actúan los personajes",
+      "skills": [
+       {
+        "id": "reading.g04.m4.s1",
+        "can": "I can tell what a character does and the reason the text gives.",
+        "canEs": "Puedo decir qué hace un personaje y la razón que da el texto."
+       },
+       {
+        "id": "reading.g04.m4.s2",
+        "can": "I can work out how a character feels from what they do.",
+        "canEs": "Puedo saber cómo se siente un personaje por lo que hace."
+       },
+       {
+        "id": "reading.g04.m4.s3",
+        "can": "I can use clues to explain why a character made a choice.",
+        "canEs": "Puedo usar pistas para explicar por qué un personaje tomó una decisión."
+       }
+      ],
+      "instruction": "Read. Look for what a person does and why.",
+      "instructionEs": "Lee. Fíjate en lo que hace una persona y por qué.",
+      "ifHard": "Find the action first. Then look just before it for what caused it.",
+      "ifHardEs": "Busca primero la acción. Luego mira justo antes para ver qué la causó."
+     }
+    ],
+    "writing": [
+     {
+      "id": "writing.g04.m1",
+      "title": "Fix Run-ons",
+      "titleEs": "Corregir oraciones pegadas",
+      "skills": [
+       {
+        "id": "writing.g04.m1.s1",
+        "can": "I can spot two sentences stuck together.",
+        "canEs": "Puedo notar dos oraciones pegadas."
+       },
+       {
+        "id": "writing.g04.m1.s2",
+        "can": "I can fix a run-on with a period and a capital letter.",
+        "canEs": "Puedo corregir oraciones pegadas con un punto y una mayúscula."
+       },
+       {
+        "id": "writing.g04.m1.s3",
+        "can": "I can fix a run-on with a comma and a joining word.",
+        "canEs": "Puedo corregir oraciones pegadas con una coma y una palabra de enlace."
+       }
+      ],
+      "instruction": "Pick the sentence that is built correctly.",
+      "instructionEs": "Elige la oración que está bien construida.",
+      "ifHard": "Count the complete thoughts. Two thoughts need a period or a comma with a joining word.",
+      "ifHardEs": "Cuenta las ideas completas. Dos ideas necesitan un punto, o una coma con una palabra de enlace."
+     },
+     {
+      "id": "writing.g04.m2",
+      "title": "Commas",
+      "titleEs": "Comas",
+      "skills": [
+       {
+        "id": "writing.g04.m2.s1",
+        "can": "I can put commas in a list of three or more things.",
+        "canEs": "Puedo poner comas en una lista de tres cosas o más."
+       },
+       {
+        "id": "writing.g04.m2.s2",
+        "can": "I can put a comma after an opening part of a sentence.",
+        "canEs": "Puedo poner una coma después de la parte inicial de una oración."
+       },
+       {
+        "id": "writing.g04.m2.s3",
+        "can": "I can put a comma before and, but or so when it joins two sentences.",
+        "canEs": "Puedo poner una coma antes de and, but o so cuando une dos oraciones."
+       }
+      ],
+      "instruction": "Pick the sentence with commas in the right places.",
+      "instructionEs": "Elige la oración con las comas en el lugar correcto.",
+      "ifHard": "Read it aloud. Check for a list, an opening part, or two joined thoughts.",
+      "ifHardEs": "Léela en voz alta. Busca una lista, una parte inicial o dos ideas unidas."
+     },
+     {
+      "id": "writing.g04.m3",
+      "title": "Reasons and Examples",
+      "titleEs": "Razones y ejemplos",
+      "skills": [
+       {
+        "id": "writing.g04.m3.s1",
+        "can": "I can state one clear opinion.",
+        "canEs": "Puedo decir una opinión clara."
+       },
+       {
+        "id": "writing.g04.m3.s2",
+        "can": "I can give two reasons for it.",
+        "canEs": "Puedo dar dos razones."
+       },
+       {
+        "id": "writing.g04.m3.s3",
+        "can": "I can add an example that fits a reason.",
+        "canEs": "Puedo agregar un ejemplo que vaya con una razón."
+       }
+      ],
+      "instruction": "Give your opinion, then reasons and one example.",
+      "instructionEs": "Da tu opinión, luego razones y un ejemplo.",
+      "ifHard": "Say \"because\" out loud and finish the sentence.",
+      "ifHardEs": "Di \"because\" en voz alta y termina la oración."
+     },
+     {
+      "id": "writing.g04.m4",
+      "title": "Tell a Story",
+      "titleEs": "Contar una historia",
+      "skills": [
+       {
+        "id": "writing.g04.m4.s1",
+        "can": "I can tell events in an order that makes sense.",
+        "canEs": "Puedo contar los hechos en un orden que tenga sentido."
+       },
+       {
+        "id": "writing.g04.m4.s2",
+        "can": "I can add details that show what people did and said.",
+        "canEs": "Puedo agregar detalles que muestren lo que la gente hizo y dijo."
+       },
+       {
+        "id": "writing.g04.m4.s3",
+        "can": "I can write an ending that fits the story.",
+        "canEs": "Puedo escribir un final que vaya con la historia."
+       }
+      ],
+      "instruction": "Tell what happened, in order.",
+      "instructionEs": "Cuenta lo que pasó, en orden.",
+      "ifHard": "Tell it aloud first, using first, next and last.",
+      "ifHardEs": "Cuéntalo primero en voz alta, usando first, next y last."
+     }
+    ],
+    "math": [
+     {
+      "id": "math.g04.m1",
+      "title": "Bigger Multiplying",
+      "titleEs": "Multiplicar números grandes",
+      "skills": [
+       {
+        "id": "math.g04.m1.s1",
+        "can": "I can multiply a number up to 4 digits by a 1-digit number.",
+        "canEs": "Puedo multiplicar un número de hasta 4 cifras por uno de 1 cifra."
+       },
+       {
+        "id": "math.g04.m1.s2",
+        "can": "I can multiply two 2-digit numbers.",
+        "canEs": "Puedo multiplicar dos números de 2 cifras."
+       },
+       {
+        "id": "math.g04.m1.s3",
+        "can": "I can solve a word problem with multiplying.",
+        "canEs": "Puedo resolver un problema escrito con multiplicación."
+       }
+      ],
+      "instruction": "Multiply. Type your answer.",
+      "instructionEs": "Multiplica. Escribe tu respuesta.",
+      "ifHard": "Split the bigger number into tens and ones, multiply each part, then add.",
+      "ifHardEs": "Separa el número grande en decenas y unidades, multiplica cada parte y suma."
+     },
+     {
+      "id": "math.g04.m2",
+      "title": "Long Division",
+      "titleEs": "División larga",
+      "skills": [
+       {
+        "id": "math.g04.m2.s1",
+        "can": "I can divide a number up to 4 digits by a 1-digit number.",
+        "canEs": "Puedo dividir un número de hasta 4 cifras entre uno de 1 cifra."
+       },
+       {
+        "id": "math.g04.m2.s2",
+        "can": "I can find the remainder.",
+        "canEs": "Puedo encontrar el residuo."
+       },
+       {
+        "id": "math.g04.m2.s3",
+        "can": "I can decide what the remainder means in a word problem.",
+        "canEs": "Puedo decidir qué significa el residuo en un problema."
+       }
+      ],
+      "instruction": "Divide. Type the quotient and any remainder.",
+      "instructionEs": "Divide. Escribe el cociente y el residuo si lo hay.",
+      "ifHard": "Ask how many whole groups fit, one place at a time.",
+      "ifHardEs": "Pregunta cuántos grupos enteros caben, una posición a la vez."
+     },
+     {
+      "id": "math.g04.m3",
+      "title": "Equal Fractions",
+      "titleEs": "Fracciones iguales",
+      "skills": [
+       {
+        "id": "math.g04.m3.s1",
+        "can": "I can make an equal fraction by multiplying or dividing top and bottom.",
+        "canEs": "Puedo hacer una fracción igual multiplicando o dividiendo arriba y abajo."
+       },
+       {
+        "id": "math.g04.m3.s2",
+        "can": "I can compare two fractions.",
+        "canEs": "Puedo comparar dos fracciones."
+       },
+       {
+        "id": "math.g04.m3.s3",
+        "can": "I can add and subtract fractions with the same bottom number.",
+        "canEs": "Puedo sumar y restar fracciones con el mismo denominador."
+       }
+      ],
+      "instruction": "Compare or rename the fractions.",
+      "instructionEs": "Compara las fracciones o cámbiales el nombre.",
+      "ifHard": "Draw two bars of the same length and shade each fraction.",
+      "ifHardEs": "Dibuja dos barras del mismo largo y colorea cada fracción."
+     },
+     {
+      "id": "math.g04.m4",
+      "title": "Angles and Units",
+      "titleEs": "Ángulos y unidades",
+      "skills": [
+       {
+        "id": "math.g04.m4.s1",
+        "can": "I can tell if an angle is acute, right or obtuse.",
+        "canEs": "Puedo decir si un ángulo es agudo, recto u obtuso."
+       },
+       {
+        "id": "math.g04.m4.s2",
+        "can": "I can find a missing angle on a square corner or a straight line.",
+        "canEs": "Puedo encontrar el ángulo que falta en una esquina recta o en una línea."
+       },
+       {
+        "id": "math.g04.m4.s3",
+        "can": "I can change a bigger unit into a smaller one.",
+        "canEs": "Puedo cambiar una unidad grande a una más pequeña."
+       }
+      ],
+      "instruction": "Measure, change units or find the missing angle.",
+      "instructionEs": "Mide, cambia unidades o encuentra el ángulo que falta.",
+      "ifHard": "A square corner is 90 degrees. A straight line is 180 degrees.",
+      "ifHardEs": "Una esquina cuadrada mide 90 grados. Una línea recta mide 180 grados."
+     }
+    ]
+   }
+  },
+  {
+   "grade": 5,
+   "label": "Grade 5",
+   "readingBand": "upper-elementary",
+   "doors": {
+    "reading": [
+     {
+      "id": "reading.g05.m1",
+      "title": "Roots",
+      "titleEs": "Raíces de palabras",
+      "skills": [
+       {
+        "id": "reading.g05.m1.s1",
+        "can": "I can spot a root shared by several words.",
+        "canEs": "Puedo reconocer una raíz que comparten varias palabras."
+       },
+       {
+        "id": "reading.g05.m1.s2",
+        "can": "I can use a root such as port or spect to work out a word.",
+        "canEs": "Puedo usar una raíz como port o spect para entender una palabra."
+       },
+       {
+        "id": "reading.g05.m1.s3",
+        "can": "I can check my guess against the sentence.",
+        "canEs": "Puedo comprobar mi idea con la oración."
+       }
+      ],
+      "instruction": "Use a word's root to work out its meaning.",
+      "instructionEs": "Usa la raíz de una palabra para saber su significado.",
+      "ifHard": "Think of another word you know with the same root.",
+      "ifHardEs": "Piensa en otra palabra conocida con la misma raíz."
+     },
+     {
+      "id": "reading.g05.m2",
+      "title": "Theme",
+      "titleEs": "El tema o mensaje",
+      "skills": [
+       {
+        "id": "reading.g05.m2.s1",
+        "can": "I can tell a theme apart from a topic.",
+        "canEs": "Puedo distinguir el mensaje del tema."
+       },
+       {
+        "id": "reading.g05.m2.s2",
+        "can": "I can state a theme the events support.",
+        "canEs": "Puedo decir un mensaje que los hechos apoyan."
+       },
+       {
+        "id": "reading.g05.m2.s3",
+        "can": "I can pick the moment that shows the theme best.",
+        "canEs": "Puedo elegir el momento que mejor muestra el mensaje."
+       }
+      ],
+      "instruction": "Find the lesson the story shows.",
+      "instructionEs": "Halla la enseñanza que muestra el cuento.",
+      "ifHard": "Ask what the main person learned or changed.",
+      "ifHardEs": "Pregunta qué aprendió o cambió el personaje principal."
+     },
+     {
+      "id": "reading.g05.m3",
+      "title": "How Texts Are Built",
+      "titleEs": "Cómo se construyen los textos",
+      "skills": [
+       {
+        "id": "reading.g05.m3.s1",
+        "can": "I can tell how a text is organized.",
+        "canEs": "Puedo decir cómo está organizado un texto."
+       },
+       {
+        "id": "reading.g05.m3.s2",
+        "can": "I can tell what one paragraph or sentence does.",
+        "canEs": "Puedo decir para qué sirve un párrafo u oración."
+       },
+       {
+        "id": "reading.g05.m3.s3",
+        "can": "I can find cause and effect.",
+        "canEs": "Puedo hallar causa y efecto."
+       }
+      ],
+      "instruction": "Notice how the parts fit: order, cause, compare or problem.",
+      "instructionEs": "Nota cómo encajan las partes: orden, causa, comparación o problema.",
+      "ifHard": "Look for signal words like first, because, but and so.",
+      "ifHardEs": "Busca palabras clave como first, because, but y so."
+     },
+     {
+      "id": "reading.g05.m4",
+      "title": "Points of View",
+      "titleEs": "Puntos de vista",
+      "skills": [
+       {
+        "id": "reading.g05.m4.s1",
+        "can": "I can tell who is telling a story.",
+        "canEs": "Puedo decir quién cuenta un cuento."
+       },
+       {
+        "id": "reading.g05.m4.s2",
+        "can": "I can tell what a narrator or writer thinks.",
+        "canEs": "Puedo decir qué piensa el narrador o el autor."
+       },
+       {
+        "id": "reading.g05.m4.s3",
+        "can": "I can compare how two people see the same event.",
+        "canEs": "Puedo comparar cómo dos personas ven el mismo hecho."
+       }
+      ],
+      "instruction": "Ask who is telling it and what they think.",
+      "instructionEs": "Pregunta quién lo cuenta y qué piensa.",
+      "ifHard": "Look for words that show liking or doubt.",
+      "ifHardEs": "Busca palabras que muestren gusto o duda."
+     }
+    ],
+    "writing": [
+     {
+      "id": "writing.g05.m1",
+      "title": "Verb Tense",
+      "titleEs": "Tiempos verbales",
+      "skills": [
+       {
+        "id": "writing.g05.m1.s1",
+        "can": "I can use past, present and future verbs.",
+        "canEs": "Puedo usar verbos en pasado, presente y futuro."
+       },
+       {
+        "id": "writing.g05.m1.s2",
+        "can": "I can keep one tense through a paragraph.",
+        "canEs": "Puedo mantener un tiempo verbal en un párrafo."
+       },
+       {
+        "id": "writing.g05.m1.s3",
+        "can": "I can use irregular past verbs like went and brought.",
+        "canEs": "Puedo usar pasados irregulares como went y brought."
+       }
+      ],
+      "instruction": "Keep the time the same unless it really changes.",
+      "instructionEs": "Mantén el mismo tiempo a menos que de verdad cambie.",
+      "ifHard": "Circle the time words, then check each verb against them.",
+      "ifHardEs": "Marca las palabras de tiempo y revisa cada verbo."
+     },
+     {
+      "id": "writing.g05.m2",
+      "title": "Linking Words",
+      "titleEs": "Palabras de enlace",
+      "skills": [
+       {
+        "id": "writing.g05.m2.s1",
+        "can": "I can link ideas with words like also and however.",
+        "canEs": "Puedo enlazar ideas con palabras como also y however."
+       },
+       {
+        "id": "writing.g05.m2.s2",
+        "can": "I can show order with first, next and finally.",
+        "canEs": "Puedo mostrar el orden con first, next y finally."
+       },
+       {
+        "id": "writing.g05.m2.s3",
+        "can": "I can show cause with therefore and because.",
+        "canEs": "Puedo mostrar causa con therefore y because."
+       }
+      ],
+      "instruction": "Use words that show how ideas connect.",
+      "instructionEs": "Usa palabras que muestren cómo se unen las ideas.",
+      "ifHard": "Decide first: does the next idea add, contrast or result?",
+      "ifHardEs": "Decide primero: ¿la siguiente idea suma, contrasta o es resultado?"
+     },
+     {
+      "id": "writing.g05.m3",
+      "title": "Explain How",
+      "titleEs": "Explicar cómo",
+      "skills": [
+       {
+        "id": "writing.g05.m3.s1",
+        "can": "I can list steps in the right order.",
+        "canEs": "Puedo ordenar los pasos correctamente."
+       },
+       {
+        "id": "writing.g05.m3.s2",
+        "can": "I can include details a new person needs.",
+        "canEs": "Puedo incluir los detalles que necesita alguien nuevo."
+       },
+       {
+        "id": "writing.g05.m3.s3",
+        "can": "I can use order words.",
+        "canEs": "Puedo usar palabras de orden."
+       }
+      ],
+      "instruction": "Give steps in order, clearly enough for someone new.",
+      "instructionEs": "Da los pasos en orden, claros para alguien nuevo.",
+      "ifHard": "Act out your steps and notice what is missing.",
+      "ifHardEs": "Representa tus pasos y nota lo que falta."
+     },
+     {
+      "id": "writing.g05.m4",
+      "title": "Opinion Paragraph",
+      "titleEs": "Párrafo de opinión",
+      "skills": [
+       {
+        "id": "writing.g05.m4.s1",
+        "can": "I can state an opinion clearly.",
+        "canEs": "Puedo expresar una opinión claramente."
+       },
+       {
+        "id": "writing.g05.m4.s2",
+        "can": "I can support it with two reasons.",
+        "canEs": "Puedo apoyarla con dos razones."
+       },
+       {
+        "id": "writing.g05.m4.s3",
+        "can": "I can end by restating my point.",
+        "canEs": "Puedo cerrar repitiendo mi idea."
+       }
+      ],
+      "instruction": "Say what you think, give reasons and close.",
+      "instructionEs": "Di lo que piensas, da razones y cierra.",
+      "ifHard": "Finish this sentence out loud: I think this because.",
+      "ifHardEs": "Completa en voz alta: Pienso esto porque."
+     }
+    ],
+    "math": [
+     {
+      "id": "math.g05.m1",
+      "title": "Decimals",
+      "titleEs": "Decimales",
+      "skills": [
+       {
+        "id": "math.g05.m1.s1",
+        "can": "I can read and compare decimals.",
+        "canEs": "Puedo leer y comparar decimales."
+       },
+       {
+        "id": "math.g05.m1.s2",
+        "can": "I can add and subtract decimals.",
+        "canEs": "Puedo sumar y restar decimales."
+       },
+       {
+        "id": "math.g05.m1.s3",
+        "can": "I can multiply a decimal by a whole number.",
+        "canEs": "Puedo multiplicar un decimal por un número entero."
+       }
+      ],
+      "instruction": "Line up the decimal points and think about place.",
+      "instructionEs": "Alinea los puntos decimales y piensa en la posición.",
+      "ifHard": "Write the numbers as money to check the size.",
+      "ifHardEs": "Escribe los números como dinero para revisar el tamaño."
+     },
+     {
+      "id": "math.g05.m2",
+      "title": "Add and Subtract Fractions",
+      "titleEs": "Sumar y restar fracciones",
+      "skills": [
+       {
+        "id": "math.g05.m2.s1",
+        "can": "I can find a common denominator.",
+        "canEs": "Puedo hallar un denominador común."
+       },
+       {
+        "id": "math.g05.m2.s2",
+        "can": "I can add fractions with different denominators.",
+        "canEs": "Puedo sumar fracciones con distinto denominador."
+       },
+       {
+        "id": "math.g05.m2.s3",
+        "can": "I can subtract fractions with different denominators.",
+        "canEs": "Puedo restar fracciones con distinto denominador."
+       }
+      ],
+      "instruction": "Make the bottom numbers match first.",
+      "instructionEs": "Primero haz que los denominadores sean iguales.",
+      "ifHard": "Draw two bars cut into the same size pieces.",
+      "ifHardEs": "Dibuja dos barras cortadas en partes iguales."
+     },
+     {
+      "id": "math.g05.m3",
+      "title": "Multiply Fractions",
+      "titleEs": "Multiplicar fracciones",
+      "skills": [
+       {
+        "id": "math.g05.m3.s1",
+        "can": "I can find a fraction of a whole number.",
+        "canEs": "Puedo hallar la fracción de un número entero."
+       },
+       {
+        "id": "math.g05.m3.s2",
+        "can": "I can multiply two fractions.",
+        "canEs": "Puedo multiplicar dos fracciones."
+       },
+       {
+        "id": "math.g05.m3.s3",
+        "can": "I can tell if a product will be bigger or smaller.",
+        "canEs": "Puedo saber si el producto será mayor o menor."
+       }
+      ],
+      "instruction": "A fraction of a number is a part of it.",
+      "instructionEs": "Una fracción de un número es una parte de él.",
+      "ifHard": "Say \"of\" for the times sign and draw it.",
+      "ifHardEs": "Di \"de\" en vez de \"por\" y dibújalo."
+     },
+     {
+      "id": "math.g05.m4",
+      "title": "Volume and Graphs",
+      "titleEs": "Volumen y gráficas",
+      "skills": [
+       {
+        "id": "math.g05.m4.s1",
+        "can": "I can find the volume of a box.",
+        "canEs": "Puedo hallar el volumen de una caja."
+       },
+       {
+        "id": "math.g05.m4.s2",
+        "can": "I can plot and read points on a grid.",
+        "canEs": "Puedo marcar y leer puntos en una cuadrícula."
+       },
+       {
+        "id": "math.g05.m4.s3",
+        "can": "I can read a line graph.",
+        "canEs": "Puedo leer una gráfica de líneas."
+       }
+      ],
+      "instruction": "Count layers for volume. Read both axes on a graph.",
+      "instructionEs": "Cuenta capas para el volumen. Lee los dos ejes de una gráfica.",
+      "ifHard": "Build one layer first, then count how many layers.",
+      "ifHardEs": "Arma una capa y cuenta cuántas capas hay."
+     }
+    ]
+   }
+  },
+  {
+   "grade": 6,
+   "label": "Grade 6",
+   "readingBand": "middle-school",
+   "doors": {
+    "reading": [
+     {
+      "id": "reading.g06.m1",
+      "title": "New Words in Context",
+      "titleEs": "Palabras nuevas en contexto",
+      "skills": [
+       {
+        "id": "reading.g06.m1.s1",
+        "can": "I can use context to work out an academic word.",
+        "canEs": "Puedo usar el contexto para entender una palabra académica."
+       },
+       {
+        "id": "reading.g06.m1.s2",
+        "can": "I can tell how a word choice changes the feeling.",
+        "canEs": "Puedo decir cómo una palabra cambia el tono."
+       },
+       {
+        "id": "reading.g06.m1.s3",
+        "can": "I can work out a figure of speech from context.",
+        "canEs": "Puedo entender una expresión figurada por el contexto."
+       }
+      ],
+      "instruction": "Use the whole passage to pin down a word.",
+      "instructionEs": "Usa todo el pasaje para precisar una palabra.",
+      "ifHard": "Swap your guess into the sentence and see if it still works.",
+      "ifHardEs": "Pon tu idea en la oración y ve si funciona."
+     },
+     {
+      "id": "reading.g06.m2",
+      "title": "Inference",
+      "titleEs": "Inferencia",
+      "skills": [
+       {
+        "id": "reading.g06.m2.s1",
+        "can": "I can draw a conclusion from clues.",
+        "canEs": "Puedo sacar una conclusión a partir de pistas."
+       },
+       {
+        "id": "reading.g06.m2.s2",
+        "can": "I can point to the evidence for my inference.",
+        "canEs": "Puedo señalar la evidencia de mi inferencia."
+       },
+       {
+        "id": "reading.g06.m2.s3",
+        "can": "I can reject a guess the text does not support.",
+        "canEs": "Puedo descartar una idea que el texto no apoya."
+       }
+      ],
+      "instruction": "Combine clues with what you know.",
+      "instructionEs": "Une las pistas con lo que sabes.",
+      "ifHard": "Name two clues before you say what they mean.",
+      "ifHardEs": "Di dos pistas antes de decir qué significan."
+     },
+     {
+      "id": "reading.g06.m3",
+      "title": "Central Idea",
+      "titleEs": "Idea central",
+      "skills": [
+       {
+        "id": "reading.g06.m3.s1",
+        "can": "I can state the central idea.",
+        "canEs": "Puedo expresar la idea central."
+       },
+       {
+        "id": "reading.g06.m3.s2",
+        "can": "I can trace how details develop it.",
+        "canEs": "Puedo seguir cómo los detalles la desarrollan."
+       },
+       {
+        "id": "reading.g06.m3.s3",
+        "can": "I can summarize without my own opinion.",
+        "canEs": "Puedo resumir sin mi opinión."
+       }
+      ],
+      "instruction": "Find the point every part builds on.",
+      "instructionEs": "Halla la idea sobre la que se construye cada parte.",
+      "ifHard": "Write one line per paragraph, then find what joins them.",
+      "ifHardEs": "Escribe una línea por párrafo y busca qué las une."
+     },
+     {
+      "id": "reading.g06.m4",
+      "title": "Fact and Claim",
+      "titleEs": "Hechos y afirmaciones",
+      "skills": [
+       {
+        "id": "reading.g06.m4.s1",
+        "can": "I can tell a fact from an opinion.",
+        "canEs": "Puedo distinguir un hecho de una opinión."
+       },
+       {
+        "id": "reading.g06.m4.s2",
+        "can": "I can find a writer's claim.",
+        "canEs": "Puedo hallar la afirmación del autor."
+       },
+       {
+        "id": "reading.g06.m4.s3",
+        "can": "I can find the reasons given for it.",
+        "canEs": "Puedo hallar las razones que la apoyan."
+       }
+      ],
+      "instruction": "Ask what can be checked and what someone argues.",
+      "instructionEs": "Pregunta qué se puede comprobar y qué se defiende.",
+      "ifHard": "Ask: could I look this up or measure it?",
+      "ifHardEs": "Pregunta: ¿podría buscarlo o medirlo?"
+     }
+    ],
+    "writing": [
+     {
+      "id": "writing.g06.m1",
+      "title": "Pronouns",
+      "titleEs": "Pronombres",
+      "skills": [
+       {
+        "id": "writing.g06.m1.s1",
+        "can": "I can choose I, me, he, him, she or her correctly.",
+        "canEs": "Puedo elegir bien I, me, he, him, she o her."
+       },
+       {
+        "id": "writing.g06.m1.s2",
+        "can": "I can make a pronoun agree with its noun.",
+        "canEs": "Puedo concordar un pronombre con su sustantivo."
+       },
+       {
+        "id": "writing.g06.m1.s3",
+        "can": "I can fix a pronoun that could mean two things.",
+        "canEs": "Puedo corregir un pronombre que puede significar dos cosas."
+       }
+      ],
+      "instruction": "Make each pronoun point clearly to one noun.",
+      "instructionEs": "Haz que cada pronombre señale claramente a un sustantivo.",
+      "ifHard": "Replace the pronoun with the noun and see if it is clear.",
+      "ifHardEs": "Cambia el pronombre por el sustantivo y ve si queda claro."
+     },
+     {
+      "id": "writing.g06.m2",
+      "title": "Sentence Variety",
+      "titleEs": "Variedad de oraciones",
+      "skills": [
+       {
+        "id": "writing.g06.m2.s1",
+        "can": "I can start sentences in different ways.",
+        "canEs": "Puedo empezar oraciones de distintas maneras."
+       },
+       {
+        "id": "writing.g06.m2.s2",
+        "can": "I can combine short sentences.",
+        "canEs": "Puedo combinar oraciones cortas."
+       },
+       {
+        "id": "writing.g06.m2.s3",
+        "can": "I can use a short sentence for effect.",
+        "canEs": "Puedo usar una oración corta para dar efecto."
+       }
+      ],
+      "instruction": "Mix short and long sentences and vary how they start.",
+      "instructionEs": "Mezcla oraciones cortas y largas y cambia cómo empiezan.",
+      "ifHard": "Count how many sentences start with the same word.",
+      "ifHardEs": "Cuenta cuántas oraciones empiezan igual."
+     },
+     {
+      "id": "writing.g06.m3",
+      "title": "Claim and Reasons",
+      "titleEs": "Afirmación y razones",
+      "skills": [
+       {
+        "id": "writing.g06.m3.s1",
+        "can": "I can write a clear claim.",
+        "canEs": "Puedo escribir una afirmación clara."
+       },
+       {
+        "id": "writing.g06.m3.s2",
+        "can": "I can give reasons that fit the claim.",
+        "canEs": "Puedo dar razones que apoyan la afirmación."
+       },
+       {
+        "id": "writing.g06.m3.s3",
+        "can": "I can back a reason with a fact or example.",
+        "canEs": "Puedo respaldar una razón con un dato o ejemplo."
+       }
+      ],
+      "instruction": "State a claim, then give reasons with support.",
+      "instructionEs": "Di una afirmación y da razones con apoyo.",
+      "ifHard": "Ask yourself \"Why should I believe that?\" and answer it.",
+      "ifHardEs": "Pregúntate \"¿Por qué creerlo?\" y respóndelo."
+     },
+     {
+      "id": "writing.g06.m4",
+      "title": "Use a Quote",
+      "titleEs": "Usar una cita",
+      "skills": [
+       {
+        "id": "writing.g06.m4.s1",
+        "can": "I can put quotation marks around exact words.",
+        "canEs": "Puedo poner comillas a las palabras exactas."
+       },
+       {
+        "id": "writing.g06.m4.s2",
+        "can": "I can introduce a quote in my own sentence.",
+        "canEs": "Puedo introducir una cita en mi oración."
+       },
+       {
+        "id": "writing.g06.m4.s3",
+        "can": "I can explain what the quote shows.",
+        "canEs": "Puedo explicar qué muestra la cita."
+       }
+      ],
+      "instruction": "Copy the words exactly, mark them and explain them.",
+      "instructionEs": "Copia las palabras exactas, márcalas y explícalas.",
+      "ifHard": "Say who said it, give the words, then say why it matters.",
+      "ifHardEs": "Di quién lo dijo, las palabras y por qué importa."
+     }
+    ],
+    "math": [
+     {
+      "id": "math.g06.m1",
+      "title": "Ratios",
+      "titleEs": "Razones",
+      "skills": [
+       {
+        "id": "math.g06.m1.s1",
+        "can": "I can write a ratio.",
+        "canEs": "Puedo escribir una razón."
+       },
+       {
+        "id": "math.g06.m1.s2",
+        "can": "I can find equal ratios.",
+        "canEs": "Puedo hallar razones iguales."
+       },
+       {
+        "id": "math.g06.m1.s3",
+        "can": "I can use a unit rate.",
+        "canEs": "Puedo usar una tasa por unidad."
+       }
+      ],
+      "instruction": "Compare two amounts and keep their order.",
+      "instructionEs": "Compara dos cantidades sin cambiar su orden.",
+      "ifHard": "Make a two-row table and add equal groups.",
+      "ifHardEs": "Haz una tabla de dos filas y suma grupos iguales."
+     },
+     {
+      "id": "math.g06.m2",
+      "title": "Percents",
+      "titleEs": "Porcentajes",
+      "skills": [
+       {
+        "id": "math.g06.m2.s1",
+        "can": "I can change between percents, decimals and fractions.",
+        "canEs": "Puedo cambiar entre porcentajes, decimales y fracciones."
+       },
+       {
+        "id": "math.g06.m2.s2",
+        "can": "I can find a percent of a number.",
+        "canEs": "Puedo hallar el porcentaje de un número."
+       },
+       {
+        "id": "math.g06.m2.s3",
+        "can": "I can find the whole from a part and a percent.",
+        "canEs": "Puedo hallar el total a partir de una parte y un porcentaje."
+       }
+      ],
+      "instruction": "Percent means out of 100.",
+      "instructionEs": "Porcentaje significa de cada 100.",
+      "ifHard": "Find 10 percent first, then build from it.",
+      "ifHardEs": "Halla primero el 10 por ciento y parte de ahí."
+     },
+     {
+      "id": "math.g06.m3",
+      "title": "Negative Numbers",
+      "titleEs": "Números negativos",
+      "skills": [
+       {
+        "id": "math.g06.m3.s1",
+        "can": "I can place negative numbers on a number line.",
+        "canEs": "Puedo ubicar números negativos en una recta."
+       },
+       {
+        "id": "math.g06.m3.s2",
+        "can": "I can compare and order them.",
+        "canEs": "Puedo compararlos y ordenarlos."
+       },
+       {
+        "id": "math.g06.m3.s3",
+        "can": "I can find the distance between two numbers.",
+        "canEs": "Puedo hallar la distancia entre dos números."
+       }
+      ],
+      "instruction": "Picture a number line or a thermometer.",
+      "instructionEs": "Imagina una recta numérica o un termómetro.",
+      "ifHard": "Draw the line and mark zero before you start.",
+      "ifHardEs": "Dibuja la recta y marca el cero antes de empezar."
+     },
+     {
+      "id": "math.g06.m4",
+      "title": "Expressions and Equations",
+      "titleEs": "Expresiones y ecuaciones",
+      "skills": [
+       {
+        "id": "math.g06.m4.s1",
+        "can": "I can write an expression from words.",
+        "canEs": "Puedo escribir una expresión a partir de palabras."
+       },
+       {
+        "id": "math.g06.m4.s2",
+        "can": "I can find the value of an expression.",
+        "canEs": "Puedo hallar el valor de una expresión."
+       },
+       {
+        "id": "math.g06.m4.s3",
+        "can": "I can solve a one-step equation.",
+        "canEs": "Puedo resolver una ecuación de un paso."
+       }
+      ],
+      "instruction": "A letter stands for a number. Keep both sides equal.",
+      "instructionEs": "Una letra representa un número. Mantén iguales los dos lados.",
+      "ifHard": "Put a number in for the letter and test it.",
+      "ifHardEs": "Pon un número en lugar de la letra y pruébalo."
+     }
+    ]
+   }
+  },
+  {
+   "grade": 7,
+   "label": "Grade 7",
+   "readingBand": "middle-school",
+   "doors": {
+    "reading": [
+     {
+      "id": "reading.g07.m1",
+      "title": "Shades of Meaning",
+      "titleEs": "Matices de significado",
+      "skills": [
+       {
+        "id": "reading.g07.m1.s1",
+        "can": "I can tell how two similar words differ.",
+        "canEs": "Puedo decir en qué difieren dos palabras parecidas."
+       },
+       {
+        "id": "reading.g07.m1.s2",
+        "can": "I can hear whether a word is positive or negative.",
+        "canEs": "Puedo notar si una palabra es positiva o negativa."
+       },
+       {
+        "id": "reading.g07.m1.s3",
+        "can": "I can choose the meaning that fits the context.",
+        "canEs": "Puedo elegir el significado que va con el contexto."
+       }
+      ],
+      "instruction": "Words that are close still feel different.",
+      "instructionEs": "Palabras parecidas se sienten distintas.",
+      "ifHard": "Try each near word in the sentence and notice the change.",
+      "ifHardEs": "Prueba cada palabra parecida y nota el cambio."
+     },
+     {
+      "id": "reading.g07.m2",
+      "title": "Text Structure",
+      "titleEs": "Estructura del texto",
+      "skills": [
+       {
+        "id": "reading.g07.m2.s1",
+        "can": "I can name the structure of a text.",
+        "canEs": "Puedo nombrar la estructura de un texto."
+       },
+       {
+        "id": "reading.g07.m2.s2",
+        "can": "I can explain why a section is included.",
+        "canEs": "Puedo explicar por qué se incluye una sección."
+       },
+       {
+        "id": "reading.g07.m2.s3",
+        "can": "I can follow how an idea builds.",
+        "canEs": "Puedo seguir cómo crece una idea."
+       }
+      ],
+      "instruction": "See how each section helps the whole.",
+      "instructionEs": "Observa cómo cada sección ayuda al conjunto.",
+      "ifHard": "Label each paragraph with its job in two words.",
+      "ifHardEs": "Pon a cada párrafo su función en dos palabras."
+     },
+     {
+      "id": "reading.g07.m3",
+      "title": "Bias",
+      "titleEs": "Sesgo",
+      "skills": [
+       {
+        "id": "reading.g07.m3.s1",
+        "can": "I can find loaded words.",
+        "canEs": "Puedo hallar palabras cargadas de opinión."
+       },
+       {
+        "id": "reading.g07.m3.s2",
+        "can": "I can tell what a writer left out.",
+        "canEs": "Puedo decir qué omitió el autor."
+       },
+       {
+        "id": "reading.g07.m3.s3",
+        "can": "I can tell what a writer wants readers to think or do.",
+        "canEs": "Puedo decir qué quiere el autor que piense o haga el lector."
+       }
+      ],
+      "instruction": "Notice what is praised, blamed or left out.",
+      "instructionEs": "Nota qué se elogia, se culpa o se omite.",
+      "ifHard": "Ask who wrote it and what they would like you to think.",
+      "ifHardEs": "Pregunta quién lo escribió y qué quiere que pienses."
+     },
+     {
+      "id": "reading.g07.m4",
+      "title": "Compare Sources",
+      "titleEs": "Comparar fuentes",
+      "skills": [
+       {
+        "id": "reading.g07.m4.s1",
+        "can": "I can find where two sources agree.",
+        "canEs": "Puedo hallar en qué coinciden dos fuentes."
+       },
+       {
+        "id": "reading.g07.m4.s2",
+        "can": "I can find where they differ.",
+        "canEs": "Puedo hallar en qué difieren."
+       },
+       {
+        "id": "reading.g07.m4.s3",
+        "can": "I can decide which source answers a question better.",
+        "canEs": "Puedo decidir qué fuente responde mejor una pregunta."
+       }
+      ],
+      "instruction": "Read two accounts and weigh how they differ.",
+      "instructionEs": "Lee dos versiones y valora en qué difieren.",
+      "ifHard": "List what both agree on first.",
+      "ifHardEs": "Anota primero en qué coinciden."
+     }
+    ],
+    "writing": [
+     {
+      "id": "writing.g07.m1",
+      "title": "Phrases and Clauses",
+      "titleEs": "Frases y cláusulas",
+      "skills": [
+       {
+        "id": "writing.g07.m1.s1",
+        "can": "I can tell a phrase from a clause.",
+        "canEs": "Puedo distinguir una frase de una cláusula."
+       },
+       {
+        "id": "writing.g07.m1.s2",
+        "can": "I can fix a fragment.",
+        "canEs": "Puedo corregir una oración incompleta."
+       },
+       {
+        "id": "writing.g07.m1.s3",
+        "can": "I can place a describing phrase next to what it describes.",
+        "canEs": "Puedo poner una frase descriptiva junto a lo que describe."
+       }
+      ],
+      "instruction": "A clause has a subject and verb; a phrase does not have both.",
+      "instructionEs": "Una cláusula tiene sujeto y verbo; una frase no tiene ambos.",
+      "ifHard": "Find the verb, then ask who does it.",
+      "ifHardEs": "Busca el verbo y pregunta quién lo hace."
+     },
+     {
+      "id": "writing.g07.m2",
+      "title": "Exact Words",
+      "titleEs": "Palabras precisas",
+      "skills": [
+       {
+        "id": "writing.g07.m2.s1",
+        "can": "I can replace vague words.",
+        "canEs": "Puedo reemplazar palabras vagas."
+       },
+       {
+        "id": "writing.g07.m2.s2",
+        "can": "I can cut a repeated idea.",
+        "canEs": "Puedo quitar una idea repetida."
+       },
+       {
+        "id": "writing.g07.m2.s3",
+        "can": "I can pick a word that fits the tone.",
+        "canEs": "Puedo elegir una palabra que va con el tono."
+       }
+      ],
+      "instruction": "Choose the word that says just what you mean.",
+      "instructionEs": "Elige la palabra que dice justo lo que quieres.",
+      "ifHard": "Ask \"What kind?\" or \"How exactly?\" about each vague word.",
+      "ifHardEs": "Pregunta \"¿Qué tipo?\" o \"¿Cómo exactamente?\" ante cada palabra vaga."
+     },
+     {
+      "id": "writing.g07.m3",
+      "title": "Organize Ideas",
+      "titleEs": "Organizar ideas",
+      "skills": [
+       {
+        "id": "writing.g07.m3.s1",
+        "can": "I can group ideas that belong together.",
+        "canEs": "Puedo agrupar ideas que van juntas."
+       },
+       {
+        "id": "writing.g07.m3.s2",
+        "can": "I can order paragraphs so they build.",
+        "canEs": "Puedo ordenar párrafos para que avancen."
+       },
+       {
+        "id": "writing.g07.m3.s3",
+        "can": "I can open each paragraph with its point.",
+        "canEs": "Puedo abrir cada párrafo con su idea."
+       }
+      ],
+      "instruction": "Group related ideas and put them in order.",
+      "instructionEs": "Agrupa las ideas relacionadas y ordénalas.",
+      "ifHard": "Write each idea on its own line, then sort the lines.",
+      "ifHardEs": "Escribe cada idea en una línea y ordénalas."
+     },
+     {
+      "id": "writing.g07.m4",
+      "title": "Explain With Evidence",
+      "titleEs": "Explicar con evidencia",
+      "skills": [
+       {
+        "id": "writing.g07.m4.s1",
+        "can": "I can pick evidence that fits.",
+        "canEs": "Puedo elegir evidencia pertinente."
+       },
+       {
+        "id": "writing.g07.m4.s2",
+        "can": "I can put it in my own words.",
+        "canEs": "Puedo decirla con mis palabras."
+       },
+       {
+        "id": "writing.g07.m4.s3",
+        "can": "I can explain how it supports my point.",
+        "canEs": "Puedo explicar cómo apoya mi idea."
+       }
+      ],
+      "instruction": "Make a point, show proof and explain the link.",
+      "instructionEs": "Plantea una idea, muestra prueba y explica la relación.",
+      "ifHard": "After your proof, start a sentence with \"This shows\".",
+      "ifHardEs": "Después de la prueba, empieza una oración con \"This shows\"."
+     }
+    ],
+    "math": [
+     {
+      "id": "math.g07.m1",
+      "title": "Proportions",
+      "titleEs": "Proporciones",
+      "skills": [
+       {
+        "id": "math.g07.m1.s1",
+        "can": "I can tell if two ratios are proportional.",
+        "canEs": "Puedo saber si dos razones son proporcionales."
+       },
+       {
+        "id": "math.g07.m1.s2",
+        "can": "I can solve for a missing value.",
+        "canEs": "Puedo hallar un valor que falta."
+       },
+       {
+        "id": "math.g07.m1.s3",
+        "can": "I can use scale on a map or plan.",
+        "canEs": "Puedo usar la escala de un mapa o plano."
+       }
+      ],
+      "instruction": "Two ratios that match make a proportion.",
+      "instructionEs": "Dos razones iguales forman una proporción.",
+      "ifHard": "Find the amount for one, then multiply.",
+      "ifHardEs": "Halla la cantidad por uno y luego multiplica."
+     },
+     {
+      "id": "math.g07.m2",
+      "title": "Percent Change",
+      "titleEs": "Cambio porcentual",
+      "skills": [
+       {
+        "id": "math.g07.m2.s1",
+        "can": "I can find a percent increase or decrease.",
+        "canEs": "Puedo hallar un aumento o una baja porcentual."
+       },
+       {
+        "id": "math.g07.m2.s2",
+        "can": "I can find a price after a discount and tax.",
+        "canEs": "Puedo hallar un precio con descuento e impuesto."
+       },
+       {
+        "id": "math.g07.m2.s3",
+        "can": "I can work out simple interest.",
+        "canEs": "Puedo calcular el interés simple."
+       }
+      ],
+      "instruction": "Compare the change with where you started.",
+      "instructionEs": "Compara el cambio con el punto de partida.",
+      "ifHard": "Write old, new and change before you divide.",
+      "ifHardEs": "Escribe antes, después y cambio antes de dividir."
+     },
+     {
+      "id": "math.g07.m3",
+      "title": "Signed Number Work",
+      "titleEs": "Operaciones con signos",
+      "skills": [
+       {
+        "id": "math.g07.m3.s1",
+        "can": "I can add and subtract signed numbers.",
+        "canEs": "Puedo sumar y restar números con signo."
+       },
+       {
+        "id": "math.g07.m3.s2",
+        "can": "I can multiply and divide signed numbers.",
+        "canEs": "Puedo multiplicar y dividir números con signo."
+       },
+       {
+        "id": "math.g07.m3.s3",
+        "can": "I can use the order of operations with signs.",
+        "canEs": "Puedo usar el orden de operaciones con signos."
+       }
+      ],
+      "instruction": "Track the sign as carefully as the number.",
+      "instructionEs": "Cuida el signo tanto como el número.",
+      "ifHard": "Decide the sign first, then do the arithmetic.",
+      "ifHardEs": "Decide primero el signo y luego calcula."
+     },
+     {
+      "id": "math.g07.m4",
+      "title": "Probability and Circles",
+      "titleEs": "Probabilidad y círculos",
+      "skills": [
+       {
+        "id": "math.g07.m4.s1",
+        "can": "I can find the chance of an event.",
+        "canEs": "Puedo hallar la probabilidad de un suceso."
+       },
+       {
+        "id": "math.g07.m4.s2",
+        "can": "I can find the circumference of a circle.",
+        "canEs": "Puedo hallar la circunferencia de un círculo."
+       },
+       {
+        "id": "math.g07.m4.s3",
+        "can": "I can find the area of a circle.",
+        "canEs": "Puedo hallar el área de un círculo."
+       }
+      ],
+      "instruction": "Count the ways it can happen. A circle's size comes from its radius.",
+      "instructionEs": "Cuenta las formas en que puede pasar. El tamaño del círculo depende del radio.",
+      "ifHard": "List every possible result. For circles, label the radius first.",
+      "ifHardEs": "Haz una lista de todos los resultados. En círculos, marca primero el radio."
+     }
+    ]
+   }
+  },
+  {
+   "grade": 8,
+   "label": "Grade 8",
+   "readingBand": "middle-school",
+   "doors": {
+    "reading": [
+     {
+      "id": "reading.g08.m1",
+      "title": "Technical Words",
+      "titleEs": "Palabras técnicas",
+      "skills": [
+       {
+        "id": "reading.g08.m1.s1",
+        "can": "I can find how a text defines a term.",
+        "canEs": "Puedo hallar cómo define un término el texto."
+       },
+       {
+        "id": "reading.g08.m1.s2",
+        "can": "I can use a comparison to understand a term.",
+        "canEs": "Puedo usar una comparación para entender un término."
+       },
+       {
+        "id": "reading.g08.m1.s3",
+        "can": "I can tell an everyday meaning from a technical one.",
+        "canEs": "Puedo distinguir el sentido común del técnico."
+       }
+      ],
+      "instruction": "Work out a subject word from how the text explains it.",
+      "instructionEs": "Entiende un término por cómo lo explica el texto.",
+      "ifHard": "Look for a definition, example or comparison nearby.",
+      "ifHardEs": "Busca una definición, ejemplo o comparación cercana."
+     },
+     {
+      "id": "reading.g08.m2",
+      "title": "Strong Evidence",
+      "titleEs": "Evidencia sólida",
+      "skills": [
+       {
+        "id": "reading.g08.m2.s1",
+        "can": "I can find evidence for a claim.",
+        "canEs": "Puedo hallar evidencia de una afirmación."
+       },
+       {
+        "id": "reading.g08.m2.s2",
+        "can": "I can tell strong evidence from weak.",
+        "canEs": "Puedo distinguir evidencia fuerte de débil."
+       },
+       {
+        "id": "reading.g08.m2.s3",
+        "can": "I can tell what more proof would be needed.",
+        "canEs": "Puedo decir qué otra prueba haría falta."
+       }
+      ],
+      "instruction": "Pick the proof that supports the point most directly.",
+      "instructionEs": "Elige la prueba que apoya la idea de forma más directa.",
+      "ifHard": "For each choice, say exactly what it proves.",
+      "ifHardEs": "En cada opción, di exactamente qué demuestra."
+     },
+     {
+      "id": "reading.g08.m3",
+      "title": "Tone",
+      "titleEs": "Tono",
+      "skills": [
+       {
+        "id": "reading.g08.m3.s1",
+        "can": "I can name the tone of a text.",
+        "canEs": "Puedo nombrar el tono de un texto."
+       },
+       {
+        "id": "reading.g08.m3.s2",
+        "can": "I can point to the words that create it.",
+        "canEs": "Puedo señalar las palabras que lo crean."
+       },
+       {
+        "id": "reading.g08.m3.s3",
+        "can": "I can notice where the tone shifts.",
+        "canEs": "Puedo notar dónde cambia el tono."
+       }
+      ],
+      "instruction": "Hear the writer's attitude in the words.",
+      "instructionEs": "Percibe la actitud del autor en sus palabras.",
+      "ifHard": "Read it aloud the way you think the writer would say it.",
+      "ifHardEs": "Léelo en voz alta como lo diría el autor."
+     },
+     {
+      "id": "reading.g08.m4",
+      "title": "Weighing Arguments",
+      "titleEs": "Valorar argumentos",
+      "skills": [
+       {
+        "id": "reading.g08.m4.s1",
+        "can": "I can separate claim, reasons and evidence.",
+        "canEs": "Puedo separar afirmación, razones y evidencia."
+       },
+       {
+        "id": "reading.g08.m4.s2",
+        "can": "I can spot a reason that does not follow.",
+        "canEs": "Puedo detectar una razón que no se sigue."
+       },
+       {
+        "id": "reading.g08.m4.s3",
+        "can": "I can find how a writer answers the other side.",
+        "canEs": "Puedo hallar cómo responde el autor a la otra postura."
+       }
+      ],
+      "instruction": "Check whether the reasons really lead to the claim.",
+      "instructionEs": "Revisa si las razones de verdad llevan a la afirmación.",
+      "ifHard": "Ask what would have to be true for this reason to work.",
+      "ifHardEs": "Pregunta qué tendría que ser cierto para que la razón valga."
+     }
+    ],
+    "writing": [
+     {
+      "id": "writing.g08.m1",
+      "title": "Active Voice",
+      "titleEs": "Voz activa",
+      "skills": [
+       {
+        "id": "writing.g08.m1.s1",
+        "can": "I can tell active from passive voice.",
+        "canEs": "Puedo distinguir la voz activa de la pasiva."
+       },
+       {
+        "id": "writing.g08.m1.s2",
+        "can": "I can change passive to active.",
+        "canEs": "Puedo cambiar de pasiva a activa."
+       },
+       {
+        "id": "writing.g08.m1.s3",
+        "can": "I can tell when passive is the better choice.",
+        "canEs": "Puedo saber cuándo conviene la voz pasiva."
+       }
+      ],
+      "instruction": "Say who does the action, then what they do.",
+      "instructionEs": "Di quién hace la acción y qué hace.",
+      "ifHard": "Find the doer and move it to the front.",
+      "ifHardEs": "Busca quién actúa y ponlo al principio."
+     },
+     {
+      "id": "writing.g08.m2",
+      "title": "Cut Extra Words",
+      "titleEs": "Quitar palabras de más",
+      "skills": [
+       {
+        "id": "writing.g08.m2.s1",
+        "can": "I can cut words that add nothing.",
+        "canEs": "Puedo quitar palabras que no aportan."
+       },
+       {
+        "id": "writing.g08.m2.s2",
+        "can": "I can shorten a long phrase.",
+        "canEs": "Puedo acortar una frase larga."
+       },
+       {
+        "id": "writing.g08.m2.s3",
+        "can": "I can remove repeats.",
+        "canEs": "Puedo eliminar repeticiones."
+       }
+      ],
+      "instruction": "Say it once, in the fewest clear words.",
+      "instructionEs": "Dilo una vez, con pocas palabras claras.",
+      "ifHard": "Cross out a word and see if the meaning changes.",
+      "ifHardEs": "Tacha una palabra y ve si cambia el sentido."
+     },
+     {
+      "id": "writing.g08.m3",
+      "title": "Answer the Other Side",
+      "titleEs": "Responder a la otra postura",
+      "skills": [
+       {
+        "id": "writing.g08.m3.s1",
+        "can": "I can state an opposing view fairly.",
+        "canEs": "Puedo exponer con justicia una opinión contraria."
+       },
+       {
+        "id": "writing.g08.m3.s2",
+        "can": "I can answer it with reasons.",
+        "canEs": "Puedo responderla con razones."
+       },
+       {
+        "id": "writing.g08.m3.s3",
+        "can": "I can link it with words like although.",
+        "canEs": "Puedo enlazarla con palabras como although."
+       }
+      ],
+      "instruction": "State the other view fairly, then answer it.",
+      "instructionEs": "Expón la otra opinión con justicia y respóndela.",
+      "ifHard": "Imagine a kind person who disagrees and write their best point.",
+      "ifHardEs": "Imagina a alguien amable que no está de acuerdo y escribe su mejor razón."
+     },
+     {
+      "id": "writing.g08.m4",
+      "title": "Multi-Paragraph Piece",
+      "titleEs": "Texto de varios párrafos",
+      "skills": [
+       {
+        "id": "writing.g08.m4.s1",
+        "can": "I can open with a clear point.",
+        "canEs": "Puedo empezar con una idea clara."
+       },
+       {
+        "id": "writing.g08.m4.s2",
+        "can": "I can give each paragraph one job.",
+        "canEs": "Puedo dar a cada párrafo una sola función."
+       },
+       {
+        "id": "writing.g08.m4.s3",
+        "can": "I can close without just repeating.",
+        "canEs": "Puedo cerrar sin solo repetir."
+       }
+      ],
+      "instruction": "Write an opening, body paragraphs and an ending.",
+      "instructionEs": "Escribe introducción, desarrollo y cierre.",
+      "ifHard": "Make a three-line plan before you write.",
+      "ifHardEs": "Haz un plan de tres líneas antes de escribir."
+     }
+    ],
+    "math": [
+     {
+      "id": "math.g08.m1",
+      "title": "Lines and Slope",
+      "titleEs": "Rectas y pendiente",
+      "skills": [
+       {
+        "id": "math.g08.m1.s1",
+        "can": "I can find the slope from two points.",
+        "canEs": "Puedo hallar la pendiente con dos puntos."
+       },
+       {
+        "id": "math.g08.m1.s2",
+        "can": "I can find where a line crosses the y axis.",
+        "canEs": "Puedo hallar dónde la recta cruza el eje y."
+       },
+       {
+        "id": "math.g08.m1.s3",
+        "can": "I can write the equation of a line.",
+        "canEs": "Puedo escribir la ecuación de una recta."
+       }
+      ],
+      "instruction": "Slope is how much y changes for each step of x.",
+      "instructionEs": "La pendiente es cuánto cambia y por cada paso de x.",
+      "ifHard": "Pick two points and count the rise and the run.",
+      "ifHardEs": "Elige dos puntos y cuenta la subida y el avance."
+     },
+     {
+      "id": "math.g08.m2",
+      "title": "Systems of Equations",
+      "titleEs": "Sistemas de ecuaciones",
+      "skills": [
+       {
+        "id": "math.g08.m2.s1",
+        "can": "I can solve a system by substitution.",
+        "canEs": "Puedo resolver un sistema por sustitución."
+       },
+       {
+        "id": "math.g08.m2.s2",
+        "can": "I can solve a system by adding or subtracting.",
+        "canEs": "Puedo resolver un sistema sumando o restando."
+       },
+       {
+        "id": "math.g08.m2.s3",
+        "can": "I can set up a system from a situation.",
+        "canEs": "Puedo plantear un sistema a partir de una situación."
+       }
+      ],
+      "instruction": "Find the pair that makes both equations true.",
+      "instructionEs": "Halla el par que cumple las dos ecuaciones.",
+      "ifHard": "Test your pair in both equations.",
+      "ifHardEs": "Prueba tu par en las dos ecuaciones."
+     },
+     {
+      "id": "math.g08.m3",
+      "title": "Exponents",
+      "titleEs": "Exponentes",
+      "skills": [
+       {
+        "id": "math.g08.m3.s1",
+        "can": "I can use the rules for multiplying and dividing powers.",
+        "canEs": "Puedo usar las reglas para multiplicar y dividir potencias."
+       },
+       {
+        "id": "math.g08.m3.s2",
+        "can": "I can work with zero and negative exponents.",
+        "canEs": "Puedo trabajar con exponentes cero y negativos."
+       },
+       {
+        "id": "math.g08.m3.s3",
+        "can": "I can use scientific notation.",
+        "canEs": "Puedo usar la notación científica."
+       }
+      ],
+      "instruction": "An exponent counts how many times a number multiplies itself.",
+      "instructionEs": "El exponente cuenta cuántas veces se multiplica un número por sí mismo.",
+      "ifHard": "Write it out the long way, then count.",
+      "ifHardEs": "Escríbelo en forma larga y cuenta."
+     },
+     {
+      "id": "math.g08.m4",
+      "title": "Pythagorean Theorem",
+      "titleEs": "Teorema de Pitágoras",
+      "skills": [
+       {
+        "id": "math.g08.m4.s1",
+        "can": "I can find the long side of a right triangle.",
+        "canEs": "Puedo hallar la hipotenusa."
+       },
+       {
+        "id": "math.g08.m4.s2",
+        "can": "I can find a missing shorter side.",
+        "canEs": "Puedo hallar un cateto que falta."
+       },
+       {
+        "id": "math.g08.m4.s3",
+        "can": "I can use it to find a real distance.",
+        "canEs": "Puedo usarlo para hallar una distancia real."
+       }
+      ],
+      "instruction": "In a right triangle, the squares of the two legs add to the square of the long side.",
+      "instructionEs": "En un triángulo rectángulo, los cuadrados de los catetos suman el cuadrado de la hipotenusa.",
+      "ifHard": "Find the side across from the right angle first.",
+      "ifHardEs": "Busca primero el lado opuesto al ángulo recto."
+     }
+    ]
+   }
+  },
+  {
+   "grade": 9,
+   "label": "Grade 9",
+   "readingBand": "high-school",
+   "doors": {
+    "reading": [
+     {
+      "id": "reading.g09.m1",
+      "title": "Academic Words",
+      "titleEs": "Vocabulario académico",
+      "skills": [
+       {
+        "id": "reading.g09.m1.s1",
+        "can": "I can work out an academic word from context.",
+        "canEs": "Puedo entender una palabra académica por el contexto."
+       },
+       {
+        "id": "reading.g09.m1.s2",
+        "can": "I can tell how a word's form changes its job.",
+        "canEs": "Puedo decir cómo la forma de una palabra cambia su función."
+       },
+       {
+        "id": "reading.g09.m1.s3",
+        "can": "I can choose the sense that fits the field.",
+        "canEs": "Puedo elegir el sentido propio del campo."
+       }
+      ],
+      "instruction": "Learn the words that run across school and work.",
+      "instructionEs": "Aprende las palabras comunes en estudios y trabajo.",
+      "ifHard": "Put the word into a sentence about something you do.",
+      "ifHardEs": "Usa la palabra en una oración sobre algo que haces."
+     },
+     {
+      "id": "reading.g09.m2",
+      "title": "Theme Over Time",
+      "titleEs": "El desarrollo del tema",
+      "skills": [
+       {
+        "id": "reading.g09.m2.s1",
+        "can": "I can state a theme.",
+        "canEs": "Puedo expresar un tema."
+       },
+       {
+        "id": "reading.g09.m2.s2",
+        "can": "I can trace how it develops.",
+        "canEs": "Puedo seguir cómo se desarrolla."
+       },
+       {
+        "id": "reading.g09.m2.s3",
+        "can": "I can tell how a detail or ending adds to it.",
+        "canEs": "Puedo decir cómo un detalle o el final lo enriquece."
+       }
+      ],
+      "instruction": "Follow how an idea changes from start to end.",
+      "instructionEs": "Sigue cómo cambia una idea de principio a fin.",
+      "ifHard": "Compare what someone believes at the start and at the end.",
+      "ifHardEs": "Compara lo que alguien cree al principio y al final."
+     },
+     {
+      "id": "reading.g09.m3",
+      "title": "Author's Purpose",
+      "titleEs": "Propósito del autor",
+      "skills": [
+       {
+        "id": "reading.g09.m3.s1",
+        "can": "I can tell why a text was written.",
+        "canEs": "Puedo decir por qué se escribió un texto."
+       },
+       {
+        "id": "reading.g09.m3.s2",
+        "can": "I can name the likely reader.",
+        "canEs": "Puedo identificar al lector probable."
+       },
+       {
+        "id": "reading.g09.m3.s3",
+        "can": "I can explain how a choice serves the purpose.",
+        "canEs": "Puedo explicar cómo una decisión sirve al propósito."
+       }
+      ],
+      "instruction": "Ask why this was written and for whom.",
+      "instructionEs": "Pregunta para qué y para quién se escribió.",
+      "ifHard": "Say what a reader should know or do after reading.",
+      "ifHardEs": "Di qué debe saber o hacer el lector al terminar."
+     },
+     {
+      "id": "reading.g09.m4",
+      "title": "Work and Civic Texts",
+      "titleEs": "Textos de trabajo y cívicos",
+      "skills": [
+       {
+        "id": "reading.g09.m4.s1",
+        "can": "I can find a condition or exception.",
+        "canEs": "Puedo hallar una condición o excepción."
+       },
+       {
+        "id": "reading.g09.m4.s2",
+        "can": "I can follow a procedure with choices.",
+        "canEs": "Puedo seguir un procedimiento con opciones."
+       },
+       {
+        "id": "reading.g09.m4.s3",
+        "can": "I can apply a rule to a case.",
+        "canEs": "Puedo aplicar una regla a un caso."
+       }
+      ],
+      "instruction": "Read notices, policies and forms for what you must do.",
+      "instructionEs": "Lee avisos, normas y formularios para saber qué hacer.",
+      "ifHard": "Underline every date, limit and \"unless\".",
+      "ifHardEs": "Subraya cada fecha, límite y \"unless\"."
+     }
+    ],
+    "writing": [
+     {
+      "id": "writing.g09.m1",
+      "title": "Punctuation for Meaning",
+      "titleEs": "Puntuación con sentido",
+      "skills": [
+       {
+        "id": "writing.g09.m1.s1",
+        "can": "I can use commas after openers and around extras.",
+        "canEs": "Puedo usar comas tras las frases iniciales y en incisos."
+       },
+       {
+        "id": "writing.g09.m1.s2",
+        "can": "I can use a semicolon to join related sentences.",
+        "canEs": "Puedo usar punto y coma para unir oraciones relacionadas."
+       },
+       {
+        "id": "writing.g09.m1.s3",
+        "can": "I can use a colon to introduce a list or point.",
+        "canEs": "Puedo usar dos puntos para introducir una lista o idea."
+       }
+      ],
+      "instruction": "Use commas, colons and semicolons to make meaning clear.",
+      "instructionEs": "Usa comas, dos puntos y punto y coma para aclarar el sentido.",
+      "ifHard": "Read it aloud and notice where the meaning needs a break.",
+      "ifHardEs": "Léelo en voz alta y nota dónde hace falta una pausa."
+     },
+     {
+      "id": "writing.g09.m2",
+      "title": "Thesis",
+      "titleEs": "Tesis",
+      "skills": [
+       {
+        "id": "writing.g09.m2.s1",
+        "can": "I can tell a thesis from a topic.",
+        "canEs": "Puedo distinguir una tesis de un tema."
+       },
+       {
+        "id": "writing.g09.m2.s2",
+        "can": "I can write a focused thesis.",
+        "canEs": "Puedo escribir una tesis concreta."
+       },
+       {
+        "id": "writing.g09.m2.s3",
+        "can": "I can keep every paragraph tied to it.",
+        "canEs": "Puedo mantener cada párrafo ligado a ella."
+       }
+      ],
+      "instruction": "State one arguable point that guides the piece.",
+      "instructionEs": "Plantea una idea discutible que guíe el texto.",
+      "ifHard": "Ask whether someone could reasonably disagree.",
+      "ifHardEs": "Pregunta si alguien podría estar en desacuerdo con razón."
+     },
+     {
+      "id": "writing.g09.m3",
+      "title": "Evidence and Reasoning",
+      "titleEs": "Evidencia y razonamiento",
+      "skills": [
+       {
+        "id": "writing.g09.m3.s1",
+        "can": "I can choose relevant evidence.",
+        "canEs": "Puedo elegir evidencia pertinente."
+       },
+       {
+        "id": "writing.g09.m3.s2",
+        "can": "I can quote or paraphrase it accurately.",
+        "canEs": "Puedo citarla o parafrasearla con exactitud."
+       },
+       {
+        "id": "writing.g09.m3.s3",
+        "can": "I can explain the reasoning that links it.",
+        "canEs": "Puedo explicar el razonamiento que la une."
+       }
+      ],
+      "instruction": "Show the proof, then explain why it proves the point.",
+      "instructionEs": "Muestra la prueba y explica por qué demuestra la idea.",
+      "ifHard": "Finish: this matters because.",
+      "ifHardEs": "Completa: esto importa porque."
+     },
+     {
+      "id": "writing.g09.m4",
+      "title": "Work Email",
+      "titleEs": "Correo de trabajo",
+      "skills": [
+       {
+        "id": "writing.g09.m4.s1",
+        "can": "I can write a clear subject line.",
+        "canEs": "Puedo escribir un asunto claro."
+       },
+       {
+        "id": "writing.g09.m4.s2",
+        "can": "I can put the request early.",
+        "canEs": "Puedo poner la petición al principio."
+       },
+       {
+        "id": "writing.g09.m4.s3",
+        "can": "I can keep a polite, direct tone.",
+        "canEs": "Puedo mantener un tono cortés y directo."
+       }
+      ],
+      "instruction": "Say what you need, by when, politely and briefly.",
+      "instructionEs": "Di qué necesitas y para cuándo, con cortesía y brevedad.",
+      "ifHard": "Write the request first, then add only needed background.",
+      "ifHardEs": "Escribe primero la petición y agrega solo lo necesario."
+     }
+    ],
+    "math": [
+     {
+      "id": "math.g09.m1",
+      "title": "Linear Equations",
+      "titleEs": "Ecuaciones lineales",
+      "skills": [
+       {
+        "id": "math.g09.m1.s1",
+        "can": "I can solve equations with the letter on both sides.",
+        "canEs": "Puedo resolver ecuaciones con la incógnita en ambos lados."
+       },
+       {
+        "id": "math.g09.m1.s2",
+        "can": "I can solve and graph an inequality.",
+        "canEs": "Puedo resolver y graficar una desigualdad."
+       },
+       {
+        "id": "math.g09.m1.s3",
+        "can": "I can rearrange a formula.",
+        "canEs": "Puedo despejar una fórmula."
+       }
+      ],
+      "instruction": "Do the same thing to both sides until the letter is alone.",
+      "instructionEs": "Haz lo mismo en ambos lados hasta despejar la letra.",
+      "ifHard": "Put your answer back in and check both sides.",
+      "ifHardEs": "Sustituye tu respuesta y comprueba los dos lados."
+     },
+     {
+      "id": "math.g09.m2",
+      "title": "Functions",
+      "titleEs": "Funciones",
+      "skills": [
+       {
+        "id": "math.g09.m2.s1",
+        "can": "I can find the value of a function.",
+        "canEs": "Puedo hallar el valor de una función."
+       },
+       {
+        "id": "math.g09.m2.s2",
+        "can": "I can tell whether a relation is a function.",
+        "canEs": "Puedo saber si una relación es función."
+       },
+       {
+        "id": "math.g09.m2.s3",
+        "can": "I can find the rate of change from a table.",
+        "canEs": "Puedo hallar la razón de cambio en una tabla."
+       }
+      ],
+      "instruction": "Each input gives exactly one output.",
+      "instructionEs": "Cada entrada da exactamente una salida.",
+      "ifHard": "Make a table of inputs and outputs.",
+      "ifHardEs": "Haz una tabla de entradas y salidas."
+     },
+     {
+      "id": "math.g09.m3",
+      "title": "Quadratics",
+      "titleEs": "Cuadráticas",
+      "skills": [
+       {
+        "id": "math.g09.m3.s1",
+        "can": "I can factor a quadratic.",
+        "canEs": "Puedo factorizar una cuadrática."
+       },
+       {
+        "id": "math.g09.m3.s2",
+        "can": "I can solve a quadratic equation.",
+        "canEs": "Puedo resolver una ecuación cuadrática."
+       },
+       {
+        "id": "math.g09.m3.s3",
+        "can": "I can find the turning point of its graph.",
+        "canEs": "Puedo hallar el vértice de su gráfica."
+       }
+      ],
+      "instruction": "Look for the two values that make it zero.",
+      "instructionEs": "Busca los dos valores que la hacen cero.",
+      "ifHard": "Multiply your factors back out to check.",
+      "ifHardEs": "Multiplica tus factores para comprobar."
+     },
+     {
+      "id": "math.g09.m4",
+      "title": "Data and Trends",
+      "titleEs": "Datos y tendencias",
+      "skills": [
+       {
+        "id": "math.g09.m4.s1",
+        "can": "I can find mean, median and range.",
+        "canEs": "Puedo hallar la media, la mediana y el rango."
+       },
+       {
+        "id": "math.g09.m4.s2",
+        "can": "I can read a scatter plot.",
+        "canEs": "Puedo leer un diagrama de dispersión."
+       },
+       {
+        "id": "math.g09.m4.s3",
+        "can": "I can use a trend line to estimate.",
+        "canEs": "Puedo usar una línea de tendencia para estimar."
+       }
+      ],
+      "instruction": "Look at the middle, the spread and the direction.",
+      "instructionEs": "Observa el centro, la dispersión y la dirección.",
+      "ifHard": "Put the numbers in order first.",
+      "ifHardEs": "Ordena primero los números."
+     }
+    ]
+   }
+  },
+  {
+   "grade": 10,
+   "label": "Grade 10",
+   "readingBand": "high-school",
+   "doors": {
+    "reading": [
+     {
+      "id": "reading.g10.m1",
+      "title": "Figurative Language",
+      "titleEs": "Lenguaje figurado",
+      "skills": [
+       {
+        "id": "reading.g10.m1.s1",
+        "can": "I can explain a metaphor or simile.",
+        "canEs": "Puedo explicar una metáfora o un símil."
+       },
+       {
+        "id": "reading.g10.m1.s2",
+        "can": "I can tell what a figure adds to the tone.",
+        "canEs": "Puedo decir qué aporta una figura al tono."
+       },
+       {
+        "id": "reading.g10.m1.s3",
+        "can": "I can tell irony or understatement from literal speech.",
+        "canEs": "Puedo distinguir la ironía de lo literal."
+       }
+      ],
+      "instruction": "Ask what is really being said.",
+      "instructionEs": "Pregunta qué se está diciendo en realidad.",
+      "ifHard": "Name what two things are being compared and how they match.",
+      "ifHardEs": "Nombra las dos cosas comparadas y en qué se parecen."
+     },
+     {
+      "id": "reading.g10.m2",
+      "title": "Complex Characters",
+      "titleEs": "Personajes complejos",
+      "skills": [
+       {
+        "id": "reading.g10.m2.s1",
+        "can": "I can find a character's conflicting motives.",
+        "canEs": "Puedo hallar motivos opuestos de un personaje."
+       },
+       {
+        "id": "reading.g10.m2.s2",
+        "can": "I can tell how a character changes and why.",
+        "canEs": "Puedo decir cómo cambia un personaje y por qué."
+       },
+       {
+        "id": "reading.g10.m2.s3",
+        "can": "I can explain how dialogue reveals a relationship.",
+        "canEs": "Puedo explicar cómo el diálogo revela una relación."
+       }
+      ],
+      "instruction": "Notice when a person wants two things at once.",
+      "instructionEs": "Nota cuándo una persona quiere dos cosas a la vez.",
+      "ifHard": "List what they say and what they do, side by side.",
+      "ifHardEs": "Anota lo que dice y lo que hace, lado a lado."
+     },
+     {
+      "id": "reading.g10.m3",
+      "title": "Rhetoric",
+      "titleEs": "Retórica",
+      "skills": [
+       {
+        "id": "reading.g10.m3.s1",
+        "can": "I can find appeals to logic, feeling and trust.",
+        "canEs": "Puedo hallar apelaciones a la lógica, la emoción y la confianza."
+       },
+       {
+        "id": "reading.g10.m3.s2",
+        "can": "I can explain the effect of repetition or a question.",
+        "canEs": "Puedo explicar el efecto de repetir o preguntar."
+       },
+       {
+        "id": "reading.g10.m3.s3",
+        "can": "I can judge whether a move helps the argument.",
+        "canEs": "Puedo valorar si un recurso ayuda al argumento."
+       }
+      ],
+      "instruction": "Notice how a writer works to persuade.",
+      "instructionEs": "Nota cómo trata de convencer el autor.",
+      "ifHard": "Ask whether each move appeals to facts, feelings or trust.",
+      "ifHardEs": "Pregunta si cada recurso apela a datos, emociones o confianza."
+     },
+     {
+      "id": "reading.g10.m4",
+      "title": "Linking Sources",
+      "titleEs": "Relacionar fuentes",
+      "skills": [
+       {
+        "id": "reading.g10.m4.s1",
+        "can": "I can connect ideas across two texts.",
+        "canEs": "Puedo conectar ideas de dos textos."
+       },
+       {
+        "id": "reading.g10.m4.s2",
+        "can": "I can tell how two writers' emphasis differs.",
+        "canEs": "Puedo decir en qué difiere el énfasis de dos autores."
+       },
+       {
+        "id": "reading.g10.m4.s3",
+        "can": "I can draw a conclusion that needs both.",
+        "canEs": "Puedo sacar una conclusión que requiere ambos."
+       }
+      ],
+      "instruction": "See how one text supports, limits or challenges another.",
+      "instructionEs": "Observa cómo un texto apoya, limita o cuestiona a otro.",
+      "ifHard": "Write one sentence: Text B adds, limits or disputes.",
+      "ifHardEs": "Escribe una oración: el texto B añade, limita o discute."
+     }
+    ],
+    "writing": [
+     {
+      "id": "writing.g10.m1",
+      "title": "Parallel Sentences",
+      "titleEs": "Paralelismo",
+      "skills": [
+       {
+        "id": "writing.g10.m1.s1",
+        "can": "I can spot items that do not match.",
+        "canEs": "Puedo detectar elementos que no concuerdan."
+       },
+       {
+        "id": "writing.g10.m1.s2",
+        "can": "I can make a list parallel.",
+        "canEs": "Puedo hacer paralela una lista."
+       },
+       {
+        "id": "writing.g10.m1.s3",
+        "can": "I can use parallel form with pairs like both and.",
+        "canEs": "Puedo usar paralelismo con pares como both y and."
+       }
+      ],
+      "instruction": "Give items in a list the same shape.",
+      "instructionEs": "Da la misma forma a los elementos de una lista.",
+      "ifHard": "Read each item with the opening words and listen.",
+      "ifHardEs": "Lee cada elemento con las palabras iniciales y escucha."
+     },
+     {
+      "id": "writing.g10.m2",
+      "title": "Counterclaims",
+      "titleEs": "Contraargumentos",
+      "skills": [
+       {
+        "id": "writing.g10.m2.s1",
+        "can": "I can state a strong counterclaim.",
+        "canEs": "Puedo exponer un contraargumento fuerte."
+       },
+       {
+        "id": "writing.g10.m2.s2",
+        "can": "I can concede what is true in it.",
+        "canEs": "Puedo reconocer lo que tiene de cierto."
+       },
+       {
+        "id": "writing.g10.m2.s3",
+        "can": "I can rebut it with evidence.",
+        "canEs": "Puedo refutarlo con evidencia."
+       }
+      ],
+      "instruction": "Give the best opposing point and answer it.",
+      "instructionEs": "Presenta la mejor objeción y respóndela.",
+      "ifHard": "Ask what a fair critic would say first.",
+      "ifHardEs": "Pregunta qué diría primero un crítico justo."
+     },
+     {
+      "id": "writing.g10.m3",
+      "title": "Analyze a Text",
+      "titleEs": "Analizar un texto",
+      "skills": [
+       {
+        "id": "writing.g10.m3.s1",
+        "can": "I can make a claim about how a text works.",
+        "canEs": "Puedo afirmar algo sobre cómo funciona un texto."
+       },
+       {
+        "id": "writing.g10.m3.s2",
+        "can": "I can quote short, exact proof.",
+        "canEs": "Puedo citar pruebas cortas y exactas."
+       },
+       {
+        "id": "writing.g10.m3.s3",
+        "can": "I can explain the effect on a reader.",
+        "canEs": "Puedo explicar el efecto en el lector."
+       }
+      ],
+      "instruction": "Say how the writer does it, not just what it says.",
+      "instructionEs": "Di cómo lo hace el autor, no solo qué dice.",
+      "ifHard": "Pick one choice the writer made and name its effect.",
+      "ifHardEs": "Elige una decisión del autor y di su efecto."
+     },
+     {
+      "id": "writing.g10.m4",
+      "title": "Clear Instructions",
+      "titleEs": "Instrucciones claras",
+      "skills": [
+       {
+        "id": "writing.g10.m4.s1",
+        "can": "I can list what is needed first.",
+        "canEs": "Puedo anotar primero lo necesario."
+       },
+       {
+        "id": "writing.g10.m4.s2",
+        "can": "I can give one action per step.",
+        "canEs": "Puedo dar una acción por paso."
+       },
+       {
+        "id": "writing.g10.m4.s3",
+        "can": "I can place warnings before the step.",
+        "canEs": "Puedo poner las advertencias antes del paso."
+       }
+      ],
+      "instruction": "Number the steps and warn before the risky one.",
+      "instructionEs": "Numera los pasos y avisa antes del paso delicado.",
+      "ifHard": "Have someone follow only what you wrote.",
+      "ifHardEs": "Pide a alguien que siga solo lo que escribiste."
+     }
+    ],
+    "math": [
+     {
+      "id": "math.g10.m1",
+      "title": "Proof and Angles",
+      "titleEs": "Demostración y ángulos",
+      "skills": [
+       {
+        "id": "math.g10.m1.s1",
+        "can": "I can find angles made by parallel lines.",
+        "canEs": "Puedo hallar ángulos formados por rectas paralelas."
+       },
+       {
+        "id": "math.g10.m1.s2",
+        "can": "I can use the angle sum of a triangle.",
+        "canEs": "Puedo usar la suma de ángulos de un triángulo."
+       },
+       {
+        "id": "math.g10.m1.s3",
+        "can": "I can choose the reason that justifies a step.",
+        "canEs": "Puedo elegir la razón que justifica un paso."
+       }
+      ],
+      "instruction": "Give a reason for every step.",
+      "instructionEs": "Da una razón para cada paso.",
+      "ifHard": "Mark equal angles on the drawing before you start.",
+      "ifHardEs": "Marca los ángulos iguales en el dibujo antes de empezar."
+     },
+     {
+      "id": "math.g10.m2",
+      "title": "Similar Shapes",
+      "titleEs": "Figuras semejantes",
+      "skills": [
+       {
+        "id": "math.g10.m2.s1",
+        "can": "I can find the scale factor.",
+        "canEs": "Puedo hallar el factor de escala."
+       },
+       {
+        "id": "math.g10.m2.s2",
+        "can": "I can find a missing side.",
+        "canEs": "Puedo hallar un lado que falta."
+       },
+       {
+        "id": "math.g10.m2.s3",
+        "can": "I can tell how area changes with scale.",
+        "canEs": "Puedo decir cómo cambia el área con la escala."
+       }
+      ],
+      "instruction": "Same shape, sides in one ratio.",
+      "instructionEs": "Misma forma, lados en una misma razón.",
+      "ifHard": "Redraw both shapes facing the same way.",
+      "ifHardEs": "Vuelve a dibujar las figuras en la misma posición."
+     },
+     {
+      "id": "math.g10.m3",
+      "title": "Right Triangle Trig",
+      "titleEs": "Trigonometría del triángulo rectángulo",
+      "skills": [
+       {
+        "id": "math.g10.m3.s1",
+        "can": "I can write sine, cosine and tangent as ratios.",
+        "canEs": "Puedo escribir seno, coseno y tangente como razones."
+       },
+       {
+        "id": "math.g10.m3.s2",
+        "can": "I can find a missing side.",
+        "canEs": "Puedo hallar un lado que falta."
+       },
+       {
+        "id": "math.g10.m3.s3",
+        "can": "I can find a missing angle.",
+        "canEs": "Puedo hallar un ángulo que falta."
+       }
+      ],
+      "instruction": "Name the sides from the angle you are using.",
+      "instructionEs": "Nombra los lados según el ángulo que usas.",
+      "ifHard": "Label opposite, adjacent and long side first.",
+      "ifHardEs": "Marca primero opuesto, adyacente e hipotenusa."
+     },
+     {
+      "id": "math.g10.m4",
+      "title": "Circles and Volume",
+      "titleEs": "Círculos y volumen",
+      "skills": [
+       {
+        "id": "math.g10.m4.s1",
+        "can": "I can find arc length and sector area.",
+        "canEs": "Puedo hallar la longitud de arco y el área de un sector."
+       },
+       {
+        "id": "math.g10.m4.s2",
+        "can": "I can find the volume of a cylinder.",
+        "canEs": "Puedo hallar el volumen de un cilindro."
+       },
+       {
+        "id": "math.g10.m4.s3",
+        "can": "I can find the volume of a cone or sphere.",
+        "canEs": "Puedo hallar el volumen de un cono o una esfera."
+       }
+      ],
+      "instruction": "Start from the radius.",
+      "instructionEs": "Parte del radio.",
+      "ifHard": "Write the formula and label each letter.",
+      "ifHardEs": "Escribe la fórmula y nombra cada letra."
+     }
+    ]
+   }
+  },
+  {
+   "grade": 11,
+   "label": "Grade 11",
+   "readingBand": "high-school",
+   "doors": {
+    "reading": [
+     {
+      "id": "reading.g11.m1",
+      "title": "Precise Words",
+      "titleEs": "Palabras exactas",
+      "skills": [
+       {
+        "id": "reading.g11.m1.s1",
+        "can": "I can explain the force of a precise word.",
+        "canEs": "Puedo explicar la fuerza de una palabra precisa."
+       },
+       {
+        "id": "reading.g11.m1.s2",
+        "can": "I can follow how a key term is refined.",
+        "canEs": "Puedo seguir cómo se precisa un término clave."
+       },
+       {
+        "id": "reading.g11.m1.s3",
+        "can": "I can work out a hard word from a whole paragraph.",
+        "canEs": "Puedo deducir una palabra difícil con todo el párrafo."
+       }
+      ],
+      "instruction": "Notice why this word and not a near one.",
+      "instructionEs": "Nota por qué esta palabra y no otra parecida.",
+      "ifHard": "Swap in a near word and say what is lost.",
+      "ifHardEs": "Cambia la palabra y di qué se pierde."
+     },
+     {
+      "id": "reading.g11.m2",
+      "title": "Foundational Texts",
+      "titleEs": "Textos fundacionales",
+      "skills": [
+       {
+        "id": "reading.g11.m2.s1",
+        "can": "I can restate formal older language plainly.",
+        "canEs": "Puedo decir con sencillez un lenguaje antiguo y formal."
+       },
+       {
+        "id": "reading.g11.m2.s2",
+        "can": "I can find the principle a passage defends.",
+        "canEs": "Puedo hallar el principio que defiende un pasaje."
+       },
+       {
+        "id": "reading.g11.m2.s3",
+        "can": "I can connect it to its purpose.",
+        "canEs": "Puedo relacionarlo con su propósito."
+       }
+      ],
+      "instruction": "Read older public writing for its claim and its time.",
+      "instructionEs": "Lee escritos públicos antiguos según su idea y su época.",
+      "ifHard": "Restate each long sentence in two short ones.",
+      "ifHardEs": "Reescribe cada oración larga en dos cortas."
+     },
+     {
+      "id": "reading.g11.m3",
+      "title": "Reasoning",
+      "titleEs": "Razonamiento",
+      "skills": [
+       {
+        "id": "reading.g11.m3.s1",
+        "can": "I can find an unstated assumption.",
+        "canEs": "Puedo hallar una suposición no dicha."
+       },
+       {
+        "id": "reading.g11.m3.s2",
+        "can": "I can spot a gap or a leap.",
+        "canEs": "Puedo detectar un vacío o un salto."
+       },
+       {
+        "id": "reading.g11.m3.s3",
+        "can": "I can tell what would weaken the argument.",
+        "canEs": "Puedo decir qué debilitaría el argumento."
+       }
+      ],
+      "instruction": "Lay out the steps of an argument.",
+      "instructionEs": "Ordena los pasos de un argumento.",
+      "ifHard": "Write each step as \"if this, then that\".",
+      "ifHardEs": "Escribe cada paso como \"si esto, entonces aquello\"."
+     },
+     {
+      "id": "reading.g11.m4",
+      "title": "Conflicting Accounts",
+      "titleEs": "Versiones opuestas",
+      "skills": [
+       {
+        "id": "reading.g11.m4.s1",
+        "can": "I can find the exact point of conflict.",
+        "canEs": "Puedo hallar el punto exacto del desacuerdo."
+       },
+       {
+        "id": "reading.g11.m4.s2",
+        "can": "I can explain a likely reason for it.",
+        "canEs": "Puedo explicar una causa probable."
+       },
+       {
+        "id": "reading.g11.m4.s3",
+        "can": "I can say what can and cannot be concluded.",
+        "canEs": "Puedo decir qué se puede concluir y qué no."
+       }
+      ],
+      "instruction": "Find why two accounts differ.",
+      "instructionEs": "Halla por qué difieren dos versiones.",
+      "ifHard": "Note who saw what, and when each wrote.",
+      "ifHardEs": "Anota quién vio qué y cuándo escribió."
+     }
+    ],
+    "writing": [
+     {
+      "id": "writing.g11.m1",
+      "title": "Style and Tone",
+      "titleEs": "Estilo y tono",
+      "skills": [
+       {
+        "id": "writing.g11.m1.s1",
+        "can": "I can tell formal from casual.",
+        "canEs": "Puedo distinguir lo formal de lo informal."
+       },
+       {
+        "id": "writing.g11.m1.s2",
+        "can": "I can keep one tone throughout.",
+        "canEs": "Puedo mantener un mismo tono."
+       },
+       {
+        "id": "writing.g11.m1.s3",
+        "can": "I can revise for a different reader.",
+        "canEs": "Puedo revisar para otro lector."
+       }
+      ],
+      "instruction": "Match the voice to the reader and the job.",
+      "instructionEs": "Ajusta la voz al lector y a la tarea.",
+      "ifHard": "Picture the reader and say it to them aloud.",
+      "ifHardEs": "Imagina al lector y díselo en voz alta."
+     },
+     {
+      "id": "writing.g11.m2",
+      "title": "Use Several Sources",
+      "titleEs": "Usar varias fuentes",
+      "skills": [
+       {
+        "id": "writing.g11.m2.s1",
+        "can": "I can combine points from two or more sources.",
+        "canEs": "Puedo combinar ideas de dos o más fuentes."
+       },
+       {
+        "id": "writing.g11.m2.s2",
+        "can": "I can say which source each point came from.",
+        "canEs": "Puedo indicar de qué fuente viene cada idea."
+       },
+       {
+        "id": "writing.g11.m2.s3",
+        "can": "I can handle sources that disagree.",
+        "canEs": "Puedo manejar fuentes que discrepan."
+       }
+      ],
+      "instruction": "Organize by idea, not by source.",
+      "instructionEs": "Organiza por ideas, no por fuentes.",
+      "ifHard": "Make a grid with ideas down the side and sources across.",
+      "ifHardEs": "Haz una tabla con ideas y fuentes."
+     },
+     {
+      "id": "writing.g11.m3",
+      "title": "Argument Essay",
+      "titleEs": "Ensayo argumentativo",
+      "skills": [
+       {
+        "id": "writing.g11.m3.s1",
+        "can": "I can build an argument in a logical order.",
+        "canEs": "Puedo construir un argumento en orden lógico."
+       },
+       {
+        "id": "writing.g11.m3.s2",
+        "can": "I can answer a counterclaim.",
+        "canEs": "Puedo responder un contraargumento."
+       },
+       {
+        "id": "writing.g11.m3.s3",
+        "can": "I can end by saying why it matters.",
+        "canEs": "Puedo cerrar diciendo por qué importa."
+       }
+      ],
+      "instruction": "Thesis, reasons, evidence, the other side, ending.",
+      "instructionEs": "Tesis, razones, evidencia, la otra postura y cierre.",
+      "ifHard": "Outline one line per paragraph first.",
+      "ifHardEs": "Haz primero un esquema de una línea por párrafo."
+     },
+     {
+      "id": "writing.g11.m4",
+      "title": "Resume and Cover Letter",
+      "titleEs": "Currículum y carta de presentación",
+      "skills": [
+       {
+        "id": "writing.g11.m4.s1",
+        "can": "I can write resume lines with action verbs.",
+        "canEs": "Puedo escribir líneas de currículum con verbos de acción."
+       },
+       {
+        "id": "writing.g11.m4.s2",
+        "can": "I can match my letter to a job posting.",
+        "canEs": "Puedo ajustar mi carta a una oferta."
+       },
+       {
+        "id": "writing.g11.m4.s3",
+        "can": "I can keep every claim true.",
+        "canEs": "Puedo mantener verdadera cada afirmación."
+       }
+      ],
+      "instruction": "Show what you did and how it fits the job.",
+      "instructionEs": "Muestra lo que hiciste y cómo se ajusta al puesto.",
+      "ifHard": "Start each line with an action verb and add a number if you truly have one.",
+      "ifHardEs": "Empieza cada línea con un verbo de acción y añade un número solo si es real."
+     }
+    ],
+    "math": [
+     {
+      "id": "math.g11.m1",
+      "title": "Polynomials",
+      "titleEs": "Polinomios",
+      "skills": [
+       {
+        "id": "math.g11.m1.s1",
+        "can": "I can add, subtract and multiply polynomials.",
+        "canEs": "Puedo sumar, restar y multiplicar polinomios."
+       },
+       {
+        "id": "math.g11.m1.s2",
+        "can": "I can factor polynomials.",
+        "canEs": "Puedo factorizar polinomios."
+       },
+       {
+        "id": "math.g11.m1.s3",
+        "can": "I can find the zeros from factors.",
+        "canEs": "Puedo hallar los ceros a partir de los factores."
+       }
+      ],
+      "instruction": "Combine like terms and multiply every pair.",
+      "instructionEs": "Reduce términos semejantes y multiplica cada par.",
+      "ifHard": "Use a box grid for multiplying.",
+      "ifHardEs": "Usa una cuadrícula para multiplicar."
+     },
+     {
+      "id": "math.g11.m2",
+      "title": "Exponentials and Logs",
+      "titleEs": "Exponenciales y logaritmos",
+      "skills": [
+       {
+        "id": "math.g11.m2.s1",
+        "can": "I can model growth and decay.",
+        "canEs": "Puedo modelar crecimiento y decaimiento."
+       },
+       {
+        "id": "math.g11.m2.s2",
+        "can": "I can find a logarithm.",
+        "canEs": "Puedo hallar un logaritmo."
+       },
+       {
+        "id": "math.g11.m2.s3",
+        "can": "I can solve an exponential equation.",
+        "canEs": "Puedo resolver una ecuación exponencial."
+       }
+      ],
+      "instruction": "A logarithm asks which exponent.",
+      "instructionEs": "El logaritmo pregunta cuál es el exponente.",
+      "ifHard": "Rewrite the log as a power.",
+      "ifHardEs": "Reescribe el logaritmo como potencia."
+     },
+     {
+      "id": "math.g11.m3",
+      "title": "Rational Expressions",
+      "titleEs": "Expresiones racionales",
+      "skills": [
+       {
+        "id": "math.g11.m3.s1",
+        "can": "I can simplify a rational expression.",
+        "canEs": "Puedo simplificar una expresión racional."
+       },
+       {
+        "id": "math.g11.m3.s2",
+        "can": "I can add and multiply rational expressions.",
+        "canEs": "Puedo sumar y multiplicar expresiones racionales."
+       },
+       {
+        "id": "math.g11.m3.s3",
+        "can": "I can solve a rational equation and reject bad answers.",
+        "canEs": "Puedo resolver una ecuación racional y descartar soluciones no válidas."
+       }
+      ],
+      "instruction": "Factor first, and never divide by zero.",
+      "instructionEs": "Factoriza primero y nunca dividas entre cero.",
+      "ifHard": "Write which values are not allowed before you simplify.",
+      "ifHardEs": "Anota los valores no permitidos antes de simplificar."
+     },
+     {
+      "id": "math.g11.m4",
+      "title": "Sequences",
+      "titleEs": "Sucesiones",
+      "skills": [
+       {
+        "id": "math.g11.m4.s1",
+        "can": "I can find a term of an arithmetic sequence.",
+        "canEs": "Puedo hallar un término de una sucesión aritmética."
+       },
+       {
+        "id": "math.g11.m4.s2",
+        "can": "I can find a term of a geometric sequence.",
+        "canEs": "Puedo hallar un término de una sucesión geométrica."
+       },
+       {
+        "id": "math.g11.m4.s3",
+        "can": "I can find the sum of a finite series.",
+        "canEs": "Puedo hallar la suma de una serie finita."
+       }
+      ],
+      "instruction": "Find the rule from one term to the next.",
+      "instructionEs": "Halla la regla de un término al siguiente.",
+      "ifHard": "Write the differences or ratios between terms.",
+      "ifHardEs": "Anota las diferencias o razones entre términos."
+     }
+    ]
+   }
+  },
+  {
+   "grade": 12,
+   "label": "Grade 12",
+   "readingBand": "high-school",
+   "doors": {
+    "reading": [
+     {
+      "id": "reading.g12.m1",
+      "title": "Dense Texts",
+      "titleEs": "Textos densos",
+      "skills": [
+       {
+        "id": "reading.g12.m1.s1",
+        "can": "I can find the core of a long sentence.",
+        "canEs": "Puedo hallar el núcleo de una oración larga."
+       },
+       {
+        "id": "reading.g12.m1.s2",
+        "can": "I can follow qualifications like unless and only if.",
+        "canEs": "Puedo seguir matices como unless y only if."
+       },
+       {
+        "id": "reading.g12.m1.s3",
+        "can": "I can restate a dense paragraph accurately.",
+        "canEs": "Puedo reformular con exactitud un párrafo denso."
+       }
+      ],
+      "instruction": "Take one sentence at a time and find its core.",
+      "instructionEs": "Toma una oración a la vez y halla su núcleo.",
+      "ifHard": "Cross out the extras and read the subject and verb.",
+      "ifHardEs": "Quita lo accesorio y lee el sujeto y el verbo."
+     },
+     {
+      "id": "reading.g12.m2",
+      "title": "Style",
+      "titleEs": "Estilo",
+      "skills": [
+       {
+        "id": "reading.g12.m2.s1",
+        "can": "I can describe a writer's style.",
+        "canEs": "Puedo describir el estilo de un autor."
+       },
+       {
+        "id": "reading.g12.m2.s2",
+        "can": "I can explain the effect of sentence rhythm.",
+        "canEs": "Puedo explicar el efecto del ritmo."
+       },
+       {
+        "id": "reading.g12.m2.s3",
+        "can": "I can tell how style serves purpose.",
+        "canEs": "Puedo decir cómo el estilo sirve al propósito."
+       }
+      ],
+      "instruction": "See how word and sentence choices shape meaning.",
+      "instructionEs": "Observa cómo las palabras y oraciones forman el sentido.",
+      "ifHard": "Compare the sentence with a plain version.",
+      "ifHardEs": "Compara la oración con una versión sencilla."
+     },
+     {
+      "id": "reading.g12.m3",
+      "title": "Evaluating Research",
+      "titleEs": "Evaluar investigaciones",
+      "skills": [
+       {
+        "id": "reading.g12.m3.s1",
+        "can": "I can tell correlation from cause.",
+        "canEs": "Puedo distinguir correlación de causa."
+       },
+       {
+        "id": "reading.g12.m3.s2",
+        "can": "I can find the limits of a study.",
+        "canEs": "Puedo hallar los límites de un estudio."
+       },
+       {
+        "id": "reading.g12.m3.s3",
+        "can": "I can judge whether a conclusion goes too far.",
+        "canEs": "Puedo juzgar si una conclusión va demasiado lejos."
+       }
+      ],
+      "instruction": "Ask how they know.",
+      "instructionEs": "Pregunta cómo lo saben.",
+      "ifHard": "Find who was studied, how many and what was compared.",
+      "ifHardEs": "Busca a quiénes estudiaron, cuántos y con qué compararon."
+     },
+     {
+      "id": "reading.g12.m4",
+      "title": "Bringing Sources Together",
+      "titleEs": "Integrar fuentes",
+      "skills": [
+       {
+        "id": "reading.g12.m4.s1",
+        "can": "I can synthesize findings from two texts.",
+        "canEs": "Puedo sintetizar hallazgos de dos textos."
+       },
+       {
+        "id": "reading.g12.m4.s2",
+        "can": "I can weigh which is more reliable for a question.",
+        "canEs": "Puedo valorar cuál es más fiable para una pregunta."
+       },
+       {
+        "id": "reading.g12.m4.s3",
+        "can": "I can state what is still unknown.",
+        "canEs": "Puedo decir qué falta por saber."
+       }
+      ],
+      "instruction": "Build one answer from several texts.",
+      "instructionEs": "Construye una respuesta con varios textos.",
+      "ifHard": "Name what each source adds that the others lack.",
+      "ifHardEs": "Di qué aporta cada fuente que las otras no."
+     }
+    ],
+    "writing": [
+     {
+      "id": "writing.g12.m1",
+      "title": "Edit Like a Pro",
+      "titleEs": "Editar como profesional",
+      "skills": [
+       {
+        "id": "writing.g12.m1.s1",
+        "can": "I can find and fix grammar errors in a draft.",
+        "canEs": "Puedo hallar y corregir errores gramaticales."
+       },
+       {
+        "id": "writing.g12.m1.s2",
+        "can": "I can tighten wordy sentences.",
+        "canEs": "Puedo condensar oraciones largas."
+       },
+       {
+        "id": "writing.g12.m1.s3",
+        "can": "I can keep formatting and terms consistent.",
+        "canEs": "Puedo mantener formato y términos coherentes."
+       }
+      ],
+      "instruction": "Check meaning first, then sentences, then marks.",
+      "instructionEs": "Revisa primero el sentido, luego las oraciones y al final los signos.",
+      "ifHard": "Read it backward one sentence at a time to catch errors.",
+      "ifHardEs": "Léelo de atrás hacia delante, oración por oración."
+     },
+     {
+      "id": "writing.g12.m2",
+      "title": "Research Question",
+      "titleEs": "Pregunta de investigación",
+      "skills": [
+       {
+        "id": "writing.g12.m2.s1",
+        "can": "I can narrow a topic into a question.",
+        "canEs": "Puedo convertir un tema en una pregunta."
+       },
+       {
+        "id": "writing.g12.m2.s2",
+        "can": "I can tell whether it can be answered.",
+        "canEs": "Puedo saber si tiene respuesta."
+       },
+       {
+        "id": "writing.g12.m2.s3",
+        "can": "I can plan what evidence I need.",
+        "canEs": "Puedo planear qué evidencia necesito."
+       }
+      ],
+      "instruction": "Ask something narrow that evidence can answer.",
+      "instructionEs": "Pregunta algo concreto que la evidencia pueda responder.",
+      "ifHard": "Add who, where or when to narrow it.",
+      "ifHardEs": "Añade quién, dónde o cuándo para acotarla."
+     },
+     {
+      "id": "writing.g12.m3",
+      "title": "Research Piece",
+      "titleEs": "Trabajo de investigación",
+      "skills": [
+       {
+        "id": "writing.g12.m3.s1",
+        "can": "I can organize findings around my answer.",
+        "canEs": "Puedo organizar hallazgos en torno a mi respuesta."
+       },
+       {
+        "id": "writing.g12.m3.s2",
+        "can": "I can cite what is not my own.",
+        "canEs": "Puedo citar lo que no es mío."
+       },
+       {
+        "id": "writing.g12.m3.s3",
+        "can": "I can state limits honestly.",
+        "canEs": "Puedo señalar límites con honestidad."
+       }
+      ],
+      "instruction": "Answer the question with cited evidence.",
+      "instructionEs": "Responde la pregunta con evidencia citada.",
+      "ifHard": "Write the answer in one sentence before drafting.",
+      "ifHardEs": "Escribe la respuesta en una oración antes de redactar."
+     },
+     {
+      "id": "writing.g12.m4",
+      "title": "Personal Statement",
+      "titleEs": "Declaración personal",
+      "skills": [
+       {
+        "id": "writing.g12.m4.s1",
+        "can": "I can focus on one experience I am comfortable sharing.",
+        "canEs": "Puedo centrarme en una experiencia que quiero compartir."
+       },
+       {
+        "id": "writing.g12.m4.s2",
+        "can": "I can show it with specific detail.",
+        "canEs": "Puedo mostrarla con detalles concretos."
+       },
+       {
+        "id": "writing.g12.m4.s3",
+        "can": "I can connect it to my goal.",
+        "canEs": "Puedo relacionarla con mi meta."
+       }
+      ],
+      "instruction": "Show one real experience and what it taught you. You choose what to share.",
+      "instructionEs": "Muestra una experiencia real y lo que te enseñó. Tú decides qué compartir.",
+      "ifHard": "Pick a small moment rather than your whole life.",
+      "ifHardEs": "Elige un momento pequeño en vez de toda tu vida."
+     }
+    ],
+    "math": [
+     {
+      "id": "math.g12.m1",
+      "title": "Trig Functions",
+      "titleEs": "Funciones trigonométricas",
+      "skills": [
+       {
+        "id": "math.g12.m1.s1",
+        "can": "I can use degrees and radians.",
+        "canEs": "Puedo usar grados y radianes."
+       },
+       {
+        "id": "math.g12.m1.s2",
+        "can": "I can find sine and cosine of common angles.",
+        "canEs": "Puedo hallar seno y coseno de ángulos comunes."
+       },
+       {
+        "id": "math.g12.m1.s3",
+        "can": "I can find amplitude and period from an equation.",
+        "canEs": "Puedo hallar amplitud y periodo en una ecuación."
+       }
+      ],
+      "instruction": "Picture the angle turning around a circle.",
+      "instructionEs": "Imagina el ángulo girando en un círculo.",
+      "ifHard": "Sketch the circle and mark the point.",
+      "ifHardEs": "Dibuja el círculo y marca el punto."
+     },
+     {
+      "id": "math.g12.m2",
+      "title": "Vectors",
+      "titleEs": "Vectores",
+      "skills": [
+       {
+        "id": "math.g12.m2.s1",
+        "can": "I can add vectors and multiply by a number.",
+        "canEs": "Puedo sumar vectores y multiplicarlos por un número."
+       },
+       {
+        "id": "math.g12.m2.s2",
+        "can": "I can find a vector's length.",
+        "canEs": "Puedo hallar la magnitud de un vector."
+       },
+       {
+        "id": "math.g12.m2.s3",
+        "can": "I can find the dot product.",
+        "canEs": "Puedo hallar el producto escalar."
+       }
+      ],
+      "instruction": "A vector has size and direction.",
+      "instructionEs": "Un vector tiene magnitud y dirección.",
+      "ifHard": "Draw each vector tip to tail.",
+      "ifHardEs": "Dibuja los vectores uno tras otro."
+     },
+     {
+      "id": "math.g12.m3",
+      "title": "Probability Rules",
+      "titleEs": "Reglas de probabilidad",
+      "skills": [
+       {
+        "id": "math.g12.m3.s1",
+        "can": "I can find the chance of two events together.",
+        "canEs": "Puedo hallar la probabilidad de dos sucesos juntos."
+       },
+       {
+        "id": "math.g12.m3.s2",
+        "can": "I can use conditional probability.",
+        "canEs": "Puedo usar la probabilidad condicional."
+       },
+       {
+        "id": "math.g12.m3.s3",
+        "can": "I can count arrangements and choices.",
+        "canEs": "Puedo contar ordenaciones y combinaciones."
+       }
+      ],
+      "instruction": "Decide whether events affect each other.",
+      "instructionEs": "Decide si un suceso afecta al otro.",
+      "ifHard": "Draw a tree with a branch for each result.",
+      "ifHardEs": "Dibuja un árbol con una rama por resultado."
+     },
+     {
+      "id": "math.g12.m4",
+      "title": "Statistics and Inference",
+      "titleEs": "Estadística e inferencia",
+      "skills": [
+       {
+        "id": "math.g12.m4.s1",
+        "can": "I can find and read a standard deviation.",
+        "canEs": "Puedo hallar e interpretar la desviación estándar."
+       },
+       {
+        "id": "math.g12.m4.s2",
+        "can": "I can use a z-score.",
+        "canEs": "Puedo usar una puntuación z."
+       },
+       {
+        "id": "math.g12.m4.s3",
+        "can": "I can read a margin of error.",
+        "canEs": "Puedo interpretar un margen de error."
+       }
+      ],
+      "instruction": "Use a sample to say something careful about a whole group.",
+      "instructionEs": "Usa una muestra para decir algo con cautela sobre el grupo.",
+      "ifHard": "Ask how the sample was chosen.",
+      "ifHardEs": "Pregunta cómo se eligió la muestra."
+     }
+    ]
+   }
+  },
+  {
+   "grade": 13,
+   "label": "College level",
+   "readingBand": "college-adult",
+   "doors": {
+    "reading": [
+     {
+      "id": "reading.g13.m1",
+      "title": "Discipline Words",
+      "titleEs": "Términos de la disciplina",
+      "skills": [
+       {
+        "id": "reading.g13.m1.s1",
+        "can": "I can work out a term's meaning inside a field.",
+        "canEs": "Puedo deducir un término dentro de su campo."
+       },
+       {
+        "id": "reading.g13.m1.s2",
+        "can": "I can tell it apart from the everyday meaning.",
+        "canEs": "Puedo distinguirlo del sentido común."
+       },
+       {
+        "id": "reading.g13.m1.s3",
+        "can": "I can apply the term to a new case.",
+        "canEs": "Puedo aplicar el término a un caso nuevo."
+       }
+      ],
+      "instruction": "Each field gives words its own meaning.",
+      "instructionEs": "Cada campo da su propio sentido a las palabras.",
+      "ifHard": "Find where the text first uses the term and how.",
+      "ifHardEs": "Busca dónde aparece primero el término y cómo se usa."
+     },
+     {
+      "id": "reading.g13.m2",
+      "title": "Scholarly Reading",
+      "titleEs": "Lectura académica",
+      "skills": [
+       {
+        "id": "reading.g13.m2.s1",
+        "can": "I can find the research question and claim.",
+        "canEs": "Puedo hallar la pregunta y la tesis."
+       },
+       {
+        "id": "reading.g13.m2.s2",
+        "can": "I can follow the method.",
+        "canEs": "Puedo seguir el método."
+       },
+       {
+        "id": "reading.g13.m2.s3",
+        "can": "I can separate findings from interpretation.",
+        "canEs": "Puedo separar resultados de interpretación."
+       }
+      ],
+      "instruction": "Find the question, the method, the finding and the limits.",
+      "instructionEs": "Halla la pregunta, el método, el resultado y los límites.",
+      "ifHard": "Read the first and last paragraph before the middle.",
+      "ifHardEs": "Lee el primer y el último párrafo antes del resto."
+     },
+     {
+      "id": "reading.g13.m3",
+      "title": "Critique",
+      "titleEs": "Crítica",
+      "skills": [
+       {
+        "id": "reading.g13.m3.s1",
+        "can": "I can find the weakest link in an argument.",
+        "canEs": "Puedo hallar el punto más débil de un argumento."
+       },
+       {
+        "id": "reading.g13.m3.s2",
+        "can": "I can offer another explanation.",
+        "canEs": "Puedo proponer otra explicación."
+       },
+       {
+        "id": "reading.g13.m3.s3",
+        "can": "I can say what evidence would settle it.",
+        "canEs": "Puedo decir qué evidencia lo resolvería."
+       }
+      ],
+      "instruction": "Judge the argument fairly on its evidence and logic.",
+      "instructionEs": "Juzga el argumento con justicia por su evidencia y lógica.",
+      "ifHard": "State the argument so its author would agree, then test it.",
+      "ifHardEs": "Expón el argumento como lo haría su autor y luego ponlo a prueba."
+     },
+     {
+      "id": "reading.g13.m4",
+      "title": "Synthesis",
+      "titleEs": "Síntesis",
+      "skills": [
+       {
+        "id": "reading.g13.m4.s1",
+        "can": "I can find a tension between texts.",
+        "canEs": "Puedo hallar una tensión entre textos."
+       },
+       {
+        "id": "reading.g13.m4.s2",
+        "can": "I can reconcile or explain it.",
+        "canEs": "Puedo conciliarla o explicarla."
+       },
+       {
+        "id": "reading.g13.m4.s3",
+        "can": "I can draw a supported new conclusion.",
+        "canEs": "Puedo sacar una conclusión nueva y respaldada."
+       }
+      ],
+      "instruction": "Make a new point from several texts.",
+      "instructionEs": "Construye una idea nueva a partir de varios textos.",
+      "ifHard": "Ask what you can say now that no single text said.",
+      "ifHardEs": "Pregunta qué puedes decir que ningún texto dijo solo."
+     }
+    ],
+    "writing": [
+     {
+      "id": "writing.g13.m1",
+      "title": "Academic Style",
+      "titleEs": "Estilo académico",
+      "skills": [
+       {
+        "id": "writing.g13.m1.s1",
+        "can": "I can write in a formal, clear voice.",
+        "canEs": "Puedo escribir con voz formal y clara."
+       },
+       {
+        "id": "writing.g13.m1.s2",
+        "can": "I can hedge a claim as much as the evidence needs.",
+        "canEs": "Puedo matizar según lo que permita la evidencia."
+       },
+       {
+        "id": "writing.g13.m1.s3",
+        "can": "I can cite consistently.",
+        "canEs": "Puedo citar de forma coherente."
+       }
+      ],
+      "instruction": "Be exact, fair and no longer than needed.",
+      "instructionEs": "Sé preciso, justo y breve.",
+      "ifHard": "Replace \"very\" and \"a lot\" with a measure or example.",
+      "ifHardEs": "Cambia \"very\" y \"a lot\" por una medida o un ejemplo."
+     },
+     {
+      "id": "writing.g13.m2",
+      "title": "Source Synthesis",
+      "titleEs": "Síntesis de fuentes",
+      "skills": [
+       {
+        "id": "writing.g13.m2.s1",
+        "can": "I can group sources by position.",
+        "canEs": "Puedo agrupar fuentes según su postura."
+       },
+       {
+        "id": "writing.g13.m2.s2",
+        "can": "I can show agreement and tension.",
+        "canEs": "Puedo mostrar acuerdos y tensiones."
+       },
+       {
+        "id": "writing.g13.m2.s3",
+        "can": "I can add my own point.",
+        "canEs": "Puedo aportar mi propia idea."
+       }
+      ],
+      "instruction": "Show how the sources talk to each other.",
+      "instructionEs": "Muestra cómo dialogan las fuentes.",
+      "ifHard": "Write \"A argues, B complicates this by\".",
+      "ifHardEs": "Escribe \"A sostiene, B lo matiza al\"."
+     },
+     {
+      "id": "writing.g13.m3",
+      "title": "Revision for Argument",
+      "titleEs": "Revisar el argumento",
+      "skills": [
+       {
+        "id": "writing.g13.m3.s1",
+        "can": "I can reorder to strengthen the argument.",
+        "canEs": "Puedo reordenar para reforzar el argumento."
+       },
+       {
+        "id": "writing.g13.m3.s2",
+        "can": "I can cut what does not serve it.",
+        "canEs": "Puedo quitar lo que no le sirve."
+       },
+       {
+        "id": "writing.g13.m3.s3",
+        "can": "I can fill a gap a reader would notice.",
+        "canEs": "Puedo llenar un vacío que el lector notaría."
+       }
+      ],
+      "instruction": "Fix the logic and order before the commas.",
+      "instructionEs": "Corrige la lógica y el orden antes que las comas.",
+      "ifHard": "List each paragraph's claim and check the chain.",
+      "ifHardEs": "Anota la idea de cada párrafo y revisa la cadena."
+     },
+     {
+      "id": "writing.g13.m4",
+      "title": "Professional Report",
+      "titleEs": "Informe profesional",
+      "skills": [
+       {
+        "id": "writing.g13.m4.s1",
+        "can": "I can write a short summary up front.",
+        "canEs": "Puedo escribir un resumen inicial breve."
+       },
+       {
+        "id": "writing.g13.m4.s2",
+        "can": "I can organize with headings.",
+        "canEs": "Puedo organizar con encabezados."
+       },
+       {
+        "id": "writing.g13.m4.s3",
+        "can": "I can recommend an action with reasons.",
+        "canEs": "Puedo recomendar una acción con razones."
+       }
+      ],
+      "instruction": "Lead with the finding, then support it.",
+      "instructionEs": "Empieza por la conclusión y luego respáldala.",
+      "ifHard": "Write the summary a busy reader needs in three lines.",
+      "ifHardEs": "Escribe en tres líneas lo que necesita un lector ocupado."
+     }
+    ],
+    "math": [
+     {
+      "id": "math.g13.m1",
+      "title": "College Algebra",
+      "titleEs": "Álgebra universitaria",
+      "skills": [
+       {
+        "id": "math.g13.m1.s1",
+        "can": "I can solve absolute value and radical equations.",
+        "canEs": "Puedo resolver ecuaciones con valor absoluto y radicales."
+       },
+       {
+        "id": "math.g13.m1.s2",
+        "can": "I can solve quadratics with the quadratic formula, including complex answers.",
+        "canEs": "Puedo resolver cuadráticas con la fórmula, incluso con soluciones complejas."
+       },
+       {
+        "id": "math.g13.m1.s3",
+        "can": "I can solve a nonlinear inequality.",
+        "canEs": "Puedo resolver una desigualdad no lineal."
+       }
+      ],
+      "instruction": "Combine the tools: factor, isolate and check.",
+      "instructionEs": "Combina las herramientas: factoriza, despeja y comprueba.",
+      "ifHard": "Check each answer in the original equation.",
+      "ifHardEs": "Comprueba cada respuesta en la ecuación original."
+     },
+     {
+      "id": "math.g13.m2",
+      "title": "Functions in Depth",
+      "titleEs": "Funciones a fondo",
+      "skills": [
+       {
+        "id": "math.g13.m2.s1",
+        "can": "I can compose functions.",
+        "canEs": "Puedo componer funciones."
+       },
+       {
+        "id": "math.g13.m2.s2",
+        "can": "I can find an inverse function.",
+        "canEs": "Puedo hallar una función inversa."
+       },
+       {
+        "id": "math.g13.m2.s3",
+        "can": "I can find the domain and describe shifts of a graph.",
+        "canEs": "Puedo hallar el dominio y describir traslaciones."
+       }
+      ],
+      "instruction": "Ask what goes in, what comes out and how it shifts.",
+      "instructionEs": "Pregunta qué entra, qué sale y cómo se desplaza.",
+      "ifHard": "Sketch the parent graph first.",
+      "ifHardEs": "Dibuja primero la gráfica básica."
+     },
+     {
+      "id": "math.g13.m3",
+      "title": "Applied Statistics",
+      "titleEs": "Estadística aplicada",
+      "skills": [
+       {
+        "id": "math.g13.m3.s1",
+        "can": "I can find an expected value.",
+        "canEs": "Puedo hallar un valor esperado."
+       },
+       {
+        "id": "math.g13.m3.s2",
+        "can": "I can use a normal model to estimate a share.",
+        "canEs": "Puedo usar un modelo normal para estimar una proporción."
+       },
+       {
+        "id": "math.g13.m3.s3",
+        "can": "I can build a simple confidence interval.",
+        "canEs": "Puedo construir un intervalo de confianza sencillo."
+       }
+      ],
+      "instruction": "Say what the numbers support, and no more.",
+      "instructionEs": "Di lo que apoyan los números y nada más.",
+      "ifHard": "Name the question before picking a formula.",
+      "ifHardEs": "Define la pregunta antes de elegir la fórmula."
+     },
+     {
+      "id": "math.g13.m4",
+      "title": "Ready for Calculus",
+      "titleEs": "Preparación para cálculo",
+      "skills": [
+       {
+        "id": "math.g13.m4.s1",
+        "can": "I can find an average rate of change.",
+        "canEs": "Puedo hallar la tasa de cambio promedio."
+       },
+       {
+        "id": "math.g13.m4.s2",
+        "can": "I can simplify a difference quotient.",
+        "canEs": "Puedo simplificar un cociente de diferencias."
+       },
+       {
+        "id": "math.g13.m4.s3",
+        "can": "I can estimate a limit from values.",
+        "canEs": "Puedo estimar un límite con valores."
+       }
+      ],
+      "instruction": "Watch what happens as the steps get tiny.",
+      "instructionEs": "Observa qué pasa cuando los pasos son muy pequeños.",
+      "ifHard": "Make a table of values closing in from both sides.",
+      "ifHardEs": "Haz una tabla de valores que se acerquen por ambos lados."
+     }
+    ]
+   }
+  }
+ ]
+}

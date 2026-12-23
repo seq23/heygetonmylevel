@@ -23,6 +23,9 @@ const FeedbackBubble = () => {
   const location = useLocation();
   const { t } = useLanguage();
 
+  // The front door and the level screens are for children: no free-text box that sends to us there.
+  const levelsScreen = location.pathname === "/" || location.pathname.startsWith("/levels/");
+
   const handleSubmit = async () => {
     if (!message.trim()) {
       toast({
@@ -64,6 +67,8 @@ const FeedbackBubble = () => {
   };
 
   if (location.pathname.startsWith("/session")) return null;
+
+  if (levelsScreen) return null;
 
   return (
     <div className="fixed bottom-4 right-4 z-50">

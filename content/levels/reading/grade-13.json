@@ -1,0 +1,1255 @@
+{
+ "spanishStatus": "needs a fluent reader before release",
+ "difficultyNote": "Question difficulty is an author estimate. Passage readability is an estimate from the Flesch-Kincaid grade formula (see check.mjs). Neither has been tried with learners.",
+ "grade": 13,
+ "passages": [
+  {
+   "id": "r.g13.shared.p01",
+   "grade": 13,
+   "audience": "shared",
+   "title": "Who Counts as Unemployed?",
+   "kind": "info",
+   "source": "Bureau of Labor Statistics, How the Government Measures Unemployment and Concepts and Definitions (CPS), read 23 Dec 2026",
+   "text": "In ordinary conversation, a person who is unemployed is simply a person who does not have a job. In labor statistics the word is considerably narrower, and a reader who overlooks the difference will misunderstand almost every report in which the unemployment rate appears.\nFor the purposes of the official survey in the United States, people are classified as unemployed only if they had no job during the week in question, were available for work, and had actively looked for a job at some time in the preceding four weeks. Workers who have been temporarily laid off and who expect to be recalled are included whether or not they have been searching. Those who have a job, even one that occupies them for only a few hours a week, are classified as employed, however much additional work they may want. Everybody else, including most full-time students, retired people, and parents who are caring for children at home, is described as being \"not in the labor force,\" a category that implies no judgment about how hard any of them may be working.\nThe unemployment rate is the number of unemployed people expressed as a percentage of the labor force, which consists of the employed and the unemployed together. It follows that the rate can fall for two very different reasons: because people who were searching have found jobs, or because they have given up searching and have therefore ceased to be counted. For this reason, statisticians also keep track of \"discouraged workers,\" who want a job, are available to take one, and have looked for one within the past year, but who are not looking at present because they believe that there is none for them to find.\nNor does the classification depend, as is often supposed, on whether a person receives unemployment benefits, for many people who are unemployed in the statistical sense do not receive any.",
+   "questions": [
+    {
+     "id": "r.g13.shared.p01.q1",
+     "skill": "reading.g13.m1.s1",
+     "difficulty": 13,
+     "choices": [
+      {
+       "text": "all adults who are physically capable of working",
+       "textEs": "todos los adultos físicamente capaces de trabajar",
+       "correct": false
+      },
+      {
+       "text": "people with full-time jobs, but not part-time jobs",
+       "textEs": "personas con trabajo de tiempo completo, pero no parcial",
+       "correct": false
+      },
+      {
+       "text": "people with jobs and people who are seeking them",
+       "textEs": "personas con trabajo y personas que lo buscan",
+       "correct": true
+      },
+      {
+       "text": "all adults who want jobs, whether they look or not",
+       "textEs": "todos los adultos que quieren trabajo, lo busquen o no",
+       "correct": false
+      }
+     ],
+     "question": "In this passage, what does the term \"labor force\" include?",
+     "questionEs": "En este texto, ¿a quiénes incluye el término \"labor force\"?",
+     "why": "The text says that the labor force \"consists of the employed and the unemployed together.\"",
+     "whyEs": "El texto dice que la fuerza laboral reúne a los empleados y a los desempleados."
+    },
+    {
+     "id": "r.g13.shared.p01.q2",
+     "skill": "reading.g13.m1.s2",
+     "difficulty": 13,
+     "choices": [
+      {
+       "text": "It leaves out most jobless people who are not looking for work.",
+       "textEs": "Deja fuera a la mayoría de quienes no tienen trabajo y no lo buscan.",
+       "correct": true
+      },
+      {
+       "text": "It leaves out jobless people who receive unemployment benefits.",
+       "textEs": "Deja fuera a quienes no tienen trabajo y reciben beneficios por desempleo.",
+       "correct": false
+      },
+      {
+       "text": "It adds people who are retired or are caring for children at home.",
+       "textEs": "Añade a jubilados y a quienes cuidan niños en casa.",
+       "correct": false
+      },
+      {
+       "text": "It adds people who work for fewer hours than they would like to.",
+       "textEs": "Añade a quienes trabajan menos horas de las que quieren.",
+       "correct": false
+      }
+     ],
+     "question": "How does the statistical meaning of \"unemployed\" differ from the everyday meaning?",
+     "questionEs": "¿En qué se diferencia el sentido estadístico de \"unemployed\" del sentido común?",
+     "why": "Except for those awaiting recall, a person must have searched in the past four weeks.",
+     "whyEs": "Salvo quienes esperan que los vuelvan a llamar, hay que haber buscado en las últimas cuatro semanas."
+    },
+    {
+     "id": "r.g13.shared.p01.q3",
+     "skill": "reading.g13.m1.s3",
+     "difficulty": 13.3,
+     "choices": [
+      {
+       "text": "as employed, because she had a job in the same year",
+       "textEs": "como empleada, porque tuvo trabajo ese mismo año",
+       "correct": false
+      },
+      {
+       "text": "as temporarily laid off, because she lost her last job",
+       "textEs": "como suspendida temporalmente, porque perdió su último trabajo",
+       "correct": false
+      },
+      {
+       "text": "as unemployed, because she still wants to have a job",
+       "textEs": "como desempleada, porque todavía quiere un trabajo",
+       "correct": false
+      },
+      {
+       "text": "as a discouraged worker, outside the labor force",
+       "textEs": "como trabajadora desanimada, fuera de la fuerza laboral",
+       "correct": true
+      }
+     ],
+     "question": "Dana lost her job in January. She wants another and could start at once, but she stopped searching in May because she believed that nobody was hiring. How is she classified in August?",
+     "questionEs": "Dana perdió su trabajo en enero. Quiere otro y podría empezar ya, pero dejó de buscar en mayo porque creía que nadie contrataba. ¿Cómo se la clasifica en agosto?",
+     "why": "She has looked within the past year but not in the past four weeks, and she thinks that there is no work to find.",
+     "whyEs": "Buscó en el último año, pero no en las últimas cuatro semanas, y cree que no hay trabajo."
+    }
+   ]
+  },
+  {
+   "id": "r.g13.shared.p02",
+   "grade": 13,
+   "audience": "shared",
+   "title": "Bringing Back the Ladder",
+   "kind": "doc",
+   "source": "made up",
+   "text": "From an article in a journal of community studies:\nLending libraries for tools, from which residents may borrow a ladder or a drill without charge, depend upon the willingness of borrowers to bring things back. Previous writers have generally assumed that late returns result from forgetfulness, and have therefore recommended more frequent reminders. This article asks a somewhat different question, namely whether the content of a reminder matters as well as its existence, and it argues that borrowers respond more readily to the needs of a particular neighbor than to the rules of an institution.\nOver a period of six months, 480 loans at a single tool library were assigned at random to one of three groups. When a tool was one day overdue, borrowers in the first group received no message; those in the second received a message that stated the rule and the date on which the tool had been due; and those in the third received a message that said, truthfully, that another resident was waiting for it. In all other respects the loans were treated identically. We recorded the number of days that passed before each of the overdue tools was returned.\nOf the tools that became overdue, those in the group that received no message were returned after an average of nine days, those in the group that was reminded of the rule after an average of seven, and those in the group that was told about a waiting neighbor after an average of three.\nWe take these results to indicate that borrowers think of a tool library less as an organization than as a circle of acquaintances to whom something is owed. We recognize, however, that the experiment was conducted in one small town, where a waiting neighbor may well be somebody whom the borrower expects to meet at the grocery store, and that the same words might carry much less weight in a large city.",
+   "questions": [
+    {
+     "id": "r.g13.shared.p02.q1",
+     "skill": "reading.g13.m2.s1",
+     "difficulty": 13,
+     "choices": [
+      {
+       "text": "Does forgetfulness explain why most borrowers return tools late?",
+       "textEs": "¿Explica el olvido por qué casi todos devuelven tarde las herramientas?",
+       "correct": false
+      },
+      {
+       "text": "Do small towns have a greater need for tool libraries than cities do?",
+       "textEs": "¿Necesitan los pueblos pequeños más bibliotecas de herramientas que las ciudades?",
+       "correct": false
+      },
+      {
+       "text": "Does what a reminder says affect how soon tools come back?",
+       "textEs": "¿Influye lo que dice un recordatorio en la rapidez con que se devuelven las herramientas?",
+       "correct": true
+      },
+      {
+       "text": "Do borrowers prefer a tool library to a store that rents out tools?",
+       "textEs": "¿Prefieren una biblioteca de herramientas a una tienda que las alquila?",
+       "correct": false
+      }
+     ],
+     "question": "What is the research question of this article?",
+     "questionEs": "¿Cuál es la pregunta de investigación de este artículo?",
+     "why": "The authors ask \"whether the content of a reminder matters as well as its existence.\"",
+     "whyEs": "Los autores preguntan si importa el contenido del recordatorio y no solo que exista."
+    },
+    {
+     "id": "r.g13.shared.p02.q2",
+     "skill": "reading.g13.m2.s2",
+     "difficulty": 13,
+     "choices": [
+      {
+       "text": "to give the library's staff fewer messages to write",
+       "textEs": "para que el personal escribiera menos mensajes",
+       "correct": false
+      },
+      {
+       "text": "to punish those borrowers who had been late in the past",
+       "textEs": "para castigar a quienes se habían atrasado antes",
+       "correct": false
+      },
+      {
+       "text": "to find out which borrowers were waiting for a tool",
+       "textEs": "para saber qué personas esperaban una herramienta",
+       "correct": false
+      },
+      {
+       "text": "to see how soon tools come back without any reminder",
+       "textEs": "para ver cuándo vuelven las herramientas sin recordatorio",
+       "correct": true
+      }
+     ],
+     "question": "Why did the researchers include a group that received no message?",
+     "questionEs": "¿Por qué incluyeron los investigadores un grupo que no recibió mensaje?",
+     "why": "Without that group there would be nothing to compare the effects of the two messages with.",
+     "whyEs": "Sin ese grupo no habría con qué comparar el efecto de los dos mensajes."
+    },
+    {
+     "id": "r.g13.shared.p02.q3",
+     "skill": "reading.g13.m2.s3",
+     "difficulty": 13.3,
+     "choices": [
+      {
+       "text": "Tools came back after nine days in the group with no message.",
+       "textEs": "Las herramientas volvieron a los nueve días en el grupo sin mensaje.",
+       "correct": false
+      },
+      {
+       "text": "Tools came back after three days in the \"waiting neighbor\" group.",
+       "textEs": "Las herramientas volvieron a los tres días en el grupo del vecino que espera.",
+       "correct": false
+      },
+      {
+       "text": "Borrowers see the library as a circle of acquaintances.",
+       "textEs": "Quienes piden prestado ven la biblioteca como un círculo de conocidos.",
+       "correct": true
+      },
+      {
+       "text": "The rule message was followed by faster returns than no message.",
+       "textEs": "Con el mensaje de la regla se devolvieron más rápido que sin mensaje.",
+       "correct": false
+      }
+     ],
+     "question": "Which statement is an interpretation and not a finding?",
+     "questionEs": "¿Qué afirmación es una interpretación y no un resultado?",
+     "why": "The days were measured; what borrowers think was inferred from them and never observed.",
+     "whyEs": "Los días se midieron; lo que piensan las personas se dedujo y nunca se observó."
+    }
+   ]
+  },
+  {
+   "id": "r.g13.shared.p03",
+   "grade": 13,
+   "audience": "shared",
+   "title": "The Library That Closed at Nine",
+   "kind": "doc",
+   "source": "made up",
+   "text": "From an opinion article in a college newspaper, written by an assistant dean:\nWhen the college announced two years ago that the main library would close at nine in the evening instead of at two in the morning, there were protests, petitions, and a rather good song. I supported the decision at the time, and the evidence that has accumulated since then has persuaded me that it ought to be made permanent.\nConsider the figures. In the academic year before the change, the average grade among our first-year students was 2.7, and in the year immediately after it the average rose to 2.9, which represents the largest improvement that the college has recorded in more than a decade. It is well established that people who sleep adequately learn more effectively than people who do not, and it is reasonable to conclude that by closing its doors at a civilized hour the library sent our students to bed, and that the rested students then did what rested students do.\nSome of my colleagues have pointed out that the same year saw the introduction of a new rule under which first-year students may withdraw from a course as late as the tenth week without receiving a grade. I do not deny that this may have made a small contribution, but since students have always been able to withdraw, although formerly only until the fourth week, I find it difficult to believe that an additional six weeks could matter as much as an additional five hours of sleep.\nOthers object that not everybody has a quiet room to return to, which is true, and which I sincerely regret; but a policy must be judged by its effect upon the entire community, and in this instance the effect is a matter of record. The library closed, and the grades went up. Those who would like to see it reopened until two in the morning should be prepared to explain why they wish the grades to come down again.",
+   "questions": [
+    {
+     "id": "r.g13.shared.p03.q1",
+     "skill": "reading.g13.m3.s1",
+     "difficulty": 13.3,
+     "choices": [
+      {
+       "text": "The article does not say when the library now closes.",
+       "textEs": "El artículo no dice a qué hora cierra ahora la biblioteca.",
+       "correct": false
+      },
+      {
+       "text": "No evidence shows that students actually slept more.",
+       "textEs": "No hay pruebas de que los estudiantes durmieran más.",
+       "correct": true
+      },
+      {
+       "text": "No evidence shows that the average grade really rose.",
+       "textEs": "No hay pruebas de que el promedio realmente subiera.",
+       "correct": false
+      },
+      {
+       "text": "The protests show that the new hours were unpopular.",
+       "textEs": "Las protestas muestran que el nuevo horario no gustó.",
+       "correct": false
+      }
+     ],
+     "question": "What is the weakest link in the dean's argument?",
+     "questionEs": "¿Cuál es el punto más débil del argumento de la autora o el autor?",
+     "why": "The argument needs \"closed\" to mean \"asleep,\" yet nobody measured where students went or how long they slept.",
+     "whyEs": "El argumento supone que cerrar equivale a dormir, pero nadie midió adónde fueron ni cuánto durmieron."
+    },
+    {
+     "id": "r.g13.shared.p03.q2",
+     "skill": "reading.g13.m3.s2",
+     "difficulty": 13,
+     "choices": [
+      {
+       "text": "Students used the library more often because it was open for longer.",
+       "textEs": "Los estudiantes usaron más la biblioteca porque abría más horas.",
+       "correct": false
+      },
+      {
+       "text": "Students left courses that they were failing before a grade was given.",
+       "textEs": "Los estudiantes dejaron cursos que iban a reprobar antes de recibir nota.",
+       "correct": true
+      },
+      {
+       "text": "Students who had no quiet room at home began to earn higher grades.",
+       "textEs": "Quienes no tenían un cuarto tranquilo empezaron a sacar mejores notas.",
+       "correct": false
+      },
+      {
+       "text": "Students who protested were given better grades by their professors.",
+       "textEs": "Los profesores pusieron mejores notas a quienes protestaron.",
+       "correct": false
+      }
+     ],
+     "question": "What other explanation for the higher average does the article itself make possible?",
+     "questionEs": "¿Qué otra explicación del promedio más alto permite el propio artículo?",
+     "why": "With ten weeks to withdraw, low grades could vanish from the average without anyone learning more.",
+     "whyEs": "Con diez semanas para retirarse, las notas bajas podían desaparecer del promedio sin que nadie aprendiera más."
+    },
+    {
+     "id": "r.g13.shared.p03.q3",
+     "skill": "reading.g13.m3.s3",
+     "difficulty": 13.3,
+     "choices": [
+      {
+       "text": "a survey of how many students would like the library to stay open later",
+       "textEs": "una encuesta sobre cuántos estudiantes quieren que la biblioteca cierre más tarde",
+       "correct": false
+      },
+      {
+       "text": "a record of how much money the college saved by closing earlier",
+       "textEs": "un registro de cuánto dinero ahorró la universidad al cerrar antes",
+       "correct": false
+      },
+      {
+       "text": "grades at similar colleges that changed the withdrawal rule but not the hours",
+       "textEs": "notas de universidades parecidas que cambiaron la regla de retiro, pero no el horario",
+       "correct": true
+      },
+      {
+       "text": "another study showing that rested people learn better than tired people",
+       "textEs": "otro estudio que muestre que la gente descansada aprende mejor que la cansada",
+       "correct": false
+      }
+     ],
+     "question": "Which evidence would do the most to settle whether the closing caused the improvement?",
+     "questionEs": "¿Qué evidencia ayudaría más a decidir si el cierre causó la mejora?",
+     "why": "If grades rose just as much where only the rule changed, the library's hours are probably not the cause.",
+     "whyEs": "Si las notas subieron igual donde solo cambió la regla, el horario probablemente no es la causa."
+    }
+   ]
+  },
+  {
+   "id": "r.g13.shared.p04",
+   "grade": 13,
+   "audience": "shared",
+   "title": "By Hand or by Keyboard",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Summaries of two studies of note-taking, from a handbook for college instructors:\nStudy 1. Okafor and Lind\nOne hundred and twenty undergraduates watched a recorded lecture on an unfamiliar subject, half of them, selected at random, taking notes by hand while the remainder took notes on a laptop. The notes were collected as soon as the lecture had ended, and one week later, without having been given any opportunity to see them again, all of the students were tested. Those who had written by hand scored considerably higher on questions that required an explanation, although the two groups were equal on questions of simple fact. An examination of the notes revealed that the typists had recorded nearly twice as many words, many of them exactly as the lecturer had spoken them. The authors propose that handwriting, because it is slow, obliges students to select and to rephrase what they are hearing, and that this additional effort is itself a form of learning.\nStudy 2. Barrientos\nTwo hundred and six undergraduates were likewise assigned at random to take notes either by hand or on a laptop, during a lecture of the same length and of comparable difficulty. In this experiment, however, the students were permitted to keep their notes, and were given thirty minutes in which to study them immediately before the examination, which took place one week afterward. No significant difference was found between the two groups on either type of question, and among the typists it was those with the most complete notes who earned the highest scores of all. The author concludes that \"warnings against laptops in the classroom have been exaggerated,\" and observes that notes, after all, are generally taken in order to be read.",
+   "questions": [
+    {
+     "id": "r.g13.shared.p04.q1",
+     "skill": "reading.g13.m4.s1",
+     "difficulty": 13,
+     "choices": [
+      {
+       "text": "Only the first divided its students into groups at random.",
+       "textEs": "Solo el primero dividió al azar a los estudiantes.",
+       "correct": false
+      },
+      {
+       "text": "Only the first found an advantage in writing by hand.",
+       "textEs": "Solo el primero halló una ventaja en escribir a mano.",
+       "correct": true
+      },
+      {
+       "text": "Only the second allowed some students to use a laptop for notes.",
+       "textEs": "Solo el segundo permitió usar computadora para tomar notas.",
+       "correct": false
+      },
+      {
+       "text": "Only the second tested its students a week after the lecture.",
+       "textEs": "Solo el segundo hizo la prueba una semana después de la clase.",
+       "correct": false
+      }
+     ],
+     "question": "What is the tension between the two studies?",
+     "questionEs": "¿Cuál es la tensión entre los dos estudios?",
+     "why": "Handwriters did better on explanations in Study 1, while Study 2 found no difference of any kind.",
+     "whyEs": "En el Estudio 1 quienes escribieron a mano explicaron mejor; el Estudio 2 no halló diferencias."
+    },
+    {
+     "id": "r.g13.shared.p04.q2",
+     "skill": "reading.g13.m4.s2",
+     "difficulty": 13.3,
+     "choices": [
+      {
+       "text": "whether students heard a difficult lecture or an easy one",
+       "textEs": "si la clase que oyeron era difícil o fácil",
+       "correct": false
+      },
+      {
+       "text": "whether students were tested on facts or on explanations",
+       "textEs": "si la prueba era de datos o de explicaciones",
+       "correct": false
+      },
+      {
+       "text": "whether students could review their notes before the test",
+       "textEs": "si podían repasar sus notas antes de la prueba",
+       "correct": true
+      },
+      {
+       "text": "whether students were undergraduates or older adults",
+       "textEs": "si eran estudiantes universitarios o adultos mayores",
+       "correct": false
+      }
+     ],
+     "question": "Which difference between the studies best explains why their results disagree?",
+     "questionEs": "¿Qué diferencia entre los estudios explica mejor que sus resultados no coincidan?",
+     "why": "In Study 1 the notes were taken away; in Study 2 there were thirty minutes to study them. The rest was alike.",
+     "whyEs": "En el Estudio 1 les quitaron las notas; en el 2 tuvieron treinta minutos para estudiarlas. Lo demás era parecido."
+    },
+    {
+     "id": "r.g13.shared.p04.q3",
+     "skill": "reading.g13.m4.s3",
+     "difficulty": 13.3,
+     "choices": [
+      {
+       "text": "Laptops should be banned from classrooms, since they always reduce learning.",
+       "textEs": "Hay que prohibir las computadoras en clase, pues siempre reducen el aprendizaje.",
+       "correct": false
+      },
+      {
+       "text": "Students who write by hand gain nothing from looking at their notes again.",
+       "textEs": "Quienes escriben a mano no ganan nada al volver a mirar sus notas.",
+       "correct": false
+      },
+      {
+       "text": "Later review may make up for what typing fails to teach during a lecture.",
+       "textEs": "El repaso posterior puede compensar lo que escribir a máquina no enseña en clase.",
+       "correct": true
+      },
+      {
+       "text": "Complete notes are harmful, whether or not a student ever reads them again.",
+       "textEs": "Las notas completas hacen daño, se vuelvan a leer o no.",
+       "correct": false
+      }
+     ],
+     "question": "Which conclusion is supported by the two studies together, though neither of them states it?",
+     "questionEs": "¿Qué conclusión apoyan los dos estudios juntos, aunque ninguno la expresa?",
+     "why": "Typists were behind without review and level with it, which suggests that the review closed the gap.",
+     "whyEs": "Quienes usaron teclado quedaron atrás sin repaso e iguales con él; el repaso parece cerrar la diferencia."
+    }
+   ]
+  },
+  {
+   "id": "r.g13.shared.p05",
+   "grade": 13,
+   "audience": "shared",
+   "title": "The Weight of a Kilogram",
+   "kind": "info",
+   "source": "National Institute of Standards and Technology, SI Units: Mass; NASA Glenn Research Center, Rocket Weight (the Moon); NOAA Ocean Podcast, Understanding Gravity (gravity over the Earth), read 23 Dec 2026",
+   "text": "Anyone who has stood on a bathroom scale and announced the result in kilograms has committed, from the point of view of a physicist, a small and entirely forgivable error. The kilogram is a unit of mass, and what the scale responds to is weight; and although the two words are used interchangeably in kitchens, in gymnasiums and at the post office, in physics they refer to quantities of different kinds.\nMass is a measure of the amount of matter in an object. It belongs to the object itself, and it does not alter when the object is carried from one place to another. Weight, by contrast, is a force, namely the force with which gravity pulls upon that matter, and like every other force it is properly measured in newtons. Because it depends on the strength of gravity as well as on the object, the weight of a thing may change even though nothing whatever has been added to it or taken away. An astronaut who travels to the Moon, where gravity is weaker than it is on Earth, arrives there with her mass intact and with only a fraction of her former weight.\nThe confusion survives because in daily life it does so little harm. Gravity is very nearly uniform over the surface of the Earth, so that objects of equal mass will have practically equal weights wherever they are compared, and a scale that in fact responds to a force can be marked in kilograms without misleading anybody who is buying potatoes. It is only when gravity itself varies, or when an engineer needs to calculate exactly how much force a cable or a bridge will have to withstand, that the two ideas must be separated, and that someone who has never learned to separate them is likely to go wrong.",
+   "questions": [
+    {
+     "id": "r.g13.shared.p05.q1",
+     "skill": "reading.g13.m1.s1",
+     "difficulty": 13,
+     "choices": [
+      {
+       "text": "the pull of gravity on an object",
+       "textEs": "la atracción de la gravedad sobre un objeto",
+       "correct": true
+      },
+      {
+       "text": "the number of kilograms in an object",
+       "textEs": "la cantidad de kilogramos de un objeto",
+       "correct": false
+      },
+      {
+       "text": "the amount of matter in an object",
+       "textEs": "la cantidad de materia de un objeto",
+       "correct": false
+      },
+      {
+       "text": "the space that an object takes up",
+       "textEs": "el espacio que ocupa un objeto",
+       "correct": false
+      }
+     ],
+     "question": "As physicists use the word, what is \"weight\"?",
+     "questionEs": "Según lo usan los físicos, ¿qué es \"weight\"?",
+     "why": "The passage defines weight as \"the force with which gravity pulls upon that matter.\"",
+     "whyEs": "El texto define el peso como la fuerza con que la gravedad atrae esa materia."
+    },
+    {
+     "id": "r.g13.shared.p05.q2",
+     "skill": "reading.g13.m1.s2",
+     "difficulty": 13.3,
+     "choices": [
+      {
+       "text": "Gravity is almost the same everywhere on its surface.",
+       "textEs": "La gravedad es casi igual en toda su superficie.",
+       "correct": true
+      },
+      {
+       "text": "Gravity has no effect on objects as light as potatoes.",
+       "textEs": "La gravedad no afecta a objetos tan ligeros como las papas.",
+       "correct": false
+      },
+      {
+       "text": "Most people on Earth measure their weight in newtons.",
+       "textEs": "Casi toda la gente mide su peso en newtons.",
+       "correct": false
+      },
+      {
+       "text": "Most scales on Earth respond to mass and not to force.",
+       "textEs": "Casi todas las básculas responden a la masa y no a la fuerza.",
+       "correct": false
+      }
+     ],
+     "question": "Why does the everyday use of \"weight\" to mean \"mass\" rarely cause trouble on Earth?",
+     "questionEs": "¿Por qué usar \"weight\" en lugar de \"mass\" rara vez causa problemas en la Tierra?",
+     "why": "Where gravity is uniform, equal masses have practically equal weights, so mixing the words does little harm.",
+     "whyEs": "Donde la gravedad es uniforme, masas iguales pesan casi lo mismo, y confundir las palabras no hace daño."
+    },
+    {
+     "id": "r.g13.shared.p05.q3",
+     "skill": "reading.g13.m1.s3",
+     "difficulty": 13.3,
+     "choices": [
+      {
+       "text": "Its mass and its weight both increase equally.",
+       "textEs": "Su masa y su peso aumentan por igual.",
+       "correct": false
+      },
+      {
+       "text": "Its mass and its weight both remain unchanged.",
+       "textEs": "Su masa y su peso no cambian.",
+       "correct": false
+      },
+      {
+       "text": "Its mass increases, and its weight stays the same.",
+       "textEs": "Su masa aumenta y su peso no cambia.",
+       "correct": false
+      },
+      {
+       "text": "Its mass stays the same, and its weight increases.",
+       "textEs": "Su masa no cambia y su peso aumenta.",
+       "correct": true
+      }
+     ],
+     "question": "A sealed box is moved from Earth to a planet where gravity is stronger. Which statement uses both terms as a physicist would?",
+     "questionEs": "Una caja cerrada se lleva de la Tierra a un planeta con más gravedad. ¿Qué afirmación usa los dos términos como lo haría un físico?",
+     "why": "Nothing was added to the box, so its mass is constant, but the stronger pull means more weight.",
+     "whyEs": "No se añadió nada a la caja, así que su masa es igual, pero la atracción mayor le da más peso."
+    }
+   ]
+  },
+  {
+   "id": "r.g13.shared.p06",
+   "grade": 13,
+   "audience": "shared",
+   "title": "The Money in the Letters",
+   "kind": "doc",
+   "source": "made up",
+   "text": "From a historian's article about a cannery town, covering the years 1919 to 1928:\nHistorians who have made use of letters written by migrant workers to their families have tended to pass quickly over the paragraphs about money, regarding them as an interruption of the more revealing passages about homesickness, courtship and faith. The present article reverses that habit. It asks what the women who worked in the canneries at Port Ansel were doing when they wrote about money, and it contends that such paragraphs were among the most personal in the entire correspondence.\nThe argument rests upon 312 letters, written by 47 women, which survive in the collections of two county archives. I first separated every passage that mentioned wages, prices, debts or gifts from the remainder of the text, and I then recorded, for each of these passages, what the money was said to be for and whether a particular person was named in connection with it. In order to guard against my own expectations, I asked a second reader, who had not been informed of my argument, to classify a sample of sixty letters independently, and her decisions agreed with mine in 91 percent of cases.\nPassages about money occur in 268 of the 312 letters. In nearly three-quarters of those passages a named relative is mentioned, most frequently a younger sister or brother, and usually together with some definite object, such as a pair of shoes, a school fee or a tooth that had to be drawn. General complaints about low wages, by contrast, appear in only 19 letters.\nIt seems to me that, for women who had been brought up to consider open declarations of affection embarrassing, a sentence such as \"the two dollars is for Ines's shoes and not for anything else\" was itself a declaration. It must be remembered, however, that these are only the letters that somebody chose to keep, and that families may have been more inclined to preserve the letters in which they were remembered so particularly.",
+   "questions": [
+    {
+     "id": "r.g13.shared.p06.q1",
+     "skill": "reading.g13.m2.s1",
+     "difficulty": 13.3,
+     "choices": [
+      {
+       "text": "Writing about money was a dull interruption of the letters.",
+       "textEs": "Escribir sobre dinero era una interrupción aburrida de las cartas.",
+       "correct": false
+      },
+      {
+       "text": "Writing about money was a way of expressing affection.",
+       "textEs": "Escribir sobre dinero era una manera de expresar cariño.",
+       "correct": true
+      },
+      {
+       "text": "Writing about money was more common in canneries than elsewhere.",
+       "textEs": "Escribir sobre dinero era más común en las conserveras que en otros lugares.",
+       "correct": false
+      },
+      {
+       "text": "Writing about money was a way of protesting low wages.",
+       "textEs": "Escribir sobre dinero era una manera de protestar por los bajos salarios.",
+       "correct": false
+      }
+     ],
+     "question": "What claim does the historian make?",
+     "questionEs": "¿Qué tesis defiende la persona que escribe el artículo?",
+     "why": "The first paragraph calls these passages \"among the most personal,\" and the last calls one \"a declaration.\"",
+     "whyEs": "El primer párrafo dice que son de lo más personal, y el último llama \"declaración\" a una de ellas."
+    },
+    {
+     "id": "r.g13.shared.p06.q2",
+     "skill": "reading.g13.m2.s2",
+     "difficulty": 13,
+     "choices": [
+      {
+       "text": "to find more letters by the same forty-seven women",
+       "textEs": "para hallar más cartas de las mismas mujeres",
+       "correct": false
+      },
+      {
+       "text": "to translate letters written in another language",
+       "textEs": "para traducir cartas escritas en otro idioma",
+       "correct": false
+      },
+      {
+       "text": "to check that the historian was not seeing only what was expected",
+       "textEs": "para comprobar que no se veía solo lo que se esperaba",
+       "correct": true
+      },
+      {
+       "text": "to decide which letters the archives should keep",
+       "textEs": "para decidir qué cartas debían conservar los archivos",
+       "correct": false
+      }
+     ],
+     "question": "Why was a second reader asked to classify sixty of the letters?",
+     "questionEs": "¿Por qué se pidió a otra persona que clasificara sesenta de las cartas?",
+     "why": "The second reader did not know the argument, so her agreement could not come from wanting it to be true.",
+     "whyEs": "La otra lectora no conocía la tesis, así que su acuerdo no venía de querer que fuera cierta."
+    },
+    {
+     "id": "r.g13.shared.p06.q3",
+     "skill": "reading.g13.m2.s3",
+     "difficulty": 13,
+     "choices": [
+      {
+       "text": "The line about the shoes is a declaration of love.",
+       "textEs": "La frase de los zapatos es una declaración de amor.",
+       "correct": false
+      },
+      {
+       "text": "The women were embarrassed by open affection.",
+       "textEs": "A las mujeres les daba vergüenza el cariño abierto.",
+       "correct": false
+      },
+      {
+       "text": "Most money passages name a particular relative.",
+       "textEs": "La mayoría de los pasajes sobre dinero nombra a un familiar.",
+       "correct": true
+      },
+      {
+       "text": "Families kept the letters that flattered them.",
+       "textEs": "Las familias guardaban las cartas que las halagaban.",
+       "correct": false
+      }
+     ],
+     "question": "Which of these is a finding that another researcher could check by counting?",
+     "questionEs": "¿Cuál de estos es un resultado que otra persona podría comprobar contando?",
+     "why": "The share of passages with a named relative can be counted; the other statements explain what the letters meant.",
+     "whyEs": "Se puede contar cuántos pasajes nombran a un familiar; lo demás explica qué significaban las cartas."
+    }
+   ]
+  },
+  {
+   "id": "r.g13.shared.p07",
+   "grade": 13,
+   "audience": "shared",
+   "title": "Peddlers and Readers",
+   "kind": "doc",
+   "source": "made up",
+   "text": "From a book review in a history journal:\nIn The Peddler's Alphabet, Marguerite Osei sets out to explain why, in the valley of the Lorn, the ability to read spread so unevenly among villages in the eighteenth century. Her answer is an attractive one. It was not schools or churches that taught the valley to read, she maintains, but the traveling peddlers who sold cheap almanacs, ballads and tales along with their needles and ribbons, and who thereby gave ordinary people, for the first time, something that they wished to read.\nHer case is built with care, and it deserves to be stated fairly. From the account books of eleven peddlers she has reconstructed the routes that they followed, and from the marriage registers of sixty villages she has calculated the proportion of brides and bridegrooms who were able to sign their own names. The two maps, when they are laid one upon the other, correspond remarkably well: in villages through which a peddler passed at least twice a year, 58 percent of those who married could sign, whereas in villages that no peddler visited the figure was only 31 percent.\nAnd yet I closed the book unconvinced. A peddler is, before anything else, a person with goods to sell, and we may suppose that he directed his steps toward the places where he had reason to expect customers. Osei treats the peddler as the cause and the reader as the result, but nothing in the registers, which she has combined into a single figure for the whole of the century, enables us to say which of the two arrived first. I would add that a signature is a slender piece of evidence, since there have always been people who could write their names and nothing more.\nNone of this proves that she is wrong. It is a fine and original book, and it has shown us precisely where to dig.",
+   "questions": [
+    {
+     "id": "r.g13.shared.p07.q1",
+     "skill": "reading.g13.m3.s1",
+     "difficulty": 13.3,
+     "choices": [
+      {
+       "text": "She cannot show that peddlers came before readers.",
+       "textEs": "No puede mostrar que los vendedores llegaran antes que los lectores.",
+       "correct": true
+      },
+      {
+       "text": "She did not find out where the peddlers had traveled.",
+       "textEs": "No averiguó por dónde viajaban los vendedores.",
+       "correct": false
+      },
+      {
+       "text": "She failed to notice that peddlers sold needles and ribbons.",
+       "textEs": "No notó que los vendedores vendían agujas y cintas.",
+       "correct": false
+      },
+      {
+       "text": "She misread the figures for the sixty villages she studied.",
+       "textEs": "Leyó mal los datos de los sesenta pueblos que estudió.",
+       "correct": false
+      }
+     ],
+     "question": "According to the reviewer, what is the weakest link in Osei's argument?",
+     "questionEs": "Según la reseña, ¿cuál es el punto más débil del argumento de Osei?",
+     "why": "One figure for the whole century hides the order of events, and a cause must come first.",
+     "whyEs": "Una sola cifra para todo el siglo oculta el orden de los hechos, y una causa debe venir primero."
+    },
+    {
+     "id": "r.g13.shared.p07.q2",
+     "skill": "reading.g13.m3.s2",
+     "difficulty": 13,
+     "choices": [
+      {
+       "text": "Peddlers avoided any village that had a school or a church.",
+       "textEs": "Los vendedores evitaban los pueblos con escuela o iglesia.",
+       "correct": false
+      },
+      {
+       "text": "Peddlers signed the registers for people who could not.",
+       "textEs": "Los vendedores firmaban los registros por quienes no sabían.",
+       "correct": false
+      },
+      {
+       "text": "Peddlers married into the villages that they visited most often.",
+       "textEs": "Los vendedores se casaban en los pueblos que más visitaban.",
+       "correct": false
+      },
+      {
+       "text": "Peddlers chose villages where people could already read.",
+       "textEs": "Los vendedores elegían pueblos donde la gente ya sabía leer.",
+       "correct": true
+      }
+     ],
+     "question": "Which other explanation for the matching maps does the reviewer suggest?",
+     "questionEs": "¿Qué otra explicación sugiere la reseña para la coincidencia de los mapas?",
+     "why": "A seller goes \"where he had reason to expect customers,\" so readers may have drawn the peddlers.",
+     "whyEs": "Quien vende va donde espera tener clientes, así que los lectores pudieron atraer a los vendedores."
+    },
+    {
+     "id": "r.g13.shared.p07.q3",
+     "skill": "reading.g13.m3.s3",
+     "difficulty": 13.3,
+     "choices": [
+      {
+       "text": "Villages on the peddlers' routes were wealthier than the others.",
+       "textEs": "Los pueblos de las rutas eran más ricos que los demás.",
+       "correct": false
+      },
+      {
+       "text": "Signatures in many villages increased only after peddlers began to visit.",
+       "textEs": "Las firmas aumentaron en muchos pueblos solo después de que empezaron a llegar vendedores.",
+       "correct": true
+      },
+      {
+       "text": "Almanacs were cheaper than ballads in most of the sixty villages.",
+       "textEs": "Los almanaques eran más baratos que las baladas en casi todos los pueblos.",
+       "correct": false
+      },
+      {
+       "text": "Several of the peddlers were able to sign their own account books.",
+       "textEs": "Varios de los vendedores sabían firmar sus libros de cuentas.",
+       "correct": false
+      }
+     ],
+     "question": "Which discovery would give Osei's argument the strongest support?",
+     "questionEs": "¿Qué descubrimiento daría el apoyo más fuerte al argumento de Osei?",
+     "why": "It would show the order that her claim requires: first the peddler, then the readers.",
+     "whyEs": "Mostraría el orden que exige su tesis: primero el vendedor y luego los lectores."
+    }
+   ]
+  },
+  {
+   "id": "r.g13.shared.p08",
+   "grade": 13,
+   "audience": "shared",
+   "title": "The Year of the Flood",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Two texts about the town of Carrow, which was flooded in the spring of 1957:\nText 1. From the introduction to a collection of interviews that were recorded in 1998\nWhat is most striking in these recollections, which were gathered from thirty-four elderly residents approximately forty years after the event, is their unanimity on a single point: whatever else they may have forgotten, they remember that everybody helped. Doors were left open, soup was carried from house to house in washtubs, and distinctions that had appeared important in March, between the families on the hill and the families by the river, had by the middle of April entirely ceased to matter. \"There wasn't any hill that spring,\" as one woman expressed it. For the people of Carrow the flood has become the story of who they are, or at any rate of who they know themselves to be capable of being.\nText 2. From a study of the town's relief fund\nThe financial records of the Carrow Relief Fund, which were discovered in 2011 in the basement of a bank, list every payment that was made between April and December of 1957. Although almost nine-tenths of the houses that were seriously damaged were situated beside the river, their owners received less than half of the money that was distributed, and whereas applications from the hill were approved in an average of eleven days, those from the river required an average of thirty-eight. All of the decisions were made by a committee of seven persons, every one of whom lived on the hill, and in the margins of several unsuccessful applications from the river there appears, in pencil, the single word \"character.\" We have found no evidence that anybody objected publicly at the time.",
+   "questions": [
+    {
+     "id": "r.g13.shared.p08.q1",
+     "skill": "reading.g13.m4.s1",
+     "difficulty": 13,
+     "choices": [
+      {
+       "text": "whether the houses that stood beside the river were damaged",
+       "textEs": "si las casas junto al río sufrieron daños",
+       "correct": false
+      },
+      {
+       "text": "whether residents were willing to be interviewed about the flood",
+       "textEs": "si los residentes aceptaron ser entrevistados sobre la inundación",
+       "correct": false
+      },
+      {
+       "text": "whether the flood took place in the spring of the year 1957",
+       "textEs": "si la inundación ocurrió en la primavera de 1957",
+       "correct": false
+      },
+      {
+       "text": "whether the division between hill and river really disappeared",
+       "textEs": "si la división entre la colina y el río desapareció de verdad",
+       "correct": true
+      }
+     ],
+     "question": "On which point do the two texts pull against each other?",
+     "questionEs": "¿En qué punto se oponen los dos textos?",
+     "why": "Residents say that there \"wasn't any hill that spring,\" but the payments followed the hill closely.",
+     "whyEs": "Los residentes dicen que esa primavera no había colina, pero los pagos favorecieron a la colina."
+    },
+    {
+     "id": "r.g13.shared.p08.q2",
+     "skill": "reading.g13.m4.s2",
+     "difficulty": 13.3,
+     "choices": [
+      {
+       "text": "Neighbors were generous in person while the committee's money was shared unequally.",
+       "textEs": "Los vecinos fueron generosos en persona, mientras el comité repartía el dinero de forma desigual.",
+       "correct": true
+      },
+      {
+       "text": "The committee treated everybody alike, and its records were later altered.",
+       "textEs": "El comité trató igual a todos, y alguien alteró después los registros.",
+       "correct": false
+      },
+      {
+       "text": "Neighbors gave no help to one another, and the interviews were invented.",
+       "textEs": "Los vecinos no se ayudaron, y las entrevistas son inventadas.",
+       "correct": false
+      },
+      {
+       "text": "The families by the river had less damage, and so they needed less money.",
+       "textEs": "Las familias del río sufrieron menos daños y necesitaban menos dinero.",
+       "correct": false
+      }
+     ],
+     "question": "Which explanation allows both of the texts to be largely true?",
+     "questionEs": "¿Qué explicación permite que ambos textos sean ciertos en gran parte?",
+     "why": "Soup and open doors are one kind of help and payments another, and residents may not have known the figures.",
+     "whyEs": "La sopa y las puertas abiertas son un tipo de ayuda y los pagos otro; quizá nadie conocía las cifras."
+    },
+    {
+     "id": "r.g13.shared.p08.q3",
+     "skill": "reading.g13.m4.s3",
+     "difficulty": 13.3,
+     "choices": [
+      {
+       "text": "A town's proud memory can leave out an unfairness that few people noticed or mentioned.",
+       "textEs": "La memoria orgullosa de un pueblo puede omitir una injusticia que pocos notaron o mencionaron.",
+       "correct": true
+      },
+      {
+       "text": "A town's written records are less trustworthy than what its people remember.",
+       "textEs": "Los registros escritos de un pueblo son menos confiables que lo que recuerda su gente.",
+       "correct": false
+      },
+      {
+       "text": "A relief fund works best when it is managed by people who lost nothing.",
+       "textEs": "Un fondo de ayuda funciona mejor si lo maneja gente que no perdió nada.",
+       "correct": false
+      },
+      {
+       "text": "A disaster can put a lasting end to the divisions between a town's families.",
+       "textEs": "Un desastre puede acabar para siempre con las divisiones entre las familias de un pueblo.",
+       "correct": false
+      }
+     ],
+     "question": "Which new conclusion do the texts support when they are taken together?",
+     "questionEs": "¿Qué conclusión nueva apoyan los textos tomados en conjunto?",
+     "why": "The interviews are silent about the fund, and the study found that nobody had objected publicly.",
+     "whyEs": "Las entrevistas no hablan del fondo, y el estudio halló que nadie protestó en público."
+    }
+   ]
+  },
+  {
+   "id": "r.g13.shared.p09",
+   "grade": 13,
+   "audience": "shared",
+   "title": "Drift",
+   "kind": "info",
+   "source": "National Human Genome Research Institute, Genetic Drift, read 23 Dec 2026",
+   "text": "To drift, in everyday English, is to be carried slowly along by wind or water, without effort and without any particular destination. Geneticists have borrowed the word for a process that resembles this in one respect, namely that nothing is steering it, but that differs in another, since its effects may be neither slow nor gentle.\nWithin any population, a gene may exist in several versions, which are known as variants or alleles, and each of these is carried by a certain proportion of the individuals. Genetic drift is a change in those proportions, from one generation to the next, that comes about by chance. Some individuals happen to leave more descendants than others do, for reasons that have nothing to do with the genes that they carry, and the variants belonging to those individuals consequently become more common, whether or not they confer any advantage. This is what distinguishes drift from natural selection, in which a variant becomes more common precisely because it assists those who have it to survive or to reproduce.\nThe size of the population makes a great difference. If a coin is tossed ten thousand times, the proportion of heads will be very close to one-half, but if it is tossed only six times, a result of five heads to one is not at all surprising; and in the same way accidents that would cancel one another out in a large population may transform a small one. In a small and isolated group, drift may cause a variant to disappear altogether, or it may cause a variant that was initially rare to become so common that everybody carries it.\nIt would therefore be a mistake to assume that every widespread characteristic must be useful for something. Some may have spread for no better reason than that, in a small population, at a particular moment, they were lucky.",
+   "questions": [
+    {
+     "id": "r.g13.shared.p09.q1",
+     "skill": "reading.g13.m1.s1",
+     "difficulty": 13,
+     "choices": [
+      {
+       "text": "an error made when geneticists count the variants",
+       "textEs": "un error de los genetistas al contar las variantes",
+       "correct": false
+      },
+      {
+       "text": "a change that helps a population to survive longer",
+       "textEs": "un cambio que ayuda a una población a sobrevivir más",
+       "correct": false
+      },
+      {
+       "text": "a slow journey of animals across a wide region",
+       "textEs": "un viaje lento de animales por una región amplia",
+       "correct": false
+      },
+      {
+       "text": "a chance change in how common a variant is",
+       "textEs": "un cambio por azar en lo común que es una variante",
+       "correct": true
+      }
+     ],
+     "question": "What does \"genetic drift\" mean in this passage?",
+     "questionEs": "¿Qué significa \"genetic drift\" en este texto?",
+     "why": "The second paragraph defines it as a change in proportions \"that comes about by chance.\"",
+     "whyEs": "El segundo párrafo lo define como un cambio en las proporciones que ocurre por azar."
+    },
+    {
+     "id": "r.g13.shared.p09.q2",
+     "skill": "reading.g13.m1.s2",
+     "difficulty": 13.3,
+     "choices": [
+      {
+       "text": "that it has no destination",
+       "textEs": "que no tiene un destino",
+       "correct": false
+      },
+      {
+       "text": "that nothing is steering it",
+       "textEs": "que nada lo dirige",
+       "correct": false
+      },
+      {
+       "text": "that the movement is slow",
+       "textEs": "que el movimiento es lento",
+       "correct": true
+      },
+      {
+       "text": "that it takes no intention",
+       "textEs": "que no requiere intención",
+       "correct": false
+      }
+     ],
+     "question": "Which part of the everyday meaning of \"drift\" does NOT carry over into genetics?",
+     "questionEs": "¿Qué parte del sentido común de \"drift\" NO pasa a la genética?",
+     "why": "The first paragraph says that the effects \"may be neither slow nor gentle,\" although nothing steers them.",
+     "whyEs": "El primer párrafo dice que los efectos pueden no ser lentos ni suaves, aunque nada los dirige."
+    },
+    {
+     "id": "r.g13.shared.p09.q3",
+     "skill": "reading.g13.m1.s3",
+     "difficulty": 13.3,
+     "choices": [
+      {
+       "text": "A farmer keeps only the largest of the snails and allows none of the others to breed.",
+       "textEs": "Un granjero conserva solo los caracoles más grandes y no deja que los demás se reproduzcan.",
+       "correct": false
+      },
+      {
+       "text": "Birds eat the snails that they can see most easily, so well-hidden snails become common.",
+       "textEs": "Las aves comen los caracoles más visibles, y los bien escondidos se vuelven comunes.",
+       "correct": false
+      },
+      {
+       "text": "Snails with thicker shells survive the cold winters better and leave more descendants.",
+       "textEs": "Los caracoles de concha gruesa resisten mejor el invierno y dejan más descendientes.",
+       "correct": false
+      },
+      {
+       "text": "A storm happens to kill most of the blue-shelled snails on a tiny island.",
+       "textEs": "Una tormenta mata por casualidad a la mayoría de los caracoles azules de una isla pequeña.",
+       "correct": true
+      }
+     ],
+     "question": "Which of these cases is an example of genetic drift?",
+     "questionEs": "¿Cuál de estos casos es un ejemplo de deriva genética?",
+     "why": "The storm did not strike the blue snails because they were blue; the other cases all favor a useful or chosen trait.",
+     "whyEs": "La tormenta no los mató por ser azules; los otros casos favorecen un rasgo útil o elegido."
+    }
+   ]
+  },
+  {
+   "id": "r.g13.shared.p10",
+   "grade": 13,
+   "audience": "shared",
+   "title": "The Feeling of Knowing",
+   "kind": "doc",
+   "source": "made up",
+   "text": "From a research report in a journal of educational psychology:\nStudents who are preparing for an examination commonly read their materials a second and a third time, and commonly report that doing so is effective. The present study was designed to determine whether this confidence is justified. We hypothesized that rereading produces a sense of familiarity which students mistake for knowledge, and that they would therefore overestimate how much they were going to remember.\nNinety-six college students read an article of about two thousand words concerning the history of canals. They were then divided at random into two groups of equal size. The rereading group was instructed to read the article twice more, while the recall group was instructed to put it away and to write down, on two separate occasions, everything that they could remember of it. The total time was identical for both groups. Before leaving, each student predicted the percentage of questions that he or she would be able to answer correctly in one week's time, and one week later all of them returned and took the same test of forty questions.\nStudents in the rereading group predicted an average score of 74 percent and obtained an average of 52. Students in the recall group predicted an average of 58 percent and obtained an average of 67. Several members of the recall group remarked, as they were leaving, that the exercise had been discouraging.\nThese findings suggest that the difficulty of a method of study is a poor indication of its value, and that students may abandon the more effective method for the very reason that it exposes what they do not yet know. We caution that only one article was used, that the interval was a single week, and that we did not examine whether students who are informed of these results alter their habits in consequence.",
+   "questions": [
+    {
+     "id": "r.g13.shared.p10.q1",
+     "skill": "reading.g13.m2.s1",
+     "difficulty": 13,
+     "choices": [
+      {
+       "text": "They wanted to learn whether long articles are hard to remember.",
+       "textEs": "Querían saber si es difícil recordar los artículos largos.",
+       "correct": false
+      },
+      {
+       "text": "They wanted to learn whether students enjoy reading articles.",
+       "textEs": "Querían saber si a los estudiantes les gusta leer artículos.",
+       "correct": false
+      },
+      {
+       "text": "They wanted to learn whether students are right to trust rereading.",
+       "textEs": "Querían saber si los estudiantes hacen bien en confiar en la relectura.",
+       "correct": true
+      },
+      {
+       "text": "They wanted to learn whether students will change their habits.",
+       "textEs": "Querían saber si los estudiantes cambiarán de hábitos.",
+       "correct": false
+      }
+     ],
+     "question": "Which sentence states what the researchers set out to learn?",
+     "questionEs": "¿Qué oración expresa lo que querían averiguar los investigadores?",
+     "why": "The study asks whether students' confidence in rereading \"is justified.\"",
+     "whyEs": "El estudio pregunta si la confianza de los estudiantes en releer está justificada."
+    },
+    {
+     "id": "r.g13.shared.p10.q2",
+     "skill": "reading.g13.m2.s2",
+     "difficulty": 13.3,
+     "choices": [
+      {
+       "text": "Otherwise extra time, and not the method, might explain the scores.",
+       "textEs": "De otro modo, el tiempo extra y no el método podría explicar las notas.",
+       "correct": true
+      },
+      {
+       "text": "Otherwise the recall group would have been larger than the rereading group.",
+       "textEs": "De otro modo, el grupo de recordar habría sido más grande que el otro.",
+       "correct": false
+      },
+      {
+       "text": "Otherwise some of the students would have forgotten to return a week later.",
+       "textEs": "De otro modo, algunos estudiantes habrían olvidado volver a la semana.",
+       "correct": false
+      },
+      {
+       "text": "Otherwise the students would have been unable to predict their scores.",
+       "textEs": "De otro modo, los estudiantes no habrían podido predecir sus notas.",
+       "correct": false
+      }
+     ],
+     "question": "Why was it important that the total time be identical for both groups?",
+     "questionEs": "¿Por qué era importante que el tiempo total fuera igual para ambos grupos?",
+     "why": "A fair comparison changes one thing only, which in this case was the way of studying.",
+     "whyEs": "Una comparación justa cambia una sola cosa, que aquí fue la manera de estudiar."
+    },
+    {
+     "id": "r.g13.shared.p10.q3",
+     "skill": "reading.g13.m2.s3",
+     "difficulty": 13.3,
+     "choices": [
+      {
+       "text": "Students give up recall because it reveals what they do not know.",
+       "textEs": "Los estudiantes dejan de practicar el recuerdo porque revela lo que no saben.",
+       "correct": true
+      },
+      {
+       "text": "Students in the recall group scored higher than those who had reread.",
+       "textEs": "Los del grupo de recordar sacaron más que quienes releyeron.",
+       "correct": false
+      },
+      {
+       "text": "Students who reread the article predicted more than they achieved.",
+       "textEs": "Quienes releyeron el artículo predijeron más de lo que lograron.",
+       "correct": false
+      },
+      {
+       "text": "Students in the recall group scored higher than they had predicted.",
+       "textEs": "Los del grupo de recordar sacaron más de lo que habían predicho.",
+       "correct": false
+      }
+     ],
+     "question": "Which statement goes beyond the measured results into interpretation?",
+     "questionEs": "¿Qué afirmación va más allá de los resultados medidos y es interpretación?",
+     "why": "Nobody was observed giving up a method; the authors say only that students \"may\" do so, and why.",
+     "whyEs": "No se observó a nadie dejar un método; los autores solo dicen que podría ocurrir, y por qué."
+    }
+   ]
+  },
+  {
+   "id": "r.g13.shared.p11",
+   "grade": 13,
+   "audience": "shared",
+   "title": "The Honest Little Town",
+   "kind": "doc",
+   "source": "made up",
+   "text": "From an essay in a magazine of ideas:\nIt is fashionable to say that people are much the same everywhere, and I used to say so myself, until a team of researchers took the trouble to lose four hundred wallets.\nTheir method was admirably simple. In each of twenty cities and twenty small towns they left ten wallets in public places, every one of them containing a modest amount of cash, a grocery list, and a card with the name and telephone number of a supposed owner, whose address was always given as being in the place where the wallet was left; and then they waited for the telephone to ring. In the small towns, 71 percent of the wallets were eventually reported, whereas in the cities only 48 percent were.\nI can see no way of avoiding the conclusion that life in a small town makes people honest, and that life in a city, however gradually and however politely, makes them less so. The city dweller learns to look past the beggar, the quarrel and the open door, and a person who has learned to look past so much will in time learn to look past a wallet, or, worse, to look inside it. In a small community, by contrast, the conscience is exercised daily, like a dog.\nIt will be objected that a city is full of strangers, and that nobody can reasonably be expected to feel for a stranger what he feels for a neighbor. But that is not an objection to my argument; it is my argument. Honesty that extends only to one's acquaintances does not deserve the name of honesty, and what the wallets have measured is precisely whether we are prepared to do right by a person whom we have never met.\nWe should be considering, therefore, not merely how to make our cities cleaner or safer, but how to make them smaller.",
+   "questions": [
+    {
+     "id": "r.g13.shared.p11.q1",
+     "skill": "reading.g13.m3.s1",
+     "difficulty": 13.3,
+     "choices": [
+      {
+       "text": "In a city, the researchers left a smaller number of wallets.",
+       "textEs": "En las ciudades los investigadores dejaron menos carteras.",
+       "correct": false
+      },
+      {
+       "text": "In a small town, the finder may have expected to know the owner.",
+       "textEs": "En un pueblo pequeño, quien la halló quizá creía conocer al dueño.",
+       "correct": true
+      },
+      {
+       "text": "In a small town, the wallets contained more money than elsewhere.",
+       "textEs": "En los pueblos pequeños las carteras tenían más dinero.",
+       "correct": false
+      },
+      {
+       "text": "In a city, the wallets did not have a telephone number inside.",
+       "textEs": "En las ciudades las carteras no tenían número de teléfono.",
+       "correct": false
+      }
+     ],
+     "question": "The writer says that the wallets measured how people treat someone \"whom we have never met.\" Why is this a weak point?",
+     "questionEs": "Quien escribe dice que las carteras midieron cómo tratamos a alguien \"whom we have never met\". ¿Por qué es un punto débil?",
+     "why": "Each owner was said to be local, so townspeople may have been helping a likely acquaintance and not a stranger.",
+     "whyEs": "Se decía que el dueño era del lugar, así que quizá ayudaban a un posible conocido y no a un extraño."
+    },
+    {
+     "id": "r.g13.shared.p11.q2",
+     "skill": "reading.g13.m3.s2",
+     "difficulty": 13,
+     "choices": [
+      {
+       "text": "Most city people may have reported the wallets on the day they were lost.",
+       "textEs": "Quizá casi toda la gente de las ciudades avisó el mismo día.",
+       "correct": false
+      },
+      {
+       "text": "Researchers may have been unable to answer telephone calls from towns.",
+       "textEs": "Quizá los investigadores no podían contestar llamadas de los pueblos.",
+       "correct": false
+      },
+      {
+       "text": "Busy crowds may have kept wallets from being noticed by honest people.",
+       "textEs": "Entre tanta gente, quizá las personas honestas no vieron las carteras.",
+       "correct": true
+      },
+      {
+       "text": "Small towns may have had fewer public places in which to leave a wallet.",
+       "textEs": "Quizá los pueblos tenían menos lugares públicos donde dejar carteras.",
+       "correct": false
+      }
+     ],
+     "question": "Which is another reasonable explanation for the lower figure in the cities?",
+     "questionEs": "¿Cuál es otra explicación razonable de la cifra más baja en las ciudades?",
+     "why": "An unreported wallet shows only that nobody called, and not that a dishonest person kept it.",
+     "whyEs": "Una cartera sin aviso solo muestra que nadie llamó, no que alguien deshonesto se la quedó."
+    },
+    {
+     "id": "r.g13.shared.p11.q3",
+     "skill": "reading.g13.m3.s3",
+     "difficulty": 13.3,
+     "choices": [
+      {
+       "text": "repeating the study with twice as many wallets in every place",
+       "textEs": "repetir el estudio con el doble de carteras en cada lugar",
+       "correct": false
+      },
+      {
+       "text": "counting how many wallets are really lost in cities each year",
+       "textEs": "contar cuántas carteras se pierden cada año en las ciudades",
+       "correct": false
+      },
+      {
+       "text": "asking people in both kinds of places whether they are honest",
+       "textEs": "preguntar a la gente de ambos tipos de lugar si es honesta",
+       "correct": false
+      },
+      {
+       "text": "repeating the study with owners whose addresses are far away",
+       "textEs": "repetir el estudio con dueños que vivan lejos",
+       "correct": true
+      }
+     ],
+     "question": "Which new test would best show whether townspeople are more honest toward strangers?",
+     "questionEs": "¿Qué prueba nueva mostraría mejor si la gente de los pueblos es más honesta con extraños?",
+     "why": "If the owner were plainly a stranger in every place, acquaintance could no longer explain the difference.",
+     "whyEs": "Si el dueño fuera claramente un extraño en todas partes, conocerlo ya no explicaría la diferencia."
+    }
+   ]
+  },
+  {
+   "id": "r.g13.shared.p12",
+   "grade": 13,
+   "audience": "shared",
+   "title": "Two Views of the Night Market",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Two scholars write about the same outdoor market, which operates on weekend evenings in the parking lot of a former department store:\nText 1. An anthropologist\nOver a period of fourteen months I spent nearly every Saturday evening at the market, first as a customer and later as an assistant at a stall that sold dumplings, and what I observed there was not principally an exchange of goods. Vendors supervised one another's children, lent one another change, and translated official letters for those who could not read them; a woman whose husband was in the hospital discovered that her stall had been operated for three weeks, without a day's interruption, by her competitors. To describe such a place in terms of its profits would be like describing a wedding in terms of its catering. The market is one of the few institutions in the district in which a newcomer can become, within a single season, somebody whose absence would be noticed.\nText 2. An economist\nWith the permission of the organizers, I examined the financial accounts of all sixty-three stalls that were operating at the market at the beginning of a period of two years. After the costs of rent, ingredients and equipment had been deducted, the typical vendor earned the equivalent of $6.40 for each hour of work, which is substantially below what the same individual might have earned at the warehouse a mile away, and thirty-eight of the sixty-three stalls had closed before the end of the second year. City officials, who frequently cite the market as a model of economic opportunity for new arrivals, are proposing to open four more. On the evidence of the accounts, it is difficult to determine what they mean by the word \"opportunity.\"",
+   "questions": [
+    {
+     "id": "r.g13.shared.p12.q1",
+     "skill": "reading.g13.m4.s1",
+     "difficulty": 13.3,
+     "choices": [
+      {
+       "text": "One claims that most of the stalls are profitable, and the other disagrees.",
+       "textEs": "Uno afirma que casi todos los puestos ganan dinero y el otro no está de acuerdo.",
+       "correct": false
+      },
+      {
+       "text": "One describes a market in a city, and the other describes a warehouse.",
+       "textEs": "Uno describe un mercado en una ciudad y el otro describe un almacén.",
+       "correct": false
+      },
+      {
+       "text": "One sees a valuable community where the other sees a poor living.",
+       "textEs": "Uno ve una comunidad valiosa donde el otro ve un mal ingreso.",
+       "correct": true
+      },
+      {
+       "text": "One says that the vendors are newcomers, and the other denies that they are.",
+       "textEs": "Uno dice que los vendedores son recién llegados y el otro lo niega.",
+       "correct": false
+      }
+     ],
+     "question": "What is the central tension between the two texts?",
+     "questionEs": "¿Cuál es la tensión central entre los dos textos?",
+     "why": "The anthropologist sets profits aside to praise the bonds; the economist looks at pay and at closings.",
+     "whyEs": "Quien estudia la cultura deja a un lado las ganancias y elogia los lazos; quien estudia la economía mira los ingresos y los cierres."
+    },
+    {
+     "id": "r.g13.shared.p12.q2",
+     "skill": "reading.g13.m4.s2",
+     "difficulty": 13,
+     "choices": [
+      {
+       "text": "They measure different benefits, and both may be accurate.",
+       "textEs": "Miden beneficios distintos, y ambos pueden ser exactos.",
+       "correct": true
+      },
+      {
+       "text": "They were written in different centuries, and conditions had changed.",
+       "textEs": "Se escribieron en siglos distintos y las condiciones cambiaron.",
+       "correct": false
+      },
+      {
+       "text": "They rely on the same accounts, and one of the scholars misread them.",
+       "textEs": "Usan las mismas cuentas, y uno de los dos las leyó mal.",
+       "correct": false
+      },
+      {
+       "text": "They describe different markets, and so they cannot be compared.",
+       "textEs": "Describen mercados distintos y no se pueden comparar.",
+       "correct": false
+      }
+     ],
+     "question": "How can the two accounts be reconciled?",
+     "questionEs": "¿Cómo pueden conciliarse los dos relatos?",
+     "why": "Friendship and hourly earnings are separate things; a stall can supply the first and not the second.",
+     "whyEs": "La amistad y el ingreso por hora son cosas distintas; un puesto puede dar lo primero y no lo segundo."
+    },
+    {
+     "id": "r.g13.shared.p12.q3",
+     "skill": "reading.g13.m4.s3",
+     "difficulty": 13.3,
+     "choices": [
+      {
+       "text": "Make vendors compete harder, because helping one another closed stalls.",
+       "textEs": "Exigir más competencia, porque ayudarse unos a otros hizo cerrar puestos.",
+       "correct": false
+      },
+      {
+       "text": "Close the market, because its vendors gain nothing from being there.",
+       "textEs": "Cerrar el mercado, porque los vendedores no ganan nada con estar allí.",
+       "correct": false
+      },
+      {
+       "text": "Support markets for the ties they build, but do not promise vendors a good income.",
+       "textEs": "Apoyar los mercados por los lazos que crean, pero sin prometer buenos ingresos.",
+       "correct": true
+      },
+      {
+       "text": "Open four more markets, because vendors earn more than warehouse workers.",
+       "textEs": "Abrir cuatro mercados más, porque los vendedores ganan más que en el almacén.",
+       "correct": false
+      }
+     ],
+     "question": "Which recommendation to the city follows best from both texts together?",
+     "questionEs": "¿Qué recomendación para la ciudad se deduce mejor de los dos textos juntos?",
+     "why": "The first text shows a real benefit, and the second shows that the benefit is not money.",
+     "whyEs": "El primer texto muestra un beneficio real, y el segundo muestra que ese beneficio no es dinero."
+    }
+   ]
+  }
+ ]
+}

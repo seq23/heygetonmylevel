@@ -1,0 +1,123 @@
+/* The front door and the three subject doors (approved sketch, 23 Dec 2026). Everything is scoped to
+   .lv so the older screens keep their look. Fonts are served from here: no font service is called. */
+@font-face { font-family: LvFredoka; font-weight: 400; font-display: swap; src: url("./assets/fredoka-400.woff2") format("woff2"); }
+@font-face { font-family: LvFredoka; font-weight: 600; font-display: swap; src: url("./assets/fredoka-600.woff2") format("woff2"); }
+@font-face { font-family: LvInter; font-weight: 400; font-display: swap; src: url("./assets/inter-400.woff2") format("woff2"); }
+@font-face { font-family: LvInter; font-weight: 600; font-display: swap; src: url("./assets/inter-600.woff2") format("woff2"); }
+
+.lv {
+  --bg: hsl(190 60% 97%); --ink: hsl(220 25% 15%); --soft: hsl(220 18% 36%); --card: #fff; --line: hsl(215 28% 85%);
+  --link: hsl(200 90% 32%); --sky: hsl(190 70% 90%); --sun: hsl(48 100% 70%); --mint: hsl(160 60% 86%); --mintink: hsl(160 70% 18%);
+  --right: hsl(155 65% 27%); --act: hsl(200 90% 30%); --actink: #fff;
+  color-scheme: light dark;
+  min-height: 100vh; min-height: 100dvh;
+  background-color: var(--bg); color: var(--ink);
+  font: 400 17px/1.55 LvInter, system-ui, sans-serif; -webkit-text-size-adjust: 100%;
+  container-type: inline-size;
+}
+@media (prefers-color-scheme: dark) {
+  .lv {
+    --bg: hsl(215 34% 10%); --ink: hsl(200 30% 95%); --soft: hsl(210 18% 74%); --card: hsl(215 28% 15%); --line: hsl(215 20% 29%);
+    --link: hsl(195 85% 70%); --sky: hsl(205 45% 18%); --mint: hsl(160 40% 21%); --mintink: hsl(155 60% 85%);
+    --right: hsl(152 55% 62%); --act: hsl(195 85% 70%); --actink: hsl(215 34% 10%);
+  }
+}
+.lv * { box-sizing: border-box; }
+.lv h1, .lv h2, .lv h3, .lv .f { font-family: LvFredoka, system-ui, sans-serif; font-weight: 600; line-height: 1.15; letter-spacing: normal; text-wrap: balance; }
+.lv p { margin: 0; }
+.lv.door-app { background: linear-gradient(var(--sky), var(--bg) 62%) var(--bg); }
+.lv .frame { max-width: 1280px; margin: 0 auto; }
+.lv .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; }
+.lv .brand { display: flex; align-items: center; gap: 9px; font-size: 21px; }
+.lv .brand img { width: 38px; height: 38px; border-radius: 10px; background: #fff; }
+.lv .back { color: var(--link); font-weight: 600; font-size: 15px; text-decoration: none; min-height: 44px; min-width: 44px; display: inline-flex; align-items: center; }
+.lv .stage { padding: 10px 16px 26px; }
+.lv .ask { font-size: 30px; margin: 0 0 18px; }
+.lv .doors { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.lv .door { display: flex; flex-direction: column; border-radius: 86px 86px 20px 20px; overflow: hidden; position: relative; min-width: 0; }
+.lv .d1 { background: var(--sun); color: hsl(220 25% 15%); }
+.lv .d2 { background: hsl(200 90% 33%); color: #fff; }
+.lv .d2 .in { background: hsl(200 90% 33%); position: relative; margin-top: -2px; }
+.lv .art { height: 158px; display: block; width: 100%; object-fit: cover; }
+.lv .d1 .art { object-position: 66% 30%; flex: 1 1 158px; min-height: 158px; }
+.lv .d1 .in { flex: none; }
+.lv .in { padding: 14px 12px 12px; display: flex; flex-direction: column; flex: 1; gap: 4px; }
+.lv .need { font-size: 23px; line-height: 1.1; margin: 0; }
+.lv .say { font-size: 15px; line-height: 1.38; margin-bottom: 12px; }
+.lv .name { font-size: 14px; font-weight: 600; }
+.lv .go { display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 13px; border-radius: 14px; font-size: 18px; text-decoration: none; }
+.lv .d1 .go { background: hsl(220 25% 15%); color: #fff; }
+.lv .d2 .go { background: #fff; color: hsl(200 90% 25%); }
+.lv .three { display: grid; gap: 7px; margin-top: auto; }
+.lv a:focus-visible, .lv button:focus-visible, .lv textarea:focus-visible, .lv input:focus-visible { outline: 3px solid hsl(200 90% 55%); outline-offset: 2px; }
+.lv .hint { margin-top: 16px; font-size: 16px; line-height: 1.45; }
+.lv .hint b { font-family: LvFredoka, system-ui, sans-serif; font-weight: 600; font-size: 18px; display: block; }
+.lv .self { margin-top: 12px; font-size: 15px; color: var(--soft); }
+.lv .foot { display: flex; flex-wrap: wrap; column-gap: 18px; padding: 8px 16px 20px; font-size: 14px; }
+.lv .foot a { color: var(--soft); min-height: 44px; min-width: 44px; display: inline-flex; align-items: center; }
+
+@container (max-width: 350px) {
+  .lv .need { font-size: 20px; }
+  .lv .in { padding: 12px 10px 10px; }
+  .lv .go { padding: 0 10px; font-size: 17px; }
+  .lv .door { border-radius: 70px 70px 18px 18px; }
+  .lv .art { height: 136px; }
+  .lv .d1 .art { min-height: 136px; }
+  .lv .ask { font-size: 27px; }
+}
+@container (min-width: 800px) {
+  .lv .top { padding: 26px 64px; }
+  .lv .brand { font-size: 28px; }
+  .lv .brand img { width: 50px; height: 50px; }
+  .lv .door-app .back, .lv .top .back { font-size: 18px; }
+  .lv .stage { display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 1fr); column-gap: 72px; padding: 14px 64px 0; grid-template-rows: auto auto auto 1fr; }
+  .lv .ask { font-size: 56px; margin: 52px 0 26px; grid-column: 1; }
+  .lv .doors { grid-column: 2; grid-row: 1 / 5; gap: 26px; }
+  .lv .door { border-radius: 172px 172px 28px 28px; height: 580px; }
+  .lv .art { height: 250px; }
+  .lv .in { padding: 24px; gap: 6px; }
+  .lv .need { font-size: 36px; }
+  .lv .say { font-size: 19px; }
+  .lv .name { font-size: 17px; }
+  .lv .go { min-height: 54px; font-size: 22px; padding: 0 20px; }
+  .lv .hint { font-size: 20px; margin: 0; grid-column: 1; }
+  .lv .hint b { font-size: 24px; margin-bottom: 4px; }
+  .lv .self { font-size: 18px; margin-top: 22px; grid-column: 1; }
+  .lv .foot { padding: 28px 64px; }
+}
+/* Between a phone and the two-column laptop, the doors keep a sensible width. */
+@container (min-width: 600px) and (max-width: 799.98px) {
+  .lv .stage, .lv .top, .lv .foot { max-width: 620px; margin-inline: auto; }
+  .lv .door { min-height: 440px; }
+}
+
+/* ---------- inside a subject ---------- */
+.lv .sheet { max-width: 620px; margin: 0 auto; padding: 4px 16px 48px; display: flex; flex-direction: column; gap: 14px; }
+.lv .sheet h1 { font-size: 30px; margin: 0; }
+.lv .sheet h2 { font-size: 22px; margin: 0; }
+.lv .sheet h2:focus { outline: none; }
+.lv .sheet h2:focus-visible { outline: 3px solid hsl(200 90% 55%); outline-offset: 4px; }
+.lv .note { font-size: 15px; color: var(--soft); }
+.lv .card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 18px; display: flex; flex-direction: column; gap: 10px; }
+.lv .stack { display: flex; flex-direction: column; gap: 10px; }
+.lv .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.lv .grid .wide { grid-column: 1 / -1; }
+.lv .btn { display: flex; align-items: center; justify-content: center; text-align: center; width: 100%; min-height: 50px; padding: 10px 14px; border-radius: 14px; border: 2px solid var(--act); background: var(--act); color: var(--actink); font: 600 18px/1.3 LvFredoka, system-ui, sans-serif; cursor: pointer; text-decoration: none; }
+.lv .btn.plain { background: transparent; color: var(--ink); border-color: var(--line); }
+.lv .btn:disabled { opacity: .5; cursor: default; }
+.lv .link { background: none; border: 0; padding: 0; min-height: 44px; min-width: 44px; align-self: flex-start; color: var(--link); font: 600 15px LvInter, system-ui, sans-serif; text-decoration: underline; cursor: pointer; }
+.lv .opt { display: block; width: 100%; min-height: 50px; text-align: left; padding: 10px 14px; border-radius: 14px; border: 2px solid var(--line); background: transparent; color: inherit; font: 400 17px/1.35 LvInter, system-ui, sans-serif; cursor: pointer; white-space: pre-line; overflow-wrap: anywhere; }
+.lv .opt.yes { border-color: var(--right); background: var(--mint); color: var(--mintink); }
+.lv .opt.no { opacity: .65; }
+.lv .opt:disabled { cursor: default; }
+.lv .title { font: 600 19px/1.3 LvFredoka, system-ui, sans-serif; }
+.lv .pass { font: 400 19px/1.6 LvFredoka, system-ui, sans-serif; white-space: pre-line; overflow-wrap: anywhere; }
+.lv .ques { font-size: 21px; line-height: 1.3; white-space: pre-line; overflow-wrap: anywhere; }
+.lv .why { font-size: 16px; color: var(--soft); }
+.lv .big { font: 600 24px/1.25 LvFredoka, system-ui, sans-serif; }
+.lv .flag { background: var(--sun); color: hsl(220 25% 15%); border-radius: 14px; padding: 12px 14px; font-weight: 600; }
+.lv textarea { width: 100%; min-height: 170px; border-radius: 14px; border: 2px solid var(--line); background: var(--card); color: inherit; padding: 12px; font: 400 17px/1.5 LvInter, system-ui, sans-serif; }
+.lv .checks { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.lv .checks .todo { font-weight: 600; }
+.lv .tick { display: flex; gap: 12px; align-items: center; min-height: 48px; cursor: pointer; }
+.lv .tick input { width: 24px; height: 24px; flex: none; }

@@ -1,0 +1,2503 @@
+{
+ "spanishStatus": "needs a fluent reader before release",
+ "difficultyNote": "Question difficulty is an author estimate. Passage readability is an estimate from the Flesch-Kincaid grade formula (see check.mjs). Neither has been tried with learners.",
+ "grade": 5,
+ "passages": [
+  {
+   "id": "r.g05.adult.p01",
+   "grade": 5,
+   "audience": "adult",
+   "title": "The First Week on Nights",
+   "kind": "story",
+   "source": "made up",
+   "text": "When I started on the night crew at the bakery supply warehouse in March, Ray, who had worked there for nine years, was told to train me. He handed me a scanner, showed me the first aisle and said that the rest would come with time.\nIt did not come fast enough for me. On Wednesday I loaded a whole pallet of sugar onto the wrong truck. I caught it just before the doors closed, but my face burned. I was sure that Ray would report me and that I would be gone by Friday.\nRay watched me drag the pallet back. Instead of getting angry, he took out a marker and drew a big number on each dock door. \"I have been meaning to do that for a year,\" he said. \"If you mixed them up, the next new person will too.\" He told the boss that the doors were hard to read. He did not mention my name, and by Friday the numbers had been painted properly.",
+   "questions": [
+    {
+     "id": "r.g05.adult.p01.q1",
+     "skill": "reading.g05.m4.s1",
+     "difficulty": 4.7,
+     "choices": [
+      {
+       "text": "the new worker whom Ray is training",
+       "textEs": "la persona nueva a quien Ray está capacitando",
+       "correct": true
+      },
+      {
+       "text": "the boss, who later has the doors painted",
+       "textEs": "el jefe, que después manda pintar las puertas",
+       "correct": false
+      },
+      {
+       "text": "a driver who is waiting beside the wrong truck",
+       "textEs": "un chofer que espera junto al camión equivocado",
+       "correct": false
+      },
+      {
+       "text": "Ray, who has worked there for nine years",
+       "textEs": "Ray, que lleva nueve años trabajando allí",
+       "correct": false
+      }
+     ],
+     "question": "Who tells this story?",
+     "questionEs": "¿Quién cuenta esta historia?",
+     "why": "The narrator says \"I started on the night crew\" and \"Ray was told to train me.\"",
+     "whyEs": "Quien narra dice que empezó en el turno de noche y que Ray debía capacitarle."
+    },
+    {
+     "id": "r.g05.adult.p01.q2",
+     "skill": "reading.g05.m4.s2",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "The boss will move the narrator to the day crew.",
+       "textEs": "El jefe pasará a la persona al turno de día.",
+       "correct": false
+      },
+      {
+       "text": "The truck will leave with the sugar and no one will know.",
+       "textEs": "El camión se irá con el azúcar y nadie lo sabrá.",
+       "correct": false
+      },
+      {
+       "text": "Ray will fix the pallet and say nothing to anyone.",
+       "textEs": "Ray arreglará la tarima y no dirá nada.",
+       "correct": false
+      },
+      {
+       "text": "Ray will report it, and the job will be lost.",
+       "textEs": "Ray lo reportará y perderá el trabajo.",
+       "correct": true
+      }
+     ],
+     "question": "What does the narrator believe will happen after the mistake?",
+     "questionEs": "¿Qué cree la persona que narra que pasará después del error?",
+     "why": "\"I was sure that Ray would report me and that I would be gone by Friday.\"",
+     "whyEs": "Dice que estaba segura de que Ray la reportaría y que el viernes ya no estaría."
+    },
+    {
+     "id": "r.g05.adult.p01.q3",
+     "skill": "reading.g05.m4.s3",
+     "difficulty": 5.3,
+     "choices": [
+      {
+       "text": "One sees a personal failure, and the other sees unclear doors.",
+       "textEs": "Uno ve un fracaso propio y el otro ve puertas confusas.",
+       "correct": true
+      },
+      {
+       "text": "One sees a small slip, and the other sees a reason to fire someone.",
+       "textEs": "Uno ve un error pequeño y el otro un motivo de despido.",
+       "correct": false
+      },
+      {
+       "text": "Both think that new workers should not load trucks at all.",
+       "textEs": "Los dos creen que la gente nueva no debe cargar camiones.",
+       "correct": false
+      },
+      {
+       "text": "One blames the scanner, and the other blames the truck driver.",
+       "textEs": "Uno culpa al escáner y el otro al chofer.",
+       "correct": false
+      }
+     ],
+     "question": "How do the narrator and Ray see the wrong pallet differently?",
+     "questionEs": "¿En qué se diferencia cómo ven los dos la tarima equivocada?",
+     "why": "The narrator expects blame. Ray says the next new person would mix them up too.",
+     "whyEs": "La persona espera que la culpen. Ray dice que la siguiente también se confundiría."
+    }
+   ]
+  },
+  {
+   "id": "r.g05.adult.p02",
+   "grade": 5,
+   "audience": "adult",
+   "title": "Keeping Leftovers Safe",
+   "kind": "info",
+   "source": "US Centers for Disease Control and Prevention, food safety",
+   "text": "You cannot always tell by sight or smell whether food is safe. Germs that make people sick can grow in food that looks perfectly fine. A few simple habits lower the risk.\nFirst, do not leave cooked food out too long. Put perishable food in the refrigerator within two hours. If the air is hotter than 90 degrees, as it can be at a summer picnic, the limit drops to one hour.\nSecond, keep the refrigerator cold enough. It should be at 40 degrees Fahrenheit or below. A small thermometer on a shelf will tell you more than the number on the dial.\nThird, reheat leftovers all the way. They should reach 165 degrees in the middle. Stir soups and casseroles while they heat, because the center often stays cool after the edges are bubbling.\nThese steps take little time. They can save a family from a miserable night and a missed day of work.",
+   "questions": [
+    {
+     "id": "r.g05.adult.p02.q1",
+     "skill": "reading.g05.m3.s1",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "as a comparison of two brands of refrigerator",
+       "textEs": "como una comparación de dos marcas de refrigerador",
+       "correct": false
+      },
+      {
+       "text": "as questions from readers followed by answers",
+       "textEs": "como preguntas de lectores con sus respuestas",
+       "correct": false
+      },
+      {
+       "text": "as a story about a family that got sick at a picnic",
+       "textEs": "como la historia de una familia que enfermó",
+       "correct": false
+      },
+      {
+       "text": "as a set of habits given one at a time",
+       "textEs": "como varios hábitos que se dan uno por uno",
+       "correct": true
+      }
+     ],
+     "question": "How is the middle of this passage organized?",
+     "questionEs": "¿Cómo está organizada la parte central del texto?",
+     "why": "The words First, Second and Third introduce one habit each.",
+     "whyEs": "Las palabras primero, segundo y tercero presentan un hábito cada una."
+    },
+    {
+     "id": "r.g05.adult.p02.q2",
+     "skill": "reading.g05.m3.s2",
+     "difficulty": 4.7,
+     "choices": [
+      {
+       "text": "to explain why the habits are needed",
+       "textEs": "explicar por qué hacen falta los hábitos",
+       "correct": true
+      },
+      {
+       "text": "to share a recipe that uses leftover soup",
+       "textEs": "compartir una receta con sobras de sopa",
+       "correct": false
+      },
+      {
+       "text": "to tell how to read a refrigerator thermometer",
+       "textEs": "decir cómo leer el termómetro del refrigerador",
+       "correct": false
+      },
+      {
+       "text": "to list the foods that never spoil at all",
+       "textEs": "enumerar los alimentos que nunca se dañan",
+       "correct": false
+      }
+     ],
+     "question": "What is the job of the first paragraph?",
+     "questionEs": "¿Cuál es la función del primer párrafo?",
+     "why": "It says bad food can look fine, so habits are needed.",
+     "whyEs": "Dice que la comida mala puede verse bien, por eso hacen falta hábitos."
+    },
+    {
+     "id": "r.g05.adult.p02.q3",
+     "skill": "reading.g05.m3.s3",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "The middle can stay cool when the edges are hot.",
+       "textEs": "El centro puede seguir frío aunque las orillas hiervan.",
+       "correct": true
+      },
+      {
+       "text": "Stirring cools the soup quickly enough to store it.",
+       "textEs": "Revolver la enfría rápido para guardarla.",
+       "correct": false
+      },
+      {
+       "text": "Stirred soup needs to reach only 40 degrees.",
+       "textEs": "La sopa revuelta solo necesita llegar a 40 grados.",
+       "correct": false
+      },
+      {
+       "text": "Germs can only grow in food that is not moving.",
+       "textEs": "Los gérmenes solo crecen en comida quieta.",
+       "correct": false
+      }
+     ],
+     "question": "Why should you stir soup while you reheat it?",
+     "questionEs": "¿Por qué hay que revolver la sopa al recalentarla?",
+     "why": "The passage says the center often stays cool after the edges are bubbling.",
+     "whyEs": "El texto dice que el centro suele quedar frío aunque las orillas burbujeen."
+    }
+   ]
+  },
+  {
+   "id": "r.g05.adult.p03",
+   "grade": 5,
+   "audience": "adult",
+   "title": "The Porch Repair",
+   "kind": "story",
+   "source": "made up",
+   "text": "For two winters, Mrs. Ansah's front steps had leaned to one side. She was seventy-eight and used a cane, and she had stopped going out on icy days. A new set of steps cost more than she had.\nHer neighbor Victor drove a delivery van and knew little about building. One evening he asked around the block. A retired man offered to measure. A woman who worked at a lumber yard said that she could get boards with small flaws at a low price. Two teenagers agreed to carry and paint.\nNone of them could have done the job alone. The retired man had the skill, but his back was bad. Victor had a strong back and no idea where to cut. They argued about the railing, spilled a can of paint and finished a week later than planned.\nWhen the first freezing morning of December arrived, Mrs. Ansah walked down to the sidewalk with one hand on the new rail. With a solid step to support each foot, she did not have to look down.",
+   "questions": [
+    {
+     "id": "r.g05.adult.p03.q1",
+     "skill": "reading.g05.m1.s1",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "supper, supply, suppose",
+       "textEs": "supper, supply, suppose",
+       "correct": false
+      },
+      {
+       "text": "short, shore, sort",
+       "textEs": "short, shore, sort",
+       "correct": false
+      },
+      {
+       "text": "transport, portable, export",
+       "textEs": "transport, portable, export",
+       "correct": true
+      },
+      {
+       "text": "porch, portion, pork",
+       "textEs": "porch, portion, pork",
+       "correct": false
+      }
+     ],
+     "question": "The story says \"support.\" Which group of words shares its root \"port,\" meaning \"carry\"?",
+     "questionEs": "El cuento dice \"support\". ¿Qué grupo comparte su raíz \"port\", \"llevar\"?",
+     "why": "\"Transport,\" \"portable\" and \"export\" all use \"port,\" a Latin root meaning carry. \"Portion\" looks close, but it comes from a word for a part.",
+     "whyEs": "\"Transport\", \"portable\" y \"export\" usan \"port\", raíz latina que significa llevar. \"Portion\" se parece, pero viene de una palabra que significa parte."
+    },
+    {
+     "id": "r.g05.adult.p03.q2",
+     "skill": "reading.g05.m2.s1",
+     "difficulty": 4.7,
+     "choices": [
+      {
+       "text": "Older people should not live in a house that has steps.",
+       "textEs": "Las personas mayores no deben vivir en una casa con escalones.",
+       "correct": false
+      },
+      {
+       "text": "A job done by friends always costs more in the end.",
+       "textEs": "Un trabajo hecho por amigos siempre sale más caro al final.",
+       "correct": false
+      },
+      {
+       "text": "an older woman who walks with a cane in winter",
+       "textEs": "una señora mayor que camina con bastón en invierno",
+       "correct": false
+      },
+      {
+       "text": "Neighbors with different strengths can do what one person cannot.",
+       "textEs": "Vecinos con distintas fortalezas logran lo que uno solo no puede.",
+       "correct": true
+      }
+     ],
+     "question": "Which of these is a theme of the story rather than its topic?",
+     "questionEs": "¿Cuál es una enseñanza de la historia y no solo su asunto?",
+     "why": "A theme is an idea about life that the events prove. The events do not prove the other ideas, and the woman with the cane is only a character.",
+     "whyEs": "Una enseñanza es una idea sobre la vida que los hechos demuestran. Los hechos no demuestran las otras ideas, y la señora del bastón es solo un personaje."
+    },
+    {
+     "id": "r.g05.adult.p03.q3",
+     "skill": "reading.g05.m2.s2",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "A job should be left to one expert so that no one argues.",
+       "textEs": "Un trabajo debe dejarse a un solo experto para no discutir.",
+       "correct": false
+      },
+      {
+       "text": "Money is the only thing that can solve a problem at home.",
+       "textEs": "El dinero es lo único que resuelve un problema en casa.",
+       "correct": false
+      },
+      {
+       "text": "A plan is not worth much unless it finishes on time.",
+       "textEs": "Un plan no vale mucho si no termina a tiempo.",
+       "correct": false
+      },
+      {
+       "text": "Help works best when each person gives what he or she can.",
+       "textEs": "La ayuda funciona mejor cuando cada quien da lo que puede.",
+       "correct": true
+      }
+     ],
+     "question": "Which theme do the events support best?",
+     "questionEs": "¿Qué enseñanza apoyan mejor los hechos?",
+     "why": "One measures, one finds boards, two carry and paint, and Victor organizes.",
+     "whyEs": "Uno mide, otra consigue tablas, dos cargan y pintan, y Víctor organiza."
+    }
+   ]
+  },
+  {
+   "id": "r.g05.adult.p04",
+   "grade": 5,
+   "audience": "adult",
+   "title": "The Payroll Line",
+   "kind": "story",
+   "source": "made up",
+   "text": "The payroll office closed at five, and at four-fifteen Dana discovered that her pay statement was short by nine hours, because the second half of her double shift on the twelfth was not there.\nHer first thought was to march in and say that someone was stealing from her. Her rent was due Monday. Instead, she sat in her car and wrote down the date, the start time and the end time. She found the text from her lead that asked her to stay.\nThe clerk, Mr. Bell, did not look up at first. He was inspecting a tall stack of forms. Dana put her notes on the counter and waited. \"I think the second half of my shift on the twelfth is missing,\" she said. \"Can you check it with me?\"\nHe put on his spectacles, typed for a minute and sighed. The second shift had been entered under the thirteenth and then deleted as a copy. \"You saved me an hour of digging,\" he said. The nine hours would be paid on Friday.",
+   "questions": [
+    {
+     "id": "r.g05.adult.p04.q1",
+     "skill": "reading.g05.m1.s2",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "mailing them to workers",
+       "textEs": "enviándolos a los empleados",
+       "correct": false
+      },
+      {
+       "text": "looking at them closely",
+       "textEs": "mirándolos con atención",
+       "correct": true
+      },
+      {
+       "text": "signing them in a hurry",
+       "textEs": "firmándolos a toda prisa",
+       "correct": false
+      },
+      {
+       "text": "throwing them away",
+       "textEs": "tirándolos a la basura",
+       "correct": false
+      }
+     ],
+     "question": "The root \"spect\" means \"look.\" What was Mr. Bell doing when he was \"inspecting\" forms?",
+     "questionEs": "La raíz \"spect\" significa \"mirar\". ¿Qué hacía el señor Bell al \"inspecting\" los formularios?",
+     "why": "\"In\" plus \"spect\" is to look into something.",
+     "whyEs": "\"In\" más \"spect\" es mirar dentro de algo."
+    },
+    {
+     "id": "r.g05.adult.p04.q2",
+     "skill": "reading.g05.m1.s3",
+     "difficulty": 4.7,
+     "choices": [
+      {
+       "text": "He puts them on before he looks up the record.",
+       "textEs": "Se los pone antes de buscar el registro.",
+       "correct": true
+      },
+      {
+       "text": "Dana's rent is due on Monday of next week.",
+       "textEs": "La renta de Dana vence el lunes.",
+       "correct": false
+      },
+      {
+       "text": "The office closes at five in the afternoon.",
+       "textEs": "La oficina cierra a las cinco de la tarde.",
+       "correct": false
+      },
+      {
+       "text": "The second shift had been deleted as a copy.",
+       "textEs": "El segundo turno se había borrado como copia.",
+       "correct": false
+      }
+     ],
+     "question": "You guess that \"spectacles\" means eyeglasses. Which clue shows the guess fits?",
+     "questionEs": "Adivinas que \"spectacles\" significa lentes. ¿Qué pista muestra que encaja?",
+     "why": "He puts something on so he can read the screen.",
+     "whyEs": "Se pone algo para poder leer la pantalla."
+    },
+    {
+     "id": "r.g05.adult.p04.q3",
+     "skill": "reading.g05.m2.s3",
+     "difficulty": 5.3,
+     "choices": [
+      {
+       "text": "Dana lays out her notes and asks him to check with her.",
+       "textEs": "Dana pone sus notas y le pide revisar con ella.",
+       "correct": true
+      },
+      {
+       "text": "Dana notices at four-fifteen that her pay is short.",
+       "textEs": "A las cuatro y cuarto, Dana nota que le falta paga.",
+       "correct": false
+      },
+      {
+       "text": "Mr. Bell does not look up when she comes in.",
+       "textEs": "El señor Bell no levanta la vista cuando entra.",
+       "correct": false
+      },
+      {
+       "text": "Dana first thinks that someone is stealing from her.",
+       "textEs": "Dana piensa primero que alguien le roba.",
+       "correct": false
+      }
+     ],
+     "question": "Which moment shows best that staying calm and prepared gets results?",
+     "questionEs": "¿Qué momento muestra mejor que la calma y la preparación dan resultados?",
+     "why": "Her notes let him find the error fast, and he says so.",
+     "whyEs": "Sus notas le permiten hallar el error pronto, y él lo dice."
+    }
+   ]
+  },
+  {
+   "id": "r.g05.adult.p05",
+   "grade": 5,
+   "audience": "adult",
+   "title": "Two Views of the Schedule",
+   "kind": "story",
+   "source": "made up",
+   "text": "When the new schedule went up, Marcus read it and smiled. It gave each cook the same days every week. After a year of finding out his hours on Sunday night, he could finally sign up for a welding class.\nLin, the manager, was glad that he liked it. She had spent three weekends building it so that people could plan their lives.\nJo read the same sheet and felt her stomach drop. Under the old system she had traded shifts to follow her daughter's changing school days. Now she was fixed on Thursdays, the one day she could not work. She told a friend that the manager clearly did not care about parents.\nThe friend asked whether Lin knew about the Thursdays. Jo admitted that she had never said. The next morning she told Lin, who looked surprised and pulled out a pencil. \"I built this to make things easier,\" Lin said. \"Show me which day works, and let us find someone to swap.\"",
+   "questions": [
+    {
+     "id": "r.g05.adult.p05.q1",
+     "skill": "reading.g05.m4.s1",
+     "difficulty": 4.7,
+     "choices": [
+      {
+       "text": "by Marcus, who uses the words \"I\" and \"my\" all the way through",
+       "textEs": "por Marcus, que usa \"yo\" y \"mi\" todo el tiempo",
+       "correct": false
+      },
+      {
+       "text": "by a customer who is watching from a table",
+       "textEs": "por un cliente que mira desde una mesa",
+       "correct": false
+      },
+      {
+       "text": "by Lin in a letter that she writes to all of the cooks",
+       "textEs": "por Lin en una carta a todos los cocineros",
+       "correct": false
+      },
+      {
+       "text": "by an outside narrator who tells what several people feel",
+       "textEs": "por un narrador de fuera que cuenta lo que sienten varios",
+       "correct": true
+      }
+     ],
+     "question": "How is this story told?",
+     "questionEs": "¿Cómo se cuenta esta historia?",
+     "why": "The narrator uses names and \"he\" and \"she,\" and reports more than one person's feelings.",
+     "whyEs": "El narrador usa nombres, \"él\" y \"ella\", y cuenta lo que sienten varias personas."
+    },
+    {
+     "id": "r.g05.adult.p05.q2",
+     "skill": "reading.g05.m4.s2",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "Lin has worked hard to give parents what they need.",
+       "textEs": "Que Lin se esforzó en dar a los padres lo que necesitan.",
+       "correct": false
+      },
+      {
+       "text": "Lin does not care about workers who have children.",
+       "textEs": "Que a Lin no le importan quienes tienen hijos.",
+       "correct": true
+      },
+      {
+       "text": "Lin wants Jo to sign up for a class on Thursdays.",
+       "textEs": "Que Lin quiere que Jo tome una clase los jueves.",
+       "correct": false
+      },
+      {
+       "text": "Lin copied the schedule from the old system by mistake.",
+       "textEs": "Que Lin copió por error el horario anterior.",
+       "correct": false
+      }
+     ],
+     "question": "At first, what does Jo think about the manager?",
+     "questionEs": "Al principio, ¿qué piensa Jo de la gerente?",
+     "why": "Jo tells a friend that the manager clearly did not care about parents.",
+     "whyEs": "Jo le dice a una amiga que claramente a la gerente no le importan los padres."
+    },
+    {
+     "id": "r.g05.adult.p05.q3",
+     "skill": "reading.g05.m4.s3",
+     "difficulty": 5.3,
+     "choices": [
+      {
+       "text": "He sees more money, and she sees less money on each check.",
+       "textEs": "Él ve más dinero y ella menos en cada pago.",
+       "correct": false
+      },
+      {
+       "text": "He sees a problem with class, and she sees an easier week.",
+       "textEs": "Él ve un problema con su clase y ella una semana fácil.",
+       "correct": false
+      },
+      {
+       "text": "He sees a chance to plan, and she sees a lost way to adjust.",
+       "textEs": "Él ve la opción de planear y ella la pérdida de ajustar.",
+       "correct": true
+      },
+      {
+       "text": "Both of them see a schedule that was made without any care.",
+       "textEs": "Los dos ven un horario hecho sin ningún cuidado.",
+       "correct": false
+      }
+     ],
+     "question": "How do Marcus and Jo see the fixed days?",
+     "questionEs": "¿Cómo ven Marcus y Jo los días fijos?",
+     "why": "Fixed days let Marcus take a class but stop Jo from trading around school days.",
+     "whyEs": "Los días fijos permiten a Marcus estudiar pero impiden a Jo cambiar turnos."
+    }
+   ]
+  },
+  {
+   "id": "r.g05.adult.p06",
+   "grade": 5,
+   "audience": "adult",
+   "title": "Using the Break Room",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Please read these notes about the second-floor break room. They apply to all shifts.\nThe problem: Last month, food was often left in the refrigerator for weeks. Two people threw out lunches that were not theirs. The microwave was left dirty almost every night.\nWhat we will do: Label your food with your name and the date. The refrigerator will be cleared every Friday at 3 p.m. Any item without a label will be thrown away. Items with a label may stay until the next Friday. If you need food to stay longer, for a medical reason or otherwise, speak to the office and you will get a green tag.\nThe microwave: Cover your bowl with a lid or a paper towel. If something spills, wipe it before you leave. It takes less than a minute when it is fresh and much longer once it has dried.\nThank you for helping us share the room.",
+   "questions": [
+    {
+     "id": "r.g05.adult.p06.q1",
+     "skill": "reading.g05.m3.s1",
+     "difficulty": 4.7,
+     "choices": [
+      {
+       "text": "by naming a problem and then giving the fix",
+       "textEs": "nombrando un problema y luego la solución",
+       "correct": true
+      },
+      {
+       "text": "by telling events from the oldest to the newest",
+       "textEs": "contando hechos del más antiguo al más nuevo",
+       "correct": false
+      },
+      {
+       "text": "by asking a question and leaving it for staff to answer",
+       "textEs": "haciendo una pregunta para que el personal responda",
+       "correct": false
+      },
+      {
+       "text": "by comparing the first floor with the second floor",
+       "textEs": "comparando el primer piso con el segundo",
+       "correct": false
+      }
+     ],
+     "question": "How does the writer organize the notice as a whole?",
+     "questionEs": "¿Cómo organiza el escritor el aviso en general?",
+     "why": "It has a part called \"The problem\" and then \"What we will do.\"",
+     "whyEs": "Tiene una parte llamada \"The problem\" y luego \"What we will do\"."
+    },
+    {
+     "id": "r.g05.adult.p06.q2",
+     "skill": "reading.g05.m3.s2",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "to show that the microwave is too old to keep using",
+       "textEs": "para mostrar que el horno ya es muy viejo",
+       "correct": false
+      },
+      {
+       "text": "to say that a cleaner is paid by the minute",
+       "textEs": "para decir que se paga a la limpieza por minuto",
+       "correct": false
+      },
+      {
+       "text": "to explain how long food should be heated up",
+       "textEs": "para explicar cuánto calentar la comida",
+       "correct": false
+      },
+      {
+       "text": "to give staff a reason to wipe it right away",
+       "textEs": "para dar un motivo de limpiarlo enseguida",
+       "correct": true
+      }
+     ],
+     "question": "Why does the writer say that a spill \"takes less than a minute when it is fresh\"?",
+     "questionEs": "¿Por qué dice que limpiar un derrame fresco toma menos de un minuto?",
+     "why": "It compares a quick wipe now with a long job later.",
+     "whyEs": "Compara limpiar pronto con un trabajo largo después."
+    },
+    {
+     "id": "r.g05.adult.p06.q3",
+     "skill": "reading.g05.m3.s3",
+     "difficulty": 5.3,
+     "choices": [
+      {
+       "text": "It will be thrown away at exactly 3 p.m. that day.",
+       "textEs": "Se tirará ese día a las 3 p.m.",
+       "correct": false
+      },
+      {
+       "text": "It will be moved to the office until Monday morning.",
+       "textEs": "Se llevará a la oficina hasta el lunes.",
+       "correct": false
+      },
+      {
+       "text": "It can stay for as long as its owner likes.",
+       "textEs": "Puede quedarse todo el tiempo que se quiera.",
+       "correct": false
+      },
+      {
+       "text": "It may stay until the Friday after that one.",
+       "textEs": "Puede quedarse hasta el viernes siguiente.",
+       "correct": true
+      }
+     ],
+     "question": "What will happen to a labeled lunch with no green tag on Friday?",
+     "questionEs": "¿Qué pasará el viernes con una comida con etiqueta pero sin marca verde?",
+     "why": "The notice says labeled items may stay until the next Friday.",
+     "whyEs": "El aviso dice que lo etiquetado puede quedarse hasta el próximo viernes."
+    }
+   ]
+  },
+  {
+   "id": "r.g05.adult.p07",
+   "grade": 5,
+   "audience": "adult",
+   "title": "The Back Row",
+   "kind": "story",
+   "source": "made up",
+   "text": "At forty-six, Bernard signed up for an evening course in reading building plans. He had done construction work since he was twenty. He could frame a wall with his eyes half shut, but a page of symbols made him sweat.\nThe first night, the teacher passed out a floor plan and asked who could find the load-bearing wall. Bernard knew the answer from the shape of the structure. He could not read the word \"bearing\" fast enough to be sure that was what she had asked. He kept his hand down.\nFor weeks he sat in the back. Then a young woman beside him admitted that she had never held a hammer. She could read every label, but the drawing meant nothing to her. They made a deal. She read the notes aloud while he traced the walls with his finger and told her how each one was built.\nBy spring, Bernard was reading the notes himself. He still moved his lips. He no longer minded who saw.",
+   "questions": [
+    {
+     "id": "r.g05.adult.p07.q1",
+     "skill": "reading.g05.m1.s1",
+     "difficulty": 4.7,
+     "choices": [
+      {
+       "text": "strong and street",
+       "textEs": "strong and street",
+       "correct": false
+      },
+      {
+       "text": "course and symbols",
+       "textEs": "course and symbols",
+       "correct": false
+      },
+      {
+       "text": "construction and structure",
+       "textEs": "construction and structure",
+       "correct": true
+      },
+      {
+       "text": "signed and spring",
+       "textEs": "signed and spring",
+       "correct": false
+      }
+     ],
+     "question": "The root \"struct\" means \"build.\" Which two words from the story contain it?",
+     "questionEs": "La raíz \"struct\" significa \"construir\". ¿Qué dos palabras del cuento la contienen?",
+     "why": "\"Construction\" and \"structure\" both contain \"struct\".",
+     "whyEs": "\"Construction\" y \"structure\" contienen \"struct\"."
+    },
+    {
+     "id": "r.g05.adult.p07.q2",
+     "skill": "reading.g05.m2.s1",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "the drawings that builders use when they frame a wall",
+       "textEs": "los dibujos que usan los constructores para armar paredes",
+       "correct": false
+      },
+      {
+       "text": "It is safer to hide a weakness than to let others see it.",
+       "textEs": "Es más seguro ocultar una debilidad que dejar que otros la vean.",
+       "correct": false
+      },
+      {
+       "text": "Admitting what you cannot do can open the way to learning it.",
+       "textEs": "Reconocer lo que no puedes hacer puede abrirte el camino para aprenderlo.",
+       "correct": true
+      },
+      {
+       "text": "Skill with your hands matters less than what you learn in books.",
+       "textEs": "La habilidad con las manos vale menos que lo que se aprende en los libros.",
+       "correct": false
+      }
+     ],
+     "question": "The topic is a man in a night class. Which choice gives the story's theme?",
+     "questionEs": "El asunto es un hombre en una clase nocturna. ¿Qué opción da la enseñanza de la historia?",
+     "why": "Admitting a gap is what starts the trade that helps them both. The events do not support the other ideas, and the drawings are only a thing in the story.",
+     "whyEs": "Reconocer lo que falta inicia el intercambio que ayuda a ambos. Los hechos no apoyan las otras ideas, y los dibujos son solo una cosa de la historia."
+    },
+    {
+     "id": "r.g05.adult.p07.q3",
+     "skill": "reading.g05.m2.s2",
+     "difficulty": 5.3,
+     "choices": [
+      {
+       "text": "Bernard keeps his hand down and sits in the back for weeks.",
+       "textEs": "Bernard no levanta la mano y se sienta atrás por semanas.",
+       "correct": false
+      },
+      {
+       "text": "The teacher hands out a floor plan on the first night of class.",
+       "textEs": "La maestra reparte un plano la primera noche de clase.",
+       "correct": false
+      },
+      {
+       "text": "Bernard has framed walls ever since he was twenty years old.",
+       "textEs": "Bernard arma paredes desde los veinte años.",
+       "correct": false
+      },
+      {
+       "text": "After she admits what she lacks, they trade skills and both gain.",
+       "textEs": "Después de que ella admite lo que le falta, intercambian habilidades y ambos ganan.",
+       "correct": true
+      }
+     ],
+     "question": "Which events best support that theme?",
+     "questionEs": "¿Qué hechos apoyan mejor esa enseñanza?",
+     "why": "Her honesty starts the deal, and by spring Bernard reads the notes himself.",
+     "whyEs": "Su franqueza inicia el trato, y en primavera Bernard ya lee las notas."
+    }
+   ]
+  },
+  {
+   "id": "r.g05.adult.p08",
+   "grade": 5,
+   "audience": "adult",
+   "title": "The Water Main",
+   "kind": "story",
+   "source": "made up",
+   "text": "At six in the morning, a water main ruptured on Cole Street and shut off water to the whole block. Mina ran a small hair salon there. She had nine people booked and no way to wash anyone's hair.\nShe stood in the doorway with her phone, ready to cancel every one of them. Then Sal from the barber shop across the avenue walked over. His side of the street still had water. They had been rivals for six years and had hardly traded ten words.\n\"I have two sinks and no one in them until noon,\" he said. \"Use one.\"\nMina hesitated. She did not like to owe anyone. But she had rent to pay, so she carried her towels across. Her clients found it funny and stayed to chat with his. When the pipe was fixed, she baked a pan of cornbread and took it over. Now, on slow days, the two of them eat lunch together and send each other customers.",
+   "questions": [
+    {
+     "id": "r.g05.adult.p08.q1",
+     "skill": "reading.g05.m1.s2",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "It became blocked.",
+       "textEs": "Se tapó.",
+       "correct": false
+      },
+      {
+       "text": "It burst open.",
+       "textEs": "Se reventó.",
+       "correct": true
+      },
+      {
+       "text": "It was turned off.",
+       "textEs": "La apagaron.",
+       "correct": false
+      },
+      {
+       "text": "It was made wider.",
+       "textEs": "La ensancharon.",
+       "correct": false
+      }
+     ],
+     "question": "The root \"rupt\" means \"break.\" What does \"ruptured\" tell you about the water main?",
+     "questionEs": "La raíz \"rupt\" significa \"romper\". ¿Qué dice \"ruptured\" sobre la tubería?",
+     "why": "\"Rupt\" means break, so the pipe broke open.",
+     "whyEs": "\"Rupt\" es romper, así que la tubería se rompió."
+    },
+    {
+     "id": "r.g05.adult.p08.q2",
+     "skill": "reading.g05.m1.s3",
+     "difficulty": 5.3,
+     "choices": [
+      {
+       "text": "I will interrupt these towels and fold them on the shelf.",
+       "textEs": "I will interrupt these towels and fold them on the shelf.",
+       "correct": false
+      },
+      {
+       "text": "Please do not interrupt me while I am counting the till.",
+       "textEs": "Please do not interrupt me while I am counting the till.",
+       "correct": true
+      },
+      {
+       "text": "The bus will interrupt at the corner to let riders on.",
+       "textEs": "The bus will interrupt at the corner to let riders on.",
+       "correct": false
+      },
+      {
+       "text": "Please interrupt the floor before the salon opens today.",
+       "textEs": "Please interrupt the floor before the salon opens today.",
+       "correct": false
+      }
+     ],
+     "question": "\"Interrupt\" has the same root. Which sentence uses it correctly?",
+     "questionEs": "\"Interrupt\" tiene la misma raíz. ¿Qué oración la usa bien?",
+     "why": "To interrupt is to break into something that is going on, such as counting.",
+     "whyEs": "Es cortar algo que está pasando, como contar."
+    },
+    {
+     "id": "r.g05.adult.p08.q3",
+     "skill": "reading.g05.m2.s3",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "A water main breaks on Cole Street early in the morning.",
+       "textEs": "Una tubería se rompe temprano en la calle Cole.",
+       "correct": false
+      },
+      {
+       "text": "Mina stands in the doorway, ready to cancel her bookings.",
+       "textEs": "Mina está en la puerta, lista para cancelar citas.",
+       "correct": false
+      },
+      {
+       "text": "Mina takes cornbread across after the water is back.",
+       "textEs": "Mina lleva pan de maíz cuando ya volvió el agua.",
+       "correct": true
+      },
+      {
+       "text": "Mina hesitates because she does not like to owe anyone.",
+       "textEs": "Mina duda porque no le gusta deber favores.",
+       "correct": false
+      }
+     ],
+     "question": "Which moment shows best that trouble can turn a rival into a friend?",
+     "questionEs": "¿Qué momento muestra mejor que un problema puede volver amigo a un rival?",
+     "why": "She no longer needs his sink, and she still goes to see him.",
+     "whyEs": "Ya no necesita su lavabo y aun así va a verlo."
+    }
+   ]
+  },
+  {
+   "id": "r.g05.adult.p09",
+   "grade": 5,
+   "audience": "adult",
+   "title": "The Phone on the Table",
+   "kind": "story",
+   "source": "made up",
+   "text": "My father, who is eighty-one, lives with me, and in January I set up an application that lets me see the location of his telephone. I told him it was for emergencies, and he nodded. I thought the matter was settled.\nIt was not. In March I noticed that he had begun to leave the phone on the kitchen table whenever he went out. I was angry. He wandered off with no way to reach me, I told my sister, out of pure stubbornness.\nMy sister let me finish. Then she asked how I would feel if someone watched me walk to the barber. I started to say that it was different, and could not quite say how.\nThat evening I asked him. He told me that he did not mind being found if he was lost. He minded being asked why he had stopped for twenty minutes at the park. I had asked him that twice. We agreed that I would look only if he was two hours late. He has carried the phone since.",
+   "questions": [
+    {
+     "id": "r.g05.adult.p09.q1",
+     "skill": "reading.g05.m4.s1",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "an eighty-one-year-old man who likes walking to the park",
+       "textEs": "un hombre de ochenta y un años que pasea por el parque",
+       "correct": false
+      },
+      {
+       "text": "a nurse who visits the family every evening",
+       "textEs": "una enfermera que visita cada tarde",
+       "correct": false
+      },
+      {
+       "text": "the narrator's sister, who lives in another town",
+       "textEs": "la hermana, que vive en otro pueblo",
+       "correct": false
+      },
+      {
+       "text": "a son or daughter whose father lives in the home",
+       "textEs": "un hijo o hija cuyo padre vive en casa",
+       "correct": true
+      }
+     ],
+     "question": "Who is the narrator?",
+     "questionEs": "¿Quién narra?",
+     "why": "The narrator begins, \"My father is eighty-one and lives with me.\"",
+     "whyEs": "La narración empieza diciendo que su padre vive con quien narra."
+    },
+    {
+     "id": "r.g05.adult.p09.q2",
+     "skill": "reading.g05.m4.s2",
+     "difficulty": 4.7,
+     "choices": [
+      {
+       "text": "He wants the narrator to use it instead.",
+       "textEs": "Porque quiere que lo use quien narra.",
+       "correct": false
+      },
+      {
+       "text": "He keeps forgetting that he owns it.",
+       "textEs": "Porque se le olvida que lo tiene.",
+       "correct": false
+      },
+      {
+       "text": "He is simply being stubborn.",
+       "textEs": "Por pura terquedad.",
+       "correct": true
+      },
+      {
+       "text": "He is afraid of losing it in the park.",
+       "textEs": "Porque teme perderlo en el parque.",
+       "correct": false
+      }
+     ],
+     "question": "In March, why does the narrator think the father leaves the phone behind?",
+     "questionEs": "En marzo, ¿por qué cree quien narra que el padre deja el teléfono?",
+     "why": "The narrator tells the sister it is \"pure stubbornness.\"",
+     "whyEs": "Le dice a su hermana que es pura terquedad."
+    },
+    {
+     "id": "r.g05.adult.p09.q3",
+     "skill": "reading.g05.m4.s3",
+     "difficulty": 5.3,
+     "choices": [
+      {
+       "text": "One saw a game, and the other saw a waste of money.",
+       "textEs": "Uno veía un juego y el otro un gasto inútil.",
+       "correct": false
+      },
+      {
+       "text": "One wanted it removed, and the other had never heard of it.",
+       "textEs": "Uno quería quitarla y el otro no la conocía.",
+       "correct": false
+      },
+      {
+       "text": "One saw safety, and the other felt watched.",
+       "textEs": "Uno veía seguridad y el otro se sentía vigilado.",
+       "correct": true
+      },
+      {
+       "text": "Both thought that it should be used only at night.",
+       "textEs": "Los dos creían que debía usarse solo de noche.",
+       "correct": false
+      }
+     ],
+     "question": "How did the two see the app differently at the start?",
+     "questionEs": "¿Cómo veían los dos la aplicación al principio?",
+     "why": "The narrator set it up for emergencies, but the father was being questioned about his stops.",
+     "whyEs": "Se puso para emergencias, pero al padre le preguntaban por sus paradas."
+    }
+   ]
+  },
+  {
+   "id": "r.g05.adult.p10",
+   "grade": 5,
+   "audience": "adult",
+   "title": "Getting Better Sleep",
+   "kind": "info",
+   "source": "US Centers for Disease Control and Prevention, about sleep",
+   "text": "Many working adults treat sleep as the thing to cut when the day runs long. Health experts say that adults from 18 to 60 need seven or more hours a night. Children from 6 to 12 need even more, between nine and twelve hours.\nGetting that much is not always easy, especially for people who work late. Still, a few habits can help.\nTry to go to bed and get up at about the same time each day. Make the bedroom dark, cool and calm. A blanket over a window can block the morning sun for someone who sleeps by day. Put screens away about half an hour before bed. Watch out for coffee and other drinks with caffeine late in your day, and avoid a heavy meal or alcohol right before you lie down.\nNone of these steps is a cure. But each one removes something that stands between a tired person and rest.",
+   "questions": [
+    {
+     "id": "r.g05.adult.p10.q1",
+     "skill": "reading.g05.m3.s1",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "telling one night in the life of a shift worker",
+       "textEs": "contando una noche de alguien que trabaja por turnos",
+       "correct": false
+      },
+      {
+       "text": "naming a difficulty and then offering habits that help",
+       "textEs": "planteando una dificultad y luego hábitos que ayudan",
+       "correct": true
+      },
+      {
+       "text": "comparing the sleep of adults in different states",
+       "textEs": "comparando el sueño de adultos en varios estados",
+       "correct": false
+      },
+      {
+       "text": "listing medicines from the weakest to the strongest",
+       "textEs": "enumerando medicinas de la más débil a la más fuerte",
+       "correct": false
+      }
+     ],
+     "question": "The writer organizes the advice mostly by",
+     "questionEs": "El escritor organiza los consejos sobre todo",
+     "why": "The text says enough sleep is hard to get, and then lists habits.",
+     "whyEs": "Dice que dormir lo suficiente es difícil y luego da hábitos."
+    },
+    {
+     "id": "r.g05.adult.p10.q2",
+     "skill": "reading.g05.m3.s2",
+     "difficulty": 4.7,
+     "choices": [
+      {
+       "text": "to give the hours of sleep that children need",
+       "textEs": "dar las horas que necesitan los niños",
+       "correct": false
+      },
+      {
+       "text": "to add one more habit about coffee and tea",
+       "textEs": "añadir un hábito más sobre café y té",
+       "correct": false
+      },
+      {
+       "text": "to warn readers not to work at night at all",
+       "textEs": "advertir que nadie trabaje de noche",
+       "correct": false
+      },
+      {
+       "text": "to say what the habits can and cannot do",
+       "textEs": "decir qué pueden y no pueden lograr los hábitos",
+       "correct": true
+      }
+     ],
+     "question": "What is the job of the last paragraph?",
+     "questionEs": "¿Cuál es la función del último párrafo?",
+     "why": "It says the steps are no cure, but each removes an obstacle.",
+     "whyEs": "Dice que no son una cura, pero cada uno quita un obstáculo."
+    },
+    {
+     "id": "r.g05.adult.p10.q3",
+     "skill": "reading.g05.m3.s3",
+     "difficulty": 5.3,
+     "choices": [
+      {
+       "text": "A blanket stops a screen from being used in bed.",
+       "textEs": "Porque la manta impide usar pantallas.",
+       "correct": false
+      },
+      {
+       "text": "Light from outside can get in the way of sleep.",
+       "textEs": "Porque la luz de fuera puede estorbar el sueño.",
+       "correct": true
+      },
+      {
+       "text": "A covered window makes the room much warmer.",
+       "textEs": "Porque tapar la ventana calienta el cuarto.",
+       "correct": false
+      },
+      {
+       "text": "Caffeine works faster in a room with sunlight.",
+       "textEs": "Porque la cafeína actúa más rápido con sol.",
+       "correct": false
+      }
+     ],
+     "question": "Why might a day sleeper hang a blanket over the window?",
+     "questionEs": "¿Por qué alguien que duerme de día colgaría una manta en la ventana?",
+     "why": "The blanket blocks the sun so the bedroom stays dark.",
+     "whyEs": "La manta tapa el sol para que el cuarto quede oscuro."
+    }
+   ]
+  },
+  {
+   "id": "r.g05.adult.p11",
+   "grade": 5,
+   "audience": "adult",
+   "title": "Put It in Writing",
+   "kind": "story",
+   "source": "made up",
+   "text": "When the tenants on the third floor lost their heat, everyone complained in the hallway, but nobody actually wrote anything down until Gloria, who had neat handwriting and a low opinion of hallway conversation, volunteered to be the scribe.\nShe knocked on six doors. At each one she asked the same two questions: When did the heat stop, and how cold did it get? A man in 3B had photos of his thermostat. A mother in 3D had written the dates on a calendar. Gloria copied it all into a short script for the meeting with the landlord, so that no one would wander off the point.\nAt the meeting, the landlord began by saying that he had heard nothing about it. Gloria slid the pages across the table. He read the first one and then the second. He did not argue with the dates. A repair crew came on Thursday, and the company took fifty dollars off each rent bill for that month.",
+   "questions": [
+    {
+     "id": "r.g05.adult.p11.q1",
+     "skill": "reading.g05.m1.s1",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "pay",
+       "textEs": "pagar",
+       "correct": false
+      },
+      {
+       "text": "listen",
+       "textEs": "escuchar",
+       "correct": false
+      },
+      {
+       "text": "speak",
+       "textEs": "hablar",
+       "correct": false
+      },
+      {
+       "text": "write",
+       "textEs": "escribir",
+       "correct": true
+      }
+     ],
+     "question": "Gloria offers to be the \"scribe\" and writes a \"script.\" What does their shared root mean?",
+     "questionEs": "Gloria es la \"scribe\" y escribe un \"script\". ¿Qué significa la raíz que comparten?",
+     "why": "\"Scribe\" and \"script\" both come from a Latin root for writing.",
+     "whyEs": "\"Scribe\" y \"script\" vienen de una raíz latina que significa escribir."
+    },
+    {
+     "id": "r.g05.adult.p11.q2",
+     "skill": "reading.g05.m2.s1",
+     "difficulty": 4.7,
+     "choices": [
+      {
+       "text": "fifty dollars taken off the rent for one month",
+       "textEs": "cincuenta dólares menos en la renta de un mes",
+       "correct": false
+      },
+      {
+       "text": "Complaining to your neighbors is the best way to get a repair.",
+       "textEs": "Quejarse con los vecinos es la mejor manera de lograr un arreglo.",
+       "correct": false
+      },
+      {
+       "text": "A person in charge will always admit a mistake right away.",
+       "textEs": "Quien está a cargo siempre reconoce un error de inmediato.",
+       "correct": false
+      },
+      {
+       "text": "A clear written record gives people's complaints real weight.",
+       "textEs": "Un registro escrito y claro da peso real a las quejas.",
+       "correct": true
+      }
+     ],
+     "question": "Which is a theme of the story and not just its topic?",
+     "questionEs": "¿Cuál es una enseñanza de la historia y no solo su asunto?",
+     "why": "The written pages get the heat fixed after talk in the hallway did not. The events do not support the other ideas, and the fifty dollars is only a detail.",
+     "whyEs": "Las hojas escritas logran el arreglo que las charlas de pasillo no lograron. Los hechos no apoyan las otras ideas, y los cincuenta dólares son solo un detalle."
+    },
+    {
+     "id": "r.g05.adult.p11.q3",
+     "skill": "reading.g05.m2.s2",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "Gloria has neat handwriting and dislikes hallway talk.",
+       "textEs": "Gloria tiene buena letra y no le gustan las charlas de pasillo.",
+       "correct": false
+      },
+      {
+       "text": "The landlord reads the pages and does not dispute the dates.",
+       "textEs": "El dueño lee las hojas y no discute las fechas.",
+       "correct": true
+      },
+      {
+       "text": "The tenants first complain to one another in the hallway.",
+       "textEs": "Los inquilinos primero se quejan entre sí en el pasillo.",
+       "correct": false
+      },
+      {
+       "text": "Gloria knocks on six doors before the meeting takes place.",
+       "textEs": "Gloria toca seis puertas antes de la reunión.",
+       "correct": false
+      }
+     ],
+     "question": "Which detail supports that theme best?",
+     "questionEs": "¿Qué detalle apoya mejor esa enseñanza?",
+     "why": "The written dates are what changes his answer from \"nothing\" to a repair.",
+     "whyEs": "Las fechas escritas hacen que pase de negar a reparar."
+    }
+   ]
+  },
+  {
+   "id": "r.g05.adult.p12",
+   "grade": 5,
+   "audience": "adult",
+   "title": "The Label Maker",
+   "kind": "story",
+   "source": "made up",
+   "text": "The stockroom at the clinic was a mess that no one could see. Every box sat neatly on its shelf, but the labels faced the wall or had faded to nothing. To find one size of glove, you had to pull down five boxes.\nYusuf had been hired to clean floors. He noticed the nurses losing minutes in there several times a night. It was not his job, and he was not sure that anyone would thank him for touching their shelves.\nHe asked the charge nurse first. She shrugged and said to go ahead if he could keep the order. Over three quiet shifts he turned every box, printed large labels and drew a simple map on the door. Problems that had been invisible now showed at a glance: two shelves of expired tape and no spare masks at all.\nThe nurse stood in the doorway a long while. Then she asked whether he had ever thought about working in supply.",
+   "questions": [
+    {
+     "id": "r.g05.adult.p12.q1",
+     "skill": "reading.g05.m1.s2",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "seen by everyone",
+       "textEs": "que todos pueden ver",
+       "correct": false
+      },
+      {
+       "text": "not able to be seen",
+       "textEs": "que no se puede ver",
+       "correct": true
+      },
+      {
+       "text": "already well known",
+       "textEs": "que ya se conoce bien",
+       "correct": false
+      },
+      {
+       "text": "easy to look over",
+       "textEs": "fácil de revisar",
+       "correct": false
+      }
+     ],
+     "question": "The problems \"had been invisible.\" Using the root \"vis,\" meaning \"see,\" what had they been?",
+     "questionEs": "Los problemas habían sido \"invisible\". Con la raíz \"vis\", \"ver\", ¿cómo eran?",
+     "why": "\"In\" means not, and \"vis\" means see.",
+     "whyEs": "\"In\" es no y \"vis\" es ver."
+    },
+    {
+     "id": "r.g05.adult.p12.q2",
+     "skill": "reading.g05.m1.s3",
+     "difficulty": 4.7,
+     "choices": [
+      {
+       "text": "The charge nurse shrugged and said to go ahead.",
+       "textEs": "La enfermera se encogió de hombros y aceptó.",
+       "correct": false
+      },
+      {
+       "text": "He printed large labels over three quiet shifts.",
+       "textEs": "Imprimió etiquetas grandes en tres turnos tranquilos.",
+       "correct": false
+      },
+      {
+       "text": "The labels faced the wall or had faded away.",
+       "textEs": "Las etiquetas daban a la pared o se habían borrado.",
+       "correct": true
+      },
+      {
+       "text": "Yusuf had been hired to clean the floors at night.",
+       "textEs": "A Yusuf lo contrataron para limpiar de noche.",
+       "correct": false
+      }
+     ],
+     "question": "Which clue shows that the problems had been \"invisible\" before?",
+     "questionEs": "¿Qué pista muestra que antes los problemas eran \"invisible\"?",
+     "why": "Without readable labels, no one could see what was missing or old.",
+     "whyEs": "Sin etiquetas legibles nadie podía ver lo que faltaba o había vencido."
+    },
+    {
+     "id": "r.g05.adult.p12.q3",
+     "skill": "reading.g05.m2.s3",
+     "difficulty": 5.3,
+     "choices": [
+      {
+       "text": "The charge nurse shrugs when he first asks to help.",
+       "textEs": "La enfermera se encoge de hombros cuando él pide ayudar.",
+       "correct": false
+      },
+      {
+       "text": "Yusuf sees nurses losing time in the stockroom each night.",
+       "textEs": "Yusuf ve que las enfermeras pierden tiempo cada noche.",
+       "correct": false
+      },
+      {
+       "text": "Every box sits neatly in its place on the shelf.",
+       "textEs": "Cada caja está ordenada en su lugar.",
+       "correct": false
+      },
+      {
+       "text": "The nurse asks whether he has thought about working in supply.",
+       "textEs": "La enfermera pregunta si ha pensado trabajar en suministros.",
+       "correct": true
+      }
+     ],
+     "question": "Which moment shows best that good work gets noticed even outside your job?",
+     "questionEs": "¿Qué momento muestra mejor que el buen trabajo se nota aunque no sea tu puesto?",
+     "why": "She sees what he did and imagines him in a new role.",
+     "whyEs": "Ve lo que hizo y lo imagina en otro puesto."
+    }
+   ]
+  },
+  {
+   "id": "r.g05.child.p01",
+   "grade": 5,
+   "audience": "child",
+   "title": "The Volcano That Would Not Wait",
+   "kind": "story",
+   "source": "made up",
+   "text": "I had planned our science fair table for two weeks. Our clay volcano was supposed to erupt when the judge arrived, not one second sooner. Nadia was in charge of the vinegar, and I was in charge of the speech.\nI was still practicing my first line when a wave of red foam rolled across the table. It soaked my note cards and dripped onto my shoes. The judge was three tables away. I wanted to disappear under the tablecloth.\nNadia did not seem upset at all. She grinned and pointed at the crowd of younger kids who had run over to watch. \"Look at them!\" she said. \"Nobody has stopped at a table that fast all morning.\" While I wiped my cards on my shirt, she began explaining to them why the foam formed. By the time the judge reached us, Nadia was mixing a second batch, and I had to admit that our audience was still there.",
+   "questions": [
+    {
+     "id": "r.g05.child.p01.q1",
+     "skill": "reading.g05.m4.s1",
+     "difficulty": 4.7,
+     "choices": [
+      {
+       "text": "Nadia, who was in charge of the vinegar",
+       "textEs": "Nadia, que estaba a cargo del vinagre",
+       "correct": false
+      },
+      {
+       "text": "Nadia's partner, who planned the speech",
+       "textEs": "el compañero de Nadia, que preparó el discurso",
+       "correct": true
+      },
+      {
+       "text": "the judge who was visiting each table",
+       "textEs": "el juez que visitaba cada mesa",
+       "correct": false
+      },
+      {
+       "text": "one of the younger kids in the crowd",
+       "textEs": "uno de los niños menores del público",
+       "correct": false
+      }
+     ],
+     "question": "Who is telling this story?",
+     "questionEs": "¿Quién cuenta este cuento?",
+     "why": "The narrator says \"I was in charge of the speech\" and calls Nadia by name.",
+     "whyEs": "El narrador dice que él estaba a cargo del discurso y habla de Nadia por su nombre."
+    },
+    {
+     "id": "r.g05.child.p01.q2",
+     "skill": "reading.g05.m4.s2",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "Nadia did it on purpose to get out of speaking.",
+       "textEs": "Nadia lo hizo a propósito para no hablar.",
+       "correct": false
+      },
+      {
+       "text": "The spill is a clever trick that will bring a much bigger crowd.",
+       "textEs": "El derrame es un truco que atraerá mucho más público.",
+       "correct": false
+      },
+      {
+       "text": "The judge will be pleased to see it happen early.",
+       "textEs": "Al juez le gustará verlo antes de tiempo.",
+       "correct": false
+      },
+      {
+       "text": "The mistake is embarrassing and has ruined the plan.",
+       "textEs": "El error da vergüenza y ha arruinado el plan.",
+       "correct": true
+      }
+     ],
+     "question": "What does the narrator think when the foam first spills?",
+     "questionEs": "¿Qué piensa el narrador cuando la espuma se derrama?",
+     "why": "\"I wanted to disappear under the tablecloth\" shows embarrassment.",
+     "whyEs": "\"Quería desaparecer bajo el mantel\" muestra vergüenza."
+    },
+    {
+     "id": "r.g05.child.p01.q3",
+     "skill": "reading.g05.m4.s3",
+     "difficulty": 5.3,
+     "choices": [
+      {
+       "text": "One blames the judge, and the other blames the clay.",
+       "textEs": "Uno culpa al juez y la otra culpa a la arcilla.",
+       "correct": false
+      },
+      {
+       "text": "One sees a disaster, and the other sees a chance.",
+       "textEs": "Uno ve un desastre y la otra ve una oportunidad.",
+       "correct": true
+      },
+      {
+       "text": "One thinks it was funny, and the other thinks it was dull.",
+       "textEs": "Uno cree que fue divertido y la otra que fue aburrido.",
+       "correct": false
+      },
+      {
+       "text": "Both believe the table should be closed for the day.",
+       "textEs": "Los dos creen que hay que cerrar la mesa.",
+       "correct": false
+      }
+     ],
+     "question": "How do the narrator and Nadia see the early eruption differently?",
+     "questionEs": "¿En qué se diferencia cómo ven los dos la erupción adelantada?",
+     "why": "The narrator wants to hide, while Nadia points happily at the new crowd.",
+     "whyEs": "El narrador quiere esconderse y Nadia señala contenta al público."
+    }
+   ]
+  },
+  {
+   "id": "r.g05.child.p02",
+   "grade": 5,
+   "audience": "child",
+   "title": "The Long Trip South",
+   "kind": "info",
+   "source": "US Fish and Wildlife Service, monarch butterfly species page",
+   "text": "Every fall, many monarch butterflies in the eastern part of North America set out on a remarkable trip. Some of them travel as far as 3,000 miles. Most of them spend the winter in mountain forests in central Mexico, where they rest in fir trees.\nThe butterflies that make this trip have never been there before. During the spring and summer, several generations of monarchs hatch, grow up and lay eggs. The ones that head south in the fall belong to the newest generation.\nMonarchs depend on one kind of plant more than any other. It is called milkweed. A female lays her eggs on milkweed, and the caterpillars that hatch from those eggs eat its leaves. Without milkweed, there would be no new caterpillars. That is why some families plant it in their yards. A small patch of milkweed can give a traveling butterfly a place to start the next generation.",
+   "questions": [
+    {
+     "id": "r.g05.child.p02.q1",
+     "skill": "reading.g05.m3.s1",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "It shows how one thing causes or affects another.",
+       "textEs": "Muestra cómo una cosa causa o afecta a otra.",
+       "correct": true
+      },
+      {
+       "text": "It compares the travels of monarchs with those of another insect.",
+       "textEs": "Compara los viajes de las monarcas con los de otro insecto.",
+       "correct": false
+      },
+      {
+       "text": "It lists the states a butterfly crosses in order.",
+       "textEs": "Enumera en orden los estados que cruza.",
+       "correct": false
+      },
+      {
+       "text": "It tells a made-up story about one butterfly.",
+       "textEs": "Cuenta un cuento inventado sobre una mariposa.",
+       "correct": false
+      }
+     ],
+     "question": "How is most of the last paragraph organized?",
+     "questionEs": "¿Cómo está organizado casi todo el último párrafo?",
+     "why": "It links milkweed to eggs, to caterpillars and to planting in yards.",
+     "whyEs": "Une el algodoncillo con los huevos, las orugas y lo que se siembra en los patios."
+    },
+    {
+     "id": "r.g05.child.p02.q2",
+     "skill": "reading.g05.m3.s2",
+     "difficulty": 4.7,
+     "choices": [
+      {
+       "text": "explains that the travelers are new to the route",
+       "textEs": "explica que las viajeras no conocen la ruta",
+       "correct": true
+      },
+      {
+       "text": "asks readers to count butterflies each fall",
+       "textEs": "pide contar mariposas cada otoño",
+       "correct": false
+      },
+      {
+       "text": "describes what milkweed leaves look like",
+       "textEs": "describe cómo son las hojas del algodoncillo",
+       "correct": false
+      },
+      {
+       "text": "tells how cold the winters are in Mexico",
+       "textEs": "dice qué tan fríos son los inviernos en México",
+       "correct": false
+      }
+     ],
+     "question": "What does the second paragraph mainly do?",
+     "questionEs": "¿Qué hace principalmente el segundo párrafo?",
+     "why": "It says these butterflies have never made the trip before and explains the generations.",
+     "whyEs": "Dice que estas mariposas nunca han hecho el viaje y explica las generaciones."
+    },
+    {
+     "id": "r.g05.child.p02.q3",
+     "skill": "reading.g05.m3.s3",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "It keeps butterflies from flying as far as Mexico.",
+       "textEs": "Evita que las mariposas vuelen hasta México.",
+       "correct": false
+      },
+      {
+       "text": "It warms the yard so butterflies can stay all winter.",
+       "textEs": "Calienta el patio para que se queden en invierno.",
+       "correct": false
+      },
+      {
+       "text": "Fir trees cannot grow unless milkweed is nearby.",
+       "textEs": "Los abetos no crecen si no hay algodoncillo cerca.",
+       "correct": false
+      },
+      {
+       "text": "Monarchs need it to lay eggs and feed caterpillars.",
+       "textEs": "Las monarcas lo necesitan para poner huevos y alimentar orugas.",
+       "correct": true
+      }
+     ],
+     "question": "According to the passage, why do some families plant milkweed?",
+     "questionEs": "Según el texto, ¿por qué algunas familias siembran algodoncillo?",
+     "why": "Without milkweed there would be no new caterpillars.",
+     "whyEs": "Sin algodoncillo no habría orugas nuevas."
+    }
+   ]
+  },
+  {
+   "id": "r.g05.child.p03",
+   "grade": 5,
+   "audience": "child",
+   "title": "The Library on Wheels",
+   "kind": "story",
+   "source": "made up",
+   "text": "When the bridge closed for repairs, the children on Hollow Road could no longer get to the town library. The trip around the river took almost an hour, and hardly anyone had time for it.\nInes, who was eleven, hated to see her little brother read the same three books again and again. She asked the librarian if some books could be transported across the river. The librarian said that the library had no extra truck and no extra driver.\nSo Ines borrowed her grandfather's garden cart. It was rusty, but it was portable enough to fold into the back of a neighbor's van. Every Saturday, the neighbor drove the long way to town on errands. Ines rode along, filled two crates, and wheeled them from porch to porch when she got home. Some weeks it rained, and she covered the crates with a shower curtain.\nWhen the bridge opened again in May, the librarian asked her to report how many books had traveled. Ines checked her notebook. The total was four hundred and six.",
+   "questions": [
+    {
+     "id": "r.g05.child.p03.q1",
+     "skill": "reading.g05.m1.s1",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "transported, portable, report",
+       "textEs": "transported, portable, report",
+       "correct": true
+      },
+      {
+       "text": "bridge, borrowed, brother",
+       "textEs": "bridge, borrowed, brother",
+       "correct": false
+      },
+      {
+       "text": "repairs, rusty, rained",
+       "textEs": "repairs, rusty, rained",
+       "correct": false
+      },
+      {
+       "text": "neighbor, notebook, river",
+       "textEs": "neighbor, notebook, river",
+       "correct": false
+      }
+     ],
+     "question": "Which words from the story share a root that means \"carry\"?",
+     "questionEs": "¿Qué palabras del cuento comparten una raíz que significa \"llevar\"?",
+     "why": "All three contain \"port\", from a Latin word meaning \"carry\".",
+     "whyEs": "Las tres contienen \"port\", de una palabra latina que significa \"llevar\"."
+    },
+    {
+     "id": "r.g05.child.p03.q2",
+     "skill": "reading.g05.m2.s1",
+     "difficulty": 4.7,
+     "choices": [
+      {
+       "text": "People should finish their own chores before helping others.",
+       "textEs": "Hay que terminar las tareas propias antes de ayudar a otros.",
+       "correct": false
+      },
+      {
+       "text": "One person's steady effort can help a whole street.",
+       "textEs": "El esfuerzo constante de una persona puede ayudar a toda una calle.",
+       "correct": true
+      },
+      {
+       "text": "an old garden cart that used to belong to the girl's grandfather",
+       "textEs": "un viejo carrito de jardín del abuelo de la niña",
+       "correct": false
+      },
+      {
+       "text": "A town should never close a bridge that people need.",
+       "textEs": "Un pueblo nunca debe cerrar un puente que la gente necesita.",
+       "correct": false
+      }
+     ],
+     "question": "Which of these is a theme of the story, not just its topic?",
+     "questionEs": "¿Cuál es un tema (una enseñanza) del cuento y no solo su asunto?",
+     "why": "A theme is an idea about life that the story proves. The events do not prove the other ideas, and the cart is only a thing in the story.",
+     "whyEs": "Un tema es una idea sobre la vida que el cuento demuestra. Los hechos no demuestran las otras ideas, y el carrito es solo una cosa del cuento."
+    },
+    {
+     "id": "r.g05.child.p03.q3",
+     "skill": "reading.g05.m2.s2",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "It is usually best to wait until grown-ups can solve a problem.",
+       "textEs": "Casi siempre es mejor esperar a que los adultos lo resuelvan.",
+       "correct": false
+      },
+      {
+       "text": "Old tools are never as useful as new ones.",
+       "textEs": "Las herramientas viejas nunca sirven como las nuevas.",
+       "correct": false
+      },
+      {
+       "text": "Reading the same book many times is a bad habit.",
+       "textEs": "Leer el mismo libro muchas veces es mala costumbre.",
+       "correct": false
+      },
+      {
+       "text": "When the usual way is blocked, you can make another way.",
+       "textEs": "Cuando el camino normal se cierra, puedes crear otro.",
+       "correct": true
+      }
+     ],
+     "question": "Which theme do the events of the story support best?",
+     "questionEs": "¿Qué enseñanza apoyan mejor los hechos del cuento?",
+     "why": "The bridge closed and there was no truck, so Ines found a cart and a ride.",
+     "whyEs": "El puente cerró y no había camión, así que Inés consiguió un carrito y un viaje."
+    }
+   ]
+  },
+  {
+   "id": "r.g05.child.p04",
+   "grade": 5,
+   "audience": "child",
+   "title": "The Empty Seat at the Game",
+   "kind": "story",
+   "source": "made up",
+   "text": "Grandpa Luis had always been the loudest spectator at my soccer games. He never missed one until his knee surgery in September. That Saturday, his folding chair stayed in the trunk, and the sideline seemed strangely quiet.\nI played badly in the first half. I kept glancing at the spot where he usually stood. At halftime, Coach asked me to inspect my shoelaces, because one had come undone, and then she asked what was really wrong. I told her.\n\"He can't come to the game,\" she said, \"but maybe the game can go to him.\" She handed my mom her tablet. During the second half, Mom held it high and walked up and down the line. I did not score. In fact, we lost by two goals.\nThat night, Grandpa put on his spectacles and replayed every minute. He cheered at a pass I had already forgotten. \"Look at that,\" he said. \"You never stopped running.\" I watched the screen beside him and saw that he was right.",
+   "questions": [
+    {
+     "id": "r.g05.child.p04.q1",
+     "skill": "reading.g05.m1.s2",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "a person who coaches a team",
+       "textEs": "una persona que entrena un equipo",
+       "correct": false
+      },
+      {
+       "text": "a chair that folds up for travel",
+       "textEs": "una silla plegable para viajar",
+       "correct": false
+      },
+      {
+       "text": "a person who watches an event",
+       "textEs": "una persona que mira un evento",
+       "correct": true
+      },
+      {
+       "text": "a loud noise made by a crowd",
+       "textEs": "un ruido fuerte del público",
+       "correct": false
+      }
+     ],
+     "question": "The root \"spect\" means \"look.\" What is a spectator?",
+     "questionEs": "La raíz \"spect\" significa \"mirar\". ¿Qué es un \"spectator\"?",
+     "why": "\"Spect\" is about looking, and Grandpa came to watch the games.",
+     "whyEs": "\"Spect\" tiene que ver con mirar, y el abuelo iba a mirar los partidos."
+    },
+    {
+     "id": "r.g05.child.p04.q2",
+     "skill": "reading.g05.m1.s3",
+     "difficulty": 4.7,
+     "choices": [
+      {
+       "text": "The folding chair stayed in the trunk.",
+       "textEs": "La silla plegable se quedó en el maletero.",
+       "correct": false
+      },
+      {
+       "text": "The team lost the game by two goals.",
+       "textEs": "El equipo perdió por dos goles.",
+       "correct": false
+      },
+      {
+       "text": "Grandpa had knee surgery in September.",
+       "textEs": "El abuelo tuvo una operación de rodilla en septiembre.",
+       "correct": false
+      },
+      {
+       "text": "Grandpa puts them on before he watches the video.",
+       "textEs": "El abuelo se los pone antes de ver el video.",
+       "correct": true
+      }
+     ],
+     "question": "You guess that \"spectacles\" means eyeglasses. Which sentence clue shows the guess fits?",
+     "questionEs": "Adivinas que \"spectacles\" significa lentes. ¿Qué pista muestra que encaja?",
+     "why": "You put something on and then watch: glasses make sense there.",
+     "whyEs": "Te pones algo y luego miras: ahí tienen sentido los lentes."
+    },
+    {
+     "id": "r.g05.child.p04.q3",
+     "skill": "reading.g05.m2.s3",
+     "difficulty": 5.3,
+     "choices": [
+      {
+       "text": "The narrator keeps looking at the empty spot.",
+       "textEs": "El narrador mira una y otra vez el lugar vacío.",
+       "correct": false
+      },
+      {
+       "text": "Grandpa praises the running in a game that was lost.",
+       "textEs": "El abuelo elogia cómo corrió en un partido perdido.",
+       "correct": true
+      },
+      {
+       "text": "Grandpa's chair is left in the trunk of the car.",
+       "textEs": "La silla del abuelo se queda en el maletero.",
+       "correct": false
+      },
+      {
+       "text": "At halftime the coach notices that a shoelace has come undone.",
+       "textEs": "En el descanso, la entrenadora nota un cordón desatado.",
+       "correct": false
+      }
+     ],
+     "question": "Which moment shows best that effort matters even when you do not win?",
+     "questionEs": "¿Qué momento muestra mejor que el esfuerzo importa aunque no se gane?",
+     "why": "The team lost, yet Grandpa cheers the effort and the narrator agrees.",
+     "whyEs": "El equipo perdió, pero el abuelo aplaude el esfuerzo y el narrador está de acuerdo."
+    }
+   ]
+  },
+  {
+   "id": "r.g05.child.p05",
+   "grade": 5,
+   "audience": "child",
+   "title": "Who Ate the Strawberries?",
+   "kind": "story",
+   "source": "made up",
+   "text": "Theo knelt beside the strawberry bed and counted again. Yesterday there had been nine red berries. This morning there were two, and each of those had a ragged bite in the side.\nTheo was certain that his sister Bea was to blame. She loved strawberries more than anyone, and she had been in the garden after supper. He marched into the kitchen with his arms crossed.\nBea looked up from her cereal. She felt hurt that he would accuse her before he had even asked. \"I was picking mint for Dad,\" she said. \"If I had eaten them, would I leave half a berry on the plant?\"\nTheo opened his mouth and then closed it. That night, the two of them watched from the back window with a flashlight. Just after dark, a plump gray animal waddled through the fence. It settled into the strawberry bed as if it owned the place.\n\"Your sister has whiskers,\" Bea said. Theo could not help laughing, and then he told her he was sorry.",
+   "questions": [
+    {
+     "id": "r.g05.child.p05.q1",
+     "skill": "reading.g05.m4.s1",
+     "difficulty": 4.7,
+     "choices": [
+      {
+       "text": "the animal that waddled through the fence",
+       "textEs": "el animal que pasó por la cerca",
+       "correct": false
+      },
+      {
+       "text": "Bea, who tells it using the words \"I\" and \"my\"",
+       "textEs": "Bea, que usa las palabras \"yo\" y \"mi\"",
+       "correct": false
+      },
+      {
+       "text": "Theo, who tells it using the words \"I\" and \"my\"",
+       "textEs": "Theo, que usa las palabras \"yo\" y \"mi\"",
+       "correct": false
+      },
+      {
+       "text": "someone outside the story who knows how the children feel",
+       "textEs": "alguien de fuera que sabe cómo se sienten los niños",
+       "correct": true
+      }
+     ],
+     "question": "What kind of narrator tells this story?",
+     "questionEs": "¿Qué tipo de narrador cuenta este cuento?",
+     "why": "The narrator says \"Theo\" and \"she\", and also tells what Bea felt.",
+     "whyEs": "El narrador dice \"Theo\" y \"ella\", y también cuenta lo que sintió Bea."
+    },
+    {
+     "id": "r.g05.child.p05.q2",
+     "skill": "reading.g05.m4.s2",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "He thinks a hungry animal must have come through the fence.",
+       "textEs": "Cree que un animal hambriento pasó por la cerca.",
+       "correct": false
+      },
+      {
+       "text": "He is sure that his sister ate them.",
+       "textEs": "Está seguro de que su hermana se las comió.",
+       "correct": true
+      },
+      {
+       "text": "He supposes that Dad picked them for supper.",
+       "textEs": "Supone que papá las recogió para la cena.",
+       "correct": false
+      },
+      {
+       "text": "He believes that he counted them wrong.",
+       "textEs": "Cree que las contó mal.",
+       "correct": false
+      }
+     ],
+     "question": "At first, what does Theo think about the missing berries?",
+     "questionEs": "Al principio, ¿qué piensa Theo de las fresas que faltan?",
+     "why": "\"Theo was certain that his sister Bea was to blame.\"",
+     "whyEs": "El texto dice que Theo estaba seguro de que la culpa era de Bea."
+    },
+    {
+     "id": "r.g05.child.p05.q3",
+     "skill": "reading.g05.m4.s3",
+     "difficulty": 5.3,
+     "choices": [
+      {
+       "text": "as a game that the two often play together",
+       "textEs": "como un juego que suelen jugar",
+       "correct": false
+      },
+      {
+       "text": "as unfair, because he did not ask her first",
+       "textEs": "como injusta, porque no le preguntó primero",
+       "correct": true
+      },
+      {
+       "text": "as a reason to stop helping in the garden",
+       "textEs": "como motivo para dejar de ayudar en el huerto",
+       "correct": false
+      },
+      {
+       "text": "as fair, because she had eaten one or two",
+       "textEs": "como justa, porque había comido una o dos",
+       "correct": false
+      }
+     ],
+     "question": "How does Bea see Theo's accusation?",
+     "questionEs": "¿Cómo ve Bea la acusación de Theo?",
+     "why": "She felt hurt that he would accuse her before asking.",
+     "whyEs": "Le dolió que la acusara antes de preguntarle."
+    }
+   ]
+  },
+  {
+   "id": "r.g05.child.p06",
+   "grade": 5,
+   "audience": "child",
+   "title": "Summer Reading Club Rules",
+   "kind": "doc",
+   "source": "made up",
+   "text": "The Maple Street Library invites readers from ages 8 to 12 to join the Summer Reading Club. The club runs from June 5 to August 5.\nHow to join: First, pick up a reading log at the front desk. Next, write your first name and last initial on the back. Then start reading anything you like, including comics and audiobooks.\nHow to earn prizes: Every 20 minutes of reading fills one box on your log. When you fill 10 boxes, you may choose a bookmark or a sticker sheet. When you fill 30 boxes, you earn a free paperback. Readers who fill all 60 boxes are invited to a pizza lunch on August 12.\nIf you lose your log: Do not give up. The front desk can give you a new one. A grown-up at home can sign a note that says how many boxes you had filled, and the librarian will mark them on the new log. This way, a lost paper does not mean lost progress.",
+   "questions": [
+    {
+     "id": "r.g05.child.p06.q1",
+     "skill": "reading.g05.m3.s1",
+     "difficulty": 4.7,
+     "choices": [
+      {
+       "text": "as a story about one young reader",
+       "textEs": "como un cuento sobre un joven lector",
+       "correct": false
+      },
+      {
+       "text": "as steps in the order you do them",
+       "textEs": "como pasos en el orden en que se hacen",
+       "correct": true
+      },
+      {
+       "text": "as a comparison of the clubs at two different libraries",
+       "textEs": "como una comparación de los clubes de dos bibliotecas",
+       "correct": false
+      },
+      {
+       "text": "as a list of prizes from small to large",
+       "textEs": "como una lista de premios de menor a mayor",
+       "correct": false
+      }
+     ],
+     "question": "How is the \"How to join\" part organized?",
+     "questionEs": "¿Cómo está organizada la parte \"Cómo unirse\"?",
+     "why": "The words First, Next and Then show steps.",
+     "whyEs": "Las palabras primero, luego y después muestran pasos."
+    },
+    {
+     "id": "r.g05.child.p06.q2",
+     "skill": "reading.g05.m3.s2",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "to announce the date of the pizza lunch",
+       "textEs": "para anunciar la fecha del almuerzo de pizza",
+       "correct": false
+      },
+      {
+       "text": "to give a fix for a problem that might happen",
+       "textEs": "para dar solución a un problema que puede pasar",
+       "correct": true
+      },
+      {
+       "text": "to explain why comics count as reading",
+       "textEs": "para explicar por qué los cómics cuentan",
+       "correct": false
+      },
+      {
+       "text": "to warn that lost logs end a reader's turn",
+       "textEs": "para avisar que perder el registro te saca del club",
+       "correct": false
+      }
+     ],
+     "question": "What is the purpose of the last part, \"If you lose your log\"?",
+     "questionEs": "¿Para qué sirve la última parte, \"Si pierdes tu registro\"?",
+     "why": "It names a problem, a lost log, and then tells how to solve it.",
+     "whyEs": "Nombra un problema, perder el registro, y dice cómo resolverlo."
+    },
+    {
+     "id": "r.g05.child.p06.q3",
+     "skill": "reading.g05.m3.s3",
+     "difficulty": 5.3,
+     "choices": [
+      {
+       "text": "The reader is asked to sign a note at home.",
+       "textEs": "Al lector le piden firmar una nota en casa.",
+       "correct": false
+      },
+      {
+       "text": "The reader is given a second reading log.",
+       "textEs": "El lector recibe un segundo registro.",
+       "correct": false
+      },
+      {
+       "text": "The reader may stop writing in the log.",
+       "textEs": "El lector puede dejar de anotar.",
+       "correct": false
+      },
+      {
+       "text": "The reader earns a free paperback book.",
+       "textEs": "El lector gana un libro gratis.",
+       "correct": true
+      }
+     ],
+     "question": "What happens because a reader fills 30 boxes?",
+     "questionEs": "¿Qué pasa porque un lector llena 30 casillas?",
+     "why": "The rules say that 30 boxes earn a free paperback.",
+     "whyEs": "Las reglas dicen que 30 casillas dan un libro gratis."
+    }
+   ]
+  },
+  {
+   "id": "r.g05.child.p07",
+   "grade": 5,
+   "audience": "child",
+   "title": "The Wall Behind the School",
+   "kind": "story",
+   "source": "made up",
+   "text": "Our class wanted a stone bench wall around the new butterfly garden. Mr. Abara, who had worked in construction for thirty years, agreed to show us how to build it. He said the structure would take four Fridays.\nOn the first Friday, we stacked stones as fast as we could. By lunch the wall reached my knees, and it looked wonderful. Then Mr. Abara leaned on it with one hand, and a whole section slid into the grass. Nobody said a word. I wanted to kick the nearest rock.\nMr. Abara did not scold us. He got down on the ground and showed us how each stone should rest across two stones below it. We had to take down the rest of the wall ourselves and begin again. It was slow, dull work. Some stones had to be turned five or six times before they sat flat.\nOn the fourth Friday, all twenty-six of us sat on the finished wall at the same moment. It did not move.",
+   "questions": [
+    {
+     "id": "r.g05.child.p07.q1",
+     "skill": "reading.g05.m1.s1",
+     "difficulty": 4.7,
+     "choices": [
+      {
+       "text": "scold and stacked",
+       "textEs": "scold and stacked",
+       "correct": false
+      },
+      {
+       "text": "section and second",
+       "textEs": "section and second",
+       "correct": false
+      },
+      {
+       "text": "stone and slow",
+       "textEs": "stone and slow",
+       "correct": false
+      },
+      {
+       "text": "construction and structure",
+       "textEs": "construction and structure",
+       "correct": true
+      }
+     ],
+     "question": "Which pair of words shares the root \"struct,\" meaning \"build\"?",
+     "questionEs": "¿Qué par de palabras comparte la raíz \"struct\", que significa \"construir\"?",
+     "why": "\"Construction\" and \"structure\" both contain \"struct\".",
+     "whyEs": "\"Construction\" y \"structure\" contienen \"struct\"."
+    },
+    {
+     "id": "r.g05.child.p07.q2",
+     "skill": "reading.g05.m2.s1",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "Work done carefully lasts longer than work done in a rush.",
+       "textEs": "El trabajo hecho con cuidado dura más que el hecho de prisa.",
+       "correct": true
+      },
+      {
+       "text": "A hard job should be left to people who are paid for it.",
+       "textEs": "Un trabajo difícil debe dejarse a quienes cobran por hacerlo.",
+       "correct": false
+      },
+      {
+       "text": "Students learn more outdoors than they do in a classroom.",
+       "textEs": "Los alumnos aprenden más al aire libre que en el salón.",
+       "correct": false
+      },
+      {
+       "text": "Mr. Abara's thirty years in construction",
+       "textEs": "los treinta años de trabajo del señor Abara",
+       "correct": false
+      }
+     ],
+     "question": "The topic of this story is building a wall. What is its theme?",
+     "questionEs": "El asunto del cuento es construir un muro. ¿Cuál es su enseñanza?",
+     "why": "The fast wall fell and the careful one held. Nothing in the story proves the other ideas.",
+     "whyEs": "El muro rápido se cayó y el cuidadoso aguantó. Nada en el cuento demuestra las otras ideas."
+    },
+    {
+     "id": "r.g05.child.p07.q3",
+     "skill": "reading.g05.m2.s2",
+     "difficulty": 5.3,
+     "choices": [
+      {
+       "text": "The class wants a wall, and Mr. Abara agrees to help.",
+       "textEs": "La clase quiere un muro y el señor Abara acepta ayudar.",
+       "correct": false
+      },
+      {
+       "text": "The fast wall falls, and the slow wall holds the whole class.",
+       "textEs": "El muro hecho rápido se cae y el hecho despacio sostiene a la clase.",
+       "correct": true
+      },
+      {
+       "text": "On the first Friday, the wall reaches knee height by the time of lunch.",
+       "textEs": "El primer viernes, el muro llega a la rodilla a la hora del almuerzo.",
+       "correct": false
+      },
+      {
+       "text": "Nobody speaks after the stones slide into the grass.",
+       "textEs": "Nadie habla cuando las piedras caen al pasto.",
+       "correct": false
+      }
+     ],
+     "question": "Which events best support that theme?",
+     "questionEs": "¿Qué hechos apoyan mejor esa enseñanza?",
+     "why": "The two walls show the difference between rushing and taking care.",
+     "whyEs": "Los dos muros muestran la diferencia entre apurarse y tener cuidado."
+    }
+   ]
+  },
+  {
+   "id": "r.g05.child.p08",
+   "grade": 5,
+   "audience": "child",
+   "title": "The Burst Pipe",
+   "kind": "story",
+   "source": "made up",
+   "text": "The bake sale was only two days away when a pipe under our kitchen sink ruptured. Water spread across the floor, and Mom ran to shut off the valve. The stove still worked, but we could not wash a single bowl.\nI had promised my club sixty muffins. My first thought was to quit. My second was to call Mrs. Oyelaran next door, though I hardly knew her. She had moved in during the winter, and we had only ever waved.\nI hated to interrupt her dinner, but she opened the door with a smile. \"My kitchen is small,\" she said, \"but it has water.\" We baked until nine. She taught me to add grated ginger, and I showed her how we fill the cups with a spoon so they rise evenly.\nThe muffins sold out in an hour. The next week the pipe was fixed, and our bowls were clean again. On Sunday, I still went next door. We had not finished talking about ginger.",
+   "questions": [
+    {
+     "id": "r.g05.child.p08.q1",
+     "skill": "reading.g05.m1.s2",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "It got clogged.",
+       "textEs": "Se tapó.",
+       "correct": false
+      },
+      {
+       "text": "It broke open.",
+       "textEs": "Se rompió.",
+       "correct": true
+      },
+      {
+       "text": "It froze solid.",
+       "textEs": "Se congeló.",
+       "correct": false
+      },
+      {
+       "text": "It grew rusty.",
+       "textEs": "Se oxidó.",
+       "correct": false
+      }
+     ],
+     "question": "The root \"rupt\" means \"break.\" What happened to a pipe that \"ruptured\"?",
+     "questionEs": "La raíz \"rupt\" significa \"romper\". ¿Qué le pasó a una tubería que \"ruptured\"?",
+     "why": "\"Rupt\" means break, and water then spread across the floor.",
+     "whyEs": "\"Rupt\" es romper, y después el agua se extendió por el piso."
+    },
+    {
+     "id": "r.g05.child.p08.q2",
+     "skill": "reading.g05.m1.s3",
+     "difficulty": 5.3,
+     "choices": [
+      {
+       "text": "to arrive too late to share the food",
+       "textEs": "llegar tarde para compartir la comida",
+       "correct": false
+      },
+      {
+       "text": "to carry dirty dishes over to be washed",
+       "textEs": "llevar platos sucios para lavarlos",
+       "correct": false
+      },
+      {
+       "text": "to cook part of a meal for someone",
+       "textEs": "cocinar parte de una comida para alguien",
+       "correct": false
+      },
+      {
+       "text": "to break into something that is going on",
+       "textEs": "cortar algo que está pasando",
+       "correct": true
+      }
+     ],
+     "question": "\"Interrupt\" has the same root. What does it mean in \"I hated to interrupt her dinner\"?",
+     "questionEs": "\"Interrupt\" tiene la misma raíz. ¿Qué significa en esa oración?",
+     "why": "Knocking at dinner time would break into her meal.",
+     "whyEs": "Tocar a la hora de cenar cortaría su comida."
+    },
+    {
+     "id": "r.g05.child.p08.q3",
+     "skill": "reading.g05.m2.s3",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "Mom runs to shut off the valve under the sink.",
+       "textEs": "Mamá corre a cerrar la llave bajo el fregadero.",
+       "correct": false
+      },
+      {
+       "text": "The narrator goes next door again after the pipe is fixed.",
+       "textEs": "El narrador vuelve a la casa de al lado aun con la tubería arreglada.",
+       "correct": true
+      },
+      {
+       "text": "The muffins all sell out in only one hour.",
+       "textEs": "Los panecillos se venden todos en una hora.",
+       "correct": false
+      },
+      {
+       "text": "When the pipe breaks, the narrator thinks about quitting the bake sale.",
+       "textEs": "Cuando se rompe la tubería, piensa en dejar la venta.",
+       "correct": false
+      }
+     ],
+     "question": "Which moment shows best that a problem can start a friendship?",
+     "questionEs": "¿Qué momento muestra mejor que un problema puede iniciar una amistad?",
+     "why": "The visit is no longer about water, so it is about each other.",
+     "whyEs": "La visita ya no es por el agua, sino por ellas."
+    }
+   ]
+  },
+  {
+   "id": "r.g05.child.p09",
+   "grade": 5,
+   "audience": "child",
+   "title": "Two Sides of the Snow Day",
+   "kind": "story",
+   "source": "made up",
+   "text": "When the radio said that school was closed, Jonah threw his backpack into the air. No spelling test! He had not studied for it, and now he had a whole extra day. He pulled on two pairs of socks and raced outside.\nHis mother watched him from the window with her phone against her ear. She was a nurse, and the hospital did not close for snow. The buses had stopped, her car was buried, and someone had to stay with Jonah. She called three people before her friend Carla said yes.\nAn hour later, Jonah came in with red cheeks and saw his mother digging. He had never thought about how she would get to work. Without being asked, he fetched the small shovel and started on the other side of the car. They did not talk much. By the time Carla arrived, the path was clear to the street, and his mother squeezed his shoulder before she left.",
+   "questions": [
+    {
+     "id": "r.g05.child.p09.q1",
+     "skill": "reading.g05.m4.s1",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "from outside, showing what both Jonah and his mother face",
+       "textEs": "desde fuera, mostrando lo que viven Jonah y su madre",
+       "correct": true
+      },
+      {
+       "text": "as a radio report that lists which schools are closed for the day",
+       "textEs": "como un informe de radio que enumera las escuelas cerradas",
+       "correct": false
+      },
+      {
+       "text": "as a letter from the mother to her friend Carla",
+       "textEs": "como una carta de la madre a Carla",
+       "correct": false
+      },
+      {
+       "text": "from inside Jonah's head only, using the word \"I\"",
+       "textEs": "solo desde Jonah, usando la palabra \"yo\"",
+       "correct": false
+      }
+     ],
+     "question": "How does the narrator of this story tell it?",
+     "questionEs": "¿Cómo cuenta la historia el narrador?",
+     "why": "It uses \"he\" and \"she\" and tells about both of them.",
+     "whyEs": "Usa \"él\" y \"ella\" y habla de los dos."
+    },
+    {
+     "id": "r.g05.child.p09.q2",
+     "skill": "reading.g05.m4.s2",
+     "difficulty": 4.7,
+     "choices": [
+      {
+       "text": "He should begin digging out the car.",
+       "textEs": "Que debe empezar a sacar el carro.",
+       "correct": false
+      },
+      {
+       "text": "The closing is wonderful luck for him.",
+       "textEs": "Que el cierre es una gran suerte para él.",
+       "correct": true
+      },
+      {
+       "text": "The spelling test will be harder now.",
+       "textEs": "Que ahora el examen será más difícil.",
+       "correct": false
+      },
+      {
+       "text": "The deep snow is going to make his mother late for work.",
+       "textEs": "La nieve hará que su madre llegue tarde al trabajo.",
+       "correct": false
+      }
+     ],
+     "question": "When Jonah first hears the news, what does he think?",
+     "questionEs": "Cuando Jonah oye la noticia, ¿qué piensa?",
+     "why": "He throws his backpack in the air because there is no test.",
+     "whyEs": "Lanza la mochila al aire porque no hay examen."
+    },
+    {
+     "id": "r.g05.child.p09.q3",
+     "skill": "reading.g05.m4.s3",
+     "difficulty": 5.3,
+     "choices": [
+      {
+       "text": "They both see a happy day with nothing to worry about.",
+       "textEs": "Los dos ven un día feliz sin preocupaciones.",
+       "correct": false
+      },
+      {
+       "text": "He sees a problem, and she sees time to play outside.",
+       "textEs": "Él ve un problema y ella tiempo para jugar.",
+       "correct": false
+      },
+      {
+       "text": "He sees free time, and she sees a problem to solve.",
+       "textEs": "Él ve tiempo libre y ella ve un problema que resolver.",
+       "correct": true
+      },
+      {
+       "text": "He sees a chance to study, and she sees a day of rest.",
+       "textEs": "Él ve tiempo para estudiar y ella un día de descanso.",
+       "correct": false
+      }
+     ],
+     "question": "How do Jonah and his mother first see the snow day?",
+     "questionEs": "¿Cómo ven al principio Jonah y su madre el día de nieve?",
+     "why": "Jonah celebrates while his mother calls around for help.",
+     "whyEs": "Jonah celebra mientras su madre llama para pedir ayuda."
+    }
+   ]
+  },
+  {
+   "id": "r.g05.child.p10",
+   "grade": 5,
+   "audience": "child",
+   "title": "From Scraps to Soil",
+   "kind": "info",
+   "source": "US Environmental Protection Agency, composting at home",
+   "text": "A banana peel in the trash is just garbage. In a compost pile, it can become something that helps a garden grow.\nA compost pile needs two kinds of material. \"Greens\" include fruit scraps, vegetable scraps and grass clippings. \"Browns\" include dry leaves and twigs. The pile also needs water. It should feel about as damp as a sponge that has been wrung out.\nSome things should stay out of a backyard pile. Meat, fish, bones and dairy foods can draw animals. Pet waste and cat litter do not belong there either.\nOver time, the material in the pile breaks down into a dark, crumbly substance called compost. Gardeners mix it into the ground. Compost helps soil hold water, so plants have more to drink on dry days. It also releases food for plants slowly. A family that composts throws away less and gets better soil in return.",
+   "questions": [
+    {
+     "id": "r.g05.child.p10.q1",
+     "skill": "reading.g05.m3.s1",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "comparing two gardens side by side",
+       "textEs": "comparando dos jardines",
+       "correct": false
+      },
+      {
+       "text": "arguing that trash pickup should end",
+       "textEs": "defendiendo que no se recoja la basura",
+       "correct": false
+      },
+      {
+       "text": "telling events from one gardener's life",
+       "textEs": "contando la vida de un jardinero",
+       "correct": false
+      },
+      {
+       "text": "sorting what a pile needs into groups",
+       "textEs": "separando en grupos lo que necesita la pila",
+       "correct": true
+      }
+     ],
+     "question": "The second paragraph mostly helps the reader by",
+     "questionEs": "El segundo párrafo ayuda sobre todo",
+     "why": "It names \"greens\" and \"browns\" and then adds water.",
+     "whyEs": "Nombra los \"verdes\" y los \"cafés\" y luego agrega el agua."
+    },
+    {
+     "id": "r.g05.child.p10.q2",
+     "skill": "reading.g05.m3.s2",
+     "difficulty": 4.7,
+     "choices": [
+      {
+       "text": "to show which plants grow best in shade",
+       "textEs": "mostrar qué plantas crecen en la sombra",
+       "correct": false
+      },
+      {
+       "text": "to tell what should be left out of the pile",
+       "textEs": "decir qué no se debe poner en la pila",
+       "correct": true
+      },
+      {
+       "text": "to explain how a sponge soaks up water",
+       "textEs": "explicar cómo absorbe agua una esponja",
+       "correct": false
+      },
+      {
+       "text": "to describe how compost looks and smells",
+       "textEs": "describir cómo se ve y huele la composta",
+       "correct": false
+      }
+     ],
+     "question": "What is the job of the third paragraph?",
+     "questionEs": "¿Cuál es la función del tercer párrafo?",
+     "why": "Each sentence names something that does not belong in a backyard pile.",
+     "whyEs": "Cada oración nombra algo que no va en la pila del patio."
+    },
+    {
+     "id": "r.g05.child.p10.q3",
+     "skill": "reading.g05.m3.s3",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "Compost keeps the sun from reaching the leaves.",
+       "textEs": "La composta tapa el sol a las hojas.",
+       "correct": false
+      },
+      {
+       "text": "Compost turns dry leaves back into green ones.",
+       "textEs": "La composta vuelve verdes las hojas secas.",
+       "correct": false
+      },
+      {
+       "text": "Compost draws animals that dig for water.",
+       "textEs": "La composta atrae animales que buscan agua.",
+       "correct": false
+      },
+      {
+       "text": "Compost helps the soil hold on to water.",
+       "textEs": "La composta ayuda a la tierra a retener agua.",
+       "correct": true
+      }
+     ],
+     "question": "Why might plants in soil with compost do better on dry days?",
+     "questionEs": "¿Por qué las plantas con composta pueden aguantar mejor los días secos?",
+     "why": "The passage says compost helps soil hold water.",
+     "whyEs": "El texto dice que la composta ayuda a retener agua."
+    }
+   ]
+  },
+  {
+   "id": "r.g05.child.p11",
+   "grade": 5,
+   "audience": "child",
+   "title": "The Missing Script",
+   "kind": "story",
+   "source": "made up",
+   "text": "Our class play was on Friday, and Ravi had the only copy of the new last scene. On Wednesday he stayed home with a fever, and nobody could find the pages.\nMs. Delgado did not panic. \"You have said these lines fifty times,\" she told us. \"Let us see what you remember.\" I offered to be the scribe. As each actor spoke a line, I wrote it down. When two people disagreed, the whole group argued it out, and sometimes the new line was better than the old one.\nBy the end of the day we had a full script. Ms. Delgado asked me to read it aloud while she checked it, the way a teacher gives a dictation. I had to predict where she would stop me, but she stopped me only twice.\nRavi came back on Friday morning with the missing pages in his coat pocket. We looked at them, looked at ours, and voted to keep ours.",
+   "questions": [
+    {
+     "id": "r.g05.child.p11.q1",
+     "skill": "reading.g05.m1.s1",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "speak and spoke",
+       "textEs": "speak and spoke",
+       "correct": false
+      },
+      {
+       "text": "fever and Friday",
+       "textEs": "fever and Friday",
+       "correct": false
+      },
+      {
+       "text": "scribe and script",
+       "textEs": "scribe and script",
+       "correct": true
+      },
+      {
+       "text": "scene and said",
+       "textEs": "scene and said",
+       "correct": false
+      }
+     ],
+     "question": "Which pair of words shares a root that means \"write\"?",
+     "questionEs": "¿Qué par de palabras comparte una raíz que significa \"escribir\"?",
+     "why": "\"Scribe\" and \"script\" come from a Latin root for writing.",
+     "whyEs": "\"Scribe\" y \"script\" vienen de una raíz latina que significa escribir."
+    },
+    {
+     "id": "r.g05.child.p11.q2",
+     "skill": "reading.g05.m2.s1",
+     "difficulty": 4.7,
+     "choices": [
+      {
+       "text": "People who lose things should not be trusted again.",
+       "textEs": "No se debe volver a confiar en quien pierde cosas.",
+       "correct": false
+      },
+      {
+       "text": "A play is always better when only one person writes it.",
+       "textEs": "Una obra siempre es mejor cuando la escribe una sola persona.",
+       "correct": false
+      },
+      {
+       "text": "A group can make something good by pooling what each one knows.",
+       "textEs": "Un grupo puede crear algo bueno juntando lo que sabe cada uno.",
+       "correct": true
+      },
+      {
+       "text": "a boy who stays home because of a fever",
+       "textEs": "un niño que se queda en casa con fiebre",
+       "correct": false
+      }
+     ],
+     "question": "Which sentence states a theme, not only a topic?",
+     "questionEs": "¿Qué oración dice una enseñanza y no solo el asunto?",
+     "why": "The group rebuilds the script from what each one remembers. The events do not support the other lessons, and the sick boy is only part of the plot.",
+     "whyEs": "El grupo rehace el guion con lo que cada uno recuerda. Los hechos no apoyan las otras enseñanzas, y el niño enfermo es solo parte del cuento."
+    },
+    {
+     "id": "r.g05.child.p11.q3",
+     "skill": "reading.g05.m2.s2",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "Ravi had a fever and stayed home on Wednesday.",
+       "textEs": "Ravi tenía fiebre y se quedó en casa el miércoles.",
+       "correct": false
+      },
+      {
+       "text": "On Friday, the missing pages turned out to be in a coat pocket.",
+       "textEs": "El viernes, las páginas aparecieron en el bolsillo de un abrigo.",
+       "correct": false
+      },
+      {
+       "text": "Arguing over lines together sometimes made them better.",
+       "textEs": "Discutir las líneas juntos a veces las mejoraba.",
+       "correct": true
+      },
+      {
+       "text": "The play was set to be performed on Friday.",
+       "textEs": "La obra era el viernes.",
+       "correct": false
+      }
+     ],
+     "question": "Which detail gives the best support for that theme?",
+     "questionEs": "¿Qué detalle apoya mejor esa enseñanza?",
+     "why": "The group improved the script by putting their memories together.",
+     "whyEs": "El grupo mejoró el guion juntando sus recuerdos."
+    }
+   ]
+  },
+  {
+   "id": "r.g05.child.p12",
+   "grade": 5,
+   "audience": "child",
+   "title": "The Invisible Kite",
+   "kind": "story",
+   "source": "made up",
+   "text": "Dev's little cousin Anika had weak eyesight, and bright days were hard for her. When the family went to the beach to fly kites, she sat on the towel while the others ran.\n\"I can't see it up there,\" she said. \"It's invisible to me.\"\nDev was about to run off with the string. Instead, he sat down and thought. The kite was out of her vision, but it did not have to be out of her reach. He asked his aunt for the little bell from Anika's backpack and tied it near the handle. Then he placed the string in her hands.\nWhen the wind tugged, the bell rang. Anika's mouth fell open. \"It's pulling!\" she said. Dev told her to let out more string when the bell rang fast and to hold still when it stopped.\nFor twenty minutes, Anika flew the kite herself. Dev never did get a turn that afternoon, and he did not seem to mind.",
+   "questions": [
+    {
+     "id": "r.g05.child.p12.q1",
+     "skill": "reading.g05.m1.s2",
+     "difficulty": 5,
+     "choices": [
+      {
+       "text": "seen only at night",
+       "textEs": "que solo se ve de noche",
+       "correct": false
+      },
+      {
+       "text": "not able to be seen",
+       "textEs": "que no se puede ver",
+       "correct": true
+      },
+      {
+       "text": "seen very clearly",
+       "textEs": "que se ve muy claro",
+       "correct": false
+      },
+      {
+       "text": "able to see far away",
+       "textEs": "que puede ver muy lejos",
+       "correct": false
+      }
+     ],
+     "question": "The root \"vis\" means \"see.\" What does \"invisible\" mean?",
+     "questionEs": "La raíz \"vis\" significa \"ver\". ¿Qué significa \"invisible\"?",
+     "why": "\"In\" means not and \"vis\" means see.",
+     "whyEs": "\"In\" es no y \"vis\" es ver."
+    },
+    {
+     "id": "r.g05.child.p12.q2",
+     "skill": "reading.g05.m1.s3",
+     "difficulty": 4.7,
+     "choices": [
+      {
+       "text": "The family went to the beach to fly kites.",
+       "textEs": "La familia fue a la playa a volar cometas.",
+       "correct": false
+      },
+      {
+       "text": "Dev asked his aunt for a little bell.",
+       "textEs": "Dev le pidió a su tía una campanita.",
+       "correct": false
+      },
+      {
+       "text": "The wind tugged on the string for a while.",
+       "textEs": "El viento jaló el hilo un rato.",
+       "correct": false
+      },
+      {
+       "text": "She has weak eyesight and cannot find the kite.",
+       "textEs": "Ve poco y no puede encontrar la cometa.",
+       "correct": true
+      }
+     ],
+     "question": "Which clue shows that \"vision\" here means \"what Anika can see\"?",
+     "questionEs": "¿Qué pista muestra que \"vision\" aquí significa lo que Anika puede ver?",
+     "why": "The first and second paragraphs are about what her eyes cannot make out.",
+     "whyEs": "Los dos primeros párrafos tratan de lo que sus ojos no distinguen."
+    },
+    {
+     "id": "r.g05.child.p12.q3",
+     "skill": "reading.g05.m2.s3",
+     "difficulty": 5.3,
+     "choices": [
+      {
+       "text": "Anika sits on the towel while the others run.",
+       "textEs": "Anika se sienta en la toalla mientras los demás corren.",
+       "correct": false
+      },
+      {
+       "text": "Dev puts the string in Anika's hands and coaches her.",
+       "textEs": "Dev le pone el hilo en las manos y la guía.",
+       "correct": true
+      },
+      {
+       "text": "Dev gets ready to run off with the kite string.",
+       "textEs": "Dev se prepara para correr con el hilo.",
+       "correct": false
+      },
+      {
+       "text": "The whole family goes to the beach to fly kites on a bright day.",
+       "textEs": "Toda la familia va a la playa a volar cometas en un día de sol.",
+       "correct": false
+      }
+     ],
+     "question": "Which moment shows best that real help lets someone do a thing for herself?",
+     "questionEs": "¿Qué momento muestra mejor que ayudar es dejar que ella lo haga sola?",
+     "why": "He does not fly it for her. He gives her a way to feel it and lets her fly.",
+     "whyEs": "No la vuela por ella. Le da una forma de sentirla y la deja volar."
+    }
+   ]
+  }
+ ]
+}

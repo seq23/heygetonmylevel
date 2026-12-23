@@ -379,7 +379,7 @@ const Phonics = () => {
   const [practicedPatterns, setPracticedPatterns] = useState<Set<string>>(new Set());
 
   if (!session) {
-    return <Navigate to="/" replace />;
+    return <Navigate to="/reading-practice" replace />;
   }
 
   const activeCategory = phonicsData.find((c) => c.id === selectedCategory);
@@ -421,7 +421,7 @@ const Phonics = () => {
         <div className="container max-w-4xl py-4 flex items-center gap-4 px-4">
           <div className="flex items-center gap-1">
             <button
-              onClick={() => navigate("/")}
+              onClick={() => navigate("/reading-practice")}
               className="p-2 rounded-xl hover:bg-muted transition-colors"
               aria-label="Go home"
             >

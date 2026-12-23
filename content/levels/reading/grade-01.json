@@ -1,0 +1,2503 @@
+{
+ "spanishStatus": "needs a fluent reader before release",
+ "difficultyNote": "Question difficulty is an author estimate. Passage readability is an estimate from the Flesch-Kincaid grade formula (see check.mjs). Neither has been tried with learners.",
+ "grade": 1,
+ "passages": [
+  {
+   "id": "r.g01.adult.p01",
+   "grade": 1,
+   "audience": "adult",
+   "title": "The Early Bus",
+   "kind": "story",
+   "source": "made up",
+   "text": "Rosa gets up at five. She has a job at a shop. The bus comes at six. She does not want to miss it. Today it is late. Rosa calls the shop and tells them. Her boss says, \"Thank you.\"",
+   "questions": [
+    {
+     "id": "r.g01.adult.p01.q1",
+     "skill": "reading.g01.m1.s1",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "At a shop",
+       "textEs": "En una tienda",
+       "correct": true
+      },
+      {
+       "text": "On a ship",
+       "textEs": "En un barco",
+       "correct": false
+      },
+      {
+       "text": "At a gym",
+       "textEs": "En un gimnasio",
+       "correct": false
+      },
+      {
+       "text": "At a bank",
+       "textEs": "En un banco",
+       "correct": false
+      }
+     ],
+     "question": "Where does Rosa have a job?",
+     "questionEs": "¿Dónde tiene trabajo Rosa?",
+     "why": "The story says, \"She has a job at a shop.\"",
+     "whyEs": "El cuento dice que tiene trabajo en una tienda."
+    },
+    {
+     "id": "r.g01.adult.p01.q2",
+     "skill": "reading.g01.m2.s1",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "Ten",
+       "textEs": "Las diez",
+       "correct": false
+      },
+      {
+       "text": "Five",
+       "textEs": "Las cinco",
+       "correct": false
+      },
+      {
+       "text": "Nine",
+       "textEs": "Las nueve",
+       "correct": false
+      },
+      {
+       "text": "Six",
+       "textEs": "Las seis",
+       "correct": true
+      }
+     ],
+     "question": "What time does the bus come?",
+     "questionEs": "¿A qué hora llega el autobús?",
+     "why": "The story says, \"The bus comes at six.\" Five is when she gets up.",
+     "whyEs": "El autobús llega a las seis. A las cinco ella se levanta."
+    },
+    {
+     "id": "r.g01.adult.p01.q3",
+     "skill": "reading.g01.m3.s1",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "Rosa",
+       "textEs": "Rosa",
+       "correct": true
+      },
+      {
+       "text": "The boss",
+       "textEs": "El jefe",
+       "correct": false
+      },
+      {
+       "text": "A bus driver",
+       "textEs": "Un chofer",
+       "correct": false
+      },
+      {
+       "text": "A shopper",
+       "textEs": "Un cliente",
+       "correct": false
+      }
+     ],
+     "question": "Who is this story about?",
+     "questionEs": "¿De quién trata este cuento?",
+     "why": "Most sentences tell what Rosa does.",
+     "whyEs": "La mayoría de las oraciones dicen lo que hace Rosa."
+    }
+   ]
+  },
+  {
+   "id": "r.g01.adult.p02",
+   "grade": 1,
+   "audience": "adult",
+   "title": "Wash Day",
+   "kind": "story",
+   "source": "made up",
+   "text": "Sam has a big bag of wash. First, he sorts the whites. Next, he puts in soap. Then he shuts the lid and drops in his coins. While the drum spins, Sam sits and calls his mom.",
+   "questions": [
+    {
+     "id": "r.g01.adult.p02.q1",
+     "skill": "reading.g01.m4.s1",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "Drops in coins",
+       "textEs": "Mete monedas",
+       "correct": false
+      },
+      {
+       "text": "Sorts the whites",
+       "textEs": "Separa la ropa blanca",
+       "correct": true
+      },
+      {
+       "text": "Puts in soap",
+       "textEs": "Pone jabón",
+       "correct": false
+      },
+      {
+       "text": "Calls his mom",
+       "textEs": "Llama a su mamá",
+       "correct": false
+      }
+     ],
+     "question": "What does Sam do first?",
+     "questionEs": "¿Qué hace Sam primero?",
+     "why": "The story says, \"First, he sorts the whites.\"",
+     "whyEs": "El cuento dice que primero separa la ropa blanca."
+    },
+    {
+     "id": "r.g01.adult.p02.q2",
+     "skill": "reading.g01.m1.s2",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "The fan",
+       "textEs": "El ventilador",
+       "correct": false
+      },
+      {
+       "text": "The clock",
+       "textEs": "El reloj",
+       "correct": false
+      },
+      {
+       "text": "The drum",
+       "textEs": "El tambor",
+       "correct": true
+      },
+      {
+       "text": "The stool",
+       "textEs": "El banco",
+       "correct": false
+      }
+     ],
+     "question": "What spins?",
+     "questionEs": "¿Qué gira?",
+     "why": "The story says Sam waits \"while the drum spins.\"",
+     "whyEs": "El cuento dice que el tambor gira mientras él espera."
+    },
+    {
+     "id": "r.g01.adult.p02.q3",
+     "skill": "reading.g01.m2.s2",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "Where",
+       "textEs": "Where (dónde)",
+       "correct": false
+      },
+      {
+       "text": "What",
+       "textEs": "What (qué)",
+       "correct": false
+      },
+      {
+       "text": "Who",
+       "textEs": "Who (quién)",
+       "correct": false
+      },
+      {
+       "text": "While",
+       "textEs": "While (mientras)",
+       "correct": true
+      }
+     ],
+     "question": "The story says, \"___ the drum spins, Sam sits.\" Which word was used?",
+     "questionEs": "El cuento dice que mientras gira el tambor, Sam se sienta. ¿Qué palabra usó?",
+     "why": "The last sentence starts with \"While.\"",
+     "whyEs": "La última oración empieza con \"While\"."
+    }
+   ]
+  },
+  {
+   "id": "r.g01.adult.p03",
+   "grade": 1,
+   "audience": "adult",
+   "title": "A Note on the Door",
+   "kind": "doc",
+   "source": "made up note",
+   "text": "Jan, the man from the gas company came at ten. You were not in. He left a slip. He will come back on Monday. Please call him to pick a time. I put the slip on the desk. Lee",
+   "questions": [
+    {
+     "id": "r.g01.adult.p03.q1",
+     "skill": "reading.g01.m3.s2",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "A key",
+       "textEs": "Una llave",
+       "correct": false
+      },
+      {
+       "text": "A bill",
+       "textEs": "Una factura",
+       "correct": false
+      },
+      {
+       "text": "A box",
+       "textEs": "Una caja",
+       "correct": false
+      },
+      {
+       "text": "A slip",
+       "textEs": "Un papelito",
+       "correct": true
+      }
+     ],
+     "question": "What did the man leave?",
+     "questionEs": "¿Qué dejó el señor?",
+     "why": "The note says, \"He left a slip.\"",
+     "whyEs": "La nota dice que dejó un papelito."
+    },
+    {
+     "id": "r.g01.adult.p03.q2",
+     "skill": "reading.g01.m4.s2",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "Go to the gas company",
+       "textEs": "Ir a la compañía de gas",
+       "correct": false
+      },
+      {
+       "text": "Pay Lee for the slip",
+       "textEs": "Pagarle a Lee por el papelito",
+       "correct": false
+      },
+      {
+       "text": "Stay in bed until ten",
+       "textEs": "Quedarse en cama hasta las diez",
+       "correct": false
+      },
+      {
+       "text": "Call to pick a time",
+       "textEs": "Llamar para elegir una hora",
+       "correct": true
+      }
+     ],
+     "question": "What should Jan do next?",
+     "questionEs": "¿Qué debe hacer Jan ahora?",
+     "why": "The note says, \"Please call him to pick a time.\"",
+     "whyEs": "La nota dice que llame para elegir una hora."
+    },
+    {
+     "id": "r.g01.adult.p03.q3",
+     "skill": "reading.g01.m1.s3",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "You were not in.",
+       "textEs": "No estabas.",
+       "correct": true
+      },
+      {
+       "text": "He did not come.",
+       "textEs": "Él no vino.",
+       "correct": false
+      },
+      {
+       "text": "I did not see him.",
+       "textEs": "Yo no lo vi.",
+       "correct": false
+      },
+      {
+       "text": "You were not up.",
+       "textEs": "No te habías levantado.",
+       "correct": false
+      }
+     ],
+     "question": "Which sentence is in the note?",
+     "questionEs": "¿Qué oración está en la nota?",
+     "why": "The third sentence of the note is \"You were not in.\"",
+     "whyEs": "La tercera oración de la nota es \"You were not in.\""
+    }
+   ]
+  },
+  {
+   "id": "r.g01.adult.p04",
+   "grade": 1,
+   "audience": "adult",
+   "title": "Bean Soup",
+   "kind": "story",
+   "source": "made up",
+   "text": "Tom wants to make bean soup. He cuts an onion. He puts it in a pot with oil. When it is soft, he adds beans and water. The soup cooks on the stove for one hour. It smells good.",
+   "questions": [
+    {
+     "id": "r.g01.adult.p04.q1",
+     "skill": "reading.g01.m2.s3",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "A potato",
+       "textEs": "Una papa",
+       "correct": false
+      },
+      {
+       "text": "A pepper",
+       "textEs": "Un pimiento",
+       "correct": false
+      },
+      {
+       "text": "Some bread",
+       "textEs": "Pan",
+       "correct": false
+      },
+      {
+       "text": "An onion",
+       "textEs": "Una cebolla",
+       "correct": true
+      }
+     ],
+     "question": "What does Tom cut?",
+     "questionEs": "¿Qué corta Tom?",
+     "why": "The story says, \"He cuts an onion.\"",
+     "whyEs": "El cuento dice que corta una cebolla."
+    },
+    {
+     "id": "r.g01.adult.p04.q2",
+     "skill": "reading.g01.m3.s3",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "On the stove",
+       "textEs": "En la estufa",
+       "correct": true
+      },
+      {
+       "text": "In the oven",
+       "textEs": "En el horno",
+       "correct": false
+      },
+      {
+       "text": "Over a fire",
+       "textEs": "Sobre una fogata",
+       "correct": false
+      },
+      {
+       "text": "In a pan of ice",
+       "textEs": "En una bandeja con hielo",
+       "correct": false
+      }
+     ],
+     "question": "Where does the soup cook?",
+     "questionEs": "¿Dónde se cocina la sopa?",
+     "why": "The story says it cooks on the stove.",
+     "whyEs": "El cuento dice que se cocina en la estufa."
+    },
+    {
+     "id": "r.g01.adult.p04.q3",
+     "skill": "reading.g01.m4.s3",
+     "difficulty": 1.3,
+     "choices": [
+      {
+       "text": "Tom shops for a new pot.",
+       "textEs": "Tom compra una olla nueva.",
+       "correct": false
+      },
+      {
+       "text": "Tom cannot cut the onion.",
+       "textEs": "Tom no puede cortar la cebolla.",
+       "correct": false
+      },
+      {
+       "text": "Tom makes a pot of bean soup.",
+       "textEs": "Tom hace una olla de sopa de frijoles.",
+       "correct": true
+      },
+      {
+       "text": "Tom eats soup at a cafe.",
+       "textEs": "Tom come sopa en un café.",
+       "correct": false
+      }
+     ],
+     "question": "Which sentence tells the whole story?",
+     "questionEs": "¿Qué oración cuenta todo el cuento?",
+     "why": "Each step is part of making the soup.",
+     "whyEs": "Cada paso es parte de hacer la sopa."
+    }
+   ]
+  },
+  {
+   "id": "r.g01.adult.p05",
+   "grade": 1,
+   "audience": "adult",
+   "title": "The New Badge",
+   "kind": "story",
+   "source": "made up",
+   "text": "It is Ken's first day. He gets a badge at the desk. It has his name on it. He taps the badge on a pad, and the door opens. A woman says, \"I am Pat. I will show you the job.\"",
+   "questions": [
+    {
+     "id": "r.g01.adult.p05.q1",
+     "skill": "reading.g01.m1.s1",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "A pad",
+       "textEs": "Un lector",
+       "correct": true
+      },
+      {
+       "text": "A bag",
+       "textEs": "Una bolsa",
+       "correct": false
+      },
+      {
+       "text": "A pen",
+       "textEs": "Un bolígrafo",
+       "correct": false
+      },
+      {
+       "text": "A cup",
+       "textEs": "Una taza",
+       "correct": false
+      }
+     ],
+     "question": "What does Ken tap the badge on?",
+     "questionEs": "¿Sobre qué pasa Ken la credencial?",
+     "why": "The story says he taps the badge on a pad.",
+     "whyEs": "El cuento dice que pasa la credencial por un lector."
+    },
+    {
+     "id": "r.g01.adult.p05.q2",
+     "skill": "reading.g01.m2.s1",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "His name",
+       "textEs": "Su nombre",
+       "correct": true
+      },
+      {
+       "text": "A time",
+       "textEs": "Una hora",
+       "correct": false
+      },
+      {
+       "text": "His pay",
+       "textEs": "Su sueldo",
+       "correct": false
+      },
+      {
+       "text": "A map",
+       "textEs": "Un mapa",
+       "correct": false
+      }
+     ],
+     "question": "What is on the badge?",
+     "questionEs": "¿Qué hay en la credencial?",
+     "why": "The story says, \"It has his name on it.\"",
+     "whyEs": "El cuento dice que tiene su nombre."
+    },
+    {
+     "id": "r.g01.adult.p05.q3",
+     "skill": "reading.g01.m3.s1",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "Pat",
+       "textEs": "Pat",
+       "correct": false
+      },
+      {
+       "text": "A boss",
+       "textEs": "Un jefe",
+       "correct": false
+      },
+      {
+       "text": "A guard",
+       "textEs": "Un guardia",
+       "correct": false
+      },
+      {
+       "text": "Ken",
+       "textEs": "Ken",
+       "correct": true
+      }
+     ],
+     "question": "Who is the story mostly about?",
+     "questionEs": "¿De quién trata sobre todo el cuento?",
+     "why": "The story follows Ken on his first day.",
+     "whyEs": "El cuento sigue a Ken en su primer día."
+    }
+   ]
+  },
+  {
+   "id": "r.g01.adult.p06",
+   "grade": 1,
+   "audience": "adult",
+   "title": "A Plant on the Sill",
+   "kind": "story",
+   "source": "made up",
+   "text": "May got a small plant from a friend. First, she put it on the sill. Next, she gave it water. Too much! The leaves went limp. Then she let the pot dry out. Last, a new leaf came.",
+   "questions": [
+    {
+     "id": "r.g01.adult.p06.q1",
+     "skill": "reading.g01.m4.s1",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "Gave it water",
+       "textEs": "Le dio agua",
+       "correct": false
+      },
+      {
+       "text": "Put it on the sill",
+       "textEs": "La puso en la ventana",
+       "correct": true
+      },
+      {
+       "text": "Cut a leaf",
+       "textEs": "Cortó una hoja",
+       "correct": false
+      },
+      {
+       "text": "Let it dry",
+       "textEs": "La dejó secar",
+       "correct": false
+      }
+     ],
+     "question": "What did May do first?",
+     "questionEs": "¿Qué hizo May primero?",
+     "why": "The story says, \"First, she put it on the sill.\"",
+     "whyEs": "El cuento dice que primero la puso en la repisa de la ventana."
+    },
+    {
+     "id": "r.g01.adult.p06.q2",
+     "skill": "reading.g01.m1.s2",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "Crisp",
+       "textEs": "Crujientes",
+       "correct": false
+      },
+      {
+       "text": "Flat",
+       "textEs": "Planas",
+       "correct": false
+      },
+      {
+       "text": "Limp",
+       "textEs": "Caídas",
+       "correct": true
+      },
+      {
+       "text": "Black",
+       "textEs": "Negras",
+       "correct": false
+      }
+     ],
+     "question": "How did the leaves look after too much water?",
+     "questionEs": "¿Cómo quedaron las hojas con demasiada agua?",
+     "why": "The story says, \"The leaves went limp.\"",
+     "whyEs": "El cuento dice que las hojas quedaron caídas."
+    },
+    {
+     "id": "r.g01.adult.p06.q3",
+     "skill": "reading.g01.m2.s2",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "A shop",
+       "textEs": "Una tienda",
+       "correct": false
+      },
+      {
+       "text": "Her son",
+       "textEs": "Su hijo",
+       "correct": false
+      },
+      {
+       "text": "Her boss",
+       "textEs": "Su jefe",
+       "correct": false
+      },
+      {
+       "text": "A friend",
+       "textEs": "Un amigo",
+       "correct": true
+      }
+     ],
+     "question": "Who gave May the plant?",
+     "questionEs": "¿Quién le dio la planta a May?",
+     "why": "The first sentence says she got it from a friend.",
+     "whyEs": "La primera oración dice que se la dio un amigo."
+    }
+   ]
+  },
+  {
+   "id": "r.g01.adult.p07",
+   "grade": 1,
+   "audience": "adult",
+   "title": "The Phone Call",
+   "kind": "story",
+   "source": "made up",
+   "text": "Luis calls the clinic. A man asks for the date he wants. Luis says next Friday. The man says Friday is full, but Monday at nine is open. Luis takes Monday. He writes it on his hand.",
+   "questions": [
+    {
+     "id": "r.g01.adult.p07.q1",
+     "skill": "reading.g01.m3.s2",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "It is full",
+       "textEs": "Está lleno",
+       "correct": true
+      },
+      {
+       "text": "The man is out",
+       "textEs": "El señor no está",
+       "correct": false
+      },
+      {
+       "text": "It is a holiday",
+       "textEs": "Es feriado",
+       "correct": false
+      },
+      {
+       "text": "He has a shift",
+       "textEs": "Tiene un turno",
+       "correct": false
+      }
+     ],
+     "question": "Why does Luis not get Friday?",
+     "questionEs": "¿Por qué Luis no consigue el viernes?",
+     "why": "The man says Friday is full.",
+     "whyEs": "El señor dice que el viernes está lleno."
+    },
+    {
+     "id": "r.g01.adult.p07.q2",
+     "skill": "reading.g01.m4.s2",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "Says next week",
+       "textEs": "Dice la próxima semana",
+       "correct": false
+      },
+      {
+       "text": "Asks for Friday",
+       "textEs": "Pide el viernes",
+       "correct": false
+      },
+      {
+       "text": "Writes down the day",
+       "textEs": "Anota el día",
+       "correct": true
+      },
+      {
+       "text": "Calls the clinic",
+       "textEs": "Llama a la clínica",
+       "correct": false
+      }
+     ],
+     "question": "What does Luis do last?",
+     "questionEs": "¿Qué hace Luis al final?",
+     "why": "The last sentence says he writes it on his hand.",
+     "whyEs": "La última oración dice que lo anota en la mano."
+    },
+    {
+     "id": "r.g01.adult.p07.q3",
+     "skill": "reading.g01.m1.s3",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "Luis will go on Monday.",
+       "textEs": "Luis irá el lunes.",
+       "correct": true
+      },
+      {
+       "text": "Luis will go on Friday.",
+       "textEs": "Luis irá el viernes.",
+       "correct": false
+      },
+      {
+       "text": "Luis will not go.",
+       "textEs": "Luis no irá.",
+       "correct": false
+      },
+      {
+       "text": "Luis will go at ten.",
+       "textEs": "Luis irá a las diez.",
+       "correct": false
+      }
+     ],
+     "question": "Which sentence is true?",
+     "questionEs": "¿Qué oración es verdadera?",
+     "why": "He takes the open time, Monday at nine.",
+     "whyEs": "Toma la hora libre, el lunes a las nueve."
+    }
+   ]
+  },
+  {
+   "id": "r.g01.adult.p08",
+   "grade": 1,
+   "audience": "adult",
+   "title": "Fix the Flat",
+   "kind": "story",
+   "source": "made up",
+   "text": "Dee has a flat tire on her bike. She flips the bike over. She takes off the wheel. In the tube, she finds a small hole. She sticks a patch on it. Then she pumps it up and rides off.",
+   "questions": [
+    {
+     "id": "r.g01.adult.p08.q1",
+     "skill": "reading.g01.m2.s3",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "A long crack",
+       "textEs": "Una grieta larga",
+       "correct": false
+      },
+      {
+       "text": "A small hole",
+       "textEs": "Un agujero pequeño",
+       "correct": true
+      },
+      {
+       "text": "Some mud",
+       "textEs": "Algo de lodo",
+       "correct": false
+      },
+      {
+       "text": "A sharp nail",
+       "textEs": "Un clavo afilado",
+       "correct": false
+      }
+     ],
+     "question": "What is in the tube?",
+     "questionEs": "¿Qué hay en la cámara de la llanta?",
+     "why": "The story says she finds a small hole in the tube.",
+     "whyEs": "El cuento dice que encuentra un agujero pequeño."
+    },
+    {
+     "id": "r.g01.adult.p08.q2",
+     "skill": "reading.g01.m3.s3",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "A patch",
+       "textEs": "Un parche",
+       "correct": true
+      },
+      {
+       "text": "Some gum",
+       "textEs": "Chicle",
+       "correct": false
+      },
+      {
+       "text": "A strip of cloth",
+       "textEs": "Una tira de tela",
+       "correct": false
+      },
+      {
+       "text": "A stamp",
+       "textEs": "Un sello",
+       "correct": false
+      }
+     ],
+     "question": "What does Dee stick on the hole?",
+     "questionEs": "¿Qué pega Dee sobre el agujero?",
+     "why": "The story says, \"She sticks a patch on it.\"",
+     "whyEs": "El cuento dice que le pega un parche."
+    },
+    {
+     "id": "r.g01.adult.p08.q3",
+     "skill": "reading.g01.m4.s3",
+     "difficulty": 1.3,
+     "choices": [
+      {
+       "text": "Dee sells a pump.",
+       "textEs": "Dee vende una bomba de aire.",
+       "correct": false
+      },
+      {
+       "text": "Dee walks to work.",
+       "textEs": "Dee camina al trabajo.",
+       "correct": false
+      },
+      {
+       "text": "Dee buys a new bike.",
+       "textEs": "Dee compra una bicicleta nueva.",
+       "correct": false
+      },
+      {
+       "text": "Dee fixes her bike tire.",
+       "textEs": "Dee arregla la llanta de su bicicleta.",
+       "correct": true
+      }
+     ],
+     "question": "Which sentence tells the whole story?",
+     "questionEs": "¿Qué oración cuenta todo el cuento?",
+     "why": "She finds the hole, patches it and rides again.",
+     "whyEs": "Halla el agujero, lo parcha y vuelve a andar."
+    }
+   ]
+  },
+  {
+   "id": "r.g01.adult.p09",
+   "grade": 1,
+   "audience": "adult",
+   "title": "Lunch Shift",
+   "kind": "story",
+   "source": "made up",
+   "text": "At noon the cafe is packed. Ari takes six orders. He reads them to the cook. One man says his soup is cold. Ari takes it back and gets a hot bowl. The man smiles and leaves a tip.",
+   "questions": [
+    {
+     "id": "r.g01.adult.p09.q1",
+     "skill": "reading.g01.m1.s1",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "Rice",
+       "textEs": "Arroz",
+       "correct": false
+      },
+      {
+       "text": "Soup",
+       "textEs": "Sopa",
+       "correct": true
+      },
+      {
+       "text": "Milk",
+       "textEs": "Leche",
+       "correct": false
+      },
+      {
+       "text": "Nuts",
+       "textEs": "Nueces",
+       "correct": false
+      }
+     ],
+     "question": "What is in the bowl?",
+     "questionEs": "¿Qué hay en el tazón?",
+     "why": "The man says his soup is cold, and Ari gets a hot bowl.",
+     "whyEs": "El señor dice que su sopa está fría y Ari trae un tazón caliente."
+    },
+    {
+     "id": "r.g01.adult.p09.q2",
+     "skill": "reading.g01.m2.s1",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "The man",
+       "textEs": "Al señor",
+       "correct": false
+      },
+      {
+       "text": "The cook",
+       "textEs": "Al cocinero",
+       "correct": true
+      },
+      {
+       "text": "A new hire",
+       "textEs": "A un empleado nuevo",
+       "correct": false
+      },
+      {
+       "text": "The boss",
+       "textEs": "Al jefe",
+       "correct": false
+      }
+     ],
+     "question": "Who does Ari read the orders to?",
+     "questionEs": "¿A quién le lee Ari los pedidos?",
+     "why": "The story says, \"He reads them to the cook.\"",
+     "whyEs": "El cuento dice que se los lee al cocinero."
+    },
+    {
+     "id": "r.g01.adult.p09.q3",
+     "skill": "reading.g01.m3.s1",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "Ari",
+       "textEs": "Ari",
+       "correct": true
+      },
+      {
+       "text": "Six students",
+       "textEs": "Seis estudiantes",
+       "correct": false
+      },
+      {
+       "text": "The man with soup",
+       "textEs": "El señor de la sopa",
+       "correct": false
+      },
+      {
+       "text": "The cook",
+       "textEs": "El cocinero",
+       "correct": false
+      }
+     ],
+     "question": "Who is the story mostly about?",
+     "questionEs": "¿De quién trata sobre todo el cuento?",
+     "why": "The story follows what Ari does at lunch.",
+     "whyEs": "El cuento sigue lo que hace Ari en el almuerzo."
+    }
+   ]
+  },
+  {
+   "id": "r.g01.adult.p10",
+   "grade": 1,
+   "audience": "adult",
+   "title": "Seeds in a Pot",
+   "kind": "story",
+   "source": "made up",
+   "text": "Gus wants fresh mint. First, he fills a pot with soil. Next, he drops in the seeds. Then he mists them. He sets the pot in the sun. In two weeks, he sees tiny green tips.",
+   "questions": [
+    {
+     "id": "r.g01.adult.p10.q1",
+     "skill": "reading.g01.m4.s1",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "Drops in seeds",
+       "textEs": "Echa las semillas",
+       "correct": false
+      },
+      {
+       "text": "Fills a pot with soil",
+       "textEs": "Llena una maceta con tierra",
+       "correct": true
+      },
+      {
+       "text": "Mists the seeds",
+       "textEs": "Rocía las semillas",
+       "correct": false
+      },
+      {
+       "text": "Picks the mint",
+       "textEs": "Recoge la menta",
+       "correct": false
+      }
+     ],
+     "question": "What does Gus do first?",
+     "questionEs": "¿Qué hace Gus primero?",
+     "why": "The story says, \"First, he fills a pot with soil.\"",
+     "whyEs": "El cuento dice que primero llena una maceta con tierra."
+    },
+    {
+     "id": "r.g01.adult.p10.q2",
+     "skill": "reading.g01.m1.s2",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "Scraps",
+       "textEs": "Sobras",
+       "correct": false
+      },
+      {
+       "text": "Stones",
+       "textEs": "Piedras",
+       "correct": false
+      },
+      {
+       "text": "Sticks",
+       "textEs": "Palitos",
+       "correct": false
+      },
+      {
+       "text": "Seeds",
+       "textEs": "Semillas",
+       "correct": true
+      }
+     ],
+     "question": "What does Gus drop in the pot?",
+     "questionEs": "¿Qué echa Gus en la maceta?",
+     "why": "The story says, \"Next, he drops in the seeds.\"",
+     "whyEs": "El cuento dice que luego echa las semillas."
+    },
+    {
+     "id": "r.g01.adult.p10.q3",
+     "skill": "reading.g01.m2.s2",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "One year",
+       "textEs": "Un año",
+       "correct": false
+      },
+      {
+       "text": "One hour",
+       "textEs": "Una hora",
+       "correct": false
+      },
+      {
+       "text": "Two weeks",
+       "textEs": "Dos semanas",
+       "correct": true
+      },
+      {
+       "text": "Two days",
+       "textEs": "Dos días",
+       "correct": false
+      }
+     ],
+     "question": "How long is it until Gus sees green tips?",
+     "questionEs": "¿Cuánto tarda Gus en ver puntas verdes?",
+     "why": "The last sentence says, \"In two weeks.\"",
+     "whyEs": "La última oración dice que en dos semanas."
+    }
+   ]
+  },
+  {
+   "id": "r.g01.adult.p11",
+   "grade": 1,
+   "audience": "adult",
+   "title": "The Lost Keys",
+   "kind": "story",
+   "source": "made up",
+   "text": "Bea cannot find her keys. She looks in her coat. They are not there. She checks the sink and the chairs. Then she hears a clink in the trash bag. The keys fell in with the scraps!",
+   "questions": [
+    {
+     "id": "r.g01.adult.p11.q1",
+     "skill": "reading.g01.m3.s2",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "A bark",
+       "textEs": "Un ladrido",
+       "correct": false
+      },
+      {
+       "text": "A knock",
+       "textEs": "Un golpe",
+       "correct": false
+      },
+      {
+       "text": "A beep",
+       "textEs": "Un pitido",
+       "correct": false
+      },
+      {
+       "text": "A clink",
+       "textEs": "Un tintineo",
+       "correct": true
+      }
+     ],
+     "question": "What does Bea hear?",
+     "questionEs": "¿Qué oye Bea?",
+     "why": "The story says she hears a clink in the trash bag.",
+     "whyEs": "El cuento dice que oye un tintineo en la bolsa de basura."
+    },
+    {
+     "id": "r.g01.adult.p11.q2",
+     "skill": "reading.g01.m4.s2",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "In her coat",
+       "textEs": "En su abrigo",
+       "correct": true
+      },
+      {
+       "text": "On the chairs",
+       "textEs": "En las sillas",
+       "correct": false
+      },
+      {
+       "text": "In the sink",
+       "textEs": "En el fregadero",
+       "correct": false
+      },
+      {
+       "text": "In the trash bag",
+       "textEs": "En la bolsa de basura",
+       "correct": false
+      }
+     ],
+     "question": "Where does Bea look first?",
+     "questionEs": "¿Dónde busca Bea primero?",
+     "why": "Right after she cannot find them, she looks in her coat.",
+     "whyEs": "Lo primero es que busca en su abrigo."
+    },
+    {
+     "id": "r.g01.adult.p11.q3",
+     "skill": "reading.g01.m1.s3",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "The keys were in the sink.",
+       "textEs": "Las llaves estaban en el fregadero.",
+       "correct": false
+      },
+      {
+       "text": "The keys were in the trash.",
+       "textEs": "Las llaves estaban en la basura.",
+       "correct": true
+      },
+      {
+       "text": "The keys were not found.",
+       "textEs": "No encontraron las llaves.",
+       "correct": false
+      },
+      {
+       "text": "The keys were in her coat.",
+       "textEs": "Las llaves estaban en su abrigo.",
+       "correct": false
+      }
+     ],
+     "question": "Which sentence is true?",
+     "questionEs": "¿Qué oración es verdadera?",
+     "why": "The last sentence says the keys fell in with the scraps.",
+     "whyEs": "La última oración dice que las llaves cayeron con las sobras."
+    }
+   ]
+  },
+  {
+   "id": "r.g01.adult.p12",
+   "grade": 1,
+   "audience": "adult",
+   "title": "Sign Up Night",
+   "kind": "doc",
+   "source": "made up flyer",
+   "text": "Free class! Learn to fix a drip. Meet in Room 2 at the town hall. Class is on Tuesday at six. Bring an old pair of gloves. We will give you the tools. Ask at the front desk to sign up.",
+   "questions": [
+    {
+     "id": "r.g01.adult.p12.q1",
+     "skill": "reading.g01.m2.s3",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "Old gloves",
+       "textEs": "Guantes viejos",
+       "correct": true
+      },
+      {
+       "text": "Some cash",
+       "textEs": "Dinero en efectivo",
+       "correct": false
+      },
+      {
+       "text": "A new sink",
+       "textEs": "Un fregadero nuevo",
+       "correct": false
+      },
+      {
+       "text": "Their tools",
+       "textEs": "Sus herramientas",
+       "correct": false
+      }
+     ],
+     "question": "What should people bring?",
+     "questionEs": "¿Qué deben llevar las personas?",
+     "why": "The flyer says to bring gloves. It says the tools are given.",
+     "whyEs": "El volante dice que lleven guantes y que dan las herramientas."
+    },
+    {
+     "id": "r.g01.adult.p12.q2",
+     "skill": "reading.g01.m3.s3",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "Room 2 at the town hall",
+       "textEs": "Salón 2 del ayuntamiento",
+       "correct": true
+      },
+      {
+       "text": "A room at the clinic",
+       "textEs": "Un salón de la clínica",
+       "correct": false
+      },
+      {
+       "text": "Room 6 at the school",
+       "textEs": "Salón 6 de la escuela",
+       "correct": false
+      },
+      {
+       "text": "The front desk at a shop",
+       "textEs": "El mostrador de una tienda",
+       "correct": false
+      }
+     ],
+     "question": "Where does the class meet?",
+     "questionEs": "¿Dónde es la clase?",
+     "why": "The flyer says, \"Meet in Room 2 at the town hall.\"",
+     "whyEs": "El volante dice que es en el salón 2 del ayuntamiento."
+    },
+    {
+     "id": "r.g01.adult.p12.q3",
+     "skill": "reading.g01.m4.s3",
+     "difficulty": 1.3,
+     "choices": [
+      {
+       "text": "A vote at the town hall",
+       "textEs": "Una votación en el ayuntamiento",
+       "correct": false
+      },
+      {
+       "text": "A free class on fixing a drip",
+       "textEs": "Una clase gratis para arreglar una gotera",
+       "correct": true
+      },
+      {
+       "text": "A sale on gloves and tools",
+       "textEs": "Una venta de guantes y herramientas",
+       "correct": false
+      },
+      {
+       "text": "A job at the front desk",
+       "textEs": "Un empleo en el mostrador",
+       "correct": false
+      }
+     ],
+     "question": "Which sentence tells what the flyer is about?",
+     "questionEs": "¿Qué oración dice de qué trata el volante?",
+     "why": "The first lines name the free class and what it teaches.",
+     "whyEs": "Las primeras líneas nombran la clase gratis y lo que enseña."
+    }
+   ]
+  },
+  {
+   "id": "r.g01.child.p01",
+   "grade": 1,
+   "audience": "child",
+   "title": "The Pig and the Mud",
+   "kind": "story",
+   "source": "made up",
+   "text": "Meg has a pig. The pig is pink. It likes to dig. One hot day, the pig got in the mud. It sat and sat. Meg said, \"You are a mess!\" The pig did not care. It was not hot now.",
+   "questions": [
+    {
+     "id": "r.g01.child.p01.q1",
+     "skill": "reading.g01.m1.s1",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "bus",
+       "textEs": "autobús",
+       "correct": false
+      },
+      {
+       "text": "bed",
+       "textEs": "cama",
+       "correct": false
+      },
+      {
+       "text": "box",
+       "textEs": "caja",
+       "correct": false
+      },
+      {
+       "text": "mud",
+       "textEs": "lodo",
+       "correct": true
+      }
+     ],
+     "question": "The pig got in the what?",
+     "questionEs": "¿En qué se metió el cerdo?",
+     "why": "The story says, \"the pig got in the mud.\"",
+     "whyEs": "El cuento dice que el cerdo se metió en el lodo."
+    },
+    {
+     "id": "r.g01.child.p01.q2",
+     "skill": "reading.g01.m2.s1",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "Ben",
+       "textEs": "Ben",
+       "correct": false
+      },
+      {
+       "text": "Meg",
+       "textEs": "Meg",
+       "correct": true
+      },
+      {
+       "text": "Mom",
+       "textEs": "Mamá",
+       "correct": false
+      },
+      {
+       "text": "Dad",
+       "textEs": "Papá",
+       "correct": false
+      }
+     ],
+     "question": "Who has the pig?",
+     "questionEs": "¿Quién tiene el cerdo?",
+     "why": "The first line says, \"Meg has a pig.\"",
+     "whyEs": "La primera línea dice que Meg tiene un cerdo."
+    },
+    {
+     "id": "r.g01.child.p01.q3",
+     "skill": "reading.g01.m3.s1",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "A dog",
+       "textEs": "Un perro",
+       "correct": false
+      },
+      {
+       "text": "A pig",
+       "textEs": "Un cerdo",
+       "correct": true
+      },
+      {
+       "text": "A hen",
+       "textEs": "Una gallina",
+       "correct": false
+      },
+      {
+       "text": "A fish",
+       "textEs": "Un pez",
+       "correct": false
+      }
+     ],
+     "question": "Who is this story mostly about?",
+     "questionEs": "¿De quién trata sobre todo este cuento?",
+     "why": "Almost every sentence tells what the pig does.",
+     "whyEs": "Casi todas las oraciones dicen lo que hace el cerdo."
+    }
+   ]
+  },
+  {
+   "id": "r.g01.child.p02",
+   "grade": 1,
+   "audience": "child",
+   "title": "The Lost Sock",
+   "kind": "story",
+   "source": "made up",
+   "text": "Ben has one red sock. Where is the other one? First, he looks on the bed. Next, he looks in the tub. Then he sees the cat. The cat has the sock! Ben and the cat tug.",
+   "questions": [
+    {
+     "id": "r.g01.child.p02.q1",
+     "skill": "reading.g01.m4.s1",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "By the cat",
+       "textEs": "Junto al gato",
+       "correct": false
+      },
+      {
+       "text": "On the bed",
+       "textEs": "En la cama",
+       "correct": true
+      },
+      {
+       "text": "In a box",
+       "textEs": "En una caja",
+       "correct": false
+      },
+      {
+       "text": "In the tub",
+       "textEs": "En la tina",
+       "correct": false
+      }
+     ],
+     "question": "Where does Ben look first?",
+     "questionEs": "¿Dónde busca Ben primero?",
+     "why": "The story says, \"First, he looks on the bed.\"",
+     "whyEs": "El cuento dice que primero busca en la cama."
+    },
+    {
+     "id": "r.g01.child.p02.q2",
+     "skill": "reading.g01.m1.s2",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "They clap",
+       "textEs": "Aplauden",
+       "correct": false
+      },
+      {
+       "text": "They tug",
+       "textEs": "Lo jalan",
+       "correct": true
+      },
+      {
+       "text": "They nap",
+       "textEs": "Duermen",
+       "correct": false
+      },
+      {
+       "text": "They swim",
+       "textEs": "Nadan",
+       "correct": false
+      }
+     ],
+     "question": "What do Ben and the cat do with the sock at the end?",
+     "questionEs": "¿Qué hacen Ben y el gato con el calcetín al final?",
+     "why": "The last sentence says, \"Ben and the cat tug.\"",
+     "whyEs": "La última oración dice que Ben y el gato lo jalan."
+    },
+    {
+     "id": "r.g01.child.p02.q3",
+     "skill": "reading.g01.m2.s2",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "Why",
+       "textEs": "Why (por qué)",
+       "correct": false
+      },
+      {
+       "text": "What",
+       "textEs": "What (qué)",
+       "correct": false
+      },
+      {
+       "text": "When",
+       "textEs": "When (cuándo)",
+       "correct": false
+      },
+      {
+       "text": "Where",
+       "textEs": "Where (dónde)",
+       "correct": true
+      }
+     ],
+     "question": "The story asks, \"___ is the other one?\" Which word was used?",
+     "questionEs": "El cuento pregunta dónde está el otro. ¿Qué palabra usó?",
+     "why": "The second sentence is \"Where is the other one?\"",
+     "whyEs": "La segunda oración es \"Where is the other one?\""
+    }
+   ]
+  },
+  {
+   "id": "r.g01.child.p03",
+   "grade": 1,
+   "audience": "child",
+   "title": "Rain Hat",
+   "kind": "story",
+   "source": "made up",
+   "text": "It is wet. Kim puts on her hat and her boots. She steps in a big puddle. Splash! Next, she spots a frog on a log. The frog hops away. Kim runs home to tell Dad.",
+   "questions": [
+    {
+     "id": "r.g01.child.p03.q1",
+     "skill": "reading.g01.m3.s2",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "It sits on her hat",
+       "textEs": "Se sienta en su gorro",
+       "correct": false
+      },
+      {
+       "text": "It hops away",
+       "textEs": "Se va saltando",
+       "correct": true
+      },
+      {
+       "text": "It eats a bug",
+       "textEs": "Come un insecto",
+       "correct": false
+      },
+      {
+       "text": "It swims home",
+       "textEs": "Nada a casa",
+       "correct": false
+      }
+     ],
+     "question": "What does the frog do?",
+     "questionEs": "¿Qué hace la rana?",
+     "why": "The story says, \"The frog hops away.\"",
+     "whyEs": "El cuento dice que la rana se va saltando."
+    },
+    {
+     "id": "r.g01.child.p03.q2",
+     "skill": "reading.g01.m4.s2",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "Puts on boots",
+       "textEs": "Se pone las botas",
+       "correct": false
+      },
+      {
+       "text": "Steps in a puddle",
+       "textEs": "Pisa un charco",
+       "correct": false
+      },
+      {
+       "text": "Spots a frog",
+       "textEs": "Ve una rana",
+       "correct": false
+      },
+      {
+       "text": "Runs home",
+       "textEs": "Corre a casa",
+       "correct": true
+      }
+     ],
+     "question": "What does Kim do last?",
+     "questionEs": "¿Qué hace Kim al final?",
+     "why": "The last sentence says Kim runs home to tell Dad.",
+     "whyEs": "La última oración dice que Kim corre a casa a contarle a papá."
+    },
+    {
+     "id": "r.g01.child.p03.q3",
+     "skill": "reading.g01.m1.s3",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "It is windy.",
+       "textEs": "Hace viento.",
+       "correct": false
+      },
+      {
+       "text": "It is wet.",
+       "textEs": "Está mojado.",
+       "correct": true
+      },
+      {
+       "text": "It is hot.",
+       "textEs": "Hace calor.",
+       "correct": false
+      },
+      {
+       "text": "It is dark.",
+       "textEs": "Está oscuro.",
+       "correct": false
+      }
+     ],
+     "question": "Which sentence is in the story?",
+     "questionEs": "¿Qué oración está en el cuento?",
+     "why": "The first sentence of the story is \"It is wet.\"",
+     "whyEs": "La primera oración del cuento es \"It is wet.\""
+    }
+   ]
+  },
+  {
+   "id": "r.g01.child.p04",
+   "grade": 1,
+   "audience": "child",
+   "title": "The Seed Cup",
+   "kind": "story",
+   "source": "made up",
+   "text": "Our class has a cup of mud. Ana puts a seed in it. Sam puts the cup by the window. Each day, we give it a little water. On Friday, we see a small green stem!",
+   "questions": [
+    {
+     "id": "r.g01.child.p04.q1",
+     "skill": "reading.g01.m2.s3",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "A leaf",
+       "textEs": "Una hoja",
+       "correct": false
+      },
+      {
+       "text": "A bug",
+       "textEs": "Un insecto",
+       "correct": false
+      },
+      {
+       "text": "A rock",
+       "textEs": "Una piedra",
+       "correct": false
+      },
+      {
+       "text": "A seed",
+       "textEs": "Una semilla",
+       "correct": true
+      }
+     ],
+     "question": "What did Ana put in the cup?",
+     "questionEs": "¿Qué puso Ana en el vaso?",
+     "why": "The story says, \"Ana puts a seed in it.\"",
+     "whyEs": "El cuento dice que Ana pone una semilla."
+    },
+    {
+     "id": "r.g01.child.p04.q2",
+     "skill": "reading.g01.m3.s3",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "By the door",
+       "textEs": "Junto a la puerta",
+       "correct": false
+      },
+      {
+       "text": "In a desk",
+       "textEs": "En un pupitre",
+       "correct": false
+      },
+      {
+       "text": "On the floor",
+       "textEs": "En el piso",
+       "correct": false
+      },
+      {
+       "text": "By the window",
+       "textEs": "Junto a la ventana",
+       "correct": true
+      }
+     ],
+     "question": "Where does Sam put the cup?",
+     "questionEs": "¿Dónde pone Sam el vaso?",
+     "why": "The story says Sam puts the cup by the window.",
+     "whyEs": "El cuento dice que Sam pone el vaso junto a la ventana."
+    },
+    {
+     "id": "r.g01.child.p04.q3",
+     "skill": "reading.g01.m4.s3",
+     "difficulty": 1.3,
+     "choices": [
+      {
+       "text": "Sam has a cup.",
+       "textEs": "Sam tiene un vaso.",
+       "correct": false
+      },
+      {
+       "text": "It is Friday.",
+       "textEs": "Es viernes.",
+       "correct": false
+      },
+      {
+       "text": "Ana likes water.",
+       "textEs": "A Ana le gusta el agua.",
+       "correct": false
+      },
+      {
+       "text": "The class grows a seed.",
+       "textEs": "La clase cultiva una semilla.",
+       "correct": true
+      }
+     ],
+     "question": "Which sentence tells the whole story?",
+     "questionEs": "¿Qué oración cuenta todo el cuento?",
+     "why": "Every part is about planting the seed and watching it grow.",
+     "whyEs": "Todo trata de sembrar la semilla y verla crecer."
+    }
+   ]
+  },
+  {
+   "id": "r.g01.child.p05",
+   "grade": 1,
+   "audience": "child",
+   "title": "The Big Box",
+   "kind": "story",
+   "source": "made up",
+   "text": "A big box came to the flat. Max did not ask what was in it. He got in the box! It was a bus. Then it was a ship. At last, it was a bed, and Max had a nap.",
+   "questions": [
+    {
+     "id": "r.g01.child.p05.q1",
+     "skill": "reading.g01.m1.s1",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "A snack",
+       "textEs": "Una merienda",
+       "correct": false
+      },
+      {
+       "text": "A nap",
+       "textEs": "Una siesta",
+       "correct": true
+      },
+      {
+       "text": "A kit",
+       "textEs": "Un juego",
+       "correct": false
+      },
+      {
+       "text": "A bath",
+       "textEs": "Un baño",
+       "correct": false
+      }
+     ],
+     "question": "What does Max have in the box at the end?",
+     "questionEs": "¿Qué hace Max en la caja al final?",
+     "why": "The last words say Max had a nap.",
+     "whyEs": "Las últimas palabras dicen que Max tomó una siesta."
+    },
+    {
+     "id": "r.g01.child.p05.q2",
+     "skill": "reading.g01.m2.s1",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "A big box",
+       "textEs": "Una caja grande",
+       "correct": true
+      },
+      {
+       "text": "A new bed",
+       "textEs": "Una cama nueva",
+       "correct": false
+      },
+      {
+       "text": "A toy ship",
+       "textEs": "Un barco de juguete",
+       "correct": false
+      },
+      {
+       "text": "A big bus",
+       "textEs": "Un autobús grande",
+       "correct": false
+      }
+     ],
+     "question": "What came to the flat?",
+     "questionEs": "¿Qué llegó al apartamento?",
+     "why": "The first sentence says a big box came. The bus and ship are pretend.",
+     "whyEs": "La primera oración dice que llegó una caja grande. El autobús y el barco son de mentira."
+    },
+    {
+     "id": "r.g01.child.p05.q3",
+     "skill": "reading.g01.m3.s1",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "Max",
+       "textEs": "Max",
+       "correct": true
+      },
+      {
+       "text": "A cat",
+       "textEs": "Un gato",
+       "correct": false
+      },
+      {
+       "text": "Dad",
+       "textEs": "Papá",
+       "correct": false
+      },
+      {
+       "text": "Gran",
+       "textEs": "La abuela",
+       "correct": false
+      }
+     ],
+     "question": "Who plays in the box?",
+     "questionEs": "¿Quién juega en la caja?",
+     "why": "Max is the one who gets in the box.",
+     "whyEs": "Max es quien se mete en la caja."
+    }
+   ]
+  },
+  {
+   "id": "r.g01.child.p06",
+   "grade": 1,
+   "audience": "child",
+   "title": "Toast",
+   "kind": "story",
+   "source": "made up",
+   "text": "Liv and Gran make toast. First, Liv gets the bread. Gran puts it in the toaster. It pops up! Next, Liv puts jam on top. Last, they sit and eat. Yum.",
+   "questions": [
+    {
+     "id": "r.g01.child.p06.q1",
+     "skill": "reading.g01.m4.s1",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "The toast pops up",
+       "textEs": "La tostada salta",
+       "correct": false
+      },
+      {
+       "text": "They sit and eat",
+       "textEs": "Se sientan a comer",
+       "correct": false
+      },
+      {
+       "text": "Liv gets the bread",
+       "textEs": "Liv trae el pan",
+       "correct": true
+      },
+      {
+       "text": "Liv puts on jam",
+       "textEs": "Liv pone mermelada",
+       "correct": false
+      }
+     ],
+     "question": "What happens first?",
+     "questionEs": "¿Qué pasa primero?",
+     "why": "The story says, \"First, Liv gets the bread.\"",
+     "whyEs": "El cuento dice que primero Liv trae el pan."
+    },
+    {
+     "id": "r.g01.child.p06.q2",
+     "skill": "reading.g01.m1.s2",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "It spins",
+       "textEs": "Gira",
+       "correct": false
+      },
+      {
+       "text": "It burns",
+       "textEs": "Se quema",
+       "correct": false
+      },
+      {
+       "text": "It drops",
+       "textEs": "Se cae",
+       "correct": false
+      },
+      {
+       "text": "It pops up",
+       "textEs": "Salta",
+       "correct": true
+      }
+     ],
+     "question": "What does the toast do in the toaster?",
+     "questionEs": "¿Qué hace la tostada en el tostador?",
+     "why": "The story says, \"It pops up!\"",
+     "whyEs": "El cuento dice que salta."
+    },
+    {
+     "id": "r.g01.child.p06.q3",
+     "skill": "reading.g01.m2.s2",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "Gran",
+       "textEs": "La abuela",
+       "correct": true
+      },
+      {
+       "text": "Mom",
+       "textEs": "Mamá",
+       "correct": false
+      },
+      {
+       "text": "Dad",
+       "textEs": "Papá",
+       "correct": false
+      },
+      {
+       "text": "Liv",
+       "textEs": "Liv",
+       "correct": false
+      }
+     ],
+     "question": "Who puts the bread in the toaster?",
+     "questionEs": "¿Quién pone el pan en el tostador?",
+     "why": "The story says, \"Gran puts it in the toaster.\"",
+     "whyEs": "El cuento dice que la abuela lo pone en el tostador."
+    }
+   ]
+  },
+  {
+   "id": "r.g01.child.p07",
+   "grade": 1,
+   "audience": "child",
+   "title": "Ducks at the Pond",
+   "kind": "story",
+   "source": "made up",
+   "text": "Jo and Pop go to the pond. Six ducks swim to them. Jo wants to give them a snack. Pop hands her some peas. The ducks peck them up fast. Then they swim off.",
+   "questions": [
+    {
+     "id": "r.g01.child.p07.q1",
+     "skill": "reading.g01.m3.s2",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "Hide them",
+       "textEs": "Los esconden",
+       "correct": false
+      },
+      {
+       "text": "Drop them",
+       "textEs": "Los tiran",
+       "correct": false
+      },
+      {
+       "text": "Sit on them",
+       "textEs": "Se sientan en ellos",
+       "correct": false
+      },
+      {
+       "text": "Peck them up",
+       "textEs": "Los picotean",
+       "correct": true
+      }
+     ],
+     "question": "What do the ducks do with the peas?",
+     "questionEs": "¿Qué hacen los patos con los guisantes?",
+     "why": "The story says the ducks peck them up fast.",
+     "whyEs": "El cuento dice que los patos los picotean rápido."
+    },
+    {
+     "id": "r.g01.child.p07.q2",
+     "skill": "reading.g01.m4.s2",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "Peck the peas",
+       "textEs": "Picotean los guisantes",
+       "correct": false
+      },
+      {
+       "text": "Fly to Pop",
+       "textEs": "Vuelan hacia el abuelo",
+       "correct": false
+      },
+      {
+       "text": "Swim off",
+       "textEs": "Se van nadando",
+       "correct": true
+      },
+      {
+       "text": "Swim to Jo",
+       "textEs": "Nadan hacia Jo",
+       "correct": false
+      }
+     ],
+     "question": "What do the ducks do last?",
+     "questionEs": "¿Qué hacen los patos al final?",
+     "why": "The last sentence says, \"Then they swim off.\"",
+     "whyEs": "La última oración dice que se van nadando."
+    },
+    {
+     "id": "r.g01.child.p07.q3",
+     "skill": "reading.g01.m1.s3",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "Six ducks swim to them.",
+       "textEs": "Seis patos nadan hacia ellos.",
+       "correct": true
+      },
+      {
+       "text": "Six frogs swim to them.",
+       "textEs": "Seis ranas nadan hacia ellos.",
+       "correct": false
+      },
+      {
+       "text": "Ten ducks swim to them.",
+       "textEs": "Diez patos nadan hacia ellos.",
+       "correct": false
+      },
+      {
+       "text": "Six ducks run to them.",
+       "textEs": "Seis patos corren hacia ellos.",
+       "correct": false
+      }
+     ],
+     "question": "Which sentence is in the story?",
+     "questionEs": "¿Qué oración está en el cuento?",
+     "why": "The second sentence is \"Six ducks swim to them.\"",
+     "whyEs": "La segunda oración es \"Six ducks swim to them.\""
+    }
+   ]
+  },
+  {
+   "id": "r.g01.child.p08",
+   "grade": 1,
+   "audience": "child",
+   "title": "Bedtime",
+   "kind": "story",
+   "source": "made up",
+   "text": "It is night. Nell is in bed, but she is not sleepy. She hears a tap, tap, tap. What is it? She gets up to look. It is just a twig on the glass. Nell grins and goes back to bed.",
+   "questions": [
+    {
+     "id": "r.g01.child.p08.q1",
+     "skill": "reading.g01.m2.s3",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "A twig",
+       "textEs": "Una ramita",
+       "correct": true
+      },
+      {
+       "text": "A clock",
+       "textEs": "Un reloj",
+       "correct": false
+      },
+      {
+       "text": "The rain",
+       "textEs": "La lluvia",
+       "correct": false
+      },
+      {
+       "text": "A dog",
+       "textEs": "Un perro",
+       "correct": false
+      }
+     ],
+     "question": "What makes the tap, tap, tap?",
+     "questionEs": "¿Qué hace el toc, toc, toc?",
+     "why": "The story says it is just a twig on the glass.",
+     "whyEs": "El cuento dice que es solo una ramita en el vidrio."
+    },
+    {
+     "id": "r.g01.child.p08.q2",
+     "skill": "reading.g01.m3.s3",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "In the morning",
+       "textEs": "Por la mañana",
+       "correct": false
+      },
+      {
+       "text": "At lunch",
+       "textEs": "Al mediodía",
+       "correct": false
+      },
+      {
+       "text": "After school",
+       "textEs": "Después de la escuela",
+       "correct": false
+      },
+      {
+       "text": "At night",
+       "textEs": "De noche",
+       "correct": true
+      }
+     ],
+     "question": "When does this story happen?",
+     "questionEs": "¿Cuándo pasa este cuento?",
+     "why": "The first sentence says, \"It is night.\"",
+     "whyEs": "La primera oración dice que es de noche."
+    },
+    {
+     "id": "r.g01.child.p08.q3",
+     "skill": "reading.g01.m4.s3",
+     "difficulty": 1.3,
+     "choices": [
+      {
+       "text": "Nell taps on a glass.",
+       "textEs": "Nell golpea un vidrio.",
+       "correct": false
+      },
+      {
+       "text": "Nell finds out what a sound is.",
+       "textEs": "Nell descubre qué es un ruido.",
+       "correct": true
+      },
+      {
+       "text": "Nell plants a twig.",
+       "textEs": "Nell siembra una ramita.",
+       "correct": false
+      },
+      {
+       "text": "Nell cannot find her bed.",
+       "textEs": "Nell no encuentra su cama.",
+       "correct": false
+      }
+     ],
+     "question": "Which sentence tells the whole story?",
+     "questionEs": "¿Qué oración cuenta todo el cuento?",
+     "why": "She hears a sound, checks it and goes back to bed.",
+     "whyEs": "Oye un ruido, lo revisa y vuelve a la cama."
+    }
+   ]
+  },
+  {
+   "id": "r.g01.child.p09",
+   "grade": 1,
+   "audience": "child",
+   "title": "The Red Kite",
+   "kind": "story",
+   "source": "made up",
+   "text": "Dan and his mom have a red kite. They go up a hill. The wind is strong. The kite goes up, up, up! Then it gets stuck in a tree. Mom gets it down with a stick.",
+   "questions": [
+    {
+     "id": "r.g01.child.p09.q1",
+     "skill": "reading.g01.m1.s1",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "pink",
+       "textEs": "rosa",
+       "correct": false
+      },
+      {
+       "text": "tan",
+       "textEs": "café claro",
+       "correct": false
+      },
+      {
+       "text": "red",
+       "textEs": "rojo",
+       "correct": true
+      },
+      {
+       "text": "green",
+       "textEs": "verde",
+       "correct": false
+      }
+     ],
+     "question": "The kite is what color?",
+     "questionEs": "¿De qué color es la cometa?",
+     "why": "The first sentence says they have a red kite.",
+     "whyEs": "La primera oración dice que la cometa es roja."
+    },
+    {
+     "id": "r.g01.child.p09.q2",
+     "skill": "reading.g01.m2.s1",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "His pal",
+       "textEs": "Su amigo",
+       "correct": false
+      },
+      {
+       "text": "His mom",
+       "textEs": "Su mamá",
+       "correct": true
+      },
+      {
+       "text": "His dad",
+       "textEs": "Su papá",
+       "correct": false
+      },
+      {
+       "text": "His sis",
+       "textEs": "Su hermana",
+       "correct": false
+      }
+     ],
+     "question": "Who goes up the hill with Dan?",
+     "questionEs": "¿Quién sube la colina con Dan?",
+     "why": "The story is about Dan and his mom.",
+     "whyEs": "El cuento trata de Dan y su mamá."
+    },
+    {
+     "id": "r.g01.child.p09.q3",
+     "skill": "reading.g01.m3.s1",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "A kite",
+       "textEs": "Una cometa",
+       "correct": true
+      },
+      {
+       "text": "A sled",
+       "textEs": "Un trineo",
+       "correct": false
+      },
+      {
+       "text": "A nest",
+       "textEs": "Un nido",
+       "correct": false
+      },
+      {
+       "text": "A ball",
+       "textEs": "Una pelota",
+       "correct": false
+      }
+     ],
+     "question": "The story is mostly about Dan, Mom and what?",
+     "questionEs": "El cuento trata sobre todo de Dan, mamá y ¿qué?",
+     "why": "The kite is in most of the sentences.",
+     "whyEs": "La cometa está en casi todas las oraciones."
+    }
+   ]
+  },
+  {
+   "id": "r.g01.child.p10",
+   "grade": 1,
+   "audience": "child",
+   "title": "Wash the Dog",
+   "kind": "story",
+   "source": "made up",
+   "text": "Pip the dog is very muddy. First, Raj fills the tub. Next, Pip jumps in. He gets soap on his back. Then Pip shakes! Now Raj is wet, and the wall is wet too.",
+   "questions": [
+    {
+     "id": "r.g01.child.p10.q1",
+     "skill": "reading.g01.m4.s1",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "Wipes the wall",
+       "textEs": "Limpia la pared",
+       "correct": false
+      },
+      {
+       "text": "Gets soap",
+       "textEs": "Toma jabón",
+       "correct": false
+      },
+      {
+       "text": "Fills the tub",
+       "textEs": "Llena la tina",
+       "correct": true
+      },
+      {
+       "text": "Shakes",
+       "textEs": "Se sacude",
+       "correct": false
+      }
+     ],
+     "question": "What does Raj do first?",
+     "questionEs": "¿Qué hace Raj primero?",
+     "why": "The story says, \"First, Raj fills the tub.\"",
+     "whyEs": "El cuento dice que primero Raj llena la tina."
+    },
+    {
+     "id": "r.g01.child.p10.q2",
+     "skill": "reading.g01.m1.s2",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "He digs",
+       "textEs": "Escarba",
+       "correct": false
+      },
+      {
+       "text": "He barks",
+       "textEs": "Ladra",
+       "correct": false
+      },
+      {
+       "text": "He sleeps",
+       "textEs": "Duerme",
+       "correct": false
+      },
+      {
+       "text": "He shakes",
+       "textEs": "Se sacude",
+       "correct": true
+      }
+     ],
+     "question": "What does Pip do that makes Raj wet?",
+     "questionEs": "¿Qué hace Pip que moja a Raj?",
+     "why": "The story says Pip shakes, and then Raj is wet.",
+     "whyEs": "El cuento dice que Pip se sacude y luego Raj queda mojado."
+    },
+    {
+     "id": "r.g01.child.p10.q3",
+     "skill": "reading.g01.m2.s2",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "said",
+       "textEs": "said (dijo)",
+       "correct": false
+      },
+      {
+       "text": "is",
+       "textEs": "is (está)",
+       "correct": true
+      },
+      {
+       "text": "was",
+       "textEs": "was (estaba)",
+       "correct": false
+      },
+      {
+       "text": "has",
+       "textEs": "has (tiene)",
+       "correct": false
+      }
+     ],
+     "question": "The story says, \"Now Raj ___ wet.\" Which word was used?",
+     "questionEs": "El cuento dice que ahora Raj está mojado. ¿Qué palabra usó?",
+     "why": "The last sentence says, \"Now Raj is wet.\"",
+     "whyEs": "La última oración dice \"Now Raj is wet.\""
+    }
+   ]
+  },
+  {
+   "id": "r.g01.child.p11",
+   "grade": 1,
+   "audience": "child",
+   "title": "The Library Bag",
+   "kind": "story",
+   "source": "made up",
+   "text": "Mia takes her bag to the library. She picks a book on bugs and a book on trucks. At home, she reads the bug book with her dad. They look for ants on the step.",
+   "questions": [
+    {
+     "id": "r.g01.child.p11.q1",
+     "skill": "reading.g01.m3.s2",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "Wash a truck",
+       "textEs": "Lavan un camión",
+       "correct": false
+      },
+      {
+       "text": "Look for ants",
+       "textEs": "Buscan hormigas",
+       "correct": true
+      },
+      {
+       "text": "Bake a cake",
+       "textEs": "Hornean un pastel",
+       "correct": false
+      },
+      {
+       "text": "Buy a bag",
+       "textEs": "Compran una bolsa",
+       "correct": false
+      }
+     ],
+     "question": "What do Mia and her dad do after they read?",
+     "questionEs": "¿Qué hacen Mia y su papá después de leer?",
+     "why": "The last sentence says they look for ants on the step.",
+     "whyEs": "La última oración dice que buscan hormigas en el escalón."
+    },
+    {
+     "id": "r.g01.child.p11.q2",
+     "skill": "reading.g01.m4.s2",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "She reads with Dad",
+       "textEs": "Lee con papá",
+       "correct": true
+      },
+      {
+       "text": "She goes to school",
+       "textEs": "Va a la escuela",
+       "correct": false
+      },
+      {
+       "text": "She takes a nap",
+       "textEs": "Toma una siesta",
+       "correct": false
+      },
+      {
+       "text": "She packs her bag",
+       "textEs": "Empaca su bolsa",
+       "correct": false
+      }
+     ],
+     "question": "What happens after Mia picks the books?",
+     "questionEs": "¿Qué pasa después de que Mia elige los libros?",
+     "why": "The next part takes place at home, where she reads with her dad.",
+     "whyEs": "La siguiente parte es en casa, donde lee con su papá."
+    },
+    {
+     "id": "r.g01.child.p11.q3",
+     "skill": "reading.g01.m1.s3",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "Mia lost her bag.",
+       "textEs": "Mia perdió su bolsa.",
+       "correct": false
+      },
+      {
+       "text": "Mia picks ten books.",
+       "textEs": "Mia elige diez libros.",
+       "correct": false
+      },
+      {
+       "text": "Mia reads with Gran.",
+       "textEs": "Mia lee con la abuela.",
+       "correct": false
+      },
+      {
+       "text": "Mia picks two books.",
+       "textEs": "Mia elige dos libros.",
+       "correct": true
+      }
+     ],
+     "question": "Which sentence is true about the story?",
+     "questionEs": "¿Qué oración es verdadera según el cuento?",
+     "why": "She picks a book on bugs and a book on trucks.",
+     "whyEs": "Elige un libro de insectos y uno de camiones."
+    }
+   ]
+  },
+  {
+   "id": "r.g01.child.p12",
+   "grade": 1,
+   "audience": "child",
+   "title": "Snow Day",
+   "kind": "story",
+   "source": "made up",
+   "text": "Snow fell all night. In the morning, Eli put on his coat. He and his sister made a snow man. They gave him a stick nose and rock eyes. Soon the sun came out, and he got small.",
+   "questions": [
+    {
+     "id": "r.g01.child.p12.q1",
+     "skill": "reading.g01.m2.s3",
+     "difficulty": 0.7,
+     "choices": [
+      {
+       "text": "A rock",
+       "textEs": "Una piedra",
+       "correct": false
+      },
+      {
+       "text": "A stick",
+       "textEs": "Un palo",
+       "correct": true
+      },
+      {
+       "text": "A carrot",
+       "textEs": "Una zanahoria",
+       "correct": false
+      },
+      {
+       "text": "A button",
+       "textEs": "Un botón",
+       "correct": false
+      }
+     ],
+     "question": "What did they use for the nose?",
+     "questionEs": "¿Qué usaron para la nariz?",
+     "why": "The story says they gave him a stick nose.",
+     "whyEs": "El cuento dice que le pusieron un palo de nariz."
+    },
+    {
+     "id": "r.g01.child.p12.q2",
+     "skill": "reading.g01.m3.s3",
+     "difficulty": 1,
+     "choices": [
+      {
+       "text": "In the morning",
+       "textEs": "Por la mañana",
+       "correct": true
+      },
+      {
+       "text": "After lunch",
+       "textEs": "Después del almuerzo",
+       "correct": false
+      },
+      {
+       "text": "At night",
+       "textEs": "De noche",
+       "correct": false
+      },
+      {
+       "text": "At noon",
+       "textEs": "Al mediodía",
+       "correct": false
+      }
+     ],
+     "question": "When did Eli put on his coat?",
+     "questionEs": "¿Cuándo se puso Eli el abrigo?",
+     "why": "The story says, \"In the morning, Eli put on his coat.\"",
+     "whyEs": "El cuento dice que por la mañana Eli se puso el abrigo."
+    },
+    {
+     "id": "r.g01.child.p12.q3",
+     "skill": "reading.g01.m4.s3",
+     "difficulty": 1.3,
+     "choices": [
+      {
+       "text": "A man brings them some rocks.",
+       "textEs": "Un señor les trae piedras.",
+       "correct": false
+      },
+      {
+       "text": "Eli loses his coat in the snow.",
+       "textEs": "Eli pierde su abrigo en la nieve.",
+       "correct": false
+      },
+      {
+       "text": "Two kids make a snow man, and it melts.",
+       "textEs": "Dos niños hacen un muñeco de nieve y se derrite.",
+       "correct": true
+      },
+      {
+       "text": "The sun does not come out.",
+       "textEs": "El sol no sale.",
+       "correct": false
+      }
+     ],
+     "question": "Which sentence tells the whole story?",
+     "questionEs": "¿Qué oración cuenta todo el cuento?",
+     "why": "They build it, then the sun makes it small.",
+     "whyEs": "Lo construyen y luego el sol lo hace pequeño."
+    }
+   ]
+  }
+ ]
+}

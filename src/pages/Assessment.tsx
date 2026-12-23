@@ -58,7 +58,7 @@ const Assessment = () => {
 
   useEffect(() => {
     if (!session) {
-      navigate("/");
+      navigate("/reading-practice");
     }
   }, [session, navigate]);
 
@@ -196,7 +196,7 @@ const Assessment = () => {
       <header className="sticky top-0 bg-background/80 backdrop-blur-sm border-b border-border z-10">
         <div className="container max-w-4xl py-4 flex items-center gap-4 px-4">
           <button
-            onClick={() => navigate("/")}
+            onClick={() => navigate("/reading-practice")}
             className="p-2 rounded-xl hover:bg-muted transition-colors"
             aria-label="Go back"
           >
