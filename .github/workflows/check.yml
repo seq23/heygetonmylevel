@@ -30,6 +30,8 @@ jobs:
         run: deno test --no-lock --allow-read supabase/functions/_shared/
       - name: update_session takes only what the app sends (every migration replayed on Postgres)
         run: deno test --no-lock --node-modules-dir=none --allow-read supabase/tests/
+      - name: Every session write in the app carries the session secret
+        run: node --test scripts/session-secret-client.test.mjs
       - run: bunx tsc -p tsconfig.app.json --noEmit
       - name: The feedback form and Reading Buddy read their strings from the translation table
         run: node --test scripts/translations.test.mjs scripts/sentence-case.test.mjs

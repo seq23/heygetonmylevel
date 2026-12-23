@@ -33,8 +33,17 @@ export interface Limits {
 }
 
 // The app address is config/site.json's `app` (held equal by scripts/site-address.test.mjs). The
-// retired domain is not listed: it lapsed, so anyone could own it next.
-const ALLOWED_ORIGIN = /^(https:\/\/levels\.time-2-read\.com|https:\/\/[a-z0-9-]+\.(lovable\.app|lovableproject\.com)|http:\/\/localhost(:\d+)?)$/;
+// retired domain is not listed: it lapsed, so anyone could own it next. No *.lovable.app site is
+// listed either (audit row heygetonmylevel #13, 23 Dec 2026): anyone can publish a site there.
+const ALLOWED_ORIGIN = /^(https:\/\/levels\.time-2-read\.com|http:\/\/localhost(:\d+)?)$/;
+
+/** A browser always sends Origin; one from a site that is not ours is refused outright (403), not
+ * only left without CORS headers. A call with no Origin (cron, curl) is not a browser and passes on. */
+export function originRefused(req: Request): Response | null {
+  const origin = req.headers.get("origin");
+  if (origin === null || ALLOWED_ORIGIN.test(origin)) return null;
+  return json(req, 403, { error: "This address is not allowed to use this service." });
+}
 
 export function corsFor(req: Request): Record<string, string> {
   const origin = req.headers.get("origin") || "";
@@ -102,6 +111,8 @@ function isAppKey(key: string, anonKey: string, ref: string): boolean {
 
 /** 401 unless the request carries a verified user JWT or the project's app key. */
 export async function identify(req: Request, deps: GuardDeps): Promise<Caller | Response> {
+  const wrongSite = originRefused(req);
+  if (wrongSite) return wrongSite;
   const anonKey = deps.env("SUPABASE_ANON_KEY") || "";
   const ref = projectRef(deps);
   if (!anonKey && !ref) return json(req, 503, { error: "SUPABASE_ANON_KEY and SUPABASE_URL missing in function env", stop: "SUPABASE_ANON_KEY_MISSING" });
@@ -162,6 +173,8 @@ export async function guardPaid(req: Request, limits: Limits, deps: GuardDeps): 
 
 /** Operator-only functions: the service-role key (cron) or the ADMIN_REPORT_KEY secret. */
 export function requireAdmin(req: Request, env: (name: string) => string | undefined): Response | null {
+  const wrongSite = originRefused(req);
+  if (wrongSite) return wrongSite;
   const service = env("SUPABASE_SERVICE_ROLE_KEY") || "";
   const adminKey = env("ADMIN_REPORT_KEY") || "";
   if (safeEqual(bearer(req), service)) return null;

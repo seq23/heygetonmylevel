@@ -241,6 +241,7 @@ export type Database = {
           created_at: string
           end_time: string | null
           id: string
+          secret_hash: string | null
           selected_reading_level: number | null
           start_time: string
         }
@@ -250,6 +251,7 @@ export type Database = {
           created_at?: string
           end_time?: string | null
           id?: string
+          secret_hash?: string | null
           selected_reading_level?: number | null
           start_time?: string
         }
@@ -258,6 +260,7 @@ export type Database = {
           created_at?: string
           end_time?: string | null
           id?: string
+          secret_hash?: string | null
           selected_reading_level?: number | null
           start_time?: string
         }
@@ -269,7 +272,7 @@ export type Database = {
     }
     Functions: {
       delete_session_data: {
-        Args: { session_uuid: string }
+        Args: { p_secret: string; session_uuid: string }
         Returns: undefined
       }
       increment_country_stat:
@@ -293,6 +296,37 @@ export type Database = {
           p_assessment_taken?: boolean
           p_end?: boolean
           p_reading_level?: number
+          p_secret: string
+          session_uuid: string
+        }
+        Returns: undefined
+      }
+      add_passage: {
+        Args: {
+          p_fk_grade_level: number
+          p_id: string
+          p_secret: string
+          p_skill_focus?: string
+          p_text: string
+          session_uuid: string
+        }
+        Returns: undefined
+      }
+      add_questions: {
+        Args: {
+          p_passage_id: string
+          p_questions: Json
+          p_secret: string
+          session_uuid: string
+        }
+        Returns: undefined
+      }
+      add_response: {
+        Args: {
+          p_is_correct: boolean
+          p_question_id: string
+          p_secret: string
+          p_user_answer: string
           session_uuid: string
         }
         Returns: undefined

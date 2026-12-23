@@ -100,15 +100,14 @@ const Session = () => {
       // Store passage in database
       // RLS is insert-only for the browser, so ids are generated here, not read back.
       const passageId = crypto.randomUUID();
-      const { error } = await supabase
-        .from("passages")
-        .insert({
-          id: passageId,
-          session_id: session.id,
-          text: passageData.text,
-          fk_grade_level: session.readingLevel,
-          skill_focus: skillFocus || null,
-        });
+      const { error } = await supabase.rpc("add_passage", {
+        session_uuid: session.id,
+        p_secret: session.secret,
+        p_id: passageId,
+        p_text: passageData.text,
+        p_fk_grade_level: session.readingLevel,
+        p_skill_focus: skillFocus || undefined,
+      });
       const storedPassage = error ? null : { id: passageId };
 
       if (storedPassage) {
@@ -167,9 +166,12 @@ const Session = () => {
         options: q.options,
       }));
 
-      const { error: questionsError } = await supabase
-        .from("questions")
-        .insert(questionsToInsert);
+      const { error: questionsError } = await supabase.rpc("add_questions", {
+        session_uuid: session.id,
+        p_secret: session.secret,
+        p_passage_id: state.passage!.id!,
+        p_questions: questionsToInsert,
+      });
       const storedQuestions = questionsError ? null : questionsToInsert;
 
       const questionsWithIds = questionsData.map((q, i) => ({
@@ -219,11 +221,12 @@ const Session = () => {
     }
 
     if (currentQuestion.id) {
-      await supabase.from("responses").insert({
-        question_id: currentQuestion.id,
-        session_id: session.id,
-        user_answer: state.selectedAnswer,
-        is_correct: isCorrect,
+      await supabase.rpc("add_response", {
+        session_uuid: session.id,
+        p_secret: session.secret,
+        p_question_id: currentQuestion.id,
+        p_user_answer: state.selectedAnswer,
+        p_is_correct: isCorrect,
       });
     }
 

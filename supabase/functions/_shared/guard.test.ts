@@ -126,6 +126,31 @@ Deno.test("the browser may call from the site's own address, and not from the re
   const { app } = JSON.parse(Deno.readTextFileSync(new URL("../../../config/site.json", import.meta.url)));
   const allowed = (origin: string) => corsFor(new Request("https://x/", { headers: { origin } }))["Access-Control-Allow-Origin"] ?? null;
   assertEquals(allowed(app), app);
-  assertEquals(allowed("https://heygetonmylevel.lovable.app"), "https://heygetonmylevel.lovable.app");
-  for (const bad of ["https://" + ["heygetonmylevel", "com"].join("."), "https://levelsxtime-2-read.com", `${app}.evil.example`, "http://levels.time-2-read.com"]) assertEquals(allowed(bad), null, bad);
+  assertEquals(allowed("http://localhost:8080"), "http://localhost:8080");
+  const lovable = ["https://heygetonmylevel", "lovable", "app"].join("."), project = ["https://x", "lovableproject", "com"].join(".");
+  for (const bad of ["https://" + ["heygetonmylevel", "com"].join("."), "https://levelsxtime-2-read.com", `${app}.evil.example`, "http://levels.time-2-read.com", lovable, project, "https://evil.example"]) assertEquals(allowed(bad), null, bad);
+});
+
+// 23 Dec 2026 (audit row #13): any *.lovable.app site could call the functions from a visitor's
+// browser. A browser on a site that is not ours is now refused with 403 before anything is
+// counted or paid; the site itself, and callers with no Origin header (cron, curl), still pass.
+Deno.test("a browser on another site gets 403 and no paid call, even with the app key; the site's own address works", async () => {
+  const s = setup();
+  const auth = { authorization: `Bearer ${ANON}`, apikey: ANON };
+  for (const origin of [["https://heygetonmylevel", "lovable", "app"].join("."), "https://evil.example", "null"]) {
+    assertEquals((await s.reading(req({ ...auth, origin }))).status, 403, origin);
+    assertEquals((await s.feedback(req({ ...auth, origin }, { message: "x" }))).status, 403, origin);
+  }
+  assertEquals(s.paid(), 0);
+  assertEquals(s.sent.length, 0);
+  assertEquals((await s.reading(req({ ...auth, origin: "https://levels.time-2-read.com" }))).status, 200);
+  assertEquals((await s.reading(req(auth))).status, 200);
+  assertEquals(s.paid(), 2);
+});
+
+Deno.test("operator functions also refuse a browser on another site, even with the right key", () => {
+  const env = (k: string) => ({ SUPABASE_SERVICE_ROLE_KEY: "svc", ADMIN_REPORT_KEY: "adm" })[k];
+  const mk = (h: Record<string, string>) => new Request("https://x", { method: "POST", headers: h });
+  assertEquals(requireAdmin(mk({ "x-admin-key": "adm", origin: "https://evil.example" }), env)?.status, 403);
+  assertEquals(requireAdmin(mk({ "x-admin-key": "adm", origin: "https://levels.time-2-read.com" }), env), null);
 });
