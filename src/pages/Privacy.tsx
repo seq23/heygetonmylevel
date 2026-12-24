@@ -10,7 +10,7 @@ const Privacy = () => {
     <div className="min-h-screen bg-background flex flex-col">
       <SEO
         title="Privacy Policy — HeyGetOnMyLevel"
-        description="HeyGetOnMyLevel has no accounts and does not ask you to send it your name or email. Read what is kept, what is sent to an AI service, and how to ask for a deletion."
+        description="HeyGetOnMyLevel has no accounts and does not ask you to send it your name or email. See what is kept, what goes to an AI service, and how to ask for deletion."
         path="/privacy"
         alternates={{ en: "/privacy", es: "/es/privacidad" }}
       />

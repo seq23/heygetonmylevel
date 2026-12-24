@@ -11,7 +11,7 @@ const PrivacyEs = () => (
       lang="es"
       alternates={{ en: "/privacy", es: "/es/privacidad" }}
       title="Política de privacidad — HeyGetOnMyLevel"
-      description="HeyGetOnMyLevel no tiene cuentas y no te pide que le envíes tu nombre ni tu correo. Lee qué se guarda, qué se envía a un servicio de IA y cómo pedir que se borre."
+      description="HeyGetOnMyLevel no tiene cuentas y no te pide que le envíes tu nombre ni tu correo. Lee qué se guarda, qué se envía a un servicio de IA y cómo pedir el borrado."
       path="/es/privacidad"
       breadcrumb={[{ name: "Privacidad", path: "/es/privacidad" }]}
     />

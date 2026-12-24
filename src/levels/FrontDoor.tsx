@@ -34,7 +34,7 @@ const Stairs = () => (
 
 export const Brand = () => (
   <span className="brand f">
-    <img src={logo} alt="" width="38" height="38" />
+    <img src={logo} alt="" aria-hidden="true" width="38" height="38" />
     Time-2-Read
   </span>
 );
@@ -54,7 +54,7 @@ const FrontDoor = ({ lang = "en" }: { lang?: "en" | "es" }) => {
         title={t.title}
         description={t.description}
         path={paths.door}
-        breadcrumb={[]}
+        breadcrumb={lang === "es" ? [{ name: "Español", path: paths.door }] : []}
         schema={lang === "es" ? [] : [
           {
             "@context": "https://schema.org",
@@ -128,6 +128,7 @@ const FrontDoor = ({ lang = "en" }: { lang?: "en" | "es" }) => {
           <Link to="/install" onClick={older}>{t.foot.install}</Link>
           <Link to={paths.privacy}>{t.foot.privacy}</Link>
           <Link to="/terms">{t.foot.terms}</Link>
+          <a href={`mailto:${site.contact}`}>{t.foot.contact}</a>
         </footer>
       </div>
     </div>
