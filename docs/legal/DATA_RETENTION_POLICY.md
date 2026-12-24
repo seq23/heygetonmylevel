@@ -47,9 +47,10 @@ Session → Passages → Questions
 
 All related data is removed when the parent session is deleted.
 
-If the browser's delete request never arrives, the session stays. A clean-up for those,
-`purge_old_sessions()`, is built and **off**: nothing calls it, and by default it only counts.
-How to read it and turn it on: `docs/session-cleanup.md`.
+If the browser's delete request never arrives, `purge_old_sessions()` removes the session: it runs daily
+and deletes sessions that started more than 7 days ago and have had no passage or answer added for 7
+days, with everything attached to them. It does not touch cached passages, daily counts or saved levels.
+How it is scheduled and checked: `docs/session-cleanup.md`.
 
 ### 3.2 Cached Passages
 
