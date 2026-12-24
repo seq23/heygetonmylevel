@@ -66,6 +66,7 @@ test("letters laid out the ways Spanish writers lay them out pass", () => {
     "Houston, 3 de mayo\nQuerido tío Juan:\nGracias por los libros.\nCon mucho cariño,\nLuis",
     "Querida Marta:\nMañana llego a las tres.\nNos vemos pronto,\nJosé\nP. D. Lleva el pan.",
     "Estimada maestra Ruiz:\nMi hijo no puede ir el lunes.\nMuchas gracias,\nLa señora Peña",
+    "Querida abuela:\nLlego el sábado por la tarde.\nHasta el sábado,\nAndrés",
   ]) {
     assert.equal(run("letterparts", text), true, text);
   }
