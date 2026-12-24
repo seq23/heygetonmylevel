@@ -3,6 +3,8 @@ import { Link, useNavigate } from "react-router-dom";
 import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
 import PageByline from "@/components/PageByline";
+import Faq, { faqSchema } from "@/components/Faq";
+import { ABOUT } from "@/content/faqs.mjs";
 import site from "../../config/site.json";
 
 /**
@@ -31,6 +33,7 @@ const About = () => {
             mainEntity: { "@id": `${site.app}/#organization` },
             publisher: { "@id": `${site.app}/#organization` },
           },
+          faqSchema(ABOUT),
         ]}
       />
 
@@ -125,6 +128,13 @@ const About = () => {
               and needs a licence.
             </p>
           </section>
+
+          <Faq
+            className="card-elevated mb-6 text-muted-foreground"
+            titleClass="text-lg font-semibold text-foreground mb-3"
+            title="Common questions"
+            items={ABOUT}
+          />
 
           <section className="card-elevated mb-6">
             <h2 className="text-lg font-semibold text-foreground mb-3">A note on what this is not</h2>

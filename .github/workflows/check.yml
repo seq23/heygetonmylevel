@@ -86,6 +86,8 @@ jobs:
         run: node --test scripts/site-address.test.mjs scripts/no-blank-redirect.test.mjs
       - name: The published Organization node matches entity.json (+ self-test)
         run: node scripts/check-entity-graph.mjs dist && node scripts/check-entity-graph.mjs --self-test
+      - name: Visible FAQs, their markup and bylines on the level doors, curriculum bands and About
+        run: node --test scripts/page-faq.test.mjs
       - name: Nothing paid - routing config, the doc, the CLAUDE.md line, no unrecorded endpoint (+ self-test)
         run: node scripts/check-llm-routing.mjs && node scripts/check-llm-routing.mjs --self-test
       - name: The live check and the weekly report still behave (self-tests, no network)

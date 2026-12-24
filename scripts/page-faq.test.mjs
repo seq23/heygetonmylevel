@@ -1,0 +1,50 @@
+// The visible FAQs and bylines on the level doors, the curriculum bands and About. Run after the build.
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { ABOUT, BANDS, DOORS } from "../src/content/faqs.mjs";
+import { GUIDE } from "../src/levels/guide.mjs";
+import { PATHS } from "../src/levels/words.mjs";
+import { levelGuide } from "./level-guide.mjs";
+import { midSentenceCapitals } from "./sentence-case.mjs";
+
+const doors = ["en", "es"].flatMap((lang) => ["reading", "writing", "math"].map((s) => [PATHS[lang][s], DOORS[lang][s].faq]));
+const pages = [...doors, ["/about", ABOUT], ...Object.entries(BANDS.en).map(([slug, faq]) => [`/curriculum/${slug}`, faq])];
+const text = (html) => html.replace(/<!-- -->/g, "").replace(/<script\b[\s\S]*?<\/script>/g, " ").replace(/<[^>]+>/g, " ")
+  .replace(/&quot;/g, '"').replace(/&#x27;/g, "'").replace(/&#39;/g, "'").replace(/&amp;/g, "&").replace(/\s+/g, " ");
+
+test("every FAQ has 3 to 6 questions with answers of 40 to 60 words, in both languages", () => {
+  const all = [...pages.map(([, faq]) => faq), ...Object.values(BANDS.es)];
+  assert.equal(all.length, 17);
+  assert.deepEqual(Object.keys(BANDS.es), Object.keys(BANDS.en));
+  for (const faq of all) {
+    assert.ok(faq.length >= 3 && faq.length <= 6, `${faq[0][0]}: ${faq.length} questions`);
+    for (const [question, answer] of faq) {
+      const words = answer.trim().split(/\s+/).length;
+      assert.ok(words >= 40 && words <= 60, `${question} has ${words} words`);
+    }
+  }
+});
+
+test("each built page shows its questions and answers and marks up exactly those", () => {
+  for (const [path, faq] of pages) {
+    const html = readFileSync(`dist${path}/index.html`, "utf8");
+    const nodes = [...html.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/g)]
+      .map((m) => JSON.parse(m[1])).filter((n) => n["@type"] === "FAQPage");
+    assert.equal(nodes.length, 1, `${path}: ${nodes.length} FAQPage`);
+    assert.deepEqual(nodes[0].mainEntity.map((q) => [q.name, q.acceptedAnswer.text]), faq, path);
+    const shown = text(html);
+    for (const part of faq.flat()) assert.ok(shown.includes(part), `${path} does not show: ${part.slice(0, 50)}`);
+    assert.match(shown, /(Written and maintained by|Escrito y mantenido por) HeyGetOnMyLevel/, `${path}: no byline`);
+  }
+});
+
+test("the level doors name only skill groups that are really asked", () => {
+  assert.deepEqual(GUIDE, levelGuide(), "run: node scripts/level-guide.mjs");
+});
+
+test("Spanish questions and answers do not use English capital rules", () => {
+  const spanish = [...Object.values(DOORS.es).flatMap((d) => [d.title, d.listTitle, d.intro, ...d.faq.flat()]), ...Object.values(BANDS.es).flat(2)];
+  const keep = /HeyGetOnMyLevel|SAT|ACT/g;
+  assert.deepEqual(spanish.filter((t) => midSentenceCapitals(t.replace(keep, "x")).length), []);
+});
