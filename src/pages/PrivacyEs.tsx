@@ -57,7 +57,7 @@ const PrivacyEs = () => (
           <ul className="list-disc list-inside text-muted-foreground space-y-2">
             <li>Nombres, correos electrónicos ni datos de contacto</li>
             <li>Edad, fecha de nacimiento ni datos demográficos</li>
-            <li>Ubicación ni direcciones IP para rastrearte</li>
+            <li>Tu ubicación exacta, ni una dirección IP para rastrearte</li>
             <li>Identificadores ni huella digital del aparato</li>
             <li>Historial de navegación ni actividad en otros sitios</li>
             <li>Ninguna información que pueda identificarte personalmente</li>

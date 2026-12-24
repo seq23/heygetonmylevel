@@ -47,7 +47,7 @@ We do not ask you to send us any of these:
 
 - Names, email addresses, or contact information
 - Age, birthdate, or demographic information
-- Location data or IP addresses for tracking (note: anonymous country/region/city from CDN headers is collected in aggregate only — see "What We Collect")
+- Your exact location, or an IP address to track you with (note: anonymous country/region/city from CDN headers is collected in aggregate only — see "What We Collect")
 - Device identifiers or fingerprints
 - Browsing history or behavior across other sites
 - Any information that could identify you personally

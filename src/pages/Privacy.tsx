@@ -65,7 +65,7 @@ const Privacy = () => {
             <ul className="list-disc list-inside text-muted-foreground space-y-2">
               <li>Names, email addresses, or contact information</li>
               <li>Age, birthdate, or demographic information</li>
-              <li>Location data or IP addresses for tracking</li>
+              <li>Your exact location, or an IP address to track you with</li>
               <li>Device identifiers or fingerprints</li>
               <li>Browsing history or behavior across other sites</li>
               <li>Any information that could identify you personally</li>
