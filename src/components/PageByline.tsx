@@ -34,7 +34,7 @@ const PageByline = ({ reviewed }: { reviewed?: string }) => {
       <a
         href="https://billionairehighperformancecoach.com/spry-labs"
         className="underline underline-offset-2 hover:text-foreground"
-        rel="author"
+        rel="author nofollow"
       >
         Spry Labs
       </a>
