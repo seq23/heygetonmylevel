@@ -15,9 +15,13 @@ import { useLevels } from "./LevelsContext";
 import { esFiles, loadSubject } from "./load.mjs";
 import { mathSource, readingSource, writingSource } from "./questions.mjs";
 import {
-  TOP, answer, finishPiece, nextGrade, practiceGrade, record, startCheck, startMove, stop,
+  TOP, answer, decideEasier, finishPiece, nextGrade, offersEasier, practiceGrade, practised, record, startCheck, startMove, stop,
   type Age, type Item, type Rec, type Run, type Subject,
 } from "./engine.mjs";
+import { KEEP } from "./keepWords.mjs";
+import { Continue } from "./parts";
+import SaveCard from "./SaveCard";
+import { storiesLink } from "./saved.mjs";
 import { PATHS, WORDS } from "./words.mjs";
 import "./levels.css";
 
@@ -126,6 +130,7 @@ const SubjectDoor = ({ subject, lang = "en" }: { subject: Subject; lang?: Lang }
   if (!age) {
     return (
       <Shell subject={subject} lang={lang} about>
+        <Continue lang={lang} />
         <h2>{w.who}</h2>
         <div className="stack">
           {AGES.map((value) => (
@@ -232,7 +237,10 @@ const SubjectDoor = ({ subject, lang = "en" }: { subject: Subject; lang?: Lang }
           <div className="stack" aria-live="polite">
             <p className="big">{chosen === item.answer ? w.isRight : w.notThisTime}</p>
             {item.why && <p className="why">{item.why}</p>}
-            <button type="button" className="btn" onClick={() => setPractice({ ...practice, i: i + 1, chosen: null })}>{w.next}</button>
+            <button type="button" className="btn" onClick={() => {
+              if (i + 1 === items.length) update(subject, (r) => practised(r, right, items.length));
+              setPractice({ ...practice, i: i + 1, chosen: null });
+            }}>{w.next}</button>
           </div>
         )}
         <button type="button" className="link" onClick={home}>{w.stopPractice}</button>
@@ -251,7 +259,7 @@ const SubjectDoor = ({ subject, lang = "en" }: { subject: Subject; lang?: Lang }
     }
     return (
       <Shell subject={subject} lang={lang}>
-        <Piece lang={lang} prompt={task.prompt} checks={task.checks} draft={rec.draft ?? ""}
+        <Piece lang={lang} age={age} grade={next} prompt={task.prompt} checks={task.checks} draft={rec.draft ?? ""}
           onDraft={(draft) => update(subject, (r) => ({ ...r, draft }))}
           onDone={() => { update(subject, (r) => finishPiece({ ...r, run: null, draft: "" }, next)); home(); }} />
         <button type="button" className="link" onClick={home}>{w.goBack}</button>
@@ -296,6 +304,14 @@ const SubjectDoor = ({ subject, lang = "en" }: { subject: Subject; lang?: Lang }
               <p className="note">{w.notChecked} {w.notAGrade}</p>
             </>
           )}
+          {rec.refresh && <p className="note">{w.refresh}</p>}
+          {offersEasier(rec) && (
+            <div className="stack">
+              <p className="note">{w.easierOffer}</p>
+              <button type="button" className="btn plain" onClick={() => update(subject, (r) => decideEasier(r, true))}>{w.easierYes}</button>
+              <button type="button" className="btn plain" onClick={() => update(subject, (r) => decideEasier(r, false))}>{w.easierNo}</button>
+            </div>
+          )}
           {grade !== null && <button type="button" className="btn" onClick={startPractice}>{w.practiceGrade(grade)}</button>}
           {next !== null && (
             <>
@@ -306,8 +322,15 @@ const SubjectDoor = ({ subject, lang = "en" }: { subject: Subject; lang?: Lang }
                 : <button type="button" className="btn plain" onClick={() => { leaveResult(); setScreen("piece"); }}>{w.writeFor(next)}</button>)}
             </>
           )}
+          {subject === "reading" && lang === "en" && storiesLink(rec.level) && (
+            <>
+              <a className="btn plain" href={storiesLink(rec.level)!}>{KEEP[lang].stories}</a>
+              <p className="note">{KEEP[lang].storiesPick(rec.level === 0 ? KEEP[lang].startFirst : w.gradeName(rec.level!))}</p>
+            </>
+          )}
         </div>
       )}
+      {rec.level !== null && <SaveCard lang={lang} />}
       {rec.level === null && (
         <div className="stack">
           <button type="button" className={rec.picked === null ? "btn" : "btn plain"} onClick={() => { leaveResult(); setScreen("askGrade"); }}>{w.findLevel}</button>

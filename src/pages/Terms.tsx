@@ -30,7 +30,7 @@ const Terms = () => {
       <main id="main-content" className="container max-w-4xl py-8 px-6 flex-1">
         <div className="prose prose-slate dark:prose-invert max-w-none">
           <p className="text-muted-foreground text-sm mb-8">
-            Last updated: December 23, 2026
+            Last updated: December 24, 2026
           </p>
 
           <section className="card-elevated mb-6">
@@ -90,6 +90,7 @@ const Terms = () => {
               <li>Facts presented in reading passages should be independently verified if used for academic purposes</li>
               <li>The Service is intended for reading practice, not as a primary source of factual information</li>
               <li>Content is generated dynamically and may vary between sessions</li>
+              <li>Writing help on the Levels pages, for learners 13 and older, is written by AI. It can be wrong. It is not a teacher's grade, and it is not emergency help</li>
             </ul>
           </section>
 

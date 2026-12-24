@@ -28,6 +28,9 @@ export const PRERENDER_ROUTES = [
   "/terms",
 ];
 
+// Prerendered so the address answers, but noindex: not in the route list or the sitemap.
+export const NOINDEX_ROUTES = ["/levels/code", "/levels/group", "/es/codigo", "/es/grupo"];
+
 export function render(url: string) {
   const helmetContext: { helmet?: HelmetServerState } = {};
   const Router = ({ children }: { children: ReactNode }) => <StaticRouter location={url}>{children}</StaticRouter>;

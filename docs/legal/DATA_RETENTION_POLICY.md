@@ -1,7 +1,7 @@
 # Data Retention Policy
 
-**Document Version:** 1.1  
-**Last Updated:** April 2026
+**Document Version:** 1.3  
+**Last Updated:** December 24, 2026
 
 ---
 
@@ -25,6 +25,12 @@ This policy defines how long data is retained by HeyGetOnMyLevel and the mechani
 | Cached passages | Indefinite | Manual cleanup | Pre-generated content; contains no user data |
 | Country/region/city stats | Indefinite | Aggregated daily counts | Anonymous geo analytics from CDN headers; no PII |
 | AI usage stats | Indefinite | Aggregated daily counts | Cost monitoring by call type; no PII |
+| Saved level (made-up name, age group, levels and dates, practice marks including up to two dates of Level Checks that went badly, hash of the return code) | Until deleted, or 12 months unused | `levels` edge function; `levels_purge_unused()` daily | Only for learners who choose to save |
+| Writing sent for writing help (13 and older) | Not kept: held only while the answer is made | none needed | Coaching the learner once |
+| Writing help limits (counts under IP address, hashed code, hashed task) | A few days | `rate_limit_hits` clean-up | Stops abuse and holds two rounds a piece |
+| Writing help spend (date and cost in millionths of a dollar) | Kept | none | Holds the monthly cost stop; no personal data |
+| Group page (hashes of the leader and join codes, dates of the leader's confirmations) | Until deleted, or 12 months unused | `levels` edge function; `levels_purge_unused()` daily | Only if a leader makes a group |
+| Misuse counts (internet address, hash of a code) | About two to three days | Pruned by `rate_limit_hit()` | Stop guessing of codes |
 | Feedback messages | Not stored | Email delivery only | Sent via Resend; not persisted in database |
 | Sidebar cookie | Browser-managed | Browser cookie expiry | Functional UI preference |
 | LocalStorage (name, tutorial) | Until cleared by user | User action or browser clear | Reading Buddy personalization |
@@ -99,3 +105,4 @@ This policy is reviewed:
 |---------|------|---------|
 | 1.0 | March 2026 | Initial retention policy |
 | 1.1 | April 2026 | Added anonymous geo stats and AI usage stats retention; both are aggregated daily counts with no PII |
+| 1.3 | December 24, 2026 | Writing help: what is not kept and what is counted |

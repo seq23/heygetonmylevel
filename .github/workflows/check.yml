@@ -48,7 +48,7 @@ jobs:
           node content/levels/check-es.mjs && node content/levels/check-es.mjs --self-test
           node content/levels/math-gen/check-es.mjs && node content/levels/math-gen/check-es.mjs --self-test
       - name: The level check, question sources and read aloud
-        run: node --test scripts/levels-engine.test.mjs scripts/levels-spanish.test.mjs
+        run: node --test scripts/levels-engine.test.mjs scripts/levels-spanish.test.mjs scripts/levels-saved-client.test.mjs
       # The build prerenders every public route and fails if any renders empty.
       - run: bun run build
       - name: Prerendered pages are not empty

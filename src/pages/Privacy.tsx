@@ -31,7 +31,7 @@ const Privacy = () => {
       <main id="main-content" className="container max-w-4xl py-8 px-6 flex-1">
         <div className="prose prose-slate dark:prose-invert max-w-none">
           <p className="text-muted-foreground text-sm mb-8">
-            Last updated: December 23, 2026
+            Last updated: December 24, 2026
           </p>
 
           <section className="card-elevated mb-6">
@@ -55,6 +55,9 @@ const Privacy = () => {
               <li><strong>AI tutor questions:</strong> What you type to the AI tutor is sent to an AI service to answer it, with the passage and question you are on</li>
               <li><strong>Microphone:</strong> If you choose to read out loud in the level check, your browser turns your voice into text, and some browsers send the sound to their own speech service to do it. We do not receive or keep the sound or that text</li>
               <li><strong>Traffic counts and limits:</strong> We count AI requests by country, region and city. To stop misuse, we also keep a count of requests from your internet (IP) address for a few days</li>
+              <li><strong>Writing help (13 and older only, and only if you press Send):</strong> The short piece you wrote and its task go to our server with your age group, grade and language, and your code if you saved one. Our server sends the piece and the task to Cloudflare, which runs the AI model. We do not save or log your writing. Cloudflare says it does not train AI on it and does not keep it after it has answered, unless the law requires it. We keep counts, with no writing in them, to hold the daily limits, and a daily total of what the AI has cost</li>
+              <li><strong>Saved levels (only if you choose to save one):</strong> A made-up name the app picks, your age group (under 13, 13 to 17, or 18 or older), the level for each skill with the date you reached it, practice marks (finished pieces, passed Level Checks, "time for a refresh" and the days of up to two Level Checks that went badly), the dates it was made and last used, and a scrambled form of your return code. No real name, answers or writing</li>
+              <li><strong>Group pages (only if a leader makes one):</strong> The made-up names and levels of the learners in the group, the dates the group was made and last used, the date the leader confirmed they are an adult who leads it, and, where learners under 13 join, the date the leader confirmed a parent's permission or a school's authorization</li>
             </ul>
           </section>
 
@@ -65,7 +68,7 @@ const Privacy = () => {
             </p>
             <ul className="list-disc list-inside text-muted-foreground space-y-2">
               <li>Names, email addresses, or contact information</li>
-              <li>Age, birthdate, or demographic information</li>
+              <li>Your birthdate, or demographic information. The Levels pages ask which age group you are in, and it is kept only if you save a level</li>
               <li>Your exact location, or an IP address to track you with</li>
               <li>Device identifiers or fingerprints</li>
               <li>Browsing history or behavior across other sites</li>
@@ -91,7 +94,16 @@ const Privacy = () => {
               it can send it), the session can stay on our server, still with no name attached.
             </p>
             <p className="text-muted-foreground mb-4">
-              The Levels pages do not save your answers at all.
+              The Levels pages do not keep your answers or your writing. A level is saved only if you choose to save it.
+              It stays until you press Delete my code, until a group leader removes a learner who was saved by joining
+              their group or deletes that group, or until it has not been opened or saved for 12 months, when it is
+              deleted automatically.
+            </p>
+            <p className="text-muted-foreground mb-4">
+              A leader who deletes a group also deletes the learners who were saved by joining it. A learner who had a
+              code before joining keeps it. Deleted entries may stay in our database host's backups until those backups
+              are replaced. To stop people guessing codes, we keep short counts for a few days under your internet (IP)
+              address and under a scrambled form of the code.
             </p>
             <p className="text-muted-foreground">
               To ask about a deletion, write to{' '}
@@ -108,6 +120,7 @@ const Privacy = () => {
               <li><strong>AI Content and Tutor:</strong> Reading passages and questions are made with AI. When you ask the
                   AI tutor something, your question is sent to an AI service to answer it, with the passage you are reading.
                   The app does not add your name. Please do not type personal details to the tutor.</li>
+              <li><strong>Writing help on the Levels pages:</strong> An AI model run by Cloudflare reads the short piece a learner 13 or older chooses to send, first for signs of danger and then to coach. It can be wrong. No person reads it. It gives no grade and does not rewrite. Learners under 13 do not get it.</li>
               <li><strong>Feedback Delivery:</strong> If you submit feedback, it's sent via email. 
                   We don't store feedback submissions in any database.</li>
             </ul>
@@ -126,12 +139,14 @@ const Privacy = () => {
             <ul className="list-disc list-inside text-muted-foreground space-y-2">
               <li>The language you chose</li>
               <li>The ID of your current reading session</li>
+              <li>Your return code and made-up name on the Levels pages, only if you turn on Remember me on this device</li>
               <li>The first name you give the AI tutor, if you give one, and a note that you have seen its welcome</li>
             </ul>
             <p className="text-muted-foreground mt-4">
               The app does not send that name to us. The tutor can read its messages out loud, your name included, with
               your browser's voice, and some browser voices work over the internet. Pressing Replay tutorial in the tutor,
-              or clearing this site's data in your browser, removes the name.
+              or clearing this site's data in your browser, removes the name. On the Levels pages, Not me. Clear this device
+              removes a remembered code; so does clearing this site's data.
             </p>
           </section>
 
@@ -147,10 +162,13 @@ const Privacy = () => {
           <section className="card-elevated mb-6">
             <h2 className="text-lg font-semibold text-foreground mb-3">Children's Privacy</h2>
             <p className="text-muted-foreground">
-              HeyGetOnMyLevel is open to users of all ages, including children. We do not ask anyone to send us personal
-              information, so we treat every user the same way. We encourage parents and guardians to supervise their
+              HeyGetOnMyLevel is open to users of all ages, including children. We do not ask anyone to send us a name, contact details or a birthday. A child can save a level: what is kept
+              is listed under What We Collect, and none of it says who they are. A parent or guardian can delete it with
+              its code (Use your code, then Delete my code) or write to us. Before learners under 13 can join a group,
+              the leader confirms they have a parent's permission or a school's authorization. We encourage parents and guardians to supervise their
               children's online activities, and we ask users of all ages not to type personal details to the AI tutor
               or into the feedback form.
+              Writing help with AI is not offered to learners under 13.
             </p>
           </section>
 
@@ -159,7 +177,8 @@ const Privacy = () => {
             <p className="text-muted-foreground">
               We do not ask you to send us your name or contact details, and sessions carry no name. You can still write to us to ask
               about your data or to have it deleted. Because a session has no name on it, we may not be able to tell which
-              one is yours. You can always:
+              one is yours. A saved level can be deleted with its code. If the code is lost we cannot tell which saved
+              level is yours, though a group leader can give a learner in their group a new code. You can always:
             </p>
             <ul className="list-disc list-inside text-muted-foreground space-y-2 mt-4">
               <li>Close the page at any time. The app then tries to delete your session (see How Long We Keep Data)</li>

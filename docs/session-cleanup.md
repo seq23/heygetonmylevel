@@ -1,25 +1,47 @@
-# Old session clean-up (OFF)
+# Old session clean-up (ON)
 
 `public.purge_old_sessions()` removes practice sessions that started over 7 days ago and had no
 passage or answer added in the last 7 days, with their passages, questions and answers. It never
-touches cached passages or the daily counts.
+touches cached passages, the daily counts or saved levels.
 
-**It is off.** Nothing calls it and no schedule exists. Applying the migration deletes nothing.
+**It is on.** The owner approved deleting old sessions on 24 December 2026 and the job
+`purge-old-sessions` is scheduled for 09:20 UTC (03:20 Central) every day, up to 500 sessions a run.
+The first run is Friday 25 December 2026. The function keeps no copy of what it deletes.
 
-## Turning it on (coordinator, after reading the count)
+## Checking it
 
-In the SQL editor:
+All steps are run in the SQL editor.
 
-1. Count only, deletes nothing: `SELECT public.purge_old_sessions();`
-2. If the number looks right, schedule it (09:20 UTC daily, up to 500 sessions a run):
+1. Is it scheduled? Expect one row, `active` = `t`:
 
    ```sql
-   SELECT cron.schedule('purge-old-sessions', '20 9 * * *', $$SELECT public.purge_old_sessions(true)$$);
+   SELECT jobname, schedule, active FROM cron.job WHERE jobname = 'purge-old-sessions';
    ```
 
-3. The first run is the first delete, and this function keeps no copy of what it deletes. The next
-   day, repeat step 1: the number should have dropped.
-4. Then update "How Long We Keep Data" on `/privacy` and `/es/privacidad`, and
-   `docs/legal/DATA_RETENTION_POLICY.md`. Until then those pages rightly say a session can stay.
+2. Did it run? Expect `succeeded`:
 
-Off again: `SELECT cron.unschedule('purge-old-sessions');`
+   ```sql
+   SELECT status, return_message, start_time FROM cron.job_run_details
+    WHERE jobid = (SELECT jobid FROM cron.job WHERE jobname = 'purge-old-sessions')
+    ORDER BY start_time DESC LIMIT 3;
+   ```
+
+3. How many are still waiting? Counts only, deletes nothing. It drops by up to 500 a day.
+
+   ```sql
+   SELECT public.purge_old_sessions();
+   ```
+
+4. **Only once a run has succeeded and step 3 shows a number under 500**, merge and publish the page
+   wording: the branch `work/levels-cleanup-wording` changes "How Long We Keep Data" on `/privacy`
+   and `/es/privacidad` and the two files in `docs/legal/`. Publishing it earlier would promise a
+   deletion that has not happened yet. Until it is published those pages say a session can stay.
+
+## Turning it off again
+
+```sql
+SELECT cron.unschedule('purge-old-sessions');
+```
+
+Then take the wording change back too (revert that merge and publish), because the pages would be
+promising a clean-up that no longer runs. Rows already deleted do not come back.

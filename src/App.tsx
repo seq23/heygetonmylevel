@@ -26,6 +26,8 @@ import NotFound from "./pages/NotFound";
 import FeedbackBubble from "./components/FeedbackBubble";
 import FrontDoor from "./levels/FrontDoor";
 import SubjectDoor from "./levels/SubjectDoor";
+import CodePage from "./levels/CodePage";
+import GroupPage from "./levels/GroupPage";
 import { LevelsProvider } from "./levels/LevelsContext";
 
 
@@ -42,7 +44,7 @@ const App = ({ Router, queryClient = new QueryClient() }: { Router: ComponentTyp
           <Sonner />
           <Router>
             <SkipNav />
-            {/* Ages and levels live here, in memory only, so moving between doors keeps them. */}
+            {/* Ages and levels live here, so moving between doors keeps them. Saved only when the learner asks. */}
             <LevelsProvider>
             <Routes>
               <Route path="/" element={<FrontDoor />} />
@@ -51,6 +53,10 @@ const App = ({ Router, queryClient = new QueryClient() }: { Router: ComponentTyp
               <Route path="/es/escritura" element={<SubjectDoor key="es-writing" subject="writing" lang="es" />} />
               <Route path="/es/matematicas" element={<SubjectDoor key="es-math" subject="math" lang="es" />} />
               <Route path="/es/privacidad" element={<PrivacyEs />} />
+              <Route path="/es/codigo" element={<CodePage key="es" lang="es" />} />
+              <Route path="/es/grupo" element={<GroupPage key="es" lang="es" />} />
+              <Route path="/levels/code" element={<CodePage key="en" />} />
+              <Route path="/levels/group" element={<GroupPage key="en" />} />
               <Route path="/reading-practice" element={<Index />} />
               <Route path="/levels/reading" element={<SubjectDoor key="reading" subject="reading" />} />
               <Route path="/levels/writing" element={<SubjectDoor key="writing" subject="writing" />} />

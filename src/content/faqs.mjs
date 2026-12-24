@@ -20,7 +20,7 @@ export const DOORS = {
       intro: "You answer sentence questions, and to move up you also write one short piece. The list shows the skills used at each grade.",
       faq: [
         ["What is the short writing piece?", "It is one task for the grade you are moving up to, such as explaining the steps to make something or giving your view with reasons. The page checks things it can count, like capital letters, end marks and length. You then read your work again and tick a box."],
-        ["Is my writing saved or sent anywhere?", "No. What you type stays on the page while it is open. The checks run on your own device, spelling help from the browser is turned off, and nothing you write is saved or sent. If you close or reload the page, your words are gone."],
+        ["Is my writing saved or sent anywhere?", "The checks run on your own device and we do not save your writing. It is sent only if you are 13 or older, ask for writing help and press Send. The piece and task then go to our server and to Cloudflare, which runs the AI. Close or reload the page and your words are gone."],
         ["Does the page grade my ideas?", "No. The checks look for things that can be counted, such as sentences, paragraphs, commas and linking words. They cannot tell whether an argument is convincing or a story is interesting. Ask a teacher, tutor or friend to read your piece for that kind of feedback."],
       ],
     },
@@ -52,7 +52,7 @@ export const DOORS = {
       intro: "Respondes preguntas sobre oraciones y, para subir, también escribes un texto corto. La lista muestra las destrezas que se usan en cada grado.",
       faq: [
         ["¿Qué es el texto corto?", "Es una tarea del grado al que quieres subir, como explicar los pasos para hacer algo o dar tu opinión con razones. La página revisa lo que se puede contar, como mayúsculas, puntos y extensión. Después vuelves a leer tu trabajo y marcas una casilla."],
-        ["¿Se guarda o se envía lo que escribo?", "No. Lo que escribes se queda en la página mientras está abierta. La revisión se hace en tu propio aparato, la ayuda ortográfica del navegador está apagada y nada se guarda ni se envía. Si cierras o recargas la página, tus palabras desaparecen."],
+        ["¿Se guarda o se envía lo que escribo?", "La revisión se hace en tu aparato y no guardamos lo que escribes. Solo se envía si tienes 13 años o más, pides ayuda con la escritura y pulsas Enviar. Entonces el texto y la tarea van a nuestro servidor y a Cloudflare, que hace funcionar la IA. Si cierras o recargas la página, tus palabras desaparecen."],
         ["¿La página califica mis ideas?", "No. La revisión busca cosas que se pueden contar, como oraciones, párrafos, comas y palabras de enlace. No puede saber si un argumento convence o si un cuento es interesante. Pide a un maestro, un tutor o un amigo que lea tu texto para eso."],
       ],
     },
@@ -71,7 +71,7 @@ export const DOORS = {
 
 export const ABOUT = [
   ["Does HeyGetOnMyLevel cost anything?", "Personal use is free, with no advertising and no sign-up. You do not need a payment card or an email address to practise. Schools, businesses and other institutions that want to use it need a licence, and the terms of service set out what that covers."],
-  ["What happens to my answers?", "The Levels pages do not save your answers at all. The reading practice app keeps a session on our server under a random ID with no name attached, and tries to delete it when you finish or close the page. Questions you type to the tutor go to an AI service."],
+  ["What happens to my answers?", "Levels never saves your answers or writing, only a level you choose to keep. Writing help sends your piece to an AI. The reading practice app keeps a session on our server under a random ID with no name, and tries to delete it when you finish or close the page. Tutor questions go to an AI service."],
   ["Is this a school test or a diagnosis?", "No. It is practice. A level here is a starting point for choosing what to practise, not a school grade or an official score. It does not test for dyslexia or any other condition, and it does not replace a teacher, a tutor or a specialist."],
 ];
 

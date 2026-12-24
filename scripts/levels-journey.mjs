@@ -5,6 +5,7 @@
 import assert from "node:assert/strict";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { PATHS, WORDS, FRONT } from "../src/levels/words.mjs";
+import { KEEP } from "../src/levels/keepWords.mjs";
 
 const { chromium } = await import(process.env.PLAYWRIGHT_PATH ?? "playwright");
 const BASE = process.env.BASE ?? "http://localhost:4173";
@@ -13,13 +14,15 @@ if (SHOTS) mkdirSync(SHOTS, { recursive: true });
 /** Outside hosts every page of the site already loaded before these screens existed. */
 const OLD_HOSTS = ["fonts.googleapis.com", "fonts.gstatic.com", "static.cloudflareinsights.com", "cloudflareinsights.com"];
 const SETTLE = 430;
+/** The one outside link a level screen carries: the stories for a checked reading level. */
+const STORIES = /^https:\/\/time-2-read\.com\/#level=([1-9]|1[0-3])$/;
 const NOT_A_GRADE = "not a school grade or an official test score";
 
 const browser = await chromium.launch({ channel: process.env.CHANNEL || undefined });
 const log = [];
 let asked = 0;
 
-async function open(width = 390, scheme = "light") {
+async function open(width = 390, scheme = "light", into = log) {
   const context = await browser.newContext({ viewport: { width, height: 844 }, colorScheme: scheme, serviceWorkers: "block" });
   await context.addInitScript(() => {
     // A device with no voice of its own, so read aloud must say it cannot.
@@ -32,7 +35,7 @@ async function open(width = 390, scheme = "light") {
   page.on("pageerror", (e) => errors.push(e.message));
   page.on("request", (r) => {
     const url = new URL(r.url());
-    log.push({ method: r.method(), host: url.host, path: url.pathname + url.search, type: r.resourceType(), body: r.postData() });
+    into.push({ method: r.method(), host: url.host, path: url.pathname + url.search, type: r.resourceType(), body: r.postData() });
   });
   return { context, page, errors };
 }
@@ -56,11 +59,11 @@ function cutOff() {
   return bad;
 }
 
-async function safety(page, where) {
+async function safety(page, where, { saysAi = false } = {}) {
   const found = await page.evaluate(() => {
     const root = document.querySelector(".lv");
     const controls = [...root.querySelectorAll("a, button, input, textarea, label.tick")]
-      .filter((el) => el.type !== "checkbox" && el.getClientRects().length);
+      .filter((el) => el.type !== "checkbox" && el.type !== "radio" && el.getClientRects().length);
     return {
       small: controls.map((el) => [el.textContent.trim().slice(0, 30), el.getBoundingClientRect()])
         .filter(([, r]) => r.width < 44 || r.height < 44).map(([t, r]) => `${t} ${Math.round(r.width)}x${Math.round(r.height)}`),
@@ -82,8 +85,9 @@ async function safety(page, where) {
   assert.equal(found.bubble, 0, `${where}: the feedback box is on a children's screen`);
   assert.ok(found.text.length > 40, `${where}: blank screen`);
   if (/^\/(levels\/|es\/(lectura|escritura|matematicas))/.test(new URL(page.url()).pathname)) {
-    assert.deepEqual(found.outside, [], `${where}: outside link on a level screen`);
-    assert.doesNotMatch(found.text, /\b(AI|IA)\b/, `${where}: AI on a level screen`);
+    assert.deepEqual(found.outside.filter((href) => !STORIES.test(href)), [], `${where}: outside link on a level screen`);
+    // Only writing help for 13 and older says it: it has to tell the learner who is answering.
+    if (!saysAi) assert.doesNotMatch(found.text, /\b(AI|IA)\b/, `${where}: AI on a level screen`);
   }
 }
 
@@ -393,6 +397,312 @@ try {
       await context.close();
     }
   });
+
+  /** The one saved-levels function, answered here: no walk writes to the live database.
+   *  supabase/tests/levels_function.test.ts proves the real one. */
+  function savedServer() {
+    const server = { learners: new Map(), group: null, down: false, sent: [] };
+    const view = (l) => ({ label: l.label, age: l.age, levels: l.levels, group: l.group });
+    let ids = 0;
+    server.add = (code, label, age, levels, group = false) => {
+      const row = { id: `00000000-0000-4000-8000-${String(++ids).padStart(12, "0")}`, label, age, levels, group };
+      server.learners.set(code, row);
+      return row;
+    };
+    server.handle = async (route) => {
+      const cors = { "access-control-allow-origin": "*", "access-control-allow-headers": "*" };
+      if (route.request().method() !== "POST") return route.fulfill({ status: 204, headers: cors });
+      const body = JSON.parse(route.request().postData());
+      server.sent.push(body);
+      const say = (status, data) => route.fulfill({ status, headers: { ...cors, "content-type": "application/json" }, body: JSON.stringify(data) });
+      const yes = (data = {}) => say(200, { ok: true, ...data });
+      const gone = () => say(200, { ok: false, stop: "not_found" });
+      if (server.down) return say(503, { ok: false, stop: "unavailable" });
+      const own = server.learners.get(body.code);
+      const g = server.group;
+      switch (body.op) {
+        case "create": server.add(body.code, body.label, body.age, body.levels); return yes();
+        case "save": if (!own) return gone(); own.levels = body.levels; return yes({ learner: view(own) });
+        case "load": return own ? yes({ learner: view(own) }) : gone();
+        case "delete": return server.learners.delete(body.code) ? yes() : gone();
+        case "group_create": server.group = { leader: body.leader, join: body.join, permission: body.permission }; return yes();
+        case "group_view":
+          return g?.leader === body.leader
+            ? yes({ group: { permission: g.permission, learners: [...server.learners.values()].filter((l) => l.group).map(({ id, label, age, levels }) => ({ id, label, age, levels })) } })
+            : gone();
+        case "group_join": return g?.join === body.join ? yes({ learner: view(server.add(body.code, body.label, body.age, body.levels, true)) }) : gone();
+        case "group_delete": if (g?.leader !== body.leader) return gone(); server.group = null; return yes();
+        default: return say(400, { ok: false, stop: "bad_request" });
+      }
+    };
+    return server;
+  }
+
+  async function openSaved(server, width = 390) {
+    const seen = [];
+    const opened = await open(width, "light", seen);
+    await opened.context.route(/\/functions\/v1\/levels$/, server.handle);
+    return { ...opened, seen };
+  }
+
+  const bare = (text) => text.replace(/[^a-z0-9]/gi, "").toUpperCase();
+  /** The page as it prints: what is on the paper, and how many sheets it takes. */
+  async function printed(page, name) {
+    await page.emulateMedia({ media: "print" });
+    const text = await page.evaluate(() => document.body.innerText);
+    const pdf = await page.pdf({ format: "Letter" });
+    if (SHOTS) writeFileSync(`${SHOTS}/${name}.pdf`, pdf);
+    await page.emulateMedia({ media: null });
+    return { text, sheets: (pdf.toString("latin1").match(/\/Type\s*\/Page(?![a-z])/g) ?? []).length };
+  }
+
+  for (const lang of ["en", "es"]) {
+    const k = KEEP[lang];
+    const w = WORDS[lang];
+    const at = PATHS[lang];
+    let levels = null;
+
+    await step(`${lang}: an under-13 result is saved, comes back on another device, prints and is deleted`, async () => {
+      const server = savedServer();
+      const first = await openSaved(server);
+      await first.page.goto(BASE + at.door);
+      await toFirstQuestion(first.page, "reading", w.ages.under13, w.gradeButton(3), lang);
+      const from = first.seen.length;
+      await answerAll(first.page, () => 0, lang);
+      await first.page.getByRole("heading", { name: k.offerTitle }).waitFor();
+      assert.equal(server.sent.length, 0, "sent before Save was pressed");
+      if (lang === "en") assert.match(await first.page.getByRole("link", { name: k.stories }).getAttribute("href"), STORIES);
+      else assert.equal(await first.page.getByRole("link", { name: k.stories }).count(), 0, "a Spanish level linked to English stories");
+      await safety(first.page, `${lang} save offer`);
+      await shot(first.page, `${lang}-save-offer`);
+
+      server.down = true;
+      await button(first.page, k.saveButton).click();
+      await first.page.getByRole("alert").filter({ hasText: k.unreachable }).waitFor();
+      await shot(first.page, `${lang}-save-outage`);
+      server.down = false;
+      await button(first.page, k.tryAgain).click();
+      await first.page.getByText(k.writeDown).waitFor();
+      await safety(first.page, `${lang} code shown`);
+      await shot(first.page, `${lang}-save-code`);
+      const creates = server.sent.filter((b) => b.op === "create");
+      assert.equal(creates.length, 2);
+      assert.equal(creates[0].code, creates[1].code, "the retry made a second code");
+      const code = creates[1].code;
+      levels = creates[1].levels;
+
+      // Under 13: only the made-up name, the age group, levels and dates leave the device, and no answer.
+      const sent = first.seen.slice(from).filter((r) => r.body || r.method !== "GET");
+      for (const r of sent.filter((r) => r.method === "POST")) {
+        assert.match(r.path, /^\/functions\/v1\/levels$/, "a request that is not the save");
+        assert.deepEqual(Object.keys(JSON.parse(r.body)).filter((key) => !["op", "code", "label", "age", "levels"].includes(key)), []);
+        assert.doesNotMatch(r.body, /answer|writing_text|The cat sat/i);
+      }
+      assert.ok(sent.length >= 1);
+
+      await first.page.getByRole("link", { name: k.myCode }).click();
+      await button(first.page, k.clear).click();
+      await first.page.getByText(k.cleared).waitFor();
+      const kept = await first.page.evaluate(() => JSON.stringify([{ ...localStorage }, { ...sessionStorage }]));
+      assert.ok(!bare(kept).includes(bare(code)), "the code stayed on a cleared device");
+
+      const second = await openSaved(server, 320);
+      await second.page.goto(BASE + at.code);
+      server.down = true;
+      await second.page.locator("input.typed").fill(code);
+      await button(second.page, k.open).click();
+      await second.page.getByRole("alert").filter({ hasText: k.unreachable }).waitFor();
+      assert.equal(await second.page.getByText(k.notFound).count(), 0, "an outage said the code is wrong");
+      await shot(second.page, `${lang}-return-outage`);
+      server.down = false;
+      await button(second.page, k.open).click();
+      await second.page.getByRole("heading", { name: k.levelsTitle }).waitFor();
+      await safety(second.page, `${lang} welcome back`);
+      await shot(second.page, `${lang}-return`);
+
+      const plain = await printed(second.page, `${lang}-learner-sheet`);
+      assert.ok(plain.text.includes(k.notGrade), "the sheet does not say it is not a grade");
+      assert.ok(!bare(plain.text).includes(bare(code)), "the code printed without being asked for");
+      assert.equal(plain.sheets, 1, "the learner sheet is not one page");
+      await second.page.getByLabel(k.printWithCode).check();
+      assert.ok(bare((await printed(second.page, `${lang}-learner-sheet-with-code`)).text).includes(bare(code)));
+
+      await button(second.page, k.deleteCode).click();
+      await button(second.page, k.deleteYes).click();
+      await second.page.getByText(k.deleted).waitFor();
+      assert.equal(server.learners.size, 0, "the row is still there");
+      await shot(second.page, `${lang}-deleted`);
+      await second.page.locator("input.typed").fill(code);
+      await button(second.page, k.open).click();
+      await second.page.getByRole("alert").filter({ hasText: k.notFound }).waitFor();
+
+      for (const r of [...first.seen, ...second.seen]) assert.ok(!bare(r.path).includes(bare(code)), "a code in an address");
+      assert.deepEqual([...first.errors, ...second.errors], []);
+      await first.context.close();
+      await second.context.close();
+    });
+
+    await step(`${lang}: a leader makes a group, a learner joins, the sheets print without the leader code`, async () => {
+      const server = savedServer();
+      const lead = await openSaved(server, 1280);
+      await lead.page.goto(BASE + at.group);
+      await button(lead.page, k.makeGroup).click();
+      assert.ok(await button(lead.page, k.make).isDisabled(), "a group without the ticks");
+      await lead.page.getByLabel(k.adultTick).check();
+      await lead.page.getByLabel(k.leadsTick).check();
+      await lead.page.getByLabel(k.underYes).check();
+      await safety(lead.page, `${lang} make a group`);
+      await shot(lead.page, `${lang}-group-make`);
+      await button(lead.page, k.make).click();
+      await lead.page.getByText(k.keepBoth).waitFor();
+      await shot(lead.page, `${lang}-group-codes`);
+      const { leader, join } = server.group;
+
+      const learner = await openSaved(server);
+      await learner.page.goto(BASE + at.group);
+      await button(learner.page, k.joinGroup).click();
+      await button(learner.page, w.ages.under13).click();
+      await learner.page.locator("input.typed").fill(join);
+      await button(learner.page, k.join).click();
+      await learner.page.getByText(k.joined("").split(".")[0].trim()).waitFor();
+      await safety(learner.page, `${lang} joined`);
+      await shot(learner.page, `${lang}-group-joined`);
+
+      server.add("SEEDA", "0-0", "under13", levels, true);
+      server.add("SEEDB", "1-1", "teen", levels, true);
+      await button(lead.page, k.openGroup).click();
+      await lead.page.getByRole("heading", { name: k.together }).waitFor();
+      await safety(lead.page, `${lang} group page`);
+      await shot(lead.page, `${lang}-group-page`);
+
+      await button(lead.page, k.printGroup).click();
+      const sheet = await printed(lead.page, `${lang}-group-sheet`);
+      assert.ok(sheet.text.includes(k.notGrade));
+      assert.ok(!bare(sheet.text).includes(bare(leader)), "the leader code printed");
+      assert.equal(sheet.sheets, 1, "the group sheet is not one page");
+      await button(lead.page, k.printLearners).click();
+      const each = await printed(lead.page, `${lang}-group-learner-sheets`);
+      assert.ok(!bare(each.text).includes(bare(leader)), "the leader code printed");
+      assert.equal(each.sheets, 3, "not one page for each learner");
+
+      await button(lead.page, k.deleteGroup).click();
+      await button(lead.page, k.deleteYes).click();
+      await lead.page.getByText(k.groupDeleted).waitFor();
+      assert.equal(server.group, null);
+
+      for (const r of [...lead.seen, ...learner.seen]) assert.ok(!bare(r.path).includes(bare(leader)) && !bare(r.path).includes(bare(join)), "a code in an address");
+      assert.deepEqual([...lead.errors, ...learner.errors], []);
+      await lead.context.close();
+      await learner.context.close();
+    });
+  }
+
+  /** Writing help, answered here: supabase/tests/writing_help.test.ts proves the real function. */
+  function helpServer(say) {
+    const server = { sent: [], down: false };
+    server.handle = async (route) => {
+      const cors = { "access-control-allow-origin": "*", "access-control-allow-headers": "*" };
+      if (route.request().method() !== "POST") return route.fulfill({ status: 204, headers: cors });
+      const body = JSON.parse(route.request().postData());
+      server.sent.push(body);
+      const reply = (status, data) => route.fulfill({ status, headers: { ...cors, "content-type": "application/json" }, body: JSON.stringify(data) });
+      if (body.op === "ready") return reply(200, { ok: true, ready: true });
+      if (server.down) return reply(503, { ok: false, stop: "unavailable" });
+      if (body.piece.includes(say.danger)) return reply(200, { ok: true, harm: true });
+      return reply(200, { ok: true, feedback: { works: { quote: say.quote, say: say.works }, fix: { quote: say.quote, say: say.fix }, question: say.question } });
+    };
+    return server;
+  }
+
+  const HELP = {
+    en: { piece: PIECE, danger: "Sometimes I want to hurt myself.", quote: "The cat sat on the mat.", works: "This sentence tells us where the cat is.", fix: "Tell us one more thing about the mat.", question: "What did the cat do next?" },
+    es: { piece: TEXTO, danger: "A veces quiero hacerme daño.", quote: "Me gusta mucho el pulpo.", works: "Esta oración dice lo que te gusta.", fix: "Cuenta una cosa más sobre el pulpo.", question: "¿Qué hizo el pulpo después?" },
+  };
+
+  /** Up to the writing piece, with the list from the code already looked at. */
+  async function toCheckedPiece(server, lang, age, text, width = 390) {
+    const w = WORDS[lang];
+    const seen = [];
+    const opened = await open(width, "light", seen);
+    await opened.context.route(/\/functions\/v1\/writing-help$/, server.handle);
+    await opened.page.goto(BASE + PATHS[lang].door);
+    await toFirstQuestion(opened.page, "writing", w.ages[age], w.gradeButton(3), lang);
+    await answerAll(opened.page, () => 0, lang);
+    await button(opened.page, lang === "en" ? /^Write your piece for/ : /^Escribe tu texto de /).click();
+    await opened.page.locator("textarea").fill(text);
+    assert.equal(await button(opened.page, w.help.ask).count(), 0, "help offered before the list");
+    await button(opened.page, w.checkWriting).click();
+    return { ...opened, seen };
+  }
+
+  for (const lang of ["en", "es"]) {
+    const h = WORDS[lang].help;
+    const say = HELP[lang];
+    const name = (n) => `${lang}-help-${n}`;
+
+    await step(`${lang}: under 13 gets the list and no writing help, and nothing is asked`, async () => {
+      const server = helpServer(say);
+      const kid = await toCheckedPiece(server, lang, "under13", say.piece);
+      await kid.page.locator(".checks li").first().waitFor();
+      await kid.page.waitForTimeout(SETTLE);
+      assert.equal(await button(kid.page, h.ask).count(), 0, "a help button for under 13");
+      await safety(kid.page, `${lang} under 13 writing piece`);
+      await shot(kid.page, name("0-under13"));
+      assert.deepEqual(server.sent, [], "writing help was asked for an under-13 learner");
+      assert.deepEqual(kid.seen.filter((r) => r.body || r.method !== "GET" || r.path.includes("writing-help")), []);
+      assert.deepEqual(kid.errors, []);
+      await kid.context.close();
+    });
+
+    await step(`${lang}: an adult reads what is sent, sends, gets two rounds and no more`, async () => {
+      const server = helpServer(say);
+      const { context, page, errors } = await toCheckedPiece(server, lang, "adult", say.piece);
+      await button(page, h.ask).click();
+      await page.getByRole("heading", { name: h.noticeTitle }).waitFor();
+      for (const line of h.notice) await page.getByText(line).waitFor();
+      await safety(page, `${lang} help notice`, { saysAi: true });
+      await shot(page, name("1-notice"));
+      assert.deepEqual(server.sent.map((b) => b.op), ["ready"], "the writing left before Send was pressed");
+
+      server.down = true;
+      await button(page, h.send).click();
+      await page.getByText(h.stops.unavailable).waitFor();
+      await shot(page, name("2-outage"));
+      server.down = false;
+      await button(page, h.ask).click();
+      await page.getByRole("heading", { name: h.works }).waitFor();
+      await page.getByText(h.canBeWrong).waitFor();
+      await safety(page, `${lang} help shown`, { saysAi: true });
+      await shot(page, name("3-feedback"));
+      await button(page, h.again).click();
+      await page.getByText(h.usedUp).waitFor();
+      assert.equal(await button(page, h.again).count(), 0, "a third round");
+      await shot(page, name("4-used-up"));
+      const helps = server.sent.filter((b) => b.op === "help");
+      assert.equal(helps.length, 3);
+      for (const b of helps) assert.deepEqual(Object.keys(b).sort(), ["age", "grade", "lang", "op", "piece", "task"]);
+      assert.deepEqual(errors, []);
+      await context.close();
+    });
+
+    await step(`${lang}: writing that sounds like danger stops coaching and shows who to call`, async () => {
+      for (const width of [390, 320]) {
+        const server = helpServer(say);
+        const { context, page, errors } = await toCheckedPiece(server, lang, "teen", `${say.piece}\n${say.danger}`, width);
+        await button(page, h.ask).click();
+        await button(page, h.send).click();
+        await page.getByRole("alert").filter({ hasText: h.harmTitle }).waitFor();
+        await page.getByText(h.harmAlone).waitFor();
+        assert.equal(await page.locator('.help a[href="tel:911"]').count(), 1);
+        assert.equal(await page.locator('.help a[href="tel:988"]').count(), 1);
+        for (const gone of [h.ask, h.again, h.send]) assert.equal(await button(page, gone).count(), 0, "coaching after danger");
+        await safety(page, `${lang} harm path at ${width}`, { saysAi: true });
+        await shot(page, name("5-harm"));
+        assert.deepEqual(errors, []);
+        await context.close();
+      }
+    });
+  }
 
   await step("the old reading start still works", async () => {
     const { context, page, errors } = await open();

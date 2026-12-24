@@ -266,14 +266,31 @@ test("a voice that breaks says so; our own stop does not", () => {
   assert.equal(failed, 2);
 });
 
-test("the level screens have no way to store or send anything", () => {
+test("one door out of the level screens: saved levels go through api.ts, and nothing else stores or sends", () => {
   const src = new URL("../src/levels/", import.meta.url);
   const files = readdirSync(src, { recursive: true }).filter((f) => /\.(mjs|tsx|ts)$/.test(f) && !f.endsWith(".d.mts"));
   assert.ok(files.length >= 10, `only ${files.length} files read`);
+  const callers = [];
   for (const file of files) {
     const code = readFileSync(new URL(file, src), "utf8");
-    assert.doesNotMatch(code, /\bfetch\s*\(|XMLHttpRequest|sendBeacon|WebSocket|localStorage|sessionStorage|indexedDB|document\.cookie|supabase|functions\.invoke/i, file);
+    if (/from "\.\/api"/.test(code)) callers.push(file);
+    assert.doesNotMatch(code, /\bfetch\s*\(|XMLHttpRequest|sendBeacon|WebSocket|sessionStorage|indexedDB|document\.cookie/i, file);
+    // The device's store is only ever handed to the two helpers that keep a code when the learner asks.
+    assert.doesNotMatch(code.replace(/(readDevice|writeDevice)\(window\.localStorage\b/g, "$1("), /localStorage/, file);
+    if (file !== "api.ts") assert.doesNotMatch(code, /@\/integrations|supabase\.|supabase-js|createClient|functions\.invoke/i, file);
+    else {
+      assert.deepEqual(code.match(/invoke\([^,)]*/g), ["invoke(fn"], file);
+      // The door opens on two functions and no others.
+      assert.match(code, /\bfn: "levels" \| "writing-help" = "levels"/, file);
+    }
   }
+  // The screens with answers on them cannot reach the server. The one screen with writing on it that
+  // can is the writing help, asked for by name and only from a writing piece.
+  assert.deepEqual(callers.sort(), ["CodePage.tsx", "GroupPage.tsx", "LevelsContext.tsx", "WritingHelp.tsx", "parts.tsx"]);
+  assert.deepEqual(files.filter((f) => /from "\.\/WritingHelp"/.test(readFileSync(new URL(f, src), "utf8"))), ["Piece.tsx"]);
+  const help = readFileSync(new URL("WritingHelp.tsx", src), "utf8");
+  assert.deepEqual([...help.matchAll(/\bcall\("(\w+)", [^\n]*?, "([\w-]+)"/g)].map((m) => `${m[1]} ${m[2]}`), ["ready writing-help", "help writing-help"]);
+  assert.match(help, /canHelp\(age\)/);
 });
 
 test("a letter's sign-off is not the last sentence, and a missing end mark above it is still found", () => {

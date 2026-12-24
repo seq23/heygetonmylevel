@@ -128,5 +128,43 @@
 .lv textarea { width: 100%; min-height: 170px; border-radius: 14px; border: 2px solid var(--line); background: var(--card); color: inherit; padding: 12px; font: 400 17px/1.5 LvInter, system-ui, sans-serif; }
 .lv .checks { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
 .lv .checks .todo { font-weight: 600; }
+.lv .help { display: flex; flex-direction: column; gap: 8px; }
+.lv .help:empty { display: none; }
+.lv .help h3 { margin: 6px 0 0; font-size: 17px; }
+.lv .help p, .lv .help ul { margin: 0; }
+.lv .help blockquote { margin: 0; padding: 6px 12px; border-left: 4px solid var(--line); white-space: pre-wrap; overflow-wrap: anywhere; }
+.lv .help .notice { display: flex; flex-direction: column; gap: 8px; border: 2px solid var(--line); border-radius: 14px; padding: 12px; }
+.lv .help .notice .link { align-self: center; }
+.lv .help.harm { border: 2px solid var(--ink); border-radius: 14px; padding: 14px; }
+.lv .help.harm a { min-height: 44px; display: inline-flex; align-items: center; color: var(--link); font-weight: 700; }
 .lv .tick { display: flex; gap: 12px; align-items: center; min-height: 48px; cursor: pointer; }
 .lv .tick input { width: 24px; height: 24px; flex: none; }
+
+/* ---------- saved levels and groups ---------- */
+.lv .typed { width: 100%; min-height: 50px; border-radius: 14px; border: 2px solid var(--line); background: var(--card); color: inherit; padding: 10px 12px; font: 600 18px/1.4 ui-monospace, monospace; letter-spacing: .06em; text-transform: uppercase; }
+.lv .codebox { display: flex; flex-direction: column; gap: 8px; }
+.lv .code { font: 700 22px/1.5 ui-monospace, monospace; letter-spacing: .06em; overflow-wrap: anywhere; }
+.lv fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.lv legend { padding: 0; margin-bottom: 8px; }
+.lv summary { min-height: 44px; display: flex; align-items: center; color: var(--link); font-weight: 600; cursor: pointer; }
+.lv summary:focus-visible { outline: 3px solid hsl(200 90% 55%); outline-offset: 2px; }
+.lv .screen { display: flex; flex-direction: column; gap: 14px; }
+.lv .row { display: flex; flex-wrap: wrap; column-gap: 18px; }
+.lv .levels-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; overflow-wrap: anywhere; }
+.lv .levels-list small { color: var(--soft); }
+.lv .print-only { display: none; }
+
+/* One page a sheet, readable on a black-and-white printer. */
+@media print {
+  .lv, .lv.door-app { --bg: #fff; --ink: #000; --soft: #000; --card: #fff; --line: #000; background: #fff; color: #000; min-height: 0; }
+  .lv .top, .lv .no-print, .lv .sheet > h1 { display: none !important; }
+  .lv .sheet { max-width: none; margin: 0; padding: 0; display: block; }
+  .lv .print-only { display: block; }
+  .lv .sheet-page { break-after: page; break-inside: avoid; padding: 0; font-size: 13pt; line-height: 1.45; }
+  .lv .sheet-page:last-child { break-after: auto; }
+  .lv .sheet-page > * { margin: 0 0 10pt; }
+  .lv .sheet-page table { width: 100%; border-collapse: collapse; }
+  .lv .sheet-page th, .lv .sheet-page td { border: 1px solid #000; padding: 4pt 6pt; text-align: left; vertical-align: top; }
+  .lv .sheet-page tr { break-inside: avoid; }
+  .lv .sheet-page small { display: block; font-size: 9pt; }
+}

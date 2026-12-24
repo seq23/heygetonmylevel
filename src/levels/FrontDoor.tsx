@@ -4,6 +4,9 @@ import { Link } from "react-router-dom";
 import SEO from "@/components/SEO";
 import { useLanguage } from "@/contexts/LanguageContext";
 import site from "../../config/site.json";
+import { KEEP } from "./keepWords.mjs";
+import { useLevels } from "./LevelsContext";
+import { storiesLink } from "./saved.mjs";
 import { FRONT, PATHS, WORDS } from "./words.mjs";
 import logo from "./assets/logo.png";
 import dinosaur from "./assets/dinosaur.jpg";
@@ -44,6 +47,8 @@ const FrontDoor = ({ lang = "en" }: { lang?: "en" | "es" }) => {
   const t = FRONT[lang];
   const paths = PATHS[lang];
   const other = lang === "en" ? "es" : "en";
+  // Once an English reading level is known the Stories button carries it after the #.
+  const stories = storiesLink(useLevels("en").records.reading.level) ?? STORIES_URL;
   // The older pages (reading app, curriculum, install) take their language from the app, not the address.
   const older = lang === "es" ? () => setLanguage("es") : undefined;
   return (
@@ -96,7 +101,7 @@ const FrontDoor = ({ lang = "en" }: { lang?: "en" | "es" }) => {
                 <span className="name">Time-2-Read</span>
                 <h2 className="need f">{t.storyNeed}</h2>
                 <p className="say">{t.storySay}</p>
-                <a className="go f" href={STORIES_URL}>
+                <a className="go f" href={stories}>
                   {t.stories}
                   <Arrow />
                 </a>
@@ -126,6 +131,8 @@ const FrontDoor = ({ lang = "en" }: { lang?: "en" | "es" }) => {
           <Link to="/curriculum" onClick={older}>{t.foot.curriculum}</Link>
           <Link to="/about">{t.foot.about}</Link>
           <Link to="/install" onClick={older}>{t.foot.install}</Link>
+          <Link to={paths.code}>{KEEP[lang].codeLink}</Link>
+          <Link to={paths.group}>{KEEP[lang].groupLink}</Link>
           <Link to={paths.privacy}>{t.foot.privacy}</Link>
           <Link to="/terms">{t.foot.terms}</Link>
         </footer>
