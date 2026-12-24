@@ -1,7 +1,10 @@
-// The one short piece a writing level needs. The words stay in memory: nothing saves or sends them,
-// and browser spelling help is off because some of it runs on another company's computers.
+// The one short piece a writing level needs. The words stay in memory: nothing saves them,
+// and browser spelling help is off because some of it runs on another company's computers. The one
+// exception is writing help (WritingHelp.tsx): 13 and older, and only when they press Send.
 import { useState } from "react";
 import { runCheck } from "../../content/levels/writing-checks.mjs";
+import type { Age } from "./engine.mjs";
+import WritingHelp, { useHelpReady } from "./WritingHelp";
 import { WORDS } from "./words.mjs";
 
 /** The piece is not finished while it is shorter than asked. The other checks are things to look at. */
@@ -22,9 +25,14 @@ interface Props {
   onDraft: (text: string) => void;
   onDone: () => void;
   lang?: "en" | "es";
+  age: Age;
+  grade: number;
 }
 
-const Piece = ({ prompt, checks, draft, onDraft, onDone, lang = "en" }: Props) => {
+const Piece = ({ prompt, checks, draft, onDraft, onDone, lang = "en", age, grade }: Props) => {
+  const helpReady = useHelpReady(age);
+  // The code checks come first: help is offered only after they have been looked at once.
+  const [checked, setChecked] = useState(false);
   const w = WORDS[lang];
   const [looked, setLooked] = useState(false);
   const [ticked, setTicked] = useState(false);
@@ -38,7 +46,7 @@ const Piece = ({ prompt, checks, draft, onDraft, onDone, lang = "en" }: Props) =
     <div className="card">
       <h2 tabIndex={-1}>{w.writeShort}</h2>
       <label className="ques" htmlFor="piece">{prompt}</label>
-      <p className="note">{w.noName}</p>
+      <p className="note">{helpReady ? w.noNameHelp : w.noName}</p>
       <textarea
         id="piece"
         lang={lang}
@@ -54,7 +62,7 @@ const Piece = ({ prompt, checks, draft, onDraft, onDone, lang = "en" }: Props) =
           setTicked(false);
         }}
       />
-      <button type="button" className="btn plain" onClick={() => setLooked(true)} disabled={!draft.trim()}>{w.checkWriting}</button>
+      <button type="button" className="btn plain" onClick={() => { setLooked(true); setChecked(true); }} disabled={!draft.trim()}>{w.checkWriting}</button>
       {looked && (
         <>
           <ul className="checks" aria-live="polite">
@@ -70,6 +78,7 @@ const Piece = ({ prompt, checks, draft, onDraft, onDone, lang = "en" }: Props) =
           <button type="button" className="btn" disabled={!ticked || !longEnough} onClick={onDone}>{w.done}</button>
         </>
       )}
+      {helpReady && checked && <WritingHelp key={`${grade}|${prompt}`} lang={lang} age={age} grade={grade} task={prompt} piece={draft} />}
     </div>
   );
 };

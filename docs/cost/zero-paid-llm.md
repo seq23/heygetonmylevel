@@ -5,12 +5,13 @@ Owner policy, verbatim: **"nothing should be paid … cut the probes and make th
 **Nothing paid runs in this repository's automation.** Every script and workflow here is
 deterministic or goes through the free router. There is no paid fallback anywhere in it.
 
-## The two lanes, and which rule governs which
+## The lanes, and which rule governs which
 
 | Lane | What it is | Rule |
 |---|---|---|
 | **Automation** — `scripts/`, `.github/workflows/` | The Search Console collectors, the prerender and SEO checks, the IndexNow submitter, the entity backlink watch, the post-deploy live check, the weekly outcome report | `config/llm_routing.json`: `max_cost_usd: 0`, `paid_fallback: false`, every model id `:free`. The only door is `scripts/llm/free_router.mjs`. |
 | **Product inference** — `supabase/functions/generate-reading` | The app generating a passage, questions, an assessment or tutor reply for a reader who asked for one | `config/product_inference.json`. Funded by the Lovable project's own credit, gated by `guardPaid()`. Out of scope for `max_cost_usd`, never an automation fallback. |
+| **Writing help** — `supabase/functions/writing-help` | AI feedback on a piece of writing, for learners 13 and over who press Send | `config/product_inference.json`. Cloudflare Workers AI, hard daily cap under $5 a month, never an automation fallback. |
 
 As of 3 November 2026 the automation lane calls **no model at all**
 (`automation_lane.state: no_model_calls_today`). The router exists so that the first script that

@@ -47,7 +47,7 @@ const FrontDoor = ({ lang = "en" }: { lang?: "en" | "es" }) => {
   const t = FRONT[lang];
   const paths = PATHS[lang];
   const other = lang === "en" ? "es" : "en";
-  // Once an English reading level is known the Stories button opens stories at that level.
+  // Once an English reading level is known the Stories button carries it after the #.
   const stories = storiesLink(useLevels("en").records.reading.level) ?? STORIES_URL;
   // The older pages (reading app, curriculum, install) take their language from the app, not the address.
   const older = lang === "es" ? () => setLanguage("es") : undefined;

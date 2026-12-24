@@ -92,13 +92,25 @@ export const stop = (state) => (state.result ? state : { ...state, result: { kin
 
 export const blank = () => ({ level: null, picked: null, passed: [], pieces: [], used: [], shown: [], run: null });
 
+/** The learner's own calendar day, so "two different days" means their days. */
+export const today = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+
 /** Takes a finished check or Level Check into the record. The level only ever goes up. */
-export function record(subject, rec, run) {
+export function record(subject, rec, run, day = today()) {
   if (!run.result) return { ...rec, run };
   const r = run.result;
   let next = { ...rec, run, used: [...new Set([...rec.used, ...run.used])] };
   if (r.kind === "level") next.level = Math.max(rec.level ?? 0, r.level);
   if (r.kind === "move" && r.passed) next = levelUp(subject, { ...next, passed: [...next.passed, r.grade] }, r.grade);
+  // A passed Level Check, or a level that rose, ends the refresh mark.
+  const better = (r.kind === "move" && r.passed) || (next.level ?? 0) > (rec.level ?? 0);
+  if (rec.refresh && better) next.refresh = false;
+  if (rec.missed?.days.length && better) next.missed = { grade: rec.missed.grade, days: [] };
+  // A Level Check went badly: under half right. The days are kept, never the answers.
+  if (r.kind === "move" && r.right * 2 < r.of) {
+    const days = rec.missed?.grade === r.grade ? rec.missed.days : [];
+    if (!days.includes(day)) next.missed = { grade: r.grade, days: [...days, day].slice(-2) };
+  }
   return next;
 }
 
@@ -111,7 +123,33 @@ export function levelUp(subject, rec, grade) {
 export const finishPiece = (rec, grade) => levelUp("writing", { ...rec, pieces: [...new Set([...rec.pieces, grade])] }, grade);
 
 /** The grade to practise at. */
-export const practiceGrade = (rec) => (rec.level != null ? Math.max(1, rec.level) : rec.picked);
+export const practiceGrade = (rec) => (rec.level != null ? Math.max(1, rec.level - (rec.refresh ? 1 : 0)) : rec.picked);
+
+/** A finished practice round: under half right marks "time for a refresh", 8 of 10 clears it.
+ * The level never moves here, and a round under four questions says too little either way. */
+export function practised(rec, right, of) {
+  // Level 1 has nothing easier to practise, so it is never marked.
+  if (!(rec.level >= 2) || of < 4) return rec;
+  if (right * 2 < of) return { ...rec, refresh: true };
+  if (rec.refresh && right * 5 >= of * 4) return { ...rec, refresh: false };
+  return rec;
+}
+
+/** True after two Level Checks for the next grade went badly on two different days, while there is
+ * still a grade easier to work at. */
+export function offersEasier(rec) {
+  const m = rec.missed;
+  if (!m || m.days.length < 2 || m.grade !== nextGrade(rec)) return false;
+  return rec.level != null ? rec.level >= 2 && !rec.refresh : rec.picked > 1;
+}
+
+/** The learner's or teacher's answer to that offer. A checked level never moves: practice goes one
+ * grade easier. With no checked level, the grade they picked moves down one. */
+export function decideEasier(rec, yes) {
+  const answered = { ...rec, run: null, missed: { grade: rec.missed.grade, days: [] } };
+  if (!yes) return answered;
+  return rec.level != null ? { ...answered, refresh: true } : { ...answered, picked: rec.picked - 1 };
+}
 
 /** The grade the next Level Check is for, or null at the top. */
 export function nextGrade(rec) {
