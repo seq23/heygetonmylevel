@@ -99,6 +99,8 @@ export function record(subject, rec, run) {
   let next = { ...rec, run, used: [...new Set([...rec.used, ...run.used])] };
   if (r.kind === "level") next.level = Math.max(rec.level ?? 0, r.level);
   if (r.kind === "move" && r.passed) next = levelUp(subject, { ...next, passed: [...next.passed, r.grade] }, r.grade);
+  // A passed Level Check, or a level that rose, ends the refresh mark.
+  if (rec.refresh && ((r.kind === "move" && r.passed) || (next.level ?? 0) > (rec.level ?? 0))) next.refresh = false;
   return next;
 }
 
@@ -111,7 +113,17 @@ export function levelUp(subject, rec, grade) {
 export const finishPiece = (rec, grade) => levelUp("writing", { ...rec, pieces: [...new Set([...rec.pieces, grade])] }, grade);
 
 /** The grade to practise at. */
-export const practiceGrade = (rec) => (rec.level != null ? Math.max(1, rec.level) : rec.picked);
+export const practiceGrade = (rec) => (rec.level != null ? Math.max(1, rec.level - (rec.refresh ? 1 : 0)) : rec.picked);
+
+/** A finished practice round: under half right marks "time for a refresh", 8 of 10 clears it.
+ * The level never moves here, and a round under four questions says too little either way. */
+export function practised(rec, right, of) {
+  // Level 1 has nothing easier to practise, so it is never marked.
+  if (!(rec.level >= 2) || of < 4) return rec;
+  if (right * 2 < of) return { ...rec, refresh: true };
+  if (rec.refresh && right * 5 >= of * 4) return { ...rec, refresh: false };
+  return rec;
+}
 
 /** The grade the next Level Check is for, or null at the top. */
 export function nextGrade(rec) {

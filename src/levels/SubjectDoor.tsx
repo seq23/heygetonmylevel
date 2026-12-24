@@ -11,7 +11,7 @@ import { useLevels } from "./LevelsContext";
 import { esFiles, loadSubject } from "./load.mjs";
 import { mathSource, readingSource, writingSource } from "./questions.mjs";
 import {
-  TOP, answer, finishPiece, nextGrade, practiceGrade, record, startCheck, startMove, stop,
+  TOP, answer, finishPiece, nextGrade, practiceGrade, practised, record, startCheck, startMove, stop,
   type Age, type Item, type Rec, type Run, type Subject,
 } from "./engine.mjs";
 import { KEEP } from "./keepWords.mjs";
@@ -207,7 +207,10 @@ const SubjectDoor = ({ subject, lang = "en" }: { subject: Subject; lang?: Lang }
           <div className="stack" aria-live="polite">
             <p className="big">{chosen === item.answer ? w.isRight : w.notThisTime}</p>
             {item.why && <p className="why">{item.why}</p>}
-            <button type="button" className="btn" onClick={() => setPractice({ ...practice, i: i + 1, chosen: null })}>{w.next}</button>
+            <button type="button" className="btn" onClick={() => {
+              if (i + 1 === items.length) update(subject, (r) => practised(r, right, items.length));
+              setPractice({ ...practice, i: i + 1, chosen: null });
+            }}>{w.next}</button>
           </div>
         )}
         <button type="button" className="link" onClick={home}>{w.stopPractice}</button>
@@ -271,6 +274,7 @@ const SubjectDoor = ({ subject, lang = "en" }: { subject: Subject; lang?: Lang }
               <p className="note">{w.notChecked} {w.notAGrade}</p>
             </>
           )}
+          {rec.refresh && <p className="note">{w.refresh}</p>}
           {grade !== null && <button type="button" className="btn" onClick={startPractice}>{w.practiceGrade(grade)}</button>}
           {next !== null && (
             <>

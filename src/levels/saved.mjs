@@ -16,7 +16,11 @@ export function toSaved(all) {
     for (const skill of SUBJECTS) {
       const r = all[lang][skill];
       if (r.level === null && !r.passed.length && !r.pieces.length) continue;
-      (out[lang] ??= {})[skill] = { level: r.level, passed: union(r.passed, []), pieces: union(r.pieces, []) };
+      (out[lang] ??= {})[skill] = {
+        level: r.level, passed: union(r.passed, []), pieces: union(r.pieces, []),
+        // Sent only once this tab or the server has said one way or the other: silence keeps the server's.
+        ...(typeof r.refresh === "boolean" ? { refresh: r.refresh } : {}),
+      };
     }
   }
   return out;
@@ -27,7 +31,9 @@ export function mergeSaved(all, saved) {
   return Object.fromEntries(LANGS.map((lang) => [lang, Object.fromEntries(SUBJECTS.map((skill) => {
     const r = all[lang][skill];
     const s = saved?.[lang]?.[skill];
-    return [skill, s ? { ...r, level: higher(r.level, s.level), passed: union(r.passed, s.passed ?? []), pieces: union(r.pieces, s.pieces ?? []) } : r];
+    const refresh = r.refresh ?? s?.refresh;
+    return [skill, s ? { ...r, level: higher(r.level, s.level), passed: union(r.passed, s.passed ?? []), pieces: union(r.pieces, s.pieces ?? []),
+      ...(refresh === undefined ? {} : { refresh }) } : r];
   }))]));
 }
 
@@ -41,7 +47,8 @@ export function hasNews(now, synced) {
     const b = synced?.[lang]?.[skill] ?? { level: null, passed: [], pieces: [] };
     return higher(a.level, b.level) !== (b.level ?? null)
       || a.passed.some((g) => !(b.passed ?? []).includes(g))
-      || a.pieces.some((g) => !(b.pieces ?? []).includes(g));
+      || a.pieces.some((g) => !(b.pieces ?? []).includes(g))
+      || (a.refresh !== undefined && a.refresh !== (b.refresh ?? false));
   }));
 }
 
@@ -65,7 +72,7 @@ export function storiesLink(level) {
 export function shownLevel(levels, skill, lang) {
   for (const from of [lang, lang === "en" ? "es" : "en"]) {
     const s = levels?.[from]?.[skill];
-    if (s && s.level !== null && s.level !== undefined) return { level: s.level, at: s.at ?? null, from };
+    if (s && s.level !== null && s.level !== undefined) return { level: s.level, at: s.at ?? null, from, ...(s.refresh ? { refresh: true } : {}) };
   }
   return null;
 }

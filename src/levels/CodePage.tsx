@@ -60,7 +60,7 @@ const CodePage = ({ lang = "en" }: { lang?: Lang }) => {
   const levels = toSaved(all);
   const rows = SKILLS.map((skill) => ({ skill, shown: shownLevel(levels, skill, lang) }));
   const words = (s: NonNullable<ReturnType<typeof shownLevel>>) =>
-    `${s.level === 0 ? k.startFirst : w.gradeName(s.level)}${s.from === lang ? "" : ` (${k.otherLang})`}`;
+    `${s.level === 0 ? k.startFirst : w.gradeName(s.level)}${s.from === lang ? "" : ` (${k.otherLang})`}${s.refresh ? ` · ${k.refresh}` : ""}`;
   // Stories go by the reading level in the page's language: one language says nothing about the other.
   const readingLevel = all[lang].reading.level;
   const stories = storiesLink(readingLevel);

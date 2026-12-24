@@ -33,7 +33,7 @@ export function emptyRecords(): All;
 export function hasNews(now: SavedLevels, synced: SavedLevels): boolean;
 export function readReply(data: unknown, error: unknown): Reply;
 export function storiesLink(level: number | null): string | null;
-export function shownLevel(levels: SavedLevels, skill: Skill, lang: Lang): { level: number; at: string | null; from: Lang } | null;
+export function shownLevel(levels: SavedLevels, skill: Skill, lang: Lang): { level: number; at: string | null; from: Lang; refresh?: boolean } | null;
 export function workTogether(learners: Member[], lang: Lang): { skill: Skill; from: Lang; level: number; learners: Member[] }[];
 export function readDevice(storage: Storage): { code: string; label: string } | null;
 export function writeDevice(storage: Storage, value: { code: string; label: string } | null): void;

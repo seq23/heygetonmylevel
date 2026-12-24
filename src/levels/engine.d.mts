@@ -37,6 +37,8 @@ export interface Run {
 }
 
 export interface Rec {
+  /** "Time for a refresh": practice is one grade easier until it goes well. */
+  refresh?: boolean;
   level: number | null;
   picked: number | null;
   passed: number[];
@@ -67,4 +69,5 @@ export function record(subject: Subject, rec: Rec, run: Run): Rec;
 export function levelUp(subject: Subject, rec: Rec, grade: number): Rec;
 export function finishPiece(rec: Rec, grade: number): Rec;
 export function practiceGrade(rec: Rec): number | null;
+export function practised(rec: Rec, right: number, of: number): Rec;
 export function nextGrade(rec: Rec): number | null;
