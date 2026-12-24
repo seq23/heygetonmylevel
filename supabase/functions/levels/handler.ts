@@ -26,6 +26,7 @@ const FIELDS: Record<string, string[]> = {
   group_create: ["leader", "join", "adult", "leads", "permission"],
   group_view: ["leader"],
   group_permission: ["leader", "permission"],
+  group_new_join: ["leader", "join"],
   group_join: ["join", "code", "label", "age", "levels"],
   group_new_code: ["leader", "learner", "code"],
   group_remove: ["leader", "learner"],
@@ -148,6 +149,12 @@ export function makeHandler(deps: GuardDeps, limits = LIMITS) {
         if (body.permission !== true) throw bad();
         const hash = await hashOf(body.leader, "leader");
         await byCode(ip, "leader", hash, () => rpc("levels_group_permission", { p_leader_hash: hash }), no);
+        return {};
+      }
+      case "group_new_join": {
+        const hash = await hashOf(body.leader, "leader");
+        const args = { p_leader_hash: hash, p_join_hash: await hashOf(body.join, "join") };
+        await byCode(ip, "leader", hash, () => rpc("levels_group_new_join", args), no);
         return {};
       }
       case "group_join": {

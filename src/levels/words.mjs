@@ -3,8 +3,8 @@
 
 /** Where each Levels page lives. A page's twin in the other language is the same key. */
 export const PATHS = {
-  en: { door: "/", reading: "/levels/reading", writing: "/levels/writing", math: "/levels/math", privacy: "/privacy" },
-  es: { door: "/es", reading: "/es/lectura", writing: "/es/escritura", math: "/es/matematicas", privacy: "/es/privacidad" },
+  en: { door: "/", reading: "/levels/reading", writing: "/levels/writing", math: "/levels/math", code: "/levels/code", group: "/levels/group", privacy: "/privacy" },
+  es: { door: "/es", reading: "/es/lectura", writing: "/es/escritura", math: "/es/matematicas", code: "/es/codigo", group: "/es/grupo", privacy: "/es/privacidad" },
 };
 
 const TOP = 13; // the same top as engine.mjs: 13 is college
@@ -34,7 +34,7 @@ export const WORDS = {
     allDoors: "All doors",
     who: "Who is learning?",
     ages: { under13: "Under 13", teen: "13 to 17", adult: "18 or older" },
-    noSave: "We do not ask for a name or a birthday. We do not save your answers. If you close or reload this page, it starts over.",
+    noSave: "We do not ask for a name or a birthday, and we do not keep your answers. Your level is kept only if you choose to save it.",
     opening: "Opening the questions.",
     couldNotOpen: { reading: "We could not open the reading questions.", writing: "We could not open the writing questions.", math: "We could not open the math questions." },
     checkNet: "Check your internet. Then try again.",
@@ -122,7 +122,7 @@ export const WORDS = {
     allDoors: "Todas las puertas",
     who: "¿Quién está aprendiendo?",
     ages: { under13: "Menos de 13 años", teen: "De 13 a 17 años", adult: "18 años o más" },
-    noSave: "No pedimos tu nombre ni tu fecha de nacimiento. No guardamos tus respuestas. Si cierras o recargas esta página, todo empieza de nuevo.",
+    noSave: "No pedimos tu nombre ni tu fecha de nacimiento, y no guardamos tus respuestas. Tu nivel se guarda solo si eliges guardarlo.",
     opening: "Abriendo las preguntas.",
     couldNotOpen: { reading: "No pudimos abrir las preguntas de lectura.", writing: "No pudimos abrir las preguntas de escritura.", math: "No pudimos abrir las preguntas de matemáticas." },
     checkNet: "Revisa tu internet y vuelve a intentarlo.",

@@ -126,6 +126,12 @@ Deno.test("a group: create, join, view, new code, delete", async () => {
   assertEquals((await post({ op: "group_new_code", leader, learner: view.learners[0].id, code: next })).body, { ok: true });
   assertEquals((await post({ op: "load", code })).body.stop, "not_found");
   assertEquals((await post({ op: "load", code: next })).body.ok, true);
+  const fresh = makeCode("join");
+  assertEquals((await post({ op: "group_new_join", leader: makeCode("leader"), join: fresh })).body, { ok: false, stop: "not_found" });
+  assertEquals((await post({ op: "group_new_join", leader, join: fresh })).body, { ok: true });
+  const late = { op: "group_join", code: makeCode("learner"), label: "2-3", age: "adult", levels: {} };
+  assertEquals((await post({ ...late, join })).body, { ok: false, stop: "not_found" });
+  assertEquals((await post({ ...late, join: fresh })).body.ok, true);
   assertEquals((await post({ op: "group_delete", leader })).body, { ok: true });
   assertEquals(await count(pg, "levels_learners"), 0);
   assertEquals(await count(pg, "levels_groups"), 0);

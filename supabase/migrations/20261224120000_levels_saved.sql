@@ -149,6 +149,16 @@ BEGIN
       FROM public.levels_learners l WHERE l.group_id = g.id));
 END $$;
 
+-- A new join code: the server keeps only hashes, so a leader who lost the join code gets another,
+-- and the old one stops working.
+CREATE FUNCTION public.levels_group_new_join(p_leader_hash text, p_join_hash text)
+RETURNS boolean LANGUAGE plpgsql SECURITY DEFINER SET search_path = '' AS $$
+BEGIN
+  UPDATE public.levels_groups SET join_hash = p_join_hash, last_used_at = now()
+  WHERE leader_hash = p_leader_hash;
+  RETURN FOUND;
+END $$;
+
 CREATE FUNCTION public.levels_group_permission(p_leader_hash text)
 RETURNS boolean LANGUAGE plpgsql SECURITY DEFINER SET search_path = '' AS $$
 BEGIN
