@@ -27,9 +27,9 @@ This plan covers:
 ## 3. Risk Context
 
 HeyGetOnMyLevel has a **low risk profile** because:
-- No personal information is collected or stored
+- No name or email is asked for; practice data sits under a random ID
 - No user accounts exist
-- All session data is ephemeral
+- Sessions are kept until we delete them (the automatic clean-up is switched off)
 - No payment data is processed
 - No sensitive data categories are handled
 
