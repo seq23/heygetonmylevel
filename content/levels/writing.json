@@ -2119,6 +2119,214 @@
       "questionEs": "¿Qué oración tiene un error?",
       "why": "The past of \"catch\" is \"caught\".",
       "whyEs": "El pasado de \"catch\" es \"caught\"."
+     },
+     {
+      "id": "w.g05.q09",
+      "skill": "writing.g05.m1.s1",
+      "choices": [
+       {
+        "text": "Priya will plant a lime tree.",
+        "correct": false
+       },
+       {
+        "text": "Priya plants a lime tree.",
+        "correct": false
+       },
+       {
+        "text": "Priya is going to plant a lime tree.",
+        "correct": false
+       },
+       {
+        "text": "Priya planted a lime tree.",
+        "correct": true
+       }
+      ],
+      "question": "Which sentence tells about the past?",
+      "questionEs": "¿Qué oración habla del pasado?",
+      "why": "\"Planted\" ends in -ed: it already happened.",
+      "whyEs": "\"Planted\" termina en -ed: ya pasó."
+     },
+     {
+      "id": "w.g05.q10",
+      "skill": "writing.g05.m1.s1",
+      "choices": [
+       {
+        "text": "will clean",
+        "correct": true
+       },
+       {
+        "text": "cleaned",
+        "correct": false
+       },
+       {
+        "text": "has cleaned",
+        "correct": false
+       },
+       {
+        "text": "was cleaning",
+        "correct": false
+       }
+      ],
+      "question": "Which verb fits? \"Next week our club ___ the park.\"",
+      "questionEs": "¿Qué verbo va? \"Next week our club ___ the park.\"",
+      "why": "\"Next week\" has not happened yet, so use \"will\".",
+      "whyEs": "\"Next week\" todavía no llega, así que va \"will\"."
+     },
+     {
+      "id": "w.g05.q11",
+      "skill": "writing.g05.m1.s2",
+      "choices": [
+       {
+        "text": "The cat climbs the shelf, knocked over a cup and runs off.",
+        "correct": false
+       },
+       {
+        "text": "The cat climbed the shelf, knocks over a cup and ran off.",
+        "correct": false
+       },
+       {
+        "text": "The cat climbs the shelf, knocks over a cup and runs off.",
+        "correct": true
+       },
+       {
+        "text": "The cat will climb the shelf, knocked over a cup and runs off.",
+        "correct": false
+       }
+      ],
+      "question": "Which one keeps the same tense all the way through?",
+      "questionEs": "¿Cuál mantiene el mismo tiempo verbal?",
+      "why": "\"Climbs\", \"knocks\" and \"runs\" are all in the present.",
+      "whyEs": "\"Climbs\", \"knocks\" y \"runs\" están en presente."
+     },
+     {
+      "id": "w.g05.q12",
+      "skill": "writing.g05.m1.s2",
+      "choices": [
+       {
+        "text": "ate",
+        "correct": false
+       },
+       {
+        "text": "had eaten",
+        "correct": false
+       },
+       {
+        "text": "will eat",
+        "correct": true
+       },
+       {
+        "text": "were eating",
+        "correct": false
+       }
+      ],
+      "question": "\"Tomorrow we will ride the train. We ___ lunch on the way.\" Which verb keeps the tense?",
+      "questionEs": "\"Tomorrow we will ride the train. We ___ lunch on the way.\" ¿Qué verbo mantiene el tiempo?",
+      "why": "The first sentence is about the future, so the second is too.",
+      "whyEs": "La primera oración habla del futuro, así que la segunda también."
+     },
+     {
+      "id": "w.g05.q13",
+      "skill": "writing.g05.m1.s2",
+      "choices": [
+       {
+        "text": "Change \"swam\" to \"swims\".",
+        "correct": true
+       },
+       {
+        "text": "Change \"walks\" to \"walked\".",
+        "correct": false
+       },
+       {
+        "text": "Change \"dries\" to \"will dry\".",
+        "correct": false
+       },
+       {
+        "text": "Change \"swam\" to \"will swim\".",
+        "correct": false
+       }
+      ],
+      "question": "\"Jo walks to the pool. She swam ten laps. Then she dries off.\" Which change keeps one tense?",
+      "questionEs": "\"Jo walks to the pool. She swam ten laps. Then she dries off.\" ¿Qué cambio deja un solo tiempo?",
+      "why": "\"Walks\" and \"dries\" are present, so \"swam\" should be \"swims\".",
+      "whyEs": "\"Walks\" y \"dries\" están en presente, así que \"swam\" debe ser \"swims\"."
+     },
+     {
+      "id": "w.g05.q14",
+      "skill": "writing.g05.m1.s3",
+      "choices": [
+       {
+        "text": "Theo writed a note to his aunt.",
+        "correct": false
+       },
+       {
+        "text": "Theo written a note to his aunt.",
+        "correct": false
+       },
+       {
+        "text": "Theo has wrote a note to his aunt.",
+        "correct": false
+       },
+       {
+        "text": "Theo wrote a note to his aunt.",
+        "correct": true
+       }
+      ],
+      "question": "Which sentence is correct?",
+      "questionEs": "¿Qué oración es correcta?",
+      "why": "The past of \"write\" is \"wrote\".",
+      "whyEs": "El pasado de \"write\" es \"wrote\"."
+     },
+     {
+      "id": "w.g05.q15",
+      "skill": "writing.g05.m1.s3",
+      "choices": [
+       {
+        "text": "saw",
+        "correct": false
+       },
+       {
+        "text": "seen",
+        "correct": true
+       },
+       {
+        "text": "see",
+        "correct": false
+       },
+       {
+        "text": "seeing",
+        "correct": false
+       }
+      ],
+      "question": "Which verb fits? \"We have ___ that movie twice.\"",
+      "questionEs": "¿Qué verbo va? \"We have ___ that movie twice.\"",
+      "why": "After \"have\" comes \"seen\".",
+      "whyEs": "Después de \"have\" va \"seen\"."
+     },
+     {
+      "id": "w.g05.q16",
+      "skill": "writing.g05.m1.s3",
+      "choices": [
+       {
+        "text": "He taught his son to swim.",
+        "correct": false
+       },
+       {
+        "text": "She brang her own chair to the picnic.",
+        "correct": true
+       },
+       {
+        "text": "They built a shed last spring.",
+        "correct": false
+       },
+       {
+        "text": "I have eaten there before.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence has a mistake?",
+      "questionEs": "¿Qué oración tiene un error?",
+      "why": "The past of \"bring\" is \"brought\".",
+      "whyEs": "El pasado de \"bring\" es \"brought\"."
      }
     ]
    },
@@ -2388,6 +2596,214 @@
       "questionEs": "¿Qué oración deja claro quién llegó tarde?",
       "why": "Only Marco has been named before \"he\".",
       "whyEs": "Solo se ha nombrado a Marco antes de \"he\"."
+     },
+     {
+      "id": "w.g06.q09",
+      "skill": "writing.g06.m1.s1",
+      "choices": [
+       {
+        "text": "My sister and I planted the seeds.",
+        "correct": true
+       },
+       {
+        "text": "My sister and me planted the seeds.",
+        "correct": false
+       },
+       {
+        "text": "Me and my sister planted the seeds.",
+        "correct": false
+       },
+       {
+        "text": "My sister and myself planted the seeds.",
+        "correct": false
+       }
+      ],
+      "question": "Which one is correct?",
+      "questionEs": "¿Cuál es correcta?",
+      "why": "Test it alone: \"I planted\", not \"me planted\".",
+      "whyEs": "Pruébalo solo: se dice \"I planted\", no \"me planted\"."
+     },
+     {
+      "id": "w.g06.q10",
+      "skill": "writing.g06.m1.s1",
+      "choices": [
+       {
+        "text": "I",
+        "correct": false
+       },
+       {
+        "text": "myself",
+        "correct": false
+       },
+       {
+        "text": "me",
+        "correct": true
+       },
+       {
+        "text": "mine",
+        "correct": false
+       }
+      ],
+      "question": "Which word fits? \"Grandpa made pancakes for Noor and ___.\"",
+      "questionEs": "¿Qué palabra va? \"Grandpa made pancakes for Noor and ___.\"",
+      "why": "After \"for\", use \"me\".",
+      "whyEs": "Después de \"for\" va \"me\"."
+     },
+     {
+      "id": "w.g06.q11",
+      "skill": "writing.g06.m1.s1",
+      "choices": [
+       {
+        "text": "Her",
+        "correct": false
+       },
+       {
+        "text": "Hers",
+        "correct": false
+       },
+       {
+        "text": "She",
+        "correct": true
+       },
+       {
+        "text": "Herself",
+        "correct": false
+       }
+      ],
+      "question": "Which word fits? \"___ and I are on the same team.\"",
+      "questionEs": "¿Qué palabra va? \"___ and I are on the same team.\"",
+      "why": "This pronoun is doing the action, so use \"She\".",
+      "whyEs": "El pronombre es el sujeto, así que va \"She\"."
+     },
+     {
+      "id": "w.g06.q12",
+      "skill": "writing.g06.m1.s2",
+      "choices": [
+       {
+        "text": "its",
+        "correct": true
+       },
+       {
+        "text": "it's",
+        "correct": false
+       },
+       {
+        "text": "their",
+        "correct": false
+       },
+       {
+        "text": "its'",
+        "correct": false
+       }
+      ],
+      "question": "Which word fits? \"The tree lost ___ leaves.\"",
+      "questionEs": "¿Qué palabra va? \"The tree lost ___ leaves.\"",
+      "why": "One tree, and \"its\" with no apostrophe shows it owns the leaves.",
+      "whyEs": "Es un solo árbol, e \"its\" sin apóstrofo indica que las hojas son suyas."
+     },
+     {
+      "id": "w.g06.q13",
+      "skill": "writing.g06.m1.s2",
+      "choices": [
+       {
+        "text": "there",
+        "correct": false
+       },
+       {
+        "text": "they're",
+        "correct": false
+       },
+       {
+        "text": "theirs",
+        "correct": false
+       },
+       {
+        "text": "their",
+        "correct": true
+       }
+      ],
+      "question": "Which word fits? \"My parents sold ___ old car.\"",
+      "questionEs": "¿Qué palabra va? \"My parents sold ___ old car.\"",
+      "why": "\"Their\" shows the car belongs to them.",
+      "whyEs": "\"Their\" indica que el carro es de ellos."
+     },
+     {
+      "id": "w.g06.q14",
+      "skill": "writing.g06.m1.s3",
+      "choices": [
+       {
+        "text": "\"Jacket\" could mean two things.",
+        "correct": false
+       },
+       {
+        "text": "\"His\" could mean Sam or Leo.",
+        "correct": true
+       },
+       {
+        "text": "\"Gave\" is the wrong verb.",
+        "correct": false
+       },
+       {
+        "text": "\"Leo\" needs a pronoun.",
+        "correct": false
+       }
+      ],
+      "question": "\"Sam gave Leo his jacket.\" Why is this unclear?",
+      "questionEs": "\"Sam gave Leo his jacket.\" ¿Por qué no está claro?",
+      "why": "We cannot tell whose jacket it was.",
+      "whyEs": "No se sabe de quién era la chaqueta."
+     },
+     {
+      "id": "w.g06.q15",
+      "skill": "writing.g06.m1.s3",
+      "choices": [
+       {
+        "text": "The lamp hit the floor, and that broke.",
+        "correct": false
+       },
+       {
+        "text": "The lamp hit the floor, and the lamp broke.",
+        "correct": true
+       },
+       {
+        "text": "It hit the floor, and it broke.",
+        "correct": false
+       },
+       {
+        "text": "The lamp hit the floor, and they broke.",
+        "correct": false
+       }
+      ],
+      "question": "Which one makes clear that the lamp broke? \"The lamp hit the floor, and it broke.\"",
+      "questionEs": "¿Cuál deja claro que se rompió la lámpara? \"The lamp hit the floor, and it broke.\"",
+      "why": "Naming the lamp again removes the doubt.",
+      "whyEs": "Al nombrar otra vez la lámpara se quita la duda."
+     },
+     {
+      "id": "w.g06.q16",
+      "skill": "writing.g06.m1.s3",
+      "choices": [
+       {
+        "text": "Ana told Bea that her phone rang.",
+        "correct": false
+       },
+       {
+        "text": "Ana told Bea that it was hers that rang.",
+        "correct": false
+       },
+       {
+        "text": "Ana told her that her phone rang.",
+        "correct": false
+       },
+       {
+        "text": "Ana told Bea, \"Your phone rang.\"",
+        "correct": true
+       }
+      ],
+      "question": "Which sentence is clear about whose phone rang?",
+      "questionEs": "¿Qué oración deja claro de quién era el teléfono?",
+      "why": "\"Your\" points to Bea, the person Ana is talking to.",
+      "whyEs": "\"Your\" señala a Bea, la persona con quien habla Ana."
      }
     ]
    },
@@ -2657,6 +3073,214 @@
       "questionEs": "¿Cuál corrige \"Running for the bus, my hat fell off.\"?",
       "why": "Now it says who was running.",
       "whyEs": "Ahora dice quién corría."
+     },
+     {
+      "id": "w.g07.q09",
+      "skill": "writing.g07.m1.s1",
+      "choices": [
+       {
+        "text": "during the long night",
+        "correct": false
+       },
+       {
+        "text": "under the kitchen table",
+        "correct": false
+       },
+       {
+        "text": "because the baby was asleep",
+        "correct": true
+       },
+       {
+        "text": "to finish the job",
+        "correct": false
+       }
+      ],
+      "question": "Which one is a clause (it has a subject and a verb)?",
+      "questionEs": "¿Cuál es una cláusula (clause), con sujeto y verbo?",
+      "why": "\"The baby\" is the subject and \"was\" is the verb.",
+      "whyEs": "\"The baby\" es el sujeto y \"was\" es el verbo."
+     },
+     {
+      "id": "w.g07.q10",
+      "skill": "writing.g07.m1.s1",
+      "choices": [
+       {
+        "text": "after we ate",
+        "correct": false
+       },
+       {
+        "text": "she laughed",
+        "correct": false
+       },
+       {
+        "text": "after a quick lunch",
+        "correct": true
+       },
+       {
+        "text": "while it snowed",
+        "correct": false
+       }
+      ],
+      "question": "Which one is a phrase, not a clause?",
+      "questionEs": "¿Cuál es una frase (phrase), no una cláusula?",
+      "why": "It has no subject doing a verb.",
+      "whyEs": "No tiene un sujeto que haga un verbo."
+     },
+     {
+      "id": "w.g07.q11",
+      "skill": "writing.g07.m1.s2",
+      "choices": [
+       {
+        "text": "While the bread was baking.",
+        "correct": true
+       },
+       {
+        "text": "The bread smelled good.",
+        "correct": false
+       },
+       {
+        "text": "I waited by the oven.",
+        "correct": false
+       },
+       {
+        "text": "Stop and look.",
+        "correct": false
+       }
+      ],
+      "question": "Which one is a fragment?",
+      "questionEs": "¿Cuál es un fragmento?",
+      "why": "\"While\" leaves us waiting for the rest.",
+      "whyEs": "\"While\" nos deja esperando el resto."
+     },
+     {
+      "id": "w.g07.q12",
+      "skill": "writing.g07.m1.s2",
+      "choices": [
+       {
+        "text": "When the lights went out in the hall.",
+        "correct": false
+       },
+       {
+        "text": "When the lights and the fan went out.",
+        "correct": false
+       },
+       {
+        "text": "And when the lights went out.",
+        "correct": false
+       },
+       {
+        "text": "When the lights went out, we lit a candle.",
+        "correct": true
+       }
+      ],
+      "question": "Which one fixes \"When the lights went out.\"?",
+      "questionEs": "¿Cuál corrige \"When the lights went out.\"?",
+      "why": "It needed a main clause that says what happened next.",
+      "whyEs": "Le faltaba la cláusula principal que dice qué pasó después."
+     },
+     {
+      "id": "w.g07.q13",
+      "skill": "writing.g07.m1.s2",
+      "choices": [
+       {
+        "text": "We toured three rooms, the kitchen. The library and the gym.",
+        "correct": false
+       },
+       {
+        "text": "We toured three rooms: the kitchen, the library and the gym.",
+        "correct": true
+       },
+       {
+        "text": "We toured three rooms the kitchen the library and the gym.",
+        "correct": false
+       },
+       {
+        "text": "We toured. Three rooms: the kitchen, the library and the gym.",
+        "correct": false
+       }
+      ],
+      "question": "\"We toured three rooms. The kitchen, the library and the gym.\" Which fix is best?",
+      "questionEs": "\"We toured three rooms. The kitchen, the library and the gym.\" ¿Cuál es el mejor arreglo?",
+      "why": "A colon joins the list to the sentence that announces it.",
+      "whyEs": "Los dos puntos unen la lista con la oración que la anuncia."
+     },
+     {
+      "id": "w.g07.q14",
+      "skill": "writing.g07.m1.s3",
+      "choices": [
+       {
+        "text": "The girl watched the man with the telescope.",
+        "correct": false
+       },
+       {
+        "text": "The girl with the telescope watched the man.",
+        "correct": true
+       },
+       {
+        "text": "With the telescope, the man watched the girl.",
+        "correct": false
+       },
+       {
+        "text": "The girl watched the man who had the telescope.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence says that the girl had the telescope?",
+      "questionEs": "¿Qué oración dice que la niña tenía el telescopio?",
+      "why": "\"With the telescope\" sits right next to \"the girl\".",
+      "whyEs": "\"With the telescope\" está justo al lado de \"the girl\"."
+     },
+     {
+      "id": "w.g07.q15",
+      "skill": "writing.g07.m1.s3",
+      "choices": [
+       {
+        "text": "It has no subject.",
+        "correct": false
+       },
+       {
+        "text": "It has no verb.",
+        "correct": false
+       },
+       {
+        "text": "It is in the wrong tense.",
+        "correct": false
+       },
+       {
+        "text": "It sounds as if Dad was covered in mud.",
+        "correct": true
+       }
+      ],
+      "question": "What is wrong with \"Covered in mud, Dad washed the dog.\"?",
+      "questionEs": "¿Qué problema tiene \"Covered in mud, Dad washed the dog.\"?",
+      "why": "The opening words attach to the next noun, which is \"Dad\".",
+      "whyEs": "Las primeras palabras se unen al sustantivo que sigue, que es \"Dad\"."
+     },
+     {
+      "id": "w.g07.q16",
+      "skill": "writing.g07.m1.s3",
+      "choices": [
+       {
+        "text": "After I read the letter, the phone rang.",
+        "correct": true
+       },
+       {
+        "text": "After reading the letter, the phone was ringing.",
+        "correct": false
+       },
+       {
+        "text": "The phone rang after reading the letter.",
+        "correct": false
+       },
+       {
+        "text": "Reading the letter, the phone then rang.",
+        "correct": false
+       }
+      ],
+      "question": "Which one fixes \"After reading the letter, the phone rang.\"?",
+      "questionEs": "¿Cuál corrige \"After reading the letter, the phone rang.\"?",
+      "why": "Now it says who read the letter.",
+      "whyEs": "Ahora dice quién leyó la carta."
      }
     ]
    },

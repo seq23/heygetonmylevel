@@ -1938,6 +1938,198 @@
         "correct": false
        }
       ]
+     },
+     {
+      "id": "es.w.g05.q09",
+      "skill": "writing.g05.m1.s1",
+      "question": "¿Cuál habla del pasado?",
+      "why": "«Sembró» cuenta algo que ya pasó.",
+      "choices": [
+       {
+        "text": "Julia sembrará un limonero.",
+        "correct": false
+       },
+       {
+        "text": "Julia siembra un limonero.",
+        "correct": false
+       },
+       {
+        "text": "Julia sembró un limonero.",
+        "correct": true
+       },
+       {
+        "text": "Julia va a sembrar un limonero.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g05.q10",
+      "skill": "writing.g05.m1.s1",
+      "question": "¿Qué verbo va? «La próxima semana nuestro club ___ el parque».",
+      "why": "«La próxima semana» todavía no llega, así que va el futuro.",
+      "choices": [
+       {
+        "text": "limpiará",
+        "correct": true
+       },
+       {
+        "text": "limpió",
+        "correct": false
+       },
+       {
+        "text": "limpiaba",
+        "correct": false
+       },
+       {
+        "text": "limpiamos",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g05.q11",
+      "skill": "writing.g05.m1.s2",
+      "question": "¿Cuál mantiene el mismo tiempo verbal?",
+      "why": "«Sube», «tira» y «se va» están en presente.",
+      "choices": [
+       {
+        "text": "El gato sube al estante, tiró una taza y se va corriendo.",
+        "correct": false
+       },
+       {
+        "text": "El gato subió al estante, tira una taza y se fue corriendo.",
+        "correct": false
+       },
+       {
+        "text": "El gato subirá al estante, tiró una taza y se va corriendo.",
+        "correct": false
+       },
+       {
+        "text": "El gato sube al estante, tira una taza y se va corriendo.",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g05.q12",
+      "skill": "writing.g05.m1.s2",
+      "question": "«Mañana viajaremos en tren. Por el camino ___». ¿Qué verbo va?",
+      "why": "La primera oración habla del futuro, así que la segunda también.",
+      "choices": [
+       {
+        "text": "comimos",
+        "correct": false
+       },
+       {
+        "text": "comeremos",
+        "correct": true
+       },
+       {
+        "text": "comíamos",
+        "correct": false
+       },
+       {
+        "text": "habíamos comido",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g05.q13",
+      "skill": "writing.g05.m1.s2",
+      "question": "«Jo llega a la biblioteca. Buscó un libro. Luego se sienta a leer». ¿Qué cambio deja un solo tiempo?",
+      "why": "«Llega» y «se sienta» están en presente, así que va «Busca».",
+      "choices": [
+       {
+        "text": "Cambiar «llega» por «llegó».",
+        "correct": false
+       },
+       {
+        "text": "Cambiar «Buscó» por «Busca».",
+        "correct": true
+       },
+       {
+        "text": "Cambiar «se sienta» por «se sentará».",
+        "correct": false
+       },
+       {
+        "text": "Cambiar «Buscó» por «Buscará».",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g05.q14",
+      "skill": "writing.g05.m1.s3",
+      "question": "¿Cuál está bien escrita?",
+      "why": "El pasado de «escribir» con «Teo» es «escribió».",
+      "choices": [
+       {
+        "text": "Teo escribido una nota para su tía.",
+        "correct": false
+       },
+       {
+        "text": "Teo ha escribido una nota para su tía.",
+        "correct": false
+       },
+       {
+        "text": "Teo escribó una nota para su tía.",
+        "correct": false
+       },
+       {
+        "text": "Teo escribió una nota para su tía.",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g05.q15",
+      "skill": "writing.g05.m1.s3",
+      "question": "¿Qué palabra va? «Ya hemos ___ esa película dos veces».",
+      "why": "El participio de «ver» es irregular: «visto».",
+      "choices": [
+       {
+        "text": "visto",
+        "correct": true
+       },
+       {
+        "text": "vido",
+        "correct": false
+       },
+       {
+        "text": "veído",
+        "correct": false
+       },
+       {
+        "text": "ver",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g05.q16",
+      "skill": "writing.g05.m1.s3",
+      "question": "¿Cuál tiene un error?",
+      "why": "El participio de «poner» es «puesto».",
+      "choices": [
+       {
+        "text": "Él hizo la tarea.",
+        "correct": false
+       },
+       {
+        "text": "Ellos construyeron un cobertizo.",
+        "correct": false
+       },
+       {
+        "text": "Ella ha ponido la mesa.",
+        "correct": true
+       },
+       {
+        "text": "Yo he comido allí antes.",
+        "correct": false
+       }
+      ]
      }
     ]
    },
@@ -2182,6 +2374,198 @@
         "correct": true
        }
       ]
+     },
+     {
+      "id": "es.w.g06.q09",
+      "skill": "writing.g06.m1.s1",
+      "question": "¿Qué palabra va? «Mi hermana y ___ sembramos las semillas».",
+      "why": "El pronombre hace la acción, así que va «yo».",
+      "choices": [
+       {
+        "text": "yo",
+        "correct": true
+       },
+       {
+        "text": "mí",
+        "correct": false
+       },
+       {
+        "text": "me",
+        "correct": false
+       },
+       {
+        "text": "conmigo",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g06.q10",
+      "skill": "writing.g06.m1.s1",
+      "question": "¿Qué palabra va? «El abuelo preparó sopa para Nora y para ___».",
+      "why": "Después de «para» va «mí».",
+      "choices": [
+       {
+        "text": "yo",
+        "correct": false
+       },
+       {
+        "text": "me",
+        "correct": false
+       },
+       {
+        "text": "conmigo",
+        "correct": false
+       },
+       {
+        "text": "mí",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g06.q11",
+      "skill": "writing.g06.m1.s1",
+      "question": "¿Cuál completa bien la pregunta «¿Quién quiere venir ___?», si hablo de mí?",
+      "why": "«Con» y «mí» se unen en una sola palabra: «conmigo».",
+      "choices": [
+       {
+        "text": "con mí",
+        "correct": false
+       },
+       {
+        "text": "conmigo",
+        "correct": true
+       },
+       {
+        "text": "con yo",
+        "correct": false
+       },
+       {
+        "text": "conmí",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g06.q12",
+      "skill": "writing.g06.m1.s2",
+      "question": "¿Qué palabra va? «¿Dónde están las llaves? No ___ encuentro».",
+      "why": "«Las llaves» es femenino y plural: «las».",
+      "choices": [
+       {
+        "text": "los",
+        "correct": false
+       },
+       {
+        "text": "las",
+        "correct": true
+       },
+       {
+        "text": "les",
+        "correct": false
+       },
+       {
+        "text": "la",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g06.q13",
+      "skill": "writing.g06.m1.s2",
+      "question": "¿Qué palabra va? «A Marta ___ encantan las flores».",
+      "why": "Marta es una sola persona y recibe el gusto: «le».",
+      "choices": [
+       {
+        "text": "la",
+        "correct": false
+       },
+       {
+        "text": "les",
+        "correct": false
+       },
+       {
+        "text": "lo",
+        "correct": false
+       },
+       {
+        "text": "le",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g06.q14",
+      "skill": "writing.g06.m1.s3",
+      "question": "«Samuel le dio a Leo su chaqueta». ¿Por qué no es clara?",
+      "why": "No se sabe de quién era la chaqueta.",
+      "choices": [
+       {
+        "text": "«su» puede ser de Samuel o de Leo",
+        "correct": true
+       },
+       {
+        "text": "«chaqueta» puede ser dos cosas",
+        "correct": false
+       },
+       {
+        "text": "«dio» es el verbo equivocado",
+        "correct": false
+       },
+       {
+        "text": "«Leo» necesita un pronombre",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g06.q15",
+      "skill": "writing.g06.m1.s3",
+      "question": "¿Cuál deja claro que se rompió la lámpara y no el piso?",
+      "why": "Dice que la lámpara es la que se rompió.",
+      "choices": [
+       {
+        "text": "La lámpara golpeó el piso y este se rompió.",
+        "correct": false
+       },
+       {
+        "text": "Golpeó el piso y se rompió.",
+        "correct": false
+       },
+       {
+        "text": "La lámpara se rompió al caer al piso.",
+        "correct": true
+       },
+       {
+        "text": "La lámpara y el piso chocaron y se rompió.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g06.q16",
+      "skill": "writing.g06.m1.s3",
+      "question": "¿Cuál deja claro de quién era el teléfono que sonó?",
+      "why": "«Tu» señala a Bea, la persona con quien habla Ana.",
+      "choices": [
+       {
+        "text": "Ana le dijo a Bea que sonó su teléfono.",
+        "correct": false
+       },
+       {
+        "text": "Ana le dijo que había sonado el suyo.",
+        "correct": false
+       },
+       {
+        "text": "Ana le dijo a Bea: «Sonó tu teléfono».",
+        "correct": true
+       },
+       {
+        "text": "Ana le dijo a ella que sonó su teléfono.",
+        "correct": false
+       }
+      ]
      }
     ]
    },
@@ -2423,6 +2807,198 @@
        },
        {
         "text": "Se vende una mesa para niños de madera.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g07.q09",
+      "skill": "writing.g07.m1.s1",
+      "question": "¿Cuál tiene un verbo conjugado y por eso es una oración?",
+      "why": "«Duerme» es un verbo conjugado y «el bebé» es quien lo hace.",
+      "choices": [
+       {
+        "text": "durante la larga noche",
+        "correct": false
+       },
+       {
+        "text": "debajo de la mesa",
+        "correct": false
+       },
+       {
+        "text": "para terminar el trabajo",
+        "correct": false
+       },
+       {
+        "text": "el bebé duerme",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g07.q10",
+      "skill": "writing.g07.m1.s1",
+      "question": "¿Cuál es solo una frase, sin verbo conjugado?",
+      "why": "No hay ningún verbo conjugado.",
+      "choices": [
+       {
+        "text": "después de que comimos",
+        "correct": false
+       },
+       {
+        "text": "después de un almuerzo rápido",
+        "correct": true
+       },
+       {
+        "text": "ella se rio",
+        "correct": false
+       },
+       {
+        "text": "mientras nevaba",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g07.q11",
+      "skill": "writing.g07.m1.s2",
+      "question": "¿Cuál es una oración incompleta?",
+      "why": "«Mientras» nos deja esperando el resto.",
+      "choices": [
+       {
+        "text": "El pan olía muy bien.",
+        "correct": false
+       },
+       {
+        "text": "Mientras se horneaba el pan.",
+        "correct": true
+       },
+       {
+        "text": "Esperé junto al horno.",
+        "correct": false
+       },
+       {
+        "text": "Llovió toda la tarde.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g07.q12",
+      "skill": "writing.g07.m1.s2",
+      "question": "¿Cuál corrige «Cuando se fue la luz.»?",
+      "why": "Faltaba decir qué pasó entonces.",
+      "choices": [
+       {
+        "text": "Cuando se fue la luz en el pasillo.",
+        "correct": false
+       },
+       {
+        "text": "Cuando se fueron la luz y el ventilador.",
+        "correct": false
+       },
+       {
+        "text": "Y cuando se fue la luz.",
+        "correct": false
+       },
+       {
+        "text": "Cuando se fue la luz, encendimos una vela.",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g07.q13",
+      "skill": "writing.g07.m1.s2",
+      "question": "¿Cuál arregla mejor «Visitamos tres lugares. El museo, la biblioteca y el parque.»?",
+      "why": "Los dos puntos unen la lista con la oración que la anuncia.",
+      "choices": [
+       {
+        "text": "Visitamos tres lugares: el museo, la biblioteca y el parque.",
+        "correct": true
+       },
+       {
+        "text": "Visitamos tres lugares, el museo. La biblioteca y el parque.",
+        "correct": false
+       },
+       {
+        "text": "Visitamos tres lugares el museo la biblioteca y el parque.",
+        "correct": false
+       },
+       {
+        "text": "Visitamos. Tres lugares: el museo, la biblioteca y el parque.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g07.q14",
+      "skill": "writing.g07.m1.s3",
+      "question": "¿Cuál dice que la niña tenía el telescopio?",
+      "why": "«Que tenía el telescopio» va justo después de «La niña».",
+      "choices": [
+       {
+        "text": "La niña miró al señor del telescopio.",
+        "correct": false
+       },
+       {
+        "text": "Con su telescopio, el señor miró a la niña.",
+        "correct": false
+       },
+       {
+        "text": "La niña que tenía el telescopio miró al señor.",
+        "correct": true
+       },
+       {
+        "text": "La niña miró al señor que tenía el telescopio.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g07.q15",
+      "skill": "writing.g07.m1.s3",
+      "question": "¿Qué problema tiene «Cubierto de lodo, papá bañó al perro»?",
+      "why": "«Cubierto» se une a «papá», que viene enseguida.",
+      "choices": [
+       {
+        "text": "No tiene sujeto.",
+        "correct": false
+       },
+       {
+        "text": "No tiene verbo.",
+        "correct": false
+       },
+       {
+        "text": "Parece que papá estaba cubierto de lodo.",
+        "correct": true
+       },
+       {
+        "text": "Está en futuro.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g07.q16",
+      "skill": "writing.g07.m1.s3",
+      "question": "¿Cuál corrige «Al leer la carta, sonó el teléfono.»?",
+      "why": "Ahora dice quién leía la carta.",
+      "choices": [
+       {
+        "text": "Mientras yo leía la carta, sonó el teléfono.",
+        "correct": true
+       },
+       {
+        "text": "Al leer la carta, estaba sonando el teléfono.",
+        "correct": false
+       },
+       {
+        "text": "El teléfono sonó al leer la carta.",
+        "correct": false
+       },
+       {
+        "text": "Leyendo la carta, sonó el teléfono.",
         "correct": false
        }
       ]
