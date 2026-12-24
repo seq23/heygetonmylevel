@@ -95,6 +95,83 @@ export type Database = {
         }
         Relationships: []
       }
+      levels_groups: {
+        Row: {
+          created_at: string
+          id: string
+          join_hash: string
+          last_used_at: string
+          lead_confirmed_at: string
+          leader_hash: string
+          permission_at: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          id?: string
+          join_hash: string
+          last_used_at?: string
+          lead_confirmed_at?: string
+          leader_hash: string
+          permission_at?: string | null
+        }
+        Update: {
+          created_at?: string
+          id?: string
+          join_hash?: string
+          last_used_at?: string
+          lead_confirmed_at?: string
+          leader_hash?: string
+          permission_at?: string | null
+        }
+        Relationships: []
+      }
+      levels_learners: {
+        Row: {
+          age_band: string
+          code_hash: string
+          created_at: string
+          group_id: string | null
+          id: string
+          label: string
+          last_used_at: string
+          levels: NonNullable<Json>
+          made_in_group: boolean
+          levels_learner_json: Json | null
+        }
+        ComputedFields: "levels_learner_json"
+        Insert: {
+          age_band: string
+          code_hash: string
+          created_at?: string
+          group_id?: string | null
+          id?: string
+          label: string
+          last_used_at?: string
+          levels?: NonNullable<Json>
+          made_in_group?: boolean
+        }
+        Update: {
+          age_band?: string
+          code_hash?: string
+          created_at?: string
+          group_id?: string | null
+          id?: string
+          label?: string
+          last_used_at?: string
+          levels?: NonNullable<Json>
+          made_in_group?: boolean
+        }
+        Relationships: [
+          {
+            foreignKeyName: "levels_learners_group_id_fkey"
+            columns: ["group_id"]
+            isOneToOne: false
+            referencedRelation: "levels_groups"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       passages: {
         Row: {
           created_at: string
@@ -315,10 +392,84 @@ export type Database = {
         Args: { p_call_type: string }
         Returns: undefined
       }
+      levels_create: {
+        Args: {
+          p_age: string
+          p_code_hash: string
+          p_label: string
+          p_levels: Json
+        }
+        Returns: boolean
+      }
+      levels_delete: { Args: { p_code_hash: string }; Returns: boolean }
+      levels_group_create: {
+        Args: {
+          p_join_hash: string
+          p_leader_hash: string
+          p_permission: boolean
+        }
+        Returns: boolean
+      }
+      levels_group_delete: { Args: { p_leader_hash: string }; Returns: boolean }
+      levels_group_join: {
+        Args: {
+          p_age: string
+          p_code_hash: string
+          p_join_hash: string
+          p_labels: string[]
+          p_levels: Json
+        }
+        Returns: Json
+      }
+      levels_group_new_code: {
+        Args: { p_code_hash: string; p_leader_hash: string; p_learner: string }
+        Returns: boolean
+      }
+      levels_group_new_join: {
+        Args: { p_join_hash: string; p_leader_hash: string }
+        Returns: boolean
+      }
+      levels_group_permission: {
+        Args: { p_leader_hash: string }
+        Returns: boolean
+      }
+      levels_group_remove: {
+        Args: { p_leader_hash: string; p_learner: string }
+        Returns: boolean
+      }
+      levels_group_view: { Args: { p_leader_hash: string }; Returns: Json }
+      levels_learner_json: {
+        Args: {
+          r: Omit<
+            Database["public"]["Tables"]["levels_learners"]["Row"],
+            Database["public"]["Tables"]["levels_learners"]["ComputedFields"]
+          >
+        }
+        Returns: Json
+      }
+      levels_load: { Args: { p_code_hash: string }; Returns: Json }
+      levels_merge: { Args: { p_new: Json; p_old: Json }; Returns: Json }
+      levels_purge_unused: { Args: { p_limit?: number }; Returns: number }
+      levels_save: {
+        Args: { p_code_hash: string; p_levels: Json }
+        Returns: Json
+      }
+      levels_set_age: {
+        Args: { p_age: string; p_code_hash: string }
+        Returns: string
+      }
       passage_is_open: { Args: { passage_uuid: string }; Returns: boolean }
+      purge_old_sessions: {
+        Args: { p_delete?: boolean; p_limit?: number }
+        Returns: number
+      }
       rate_limit_hit: {
         Args: { p_bucket: string; p_window_seconds: number }
         Returns: number
+      }
+      rate_limit_refund: {
+        Args: { p_bucket: string; p_window_seconds: number }
+        Returns: undefined
       }
       session_is_open: { Args: { session_uuid: string }; Returns: boolean }
       session_secret_ok: {
