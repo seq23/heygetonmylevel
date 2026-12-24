@@ -30,12 +30,13 @@ const handler = makeHandler({
   }) as typeof fetch,
 });
 
-const only = Deno.args[1];
+// The second argument limits the run to samples whose id starts with one of these, comma separated.
+const only = Deno.args[1]?.split(",");
 const out: string[] = [];
 const tally: Record<string, number> = {};
 let n = 0;
 for (const s of samples) {
-  if (only && !s.id.startsWith(only)) continue;
+  if (only && !only.some((p) => s.id === p || (p.endsWith("-") && s.id.startsWith(p)))) continue;
   replies = [];
   why.length = 0;
   const res = await handler(
