@@ -265,7 +265,8 @@ test("what was met last is kept last, so a repeat counts as just seen", () => {
   const pick = () => Array.from({ length: 6 }, (_, i) => ({ id: `q${i + 1}`, group: `q${i + 1}`, question: "?", choices: ["a", "b"], answer: 0 }));
   const run = startMove(1, (grade, count, skip) => (skip.length ? [] : pick()), rec.used, []);
   assert.deepEqual(run.used, ["q1", "q2", "q3", "q4", "q5", "q6"]);
-  const later = startMove(1, () => pick(), ["q9", "q1", "q8"], []);
+  // The record takes the order only from a finished check.
+  const { run: later } = play(startMove(1, () => pick(), ["q9", "q1", "q8"], []), () => pick(), () => false);
   assert.deepEqual(record("writing", { ...blank(), used: ["q9", "q1", "q8"] }, later).used, ["q9", "q8", "q1", "q2", "q3", "q4", "q5", "q6"]);
 });
 
