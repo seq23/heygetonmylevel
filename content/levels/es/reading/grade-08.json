@@ -1377,6 +1377,694 @@
      ]
     }
    ]
+  },
+  {
+   "id": "es.r.g08.teen.p09",
+   "grade": 8,
+   "audience": "teen",
+   "title": "La palabra «erosión»",
+   "kind": "story",
+   "source": "made up",
+   "text": "En la excursión de ciencias, el profesor Ibarra se detuvo junto a una loma partida por zanjas. «Esto es erosión», dijo, y antes de que alguien lo anotara aclaró que no bastaba con decir que la tierra estaba rota.\nExplicó que la erosión es el desgaste del suelo o de la roca cuando el agua, el viento o el hielo arrancan partículas y se las llevan a otro lugar. Sin ese traslado, añadió, se habla de otra cosa: una piedra que se agrieta y se queda donde estaba se ha descompuesto, pero todavía no se ha erosionado.\nPara que se entendiera, pidió que pensaran en una barra de jabón. Cada vez que alguien se lava, el agua se lleva un poco. Nadie nota la diferencia de un día para otro, pero al cabo de unas semanas queda una laminilla.\nMás tarde, Noelia contó que su primo decía que una amistad también podía erosionarse. El profesor sonrió. Le respondió que en la conversación diaria la palabra se usa así, para algo que se debilita poco a poco, y que no está mal; pero que en su clase, cuando él la oyera, iba a preguntar qué material se había movido y quién lo había movido.",
+   "questions": [
+    {
+     "id": "es.r.g08.teen.p09.q1",
+     "skill": "reading.g08.m1.s1",
+     "difficulty": 7.7,
+     "question": "¿Cómo define el profesor la erosión?",
+     "why": "Es el desgaste en el que agua, viento o hielo arrancan partículas y las llevan a otro sitio.",
+     "choices": [
+      {
+       "text": "El desgaste del suelo o la roca en el que las partículas son arrastradas a otro lugar.",
+       "correct": true
+      },
+      {
+       "text": "Cualquier grieta que aparece en una piedra.",
+       "correct": false
+      },
+      {
+       "text": "El debilitamiento de una amistad con el paso del tiempo.",
+       "correct": false
+      },
+      {
+       "text": "La formación de lomas nuevas por acumulación de rocas.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.teen.p09.q2",
+     "skill": "reading.g08.m1.s2",
+     "difficulty": 8,
+     "question": "¿Qué ayuda a entender la comparación con la barra de jabón?",
+     "why": "El jabón pierde un poco con cada lavado, casi sin notarse, hasta que queda muy poco.",
+     "choices": [
+      {
+       "text": "Que el agua limpia la roca sin quitarle nada.",
+       "correct": false
+      },
+      {
+       "text": "Que el suelo se rompe de golpe después de muchas semanas.",
+       "correct": false
+      },
+      {
+       "text": "Que el desgaste puede ser lento e invisible día a día y aun así acumular un gran cambio.",
+       "correct": true
+      },
+      {
+       "text": "Que la erosión solo ocurre cuando alguien toca la tierra.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.teen.p09.q3",
+     "skill": "reading.g08.m1.s3",
+     "difficulty": 8.3,
+     "question": "El primo usa «erosionarse» de otra manera. ¿En qué se distingue ese uso del sentido técnico?",
+     "why": "En el habla diaria es algo que se debilita; en ciencias tiene que haber material arrastrado.",
+     "choices": [
+      {
+       "text": "En el uso diario no hay ningún material que se mueva de un lugar a otro.",
+       "correct": true
+      },
+      {
+       "text": "En ciencias la palabra solo se aplica a las personas.",
+       "correct": false
+      },
+      {
+       "text": "No hay distinción: el profesor dice que son idénticos.",
+       "correct": false
+      },
+      {
+       "text": "En el uso diario significa que algo se hace más fuerte.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g08.teen.p10",
+   "grade": 8,
+   "audience": "teen",
+   "title": "Las ruedas nuevas",
+   "kind": "story",
+   "source": "made up",
+   "text": "Santiago compró ruedas nuevas para su patineta y a los dos días ya tenía un veredicto: eran mucho más rápidas. Su prueba había sido bajar la rampa del parque el sábado y llegar más lejos que nunca, casi hasta la fuente.\nSu hermana Ximena no le discutió que hubiera llegado lejos. Le preguntó otra cosa: qué más había cambiado ese día. Santiago pensó un momento. El parque acababa de barrer la rampa. Además, él había tomado impulso desde más atrás, porque no había nadie esperando turno.\nXimena le propuso una tarde de pruebas. Pondrían las ruedas viejas y luego las nuevas, en la misma rampa, el mismo día, saliendo siempre desde la misma raya y sin impulso. Harían cinco bajadas con cada juego y marcarían con tiza dónde se detenía la tabla.\nSantiago protestó que eso era mucho trabajo para algo que ya sabía. «Si ya lo sabes», contestó ella, «las marcas de tiza te van a dar la razón». Él se quedó mirando la caja vacía de las ruedas, que le habían costado tres semanas de ahorros, y fue a buscar la tiza.",
+   "questions": [
+    {
+     "id": "es.r.g08.teen.p10.q1",
+     "skill": "reading.g08.m2.s1",
+     "difficulty": 7.7,
+     "question": "¿Qué dato presentó Santiago para apoyar su afirmación?",
+     "why": "El sábado bajó la rampa y llegó más lejos que nunca, casi hasta la fuente.",
+     "choices": [
+      {
+       "text": "El precio que había pagado por las ruedas nuevas.",
+       "correct": false
+      },
+      {
+       "text": "Cinco bajadas marcadas con tiza con cada juego de ruedas.",
+       "correct": false
+      },
+      {
+       "text": "La opinión de su hermana después de probar la patineta.",
+       "correct": false
+      },
+      {
+       "text": "Una bajada del sábado en la que llegó casi hasta la fuente.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.teen.p10.q2",
+     "skill": "reading.g08.m2.s2",
+     "difficulty": 8,
+     "question": "¿Por qué la prueba de Santiago es una evidencia débil?",
+     "why": "Fue una sola bajada y ese día también cambiaron la limpieza de la rampa y su impulso.",
+     "choices": [
+      {
+       "text": "Porque las ruedas viejas ya no existían para compararlas.",
+       "correct": false
+      },
+      {
+       "text": "Porque la rampa del parque es demasiado corta para medir nada.",
+       "correct": false
+      },
+      {
+       "text": "Porque Santiago no sabe andar bien en patineta.",
+       "correct": false
+      },
+      {
+       "text": "Porque fue un solo intento y además habían cambiado otras condiciones.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.teen.p10.q3",
+     "skill": "reading.g08.m2.s3",
+     "difficulty": 8.3,
+     "question": "¿Qué haría la prueba de Ximena más confiable que la de su hermano?",
+     "why": "Se mantienen iguales rampa, día y salida, se repite varias veces y solo cambian las ruedas.",
+     "choices": [
+      {
+       "text": "Que se hace en una rampa distinta cada vez.",
+       "correct": false
+      },
+      {
+       "text": "Que repite las bajadas y cambia únicamente las ruedas.",
+       "correct": true
+      },
+      {
+       "text": "Que permite tomar todo el impulso que se quiera.",
+       "correct": false
+      },
+      {
+       "text": "Que la hace una persona mayor que sabe más.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g08.teen.p11",
+   "grade": 8,
+   "audience": "teen",
+   "title": "La función de talentos",
+   "kind": "story",
+   "source": "made up",
+   "text": "El ensayo general de la función de talentos parecía un mercado en día de oferta. El mago buscaba a su conejo de peluche detrás de las cortinas, dos bailarinas discutían de quién era un zapato y el micrófono, ofendido tal vez porque nadie le hacía caso, soltaba un chillido cada tres minutos.\nEntre tanto alboroto, Bruno ensayaba sus chistes frente a un extintor, que era el público más paciente del gimnasio.\nEntonces la directora pidió silencio. No gritó; bastó con la manera en que sostenía el papel. Explicó que don Aurelio, el conserje que durante veinte años había abierto ese gimnasio antes que nadie, se jubilaba por motivos de salud y que no alcanzaría a ver la función.\nNadie volvió a hablar del zapato. El mago salió de las cortinas sin el conejo. Una de las bailarinas preguntó en voz muy baja si podían grabar el ensayo para llevárselo. Bruno dobló su hoja de chistes, la guardó en el bolsillo y fue a apagar las luces del fondo, como había visto hacerlo a don Aurelio tantas tardes.",
+   "questions": [
+    {
+     "id": "es.r.g08.teen.p11.q1",
+     "skill": "reading.g08.m3.s1",
+     "difficulty": 7.7,
+     "question": "¿Cuál es el tono del primer párrafo?",
+     "why": "La comparación con un mercado y el micrófono ofendido describen un desorden divertido.",
+     "choices": [
+      {
+       "text": "Bullicioso y cómico.",
+       "correct": true
+      },
+      {
+       "text": "Amenazante y oscuro.",
+       "correct": false
+      },
+      {
+       "text": "Triste y callado.",
+       "correct": false
+      },
+      {
+       "text": "Serio e informativo.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.teen.p11.q2",
+     "skill": "reading.g08.m3.s2",
+     "difficulty": 8,
+     "question": "Después del anuncio, ¿qué detalles crean un ambiente de tristeza y respeto?",
+     "why": "Las voces bajas, el conejo olvidado y los chistes guardados muestran cómo cambia el ánimo.",
+     "choices": [
+      {
+       "text": "La discusión por un zapato y la búsqueda del conejo.",
+       "correct": false
+      },
+      {
+       "text": "El mago que sigue ensayando detrás de las cortinas.",
+       "correct": false
+      },
+      {
+       "text": "El chillido del micrófono cada tres minutos.",
+       "correct": false
+      },
+      {
+       "text": "La pregunta en voz baja y los chistes que Bruno guarda sin contar.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.teen.p11.q3",
+     "skill": "reading.g08.m3.s3",
+     "difficulty": 8.3,
+     "question": "¿En qué momento cambia el tono del texto?",
+     "why": "Todo es alboroto hasta que la directora pide silencio para dar la noticia.",
+     "choices": [
+      {
+       "text": "Cuando Bruno empieza a ensayar frente al extintor.",
+       "correct": false
+      },
+      {
+       "text": "Cuando el micrófono chilla por primera vez.",
+       "correct": false
+      },
+      {
+       "text": "Cuando la directora pide silencio y sostiene el papel.",
+       "correct": true
+      },
+      {
+       "text": "Cuando las bailarinas discuten por el zapato.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g08.teen.p12",
+   "grade": 8,
+   "audience": "teen",
+   "title": "Casilleros para todos",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Intervención ante el consejo estudiantil\nPido que la escuela reparta los casilleros vacíos del pasillo norte entre los estudiantes de octavo grado.\nMi primera razón es el peso. La semana pasada, con permiso de la maestra de salud, pesamos las mochilas de veinte compañeros: catorce cargaban más de quince libras. La segunda es el orden: en los salones las mochilas quedan en el piso, entre las filas, y ya van tres veces este mes que alguien tropieza con una. La tercera es que el color de los casilleros combina muy bien con las paredes del pasillo.\nSé lo que algunos van a decir: que, con casilleros, los estudiantes llegarán tarde a clase por ir a buscar sus libros. Puede pasar. Por eso propongo que solo se abran antes de la primera clase, a la hora del almuerzo y a la salida. Si al cabo de un mes aumentan los retrasos, revisamos el horario juntos. No pido que se compre nada: los casilleros ya están ahí.",
+   "questions": [
+    {
+     "id": "es.r.g08.teen.p12.q1",
+     "skill": "reading.g08.m4.s1",
+     "difficulty": 7.7,
+     "question": "¿Cuál de estas partes de la intervención es una evidencia?",
+     "why": "Es un dato obtenido al pesar mochilas; las otras frases son peticiones o predicciones.",
+     "choices": [
+      {
+       "text": "La escuela debe repartir los casilleros vacíos.",
+       "correct": false
+      },
+      {
+       "text": "Catorce de veinte mochilas pesaban más de quince libras.",
+       "correct": true
+      },
+      {
+       "text": "Puede pasar que algunos lleguen tarde.",
+       "correct": false
+      },
+      {
+       "text": "Si aumentan los retrasos, se revisará el horario.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.teen.p12.q2",
+     "skill": "reading.g08.m4.s2",
+     "difficulty": 8,
+     "question": "¿Qué razón no tiene relación con lo que se propone?",
+     "why": "Que el color combine con la pared no muestra que los estudiantes necesiten los casilleros.",
+     "choices": [
+      {
+       "text": "La del color de los casilleros.",
+       "correct": true
+      },
+      {
+       "text": "La de las mochilas en el piso de los salones.",
+       "correct": false
+      },
+      {
+       "text": "La de que los casilleros ya están ahí.",
+       "correct": false
+      },
+      {
+       "text": "La del peso de las mochilas.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.teen.p12.q3",
+     "skill": "reading.g08.m4.s3",
+     "difficulty": 8.3,
+     "question": "¿Cómo responde quien habla a la objeción de los retrasos?",
+     "why": "Admite que puede ocurrir y propone horas fijas para abrir los casilleros y revisar después.",
+     "choices": [
+      {
+       "text": "Dice que los retrasos no le importan a nadie.",
+       "correct": false
+      },
+      {
+       "text": "Niega que alguien pueda llegar tarde por un casillero.",
+       "correct": false
+      },
+      {
+       "text": "Reconoce el riesgo y propone abrirlos solo en ciertos momentos del día.",
+       "correct": true
+      },
+      {
+       "text": "Pide que se eliminen las clases de la mañana.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g08.adult.p09",
+   "grade": 8,
+   "audience": "adult",
+   "title": "El interés compuesto",
+   "kind": "story",
+   "source": "made up",
+   "text": "En el taller de finanzas para familias, Rogelio preguntó por qué su deuda de la tarjeta crecía aunque llevaba dos meses sin comprar nada con ella.\nLa orientadora escribió en la pizarra «interés compuesto» y lo definió así: es el interés que se calcula no solo sobre el dinero que se pidió al principio, sino también sobre los intereses que ya se sumaron y no se han pagado. Cada periodo, la base sobre la que se calcula es un poco mayor que la anterior.\nPara que se viera, propuso imaginar una bola de nieve que baja por una ladera. Al rodar recoge nieve, y como ya es más grande, en la vuelta siguiente recoge todavía más.\nRogelio comentó que él siempre había entendido «interés» como las ganas de saber algo, y que su abuela decía de los vecinos curiosos que mostraban demasiado interés. La orientadora admitió que la palabra es la misma, pero que en un contrato no habla de curiosidad: habla de un precio que se paga por usar dinero ajeno, expresado casi siempre como un porcentaje. Rogelio volvió a mirar su estado de cuenta y buscó, esta vez, ese número.",
+   "questions": [
+    {
+     "id": "es.r.g08.adult.p09.q1",
+     "skill": "reading.g08.m1.s1",
+     "difficulty": 7.7,
+     "question": "¿Cómo define la orientadora el interés compuesto?",
+     "why": "Es interés calculado sobre la cantidad inicial y también sobre los intereses acumulados.",
+     "choices": [
+      {
+       "text": "Un descuento que aumenta mientras no se usa la tarjeta.",
+       "correct": false
+      },
+      {
+       "text": "Interés que se calcula sobre lo prestado más los intereses aún sin pagar.",
+       "correct": true
+      },
+      {
+       "text": "La curiosidad que despierta una deuda que crece.",
+       "correct": false
+      },
+      {
+       "text": "Interés que se cobra una sola vez al firmar el contrato.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.adult.p09.q2",
+     "skill": "reading.g08.m1.s2",
+     "difficulty": 8,
+     "question": "¿Qué aclara la comparación con la bola de nieve?",
+     "why": "Como la bola crece y por eso recoge más, la deuda crece cada vez a mayor paso.",
+     "choices": [
+      {
+       "text": "Que la deuda desaparece cuando pasa el invierno.",
+       "correct": false
+      },
+      {
+       "text": "Que todos los meses se suma exactamente la misma cantidad.",
+       "correct": false
+      },
+      {
+       "text": "Que cada aumento hace mayor el siguiente.",
+       "correct": true
+      },
+      {
+       "text": "Que solo las compras nuevas hacen crecer la deuda.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.adult.p09.q3",
+     "skill": "reading.g08.m1.s3",
+     "difficulty": 8.3,
+     "question": "¿Qué diferencia hay entre el «interés» de la abuela y el del contrato?",
+     "why": "La abuela hablaba de curiosidad; el contrato habla de lo que cuesta usar dinero prestado.",
+     "choices": [
+      {
+       "text": "La abuela se refería a un porcentaje que cobraban los vecinos.",
+       "correct": false
+      },
+      {
+       "text": "En el contrato significa que el banco quiere conocer a la familia.",
+       "correct": false
+      },
+      {
+       "text": "Significan lo mismo, según admite la orientadora.",
+       "correct": false
+      },
+      {
+       "text": "En el contrato es el precio de usar dinero ajeno y no la curiosidad de nadie.",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g08.adult.p10",
+   "grade": 8,
+   "audience": "adult",
+   "title": "El remedio de las bisagras",
+   "kind": "story",
+   "source": "made up",
+   "text": "Fermín, que arregla puertas y ventanas por su cuenta, aseguraba que había encontrado un lubricante muy superior al de siempre. La prueba era la puerta de doña Elvira: la trató el martes y el viernes la señora le dijo que ya no rechinaba.\nSu socia, Araceli, se alegró por doña Elvira y no quedó convencida de lo demás. Le hizo notar que aquel martes él también había apretado los tornillos flojos y limpiado el óxido de las bisagras, así que el silencio podía deberse a cualquiera de las tres cosas. Además, cualquier lubricante suele callar una puerta durante unos días; la diferencia, si existía, aparecería al cabo de meses.\nPropuso usar el taller. Tenían seis bisagras viejas del mismo modelo. Limpiarían todas igual, pondrían en tres el producto nuevo y en tres el de siempre, las dejarían a la intemperie junto al patio y las moverían cada dos semanas, anotando cuál volvía a sonar y cuándo.\nFermín calculó que no tendrían respuesta antes del verano. Araceli contestó que ya habían comprado el producto por caja y que bien valía la espera saber si convenía comprar otra.",
+   "questions": [
+    {
+     "id": "es.r.g08.adult.p10.q1",
+     "skill": "reading.g08.m2.s1",
+     "difficulty": 7.7,
+     "question": "¿Qué evidencia ofrece Fermín primero para apoyar su afirmación?",
+     "why": "Habla del caso de doña Elvira, cuya puerta dejó de rechinar tras el tratamiento.",
+     "choices": [
+      {
+       "text": "El precio de la caja del producto nuevo.",
+       "correct": false
+      },
+      {
+       "text": "Que una puerta que trató dejó de rechinar.",
+       "correct": true
+      },
+      {
+       "text": "Las anotaciones que Araceli guardaba en el taller.",
+       "correct": false
+      },
+      {
+       "text": "Seis bisagras probadas a la intemperie durante meses.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.adult.p10.q2",
+     "skill": "reading.g08.m2.s2",
+     "difficulty": 8,
+     "question": "¿Por qué esa evidencia es débil?",
+     "why": "Ese día también apretó tornillos y quitó óxido, así que no se sabe qué calló la puerta.",
+     "choices": [
+      {
+       "text": "Porque las puertas nunca dejan de rechinar con un lubricante.",
+       "correct": false
+      },
+      {
+       "text": "Porque Araceli ya había demostrado que el producto era malo.",
+       "correct": false
+      },
+      {
+       "text": "Porque hizo otros arreglos a la vez y era un solo caso observado pocos días.",
+       "correct": true
+      },
+      {
+       "text": "Porque doña Elvira no oye bien y pudo equivocarse.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.adult.p10.q3",
+     "skill": "reading.g08.m2.s3",
+     "difficulty": 8.3,
+     "question": "¿Qué haría más confiable la prueba del taller?",
+     "why": "Compara bisagras iguales, limpiadas igual, donde solo cambia el producto y se observa meses.",
+     "choices": [
+      {
+       "text": "Que la hace Fermín sin que nadie lo revise.",
+       "correct": false
+      },
+      {
+       "text": "Que las bisagras son iguales y solo cambia el lubricante.",
+       "correct": true
+      },
+      {
+       "text": "Que dura apenas tres días.",
+       "correct": false
+      },
+      {
+       "text": "Que se usa el producto nuevo en las seis bisagras.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g08.adult.p11",
+   "grade": 8,
+   "audience": "adult",
+   "title": "Palabras para la jubilación de Chayo",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Compañeros:\nMe pidieron decir algo breve sobre Chayo, y ya saben que a mí lo breve se me da tan bien como a ella quedarse callada. Treinta años en esta lavandería. Treinta años advirtiéndonos que la secadora número cuatro tiene carácter, que no se le habla fuerte y que las monedas que se traga son su sueldo. Yo llevo la cuenta: nos debe, la secadora, una pequeña fortuna.\nChayo, además, inventó el único sistema de turnos que nadie entiende y que, por alguna razón, funciona. La primera vez que me lo explicó salí más confundido de lo que había entrado.\nAhora voy a dejar las bromas un momento. El invierno en que mi hijo estuvo en el hospital, hubo tres semanas en que yo no podía cubrir mis noches. Nunca tuve que pedirlo. Cuando llamaba para disculparme, el turno ya estaba cubierto, y cubierto por ella. No lo anotó en ninguna parte ni me lo recordó después.\nEso es lo que se jubila el viernes, y no sé con qué máquina se reemplaza. Gracias, Chayo.",
+   "questions": [
+    {
+     "id": "es.r.g08.adult.p11.q1",
+     "skill": "reading.g08.m3.s1",
+     "difficulty": 7.7,
+     "question": "¿Cuál es el tono de la primera parte del discurso?",
+     "why": "Las bromas sobre la secadora y los turnos crean un ambiente ligero y afectuoso.",
+     "choices": [
+      {
+       "text": "Molesto y acusador.",
+       "correct": false
+      },
+      {
+       "text": "Frío y formal.",
+       "correct": false
+      },
+      {
+       "text": "Solemne y triste.",
+       "correct": false
+      },
+      {
+       "text": "Bromista y cariñoso.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.adult.p11.q2",
+     "skill": "reading.g08.m3.s2",
+     "difficulty": 8,
+     "question": "¿Qué expresión ayuda a crear ese tono?",
+     "why": "Tratar la secadora como alguien con genio propio es una broma entre compañeros.",
+     "choices": [
+      {
+       "text": "«La secadora número cuatro tiene carácter»",
+       "correct": true
+      },
+      {
+       "text": "«Mi hijo estuvo en el hospital»",
+       "correct": false
+      },
+      {
+       "text": "«El turno ya estaba cubierto»",
+       "correct": false
+      },
+      {
+       "text": "«Eso es lo que se jubila el viernes»",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.adult.p11.q3",
+     "skill": "reading.g08.m3.s3",
+     "difficulty": 8.3,
+     "question": "¿Dónde pasa el discurso de la broma a la seriedad?",
+     "why": "Quien habla lo avisa: anuncia que dejará las bromas y cuenta lo del hospital.",
+     "choices": [
+      {
+       "text": "Al hablar del sistema de turnos que nadie entiende.",
+       "correct": false
+      },
+      {
+       "text": "Cuando menciona los treinta años en la lavandería.",
+       "correct": false
+      },
+      {
+       "text": "En el párrafo que empieza con «Ahora voy a dejar las bromas».",
+       "correct": true
+      },
+      {
+       "text": "En la primera frase, al saludar a los compañeros.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g08.adult.p12",
+   "grade": 8,
+   "audience": "adult",
+   "title": "Un paso peatonal frente al mercado",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Al comité de transporte de la ciudad\nSolicito un paso peatonal con señal luminosa en la calle Roble, frente al mercado municipal.\nEl sábado pasado, tres vecinos y yo contamos durante dos horas: cruzaron por ese punto ciento doce personas, treinta de ellas con niños pequeños o con bastón, y ninguna tenía dónde hacerlo con protección, porque el cruce más cercano está a cuatro cuadras. Los vendedores cuentan que muchas personas mayores esperan varios minutos antes de animarse a pasar. En el último año hubo allí dos choques registrados por frenazos repentinos. Debo añadir que el mercado fue pintado de amarillo en primavera y se ve precioso.\nEntiendo que una señal cuesta dinero y que el presupuesto ya está repartido. Si este año no alcanza para la luz, pido que al menos se pinten las rayas y se coloquen dos letreros de advertencia, que cuestan mucho menos, y que la señal luminosa entre en el presupuesto siguiente. No quisiera que volviéramos a hablar de esto después de un accidente con un herido.",
+   "questions": [
+    {
+     "id": "es.r.g08.adult.p12.q1",
+     "skill": "reading.g08.m4.s1",
+     "difficulty": 7.7,
+     "question": "¿Cuál es la evidencia que se reunió para apoyar la petición?",
+     "why": "El conteo del sábado registra cuántas personas cruzan por ese punto.",
+     "choices": [
+      {
+       "text": "La idea de que el presupuesto ya está repartido.",
+       "correct": false
+      },
+      {
+       "text": "La pintura amarilla del mercado.",
+       "correct": false
+      },
+      {
+       "text": "El deseo de no hablar del tema después de un accidente.",
+       "correct": false
+      },
+      {
+       "text": "El conteo de ciento doce personas que cruzaron en dos horas.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.adult.p12.q2",
+     "skill": "reading.g08.m4.s2",
+     "difficulty": 8,
+     "question": "¿Qué razón de la carta no se relaciona con lo que se pide?",
+     "why": "El color del mercado no dice nada sobre la necesidad de cruzar la calle con seguridad.",
+     "choices": [
+      {
+       "text": "Que el mercado está pintado de amarillo.",
+       "correct": true
+      },
+      {
+       "text": "Que el cruce más cercano está lejos.",
+       "correct": false
+      },
+      {
+       "text": "Que muchas personas cruzan con niños o con bastón.",
+       "correct": false
+      },
+      {
+       "text": "Que hubo dos choques en el último año.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g08.adult.p12.q3",
+     "skill": "reading.g08.m4.s3",
+     "difficulty": 8.3,
+     "question": "¿Cómo responde la carta al problema del costo?",
+     "why": "Propone una medida más barata ahora y dejar la señal para el presupuesto siguiente.",
+     "choices": [
+      {
+       "text": "Ofrece empezar con rayas y letreros y poner la luz después.",
+       "correct": true
+      },
+      {
+       "text": "Pide que los comerciantes del mercado la paguen.",
+       "correct": false
+      },
+      {
+       "text": "Afirma que la señal no cuesta nada a la ciudad.",
+       "correct": false
+      },
+      {
+       "text": "Retira la petición hasta que sobre dinero.",
+       "correct": false
+      }
+     ]
+    }
+   ]
   }
  ]
 }
