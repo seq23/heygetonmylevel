@@ -8,6 +8,13 @@ const files = {
   math: () => import("./data/math.mjs"),
 };
 
+/** The Spanish pages download Spanish reading and writing. Math carries both languages in one file. */
+export const esFiles = {
+  reading: () => import("./data/reading-es.mjs"),
+  writing: () => import("./data/writing-es.mjs"),
+  math: () => import("./data/math.mjs"),
+};
+
 /** The subject's content, or ContentError when the file cannot be fetched or read. */
 export async function loadSubject(subject, from = files) {
   try {

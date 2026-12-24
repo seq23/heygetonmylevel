@@ -1,0 +1,1382 @@
+{
+ "language": "es",
+ "grade": 3,
+ "passages": [
+  {
+   "id": "es.r.g03.child.p01",
+   "grade": 3,
+   "audience": "child",
+   "title": "El panadero del barrio",
+   "kind": "story",
+   "source": "made up",
+   "text": "En la calle Girasol hay una panadería pequeña. Don Chucho, el panadero, se levanta cuando todavía está oscuro. Primero mezcla harina, agua y levadura. Luego amasa con las dos manos sobre una mesa larga. Mientras la masa descansa, él barre la entrada y saluda al cartero. A las siete, el olor a pan caliente llega hasta la esquina. Iker pasa por ahí con su papá y siempre pide un bolillo. Don Chucho se lo da envuelto en papel, y le dice que sople antes de morder. Iker se ríe y sopla muy fuerte, aunque casi siempre termina con migas en la nariz.",
+   "questions": [
+    {
+     "id": "es.r.g03.child.p01.q1",
+     "skill": "reading.g03.m1.s1",
+     "difficulty": 2.7,
+     "question": "¿Cuál es la palabra base de «panadería»?",
+     "why": "«Panadería» viene de «pan»: es el lugar donde se hace pan.",
+     "choices": [
+      {
+       "text": "pana",
+       "correct": false
+      },
+      {
+       "text": "pan",
+       "correct": true
+      },
+      {
+       "text": "nada",
+       "correct": false
+      },
+      {
+       "text": "día",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.child.p01.q2",
+     "skill": "reading.g03.m2.s1",
+     "difficulty": 3,
+     "question": "Lee: «Mientras la masa descansa, él barre la entrada». ¿Dónde haces una pausa corta?",
+     "why": "La coma va después de «descansa» y pide una pausa corta.",
+     "choices": [
+      {
+       "text": "Después de «Mientras»",
+       "correct": false
+      },
+      {
+       "text": "Después de «masa»",
+       "correct": false
+      },
+      {
+       "text": "Después de «barre»",
+       "correct": false
+      },
+      {
+       "text": "Después de «descansa»",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.child.p01.q3",
+     "skill": "reading.g03.m3.s1",
+     "difficulty": 3,
+     "question": "¿Qué hace don Chucho mientras la masa descansa?",
+     "why": "El cuento dice «Mientras la masa descansa, él barre la entrada y saluda al cartero».",
+     "choices": [
+      {
+       "text": "Amasa sobre la mesa larga",
+       "correct": false
+      },
+      {
+       "text": "Barre la entrada",
+       "correct": true
+      },
+      {
+       "text": "Envuelve un bolillo para Iker",
+       "correct": false
+      },
+      {
+       "text": "Mezcla la harina con agua",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g03.child.p02",
+   "grade": 3,
+   "audience": "child",
+   "title": "Dos tardes de juego",
+   "kind": "story",
+   "source": "made up",
+   "text": "Parte 1. Julia sacó su cuerda de saltar al patio. Contó en voz alta hasta treinta sin tropezar. Su vecino Teo la miraba desde la reja. —¿Puedo intentarlo? —preguntó él en voz bajita. Julia le prestó la cuerda y contó con él. Teo se enredó tres veces, pero a la cuarta logró dar diez saltos seguidos.\nParte 2. Marcos quería armar una torre con bloques. La torre se caía una y otra vez. Su prima Ana se sentó a su lado. —Vamos a rehacerla desde abajo —dijo ella con calma. Pusieron los bloques grandes en la base y los chiquitos arriba. Esta vez, la torre se quedó de pie.",
+   "questions": [
+    {
+     "id": "es.r.g03.child.p02.q1",
+     "skill": "reading.g03.m4.s1",
+     "difficulty": 2.7,
+     "question": "¿En qué se parecen las dos partes?",
+     "why": "Julia le presta su cuerda a Teo y Ana ayuda a Marcos a armar la torre.",
+     "choices": [
+      {
+       "text": "Los dos niños saltan la cuerda",
+       "correct": false
+      },
+      {
+       "text": "Una niña ayuda a un niño",
+       "correct": true
+      },
+      {
+       "text": "Las dos torres se caen al final",
+       "correct": false
+      },
+      {
+       "text": "Los niños juegan bajo la lluvia",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.child.p02.q2",
+     "skill": "reading.g03.m1.s2",
+     "difficulty": 3,
+     "question": "En «rehacerla», ¿qué quiere decir «re-»?",
+     "why": "«Rehacer» es volver a hacer: la torre se arma otra vez.",
+     "choices": [
+      {
+       "text": "No hacer nada",
+       "correct": false
+      },
+      {
+       "text": "Hacer algo muy rápido",
+       "correct": false
+      },
+      {
+       "text": "Hacer algo otra vez",
+       "correct": true
+      },
+      {
+       "text": "Deshacer para siempre",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.child.p02.q3",
+     "skill": "reading.g03.m2.s2",
+     "difficulty": 3,
+     "question": "¿Quién pregunta «¿Puedo intentarlo?» y cómo habla?",
+     "why": "El cuento dice «preguntó él en voz bajita», y él es Teo.",
+     "choices": [
+      {
+       "text": "Julia, gritando",
+       "correct": false
+      },
+      {
+       "text": "Marcos, enojado",
+       "correct": false
+      },
+      {
+       "text": "Ana, cantando",
+       "correct": false
+      },
+      {
+       "text": "Teo, en voz bajita",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g03.child.p03",
+   "grade": 3,
+   "audience": "child",
+   "title": "Dos huertos",
+   "kind": "story",
+   "source": "made up",
+   "text": "Parte 1. El huerto de la familia Solís está en el patio. Crece en la tierra y recibe sol casi todo el día. Allí hay tomates, calabazas y cebollas. Como no llueve mucho, la mamá riega cada tarde con una manguera.\nParte 2. El huerto de Lía está en la ventana de un departamento. Crece en macetas pequeñas. Tiene albahaca, cilantro y menta. La luz entra solo por la mañana, así que Lía gira las macetas cada dos días para que todas las hojas reciban un poco. Es muy cuidadosa: riega con un vasito para no mojar el piso.",
+   "questions": [
+    {
+     "id": "es.r.g03.child.p03.q1",
+     "skill": "reading.g03.m3.s2",
+     "difficulty": 3,
+     "question": "¿Qué oración prueba que en el departamento hay poca luz?",
+     "why": "«La luz entra solo por la mañana» dice que el sol no dura todo el día.",
+     "choices": [
+      {
+       "text": "Crece en macetas pequeñas.",
+       "correct": false
+      },
+      {
+       "text": "La luz entra solo por la mañana.",
+       "correct": true
+      },
+      {
+       "text": "Tiene albahaca, cilantro y menta.",
+       "correct": false
+      },
+      {
+       "text": "La mamá riega cada tarde.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.child.p03.q2",
+     "skill": "reading.g03.m4.s2",
+     "difficulty": 3,
+     "question": "¿En qué son diferentes los dos huertos?",
+     "why": "La parte 1 dice «Crece en la tierra» y la parte 2 «Crece en macetas pequeñas».",
+     "choices": [
+      {
+       "text": "Uno tiene plantas y el otro no",
+       "correct": false
+      },
+      {
+       "text": "Solo el huerto de Lía recibe agua",
+       "correct": false
+      },
+      {
+       "text": "El de Lía tiene tomates y calabazas",
+       "correct": false
+      },
+      {
+       "text": "Uno está en la tierra y el otro en macetas",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.child.p03.q3",
+     "skill": "reading.g03.m1.s3",
+     "difficulty": 2.7,
+     "question": "¿Qué quiere decir «cuidadosa»?",
+     "why": "La terminación «-osa» indica que Lía tiene mucho cuidado.",
+     "choices": [
+      {
+       "text": "Que no le importa nada",
+       "correct": false
+      },
+      {
+       "text": "Que pone mucho cuidado",
+       "correct": true
+      },
+      {
+       "text": "Que hace todo de prisa",
+       "correct": false
+      },
+      {
+       "text": "Que se cansa pronto",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g03.child.p04",
+   "grade": 3,
+   "audience": "child",
+   "title": "Antes del partido",
+   "kind": "story",
+   "source": "made up",
+   "text": "Parte 1. El sábado, Rubí se despertó antes de que sonara el despertador. Revisó sus tenis, llenó su botella de agua y dobló su camiseta morada. En el desayuno casi no habló. Miraba el reloj a cada rato y movía los pies debajo de la mesa. Antes de salir, se amarró las agujetas dos veces.\nParte 2. Esa mañana, Benja buscó sus guantes por toda la casa. Los encontró dentro de una mochila vieja. Después practicó en el pasillo, atrapando una pelota de calcetines. Su abuelo le lanzaba la pelota y contaba cada atrapada. Benja sonreía, pero también se mordía el labio y preguntaba cuánto faltaba para irse.",
+   "questions": [
+    {
+     "id": "es.r.g03.child.p04.q1",
+     "skill": "reading.g03.m2.s3",
+     "difficulty": 2.7,
+     "question": "Alguien leyó: «Rubí llenó su bota de agua». ¿Qué palabra dice de verdad el cuento?",
+     "why": "El cuento dice «llenó su botella de agua».",
+     "choices": [
+      {
+       "text": "boleta",
+       "correct": false
+      },
+      {
+       "text": "botella",
+       "correct": true
+      },
+      {
+       "text": "botón",
+       "correct": false
+      },
+      {
+       "text": "bolsa",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.child.p04.q2",
+     "skill": "reading.g03.m3.s3",
+     "difficulty": 3,
+     "question": "¿Cómo se siente Rubí en el desayuno?",
+     "why": "Casi no habla, mira el reloj y mueve los pies: está nerviosa.",
+     "choices": [
+      {
+       "text": "Aburrida y con sueño",
+       "correct": false
+      },
+      {
+       "text": "Enojada con su familia",
+       "correct": false
+      },
+      {
+       "text": "Nerviosa por el partido",
+       "correct": true
+      },
+      {
+       "text": "Triste por perder sus tenis",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.child.p04.q3",
+     "skill": "reading.g03.m4.s3",
+     "difficulty": 3.3,
+     "question": "Según las dos partes, ¿qué tienen en común Rubí y Benja?",
+     "why": "Rubí revisa sus cosas y Benja practica: ambos se preparan con nervios.",
+     "choices": [
+      {
+       "text": "Los dos se preparan para algo importante",
+       "correct": true
+      },
+      {
+       "text": "Los dos pierden sus guantes",
+       "correct": false
+      },
+      {
+       "text": "Los dos practican con su abuelo en el patio",
+       "correct": false
+      },
+      {
+       "text": "Los dos se despiertan tarde",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g03.child.p05",
+   "grade": 3,
+   "audience": "child",
+   "title": "La carta para el futuro",
+   "kind": "story",
+   "source": "made up",
+   "text": "La maestra Ofelia propuso algo distinto. Cada alumno escribiría una carta para leerla a fin de año. Santi pensó un rato y empezó a escribir. Contó que quería aprender a nadar y leer un libro sin dibujos. Al final de la página, escribió que ojalá su grupo aprendiera a cuidar el huerto. También dibujó a su perro con orejas enormes. Cuando terminó, dobló la hoja en tres partes y la metió en un sobre. La maestra guardó todos los sobres en una lata roja y la puso en el estante más alto del salón.",
+   "questions": [
+    {
+     "id": "es.r.g03.child.p05.q1",
+     "skill": "reading.g03.m1.s1",
+     "difficulty": 2.7,
+     "question": "¿Cuál es la palabra base de «dibujó»?",
+     "why": "«Dibujó» viene de «dibujo».",
+     "choices": [
+      {
+       "text": "bujía",
+       "correct": false
+      },
+      {
+       "text": "brujo",
+       "correct": false
+      },
+      {
+       "text": "debajo",
+       "correct": false
+      },
+      {
+       "text": "dibujo",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.child.p05.q2",
+     "skill": "reading.g03.m2.s1",
+     "difficulty": 3,
+     "question": "Lee: «Cuando terminó, dobló la hoja en tres partes». ¿Dónde haces una pausa corta?",
+     "why": "La coma va después de «terminó».",
+     "choices": [
+      {
+       "text": "Después de «Cuando»",
+       "correct": false
+      },
+      {
+       "text": "Después de «dobló»",
+       "correct": false
+      },
+      {
+       "text": "Después de «terminó»",
+       "correct": true
+      },
+      {
+       "text": "Después de «hoja»",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.child.p05.q3",
+     "skill": "reading.g03.m3.s1",
+     "difficulty": 2.7,
+     "question": "¿Dónde guarda la maestra los sobres?",
+     "why": "El cuento dice «guardó todos los sobres en una lata roja».",
+     "choices": [
+      {
+       "text": "En una lata roja",
+       "correct": true
+      },
+      {
+       "text": "En una mochila azul",
+       "correct": false
+      },
+      {
+       "text": "En el cajón de su mesa",
+       "correct": false
+      },
+      {
+       "text": "En una caja de zapatos",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g03.child.p06",
+   "grade": 3,
+   "audience": "child",
+   "title": "Dos mascotas",
+   "kind": "story",
+   "source": "made up",
+   "text": "Parte 1. El conejo de Dulce se llama Copo. Es blanco y muy veloz. Por la tarde, Dulce limpia su jaula y le pone agua y hojas frescas. Después lo deja correr en el pasillo, donde Copo da saltos y se esconde detrás de una maceta.\n—¡Copo, no te escondas! —grita Dulce riéndose.\nParte 2. La tortuga de Omar se llama Lenteja. Camina despacio y toma el sol sobre una piedra. Omar cambia el agua de su pecera dos veces por semana. Antes de darle de comer, destapa el frasco del alimento. También le deja hojas verdes. Cuando Lenteja se asusta, se mete en su caparazón.",
+   "questions": [
+    {
+     "id": "es.r.g03.child.p06.q1",
+     "skill": "reading.g03.m4.s1",
+     "difficulty": 2.7,
+     "question": "¿En qué se parecen las dos partes?",
+     "why": "Dulce limpia la jaula y Omar cambia el agua: los dos cuidan a su mascota.",
+     "choices": [
+      {
+       "text": "Las dos mascotas corren muy rápido",
+       "correct": false
+      },
+      {
+       "text": "Las dos mascotas reciben cuidados",
+       "correct": true
+      },
+      {
+       "text": "Las dos mascotas viven en el agua",
+       "correct": false
+      },
+      {
+       "text": "Los dos niños pierden a su animal",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.child.p06.q2",
+     "skill": "reading.g03.m1.s2",
+     "difficulty": 3,
+     "question": "¿Qué quiere decir «destapa»?",
+     "why": "El comienzo «des-» cambia «tapar» a lo contrario: quitar la tapa.",
+     "choices": [
+      {
+       "text": "Pone la tapa",
+       "correct": false
+      },
+      {
+       "text": "Tapa otra vez",
+       "correct": false
+      },
+      {
+       "text": "Quita la tapa",
+       "correct": true
+      },
+      {
+       "text": "Rompe el frasco",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.child.p06.q3",
+     "skill": "reading.g03.m2.s2",
+     "difficulty": 3,
+     "question": "¿Quién grita «¡Copo, no te escondas!» y cómo suena?",
+     "why": "El cuento dice «grita Dulce riéndose».",
+     "choices": [
+      {
+       "text": "Omar, asustado",
+       "correct": false
+      },
+      {
+       "text": "Dulce, divertida",
+       "correct": true
+      },
+      {
+       "text": "Dulce, muy enojada",
+       "correct": false
+      },
+      {
+       "text": "La tortuga, despacio",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g03.child.p07",
+   "grade": 3,
+   "audience": "child",
+   "title": "Dos maneras de llegar",
+   "kind": "story",
+   "source": "made up",
+   "text": "Parte 1. Mateo va a la escuela en autobús. Espera en la esquina con su mochila verde. El viaje dura media hora, así que a veces mira por la ventana y cuenta los perros que ve. Su récord es de once en una sola mañana. Cuando llega, se aprende el número de memoria para contárselo a sus amigos.\nParte 2. Lucía vive muy cerca y va caminando con su tía. En el camino pasan por un puente de madera y saludan a la señora de las flores. Tardan diez minutos. Si llueve, caminan bajo un paraguas grandísimo de rayas y brincan los charcos juntas.",
+   "questions": [
+    {
+     "id": "es.r.g03.child.p07.q1",
+     "skill": "reading.g03.m3.s2",
+     "difficulty": 3,
+     "question": "¿Qué oración prueba que el viaje de Mateo es largo?",
+     "why": "«El viaje dura media hora» dice cuánto tiempo pasa en el autobús.",
+     "choices": [
+      {
+       "text": "Espera en la esquina.",
+       "correct": false
+      },
+      {
+       "text": "Cuenta los perros que ve.",
+       "correct": false
+      },
+      {
+       "text": "El viaje dura media hora.",
+       "correct": true
+      },
+      {
+       "text": "Va caminando con su tía.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.child.p07.q2",
+     "skill": "reading.g03.m4.s2",
+     "difficulty": 3,
+     "question": "¿En qué es diferente Lucía de Mateo?",
+     "why": "Mateo va en autobús y Lucía va caminando.",
+     "choices": [
+      {
+       "text": "Ella camina y él va en autobús",
+       "correct": true
+      },
+      {
+       "text": "Ella tarda más que él",
+       "correct": false
+      },
+      {
+       "text": "Ella viaja sola y él no",
+       "correct": false
+      },
+      {
+       "text": "Ella no sale cuando llueve",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.child.p07.q3",
+     "skill": "reading.g03.m1.s3",
+     "difficulty": 2.7,
+     "question": "¿Qué quiere decir «grandísimo»?",
+     "why": "La terminación «-ísimo» significa «muy».",
+     "choices": [
+      {
+       "text": "Muy grande",
+       "correct": true
+      },
+      {
+       "text": "Un poco grande",
+       "correct": false
+      },
+      {
+       "text": "Nada grande",
+       "correct": false
+      },
+      {
+       "text": "Más chico",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g03.child.p08",
+   "grade": 3,
+   "audience": "child",
+   "title": "El volcán de la clase",
+   "kind": "story",
+   "source": "made up",
+   "text": "Parte 1. El equipo de Nadia hizo un volcán de cartón. Primero formaron un cono alrededor de una botella. Luego lo cubrieron con papel y pegamento. Lo pintaron de café y naranja. Tardó dos días en secarse, y Nadia lo revisó cada mañana con la punta del dedo.\nParte 2. El equipo de Joel hizo un mapa del sistema solar. Pegaron bolas de distintos tamaños sobre una tabla negra. Escribieron el nombre de cada planeta con tiza blanca. Joel repasó las letras dos veces para que se leyeran desde lejos.",
+   "questions": [
+    {
+     "id": "es.r.g03.child.p08.q1",
+     "skill": "reading.g03.m2.s3",
+     "difficulty": 2.7,
+     "question": "Alguien leyó: «Lo cubrieron con papel y pimiento». ¿Qué palabra dice de verdad el texto?",
+     "why": "El texto dice «con papel y pegamento».",
+     "choices": [
+      {
+       "text": "pensamiento",
+       "correct": false
+      },
+      {
+       "text": "pavimento",
+       "correct": false
+      },
+      {
+       "text": "pedimento",
+       "correct": false
+      },
+      {
+       "text": "pegamento",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.child.p08.q2",
+     "skill": "reading.g03.m3.s3",
+     "difficulty": 3,
+     "question": "¿Para qué repasa Joel las letras dos veces?",
+     "why": "El texto dice «para que se leyeran desde lejos».",
+     "choices": [
+      {
+       "text": "Para gastar la tiza",
+       "correct": false
+      },
+      {
+       "text": "Para que la tabla se seque",
+       "correct": false
+      },
+      {
+       "text": "Para que se lean de lejos",
+       "correct": true
+      },
+      {
+       "text": "Para borrar un planeta",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.child.p08.q3",
+     "skill": "reading.g03.m4.s3",
+     "difficulty": 3.3,
+     "question": "Según las dos partes, ¿qué hicieron los dos equipos?",
+     "why": "Un equipo hizo un volcán y el otro un mapa: los dos armaron un modelo.",
+     "choices": [
+      {
+       "text": "Pintaron un volcán de naranja",
+       "correct": false
+      },
+      {
+       "text": "Construyeron un modelo para la clase",
+       "correct": true
+      },
+      {
+       "text": "Escribieron con tiza blanca",
+       "correct": false
+      },
+      {
+       "text": "Esperaron dos días para terminar",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g03.adult.p01",
+   "grade": 3,
+   "audience": "adult",
+   "title": "El turno de Elvira",
+   "kind": "story",
+   "source": "made up",
+   "text": "Elvira es jardinera en el parque de San Lino. Su turno empieza a las seis de la mañana, cuando hay poca gente. Primero revisa las llaves del agua. Después corta las ramas secas de los rosales y recoge las hojas en una bolsa grande. A las diez descansa bajo un fresno y toma agua fresca. Algunos vecinos le preguntan cómo cuidar sus plantas. Ella les explica con paciencia que casi siempre el problema es regar demasiado. Al final del día, anota en un cuaderno lo que falta por hacer y guarda sus guantes.",
+   "questions": [
+    {
+     "id": "es.r.g03.adult.p01.q1",
+     "skill": "reading.g03.m1.s1",
+     "difficulty": 2.7,
+     "question": "¿Cuál es la palabra base de «jardinera»?",
+     "why": "«Jardinera» viene de «jardín»: es quien cuida jardines.",
+     "choices": [
+      {
+       "text": "jarra",
+       "correct": false
+      },
+      {
+       "text": "dinero",
+       "correct": false
+      },
+      {
+       "text": "jardín",
+       "correct": true
+      },
+      {
+       "text": "arder",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.adult.p01.q2",
+     "skill": "reading.g03.m2.s1",
+     "difficulty": 3,
+     "question": "Lee: «Primero revisa las llaves del agua. Después corta las ramas secas». ¿Dónde haces una pausa larga?",
+     "why": "El punto va después de «agua» y pide una pausa larga.",
+     "choices": [
+      {
+       "text": "Después de «agua»",
+       "correct": true
+      },
+      {
+       "text": "Después de «Primero»",
+       "correct": false
+      },
+      {
+       "text": "Después de «llaves»",
+       "correct": false
+      },
+      {
+       "text": "Después de «ramas»",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.adult.p01.q3",
+     "skill": "reading.g03.m3.s1",
+     "difficulty": 3,
+     "question": "¿Dónde descansa Elvira a las diez?",
+     "why": "El cuento dice «A las diez descansa bajo un fresno».",
+     "choices": [
+      {
+       "text": "En una banca de piedra",
+       "correct": false
+      },
+      {
+       "text": "Junto a los rosales",
+       "correct": false
+      },
+      {
+       "text": "Bajo un fresno",
+       "correct": true
+      },
+      {
+       "text": "Dentro de una oficina",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g03.adult.p02",
+   "grade": 3,
+   "audience": "adult",
+   "title": "Dos mensajes",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Parte 1. Hola, Paco. Soy Nancy, de la casa 4. Mañana no estaré en todo el día y van a traerme un paquete entre las diez y las doce. ¿Podrías recibirlo? Te lo agradezco muchísimo. Paso por él en la noche.\nParte 2. Buenas tardes, señor Ruiz. Le escribe Andrés, su inquilino. La llave del fregadero gotea desde ayer. Puse una cubeta debajo y la vacío cada mañana. ¿Podría revisarla esta semana? Estoy en casa después de las cinco. Gracias de antemano. Andrés",
+   "questions": [
+    {
+     "id": "es.r.g03.adult.p02.q1",
+     "skill": "reading.g03.m4.s1",
+     "difficulty": 2.7,
+     "question": "¿En qué se parecen los dos mensajes?",
+     "why": "Nancy pregunta «¿Podrías recibirlo?» y Andrés «¿Podría revisarla?».",
+     "choices": [
+      {
+       "text": "Los dos hablan de un paquete",
+       "correct": false
+      },
+      {
+       "text": "Los dos avisan de una fuga",
+       "correct": false
+      },
+      {
+       "text": "Los dos piden un favor",
+       "correct": true
+      },
+      {
+       "text": "Los dos invitan a una fiesta",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.adult.p02.q2",
+     "skill": "reading.g03.m1.s2",
+     "difficulty": 3,
+     "question": "En «antemano», ¿qué quiere decir la parte «ante-»?",
+     "why": "«Gracias de antemano» son gracias que se dan antes de recibir el favor.",
+     "choices": [
+      {
+       "text": "Después",
+       "correct": false
+      },
+      {
+       "text": "Contra",
+       "correct": false
+      },
+      {
+       "text": "Sin",
+       "correct": false
+      },
+      {
+       "text": "Antes",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.adult.p02.q3",
+     "skill": "reading.g03.m2.s2",
+     "difficulty": 3,
+     "question": "¿Quién escribe «Gracias de antemano» y cómo suena?",
+     "why": "El mensaje es de Andrés, que pide el favor con «¿Podría revisarla?».",
+     "choices": [
+      {
+       "text": "Nancy, con prisa",
+       "correct": false
+      },
+      {
+       "text": "Andrés, respetuoso",
+       "correct": true
+      },
+      {
+       "text": "El señor Ruiz, molesto",
+       "correct": false
+      },
+      {
+       "text": "Paco, en broma",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g03.adult.p03",
+   "grade": 3,
+   "audience": "adult",
+   "title": "Dos cocinas",
+   "kind": "story",
+   "source": "made up",
+   "text": "Parte 1. En casa de Lidia se cocina los domingos para toda la semana. Ella prepara una olla grande de frijoles, arroz y salsa. Guarda todo en recipientes con tapa y anota el día en cada uno. Así, entre semana solo calienta. Dice que llegar a casa y tener la comida lista es un gran descanso.\nParte 2. A Germán le gusta cocinar cada noche. Dice que la comida recién hecha le sabe mejor. Compra verduras en el mercado de regreso del trabajo. Prepara platillos sencillos, como sopa o tacos de nopal. Mientras cocina, escucha música y conversa con su hija. Es un momento muy sabroso para los dos.",
+   "questions": [
+    {
+     "id": "es.r.g03.adult.p03.q1",
+     "skill": "reading.g03.m3.s2",
+     "difficulty": 3,
+     "question": "¿Qué oración prueba que Lidia ahorra tiempo entre semana?",
+     "why": "«Solo calienta» dice que ya no cocina de nuevo entre semana.",
+     "choices": [
+      {
+       "text": "Guarda todo en recipientes con tapa.",
+       "correct": false
+      },
+      {
+       "text": "Prepara platillos sencillos.",
+       "correct": false
+      },
+      {
+       "text": "Así, entre semana solo calienta.",
+       "correct": true
+      },
+      {
+       "text": "Compra verduras en el mercado.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.adult.p03.q2",
+     "skill": "reading.g03.m4.s2",
+     "difficulty": 3,
+     "question": "¿En qué son diferentes Lidia y Germán?",
+     "why": "La parte 1 dice «los domingos» y la parte 2 «cada noche».",
+     "choices": [
+      {
+       "text": "Ella come en la calle y él en su casa",
+       "correct": false
+      },
+      {
+       "text": "Ella usa verduras y él no",
+       "correct": false
+      },
+      {
+       "text": "Él guarda comida y ella no",
+       "correct": false
+      },
+      {
+       "text": "Ella cocina una vez y él cada noche",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.adult.p03.q3",
+     "skill": "reading.g03.m1.s3",
+     "difficulty": 2.7,
+     "question": "¿Qué quiere decir «sabroso» en el texto?",
+     "why": "«Sabroso» viene de «sabor». Aquí habla de un momento que se disfruta mucho.",
+     "choices": [
+      {
+       "text": "Que se disfruta mucho",
+       "correct": true
+      },
+      {
+       "text": "Que no tiene sabor",
+       "correct": false
+      },
+      {
+       "text": "Que dura muy poco",
+       "correct": false
+      },
+      {
+       "text": "Que cuesta trabajo",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g03.adult.p04",
+   "grade": 3,
+   "audience": "adult",
+   "title": "Dos primeras clases",
+   "kind": "story",
+   "source": "made up",
+   "text": "Parte 1. Fabiola entró a su clase de computación con las manos frías. No sabía ni dónde encender el equipo. Se sentó al fondo y esperó. El maestro pasó junto a ella, le mostró el botón y le dijo que nadie nace sabiendo. Al final de la hora, Fabiola ya había escrito tres renglones.\nParte 2. Ernesto llegó a su clase de natación con una toalla bajo el brazo. Miró la alberca durante varios minutos antes de entrar. La maestra le pidió que solo moviera las piernas, sin soltarse de la orilla. Poco a poco, dejó de apretar tanto las manos. Al salir, preguntó a qué hora era la próxima clase.",
+   "questions": [
+    {
+     "id": "es.r.g03.adult.p04.q1",
+     "skill": "reading.g03.m2.s3",
+     "difficulty": 2.7,
+     "question": "Alguien leyó: «Fabiola no sabía dónde entender el equipo». ¿Qué palabra dice de verdad el texto?",
+     "why": "El texto dice «dónde encender el equipo».",
+     "choices": [
+      {
+       "text": "encender",
+       "correct": true
+      },
+      {
+       "text": "extender",
+       "correct": false
+      },
+      {
+       "text": "esconder",
+       "correct": false
+      },
+      {
+       "text": "ascender",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.adult.p04.q2",
+     "skill": "reading.g03.m3.s3",
+     "difficulty": 3,
+     "question": "¿Cómo se sintió Ernesto al terminar su clase?",
+     "why": "Pregunta a qué hora es la próxima clase: quiere volver.",
+     "choices": [
+      {
+       "text": "Con ganas de no regresar",
+       "correct": false
+      },
+      {
+       "text": "Molesto con la maestra",
+       "correct": false
+      },
+      {
+       "text": "Aburrido y cansado",
+       "correct": false
+      },
+      {
+       "text": "Con ganas de volver",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.adult.p04.q3",
+     "skill": "reading.g03.m4.s3",
+     "difficulty": 3.3,
+     "question": "Según las dos partes, ¿qué tienen en común Fabiola y Ernesto?",
+     "why": "Fabiola tiene las manos frías y Ernesto mira la alberca antes de entrar.",
+     "choices": [
+      {
+       "text": "Los dos ya son expertos",
+       "correct": false
+      },
+      {
+       "text": "Los dos aprenden a nadar",
+       "correct": false
+      },
+      {
+       "text": "Los dos se sientan al fondo del salón",
+       "correct": false
+      },
+      {
+       "text": "Los dos empiezan algo nuevo con dudas",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g03.adult.p05",
+   "grade": 3,
+   "audience": "adult",
+   "title": "La biblioteca móvil",
+   "kind": "story",
+   "source": "made up",
+   "text": "Cada jueves, un camión azul se estaciona frente al mercado de Loma Alta. Por fuera parece un camión cualquiera, pero adentro tiene estantes llenos de libros. La señora Meche lo maneja desde hace cinco años y conoce los gustos de casi todos. Cuando abre la puerta, los primeros en subir suelen ser los niños. Después llegan los adultos, muchos con bolsas del mandado. Cualquier vecino puede llevarse hasta tres libros por dos semanas. Si alguien no puede volver a tiempo, basta con avisar. La señora Meche dice que un libro prestado vale más que uno olvidado en un cajón.",
+   "questions": [
+    {
+     "id": "es.r.g03.adult.p05.q1",
+     "skill": "reading.g03.m1.s1",
+     "difficulty": 2.7,
+     "question": "¿Cuál es la palabra base de «prestado»?",
+     "why": "«Prestado» viene de «prestar».",
+     "choices": [
+      {
+       "text": "estado",
+       "correct": false
+      },
+      {
+       "text": "presto",
+       "correct": false
+      },
+      {
+       "text": "prestar",
+       "correct": true
+      },
+      {
+       "text": "pastar",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.adult.p05.q2",
+     "skill": "reading.g03.m2.s1",
+     "difficulty": 3,
+     "question": "Lee: «Si alguien no puede volver a tiempo, basta con avisar». ¿Dónde haces una pausa corta?",
+     "why": "La coma va después de «tiempo».",
+     "choices": [
+      {
+       "text": "Después de «alguien»",
+       "correct": false
+      },
+      {
+       "text": "Después de «tiempo»",
+       "correct": true
+      },
+      {
+       "text": "Después de «volver»",
+       "correct": false
+      },
+      {
+       "text": "Después de «basta»",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.adult.p05.q3",
+     "skill": "reading.g03.m3.s1",
+     "difficulty": 2.7,
+     "question": "¿Cuántos libros puede llevarse cada vecino?",
+     "why": "El texto dice «hasta tres libros por dos semanas».",
+     "choices": [
+      {
+       "text": "Solo uno",
+       "correct": false
+      },
+      {
+       "text": "Hasta cinco",
+       "correct": false
+      },
+      {
+       "text": "Hasta tres",
+       "correct": true
+      },
+      {
+       "text": "Todos los que quiera",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g03.adult.p06",
+   "grade": 3,
+   "audience": "adult",
+   "title": "Dos oficios",
+   "kind": "story",
+   "source": "made up",
+   "text": "Parte 1. Rogelio es carpintero. En su taller hace mesas, sillas y repisas. Antes de cortar la madera, mide dos veces. Le gusta el olor del aserrín y el silencio de la tarde. Cuando termina una pieza, pasa la mano por encima para buscar astillas. —Una buena mesa se hace sin prisa —dice tranquilo a sus clientes.\nParte 2. Yesenia es costurera. En un cuarto lleno de hilos arregla pantalones y hace vestidos. Primero toma las medidas y después corta la tela. Cuando una costura queda chueca, la descose sin quejarse y vuelve a empezar. Sus clientas dicen que la ropa les queda mejor que nueva.",
+   "questions": [
+    {
+     "id": "es.r.g03.adult.p06.q1",
+     "skill": "reading.g03.m4.s1",
+     "difficulty": 2.7,
+     "question": "¿En qué se parecen Rogelio y Yesenia?",
+     "why": "Él «mide dos veces» y ella «toma las medidas» antes de cortar.",
+     "choices": [
+      {
+       "text": "Los dos trabajan con madera",
+       "correct": false
+      },
+      {
+       "text": "Los dos hacen vestidos",
+       "correct": false
+      },
+      {
+       "text": "Los dos odian el silencio",
+       "correct": false
+      },
+      {
+       "text": "Los dos miden antes de cortar",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.adult.p06.q2",
+     "skill": "reading.g03.m1.s2",
+     "difficulty": 3,
+     "question": "¿Qué quiere decir «descose»?",
+     "why": "El comienzo «des-» indica lo contrario de coser.",
+     "choices": [
+      {
+       "text": "Quita la costura",
+       "correct": true
+      },
+      {
+       "text": "Cose muy fuerte",
+       "correct": false
+      },
+      {
+       "text": "Cose otra vez",
+       "correct": false
+      },
+      {
+       "text": "Mide la tela",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.adult.p06.q3",
+     "skill": "reading.g03.m2.s2",
+     "difficulty": 3,
+     "question": "¿Quién dice «Una buena mesa se hace sin prisa» y cómo suena?",
+     "why": "El texto dice «dice tranquilo a sus clientes».",
+     "choices": [
+      {
+       "text": "Yesenia, apurada",
+       "correct": false
+      },
+      {
+       "text": "Un cliente, enojado",
+       "correct": false
+      },
+      {
+       "text": "Rogelio, asustado",
+       "correct": false
+      },
+      {
+       "text": "Rogelio, tranquilo",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g03.adult.p07",
+   "grade": 3,
+   "audience": "adult",
+   "title": "Dos barrios",
+   "kind": "story",
+   "source": "made up",
+   "text": "Parte 1. En la colonia Las Palmas casi todo queda cerca. Hay una panadería, una tortillería y un parque con bancas. Por las tardes, la gente sale a caminar y se saluda por su nombre. Los sábados, además, ponen un mercado junto a la cancha.\nParte 2. La colonia Cerro Verde es nueva y muy silenciosa. Las casas están separadas y para ir a la tienda se necesita carro o autobús. A cambio, desde las azoteas se ven las montañas. Los vecinos todavía no se conocen mucho, así que empiezan a organizar un huerto en un terreno vacío.",
+   "questions": [
+    {
+     "id": "es.r.g03.adult.p07.q1",
+     "skill": "reading.g03.m3.s2",
+     "difficulty": 3,
+     "question": "¿Qué oración prueba que en Cerro Verde las tiendas quedan lejos?",
+     "why": "Si hace falta carro o autobús, la tienda no está cerca.",
+     "choices": [
+      {
+       "text": "Para ir a la tienda se necesita carro o autobús.",
+       "correct": true
+      },
+      {
+       "text": "Desde las azoteas se ven las montañas.",
+       "correct": false
+      },
+      {
+       "text": "La gente sale a caminar.",
+       "correct": false
+      },
+      {
+       "text": "Hay una tortillería y un parque.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.adult.p07.q2",
+     "skill": "reading.g03.m4.s2",
+     "difficulty": 2.7,
+     "question": "¿En qué es diferente Cerro Verde de Las Palmas?",
+     "why": "La parte 2 dice «Las casas están separadas».",
+     "choices": [
+      {
+       "text": "Las casas están más separadas",
+       "correct": true
+      },
+      {
+       "text": "Hay más panaderías y tiendas",
+       "correct": false
+      },
+      {
+       "text": "Los vecinos se conocen desde hace años",
+       "correct": false
+      },
+      {
+       "text": "No se pueden ver las montañas",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.adult.p07.q3",
+     "skill": "reading.g03.m1.s3",
+     "difficulty": 3,
+     "question": "¿Qué quiere decir «silenciosa»?",
+     "why": "«Silenciosa» viene de «silencio» con la terminación «-osa».",
+     "choices": [
+      {
+       "text": "Que hay mucha gente",
+       "correct": false
+      },
+      {
+       "text": "Que hay poco ruido",
+       "correct": true
+      },
+      {
+       "text": "Que queda muy cerca",
+       "correct": false
+      },
+      {
+       "text": "Que tiene muchas luces",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g03.adult.p08",
+   "grade": 3,
+   "audience": "adult",
+   "title": "Antes de la entrevista",
+   "kind": "story",
+   "source": "made up",
+   "text": "Parte 1. Maribel planchó su blusa la noche anterior. Imprimió dos copias de su currículum y las guardó en una carpeta. También dejó sus zapatos junto a la puerta. Luego practicó sus respuestas frente al espejo hasta que le salieron con voz firme.\nParte 2. Arturo revisó el mapa para saber qué autobús tomar. Puso dos alarmas en su reloj. Por la mañana salió con tanta anticipación que tuvo que dar tres vueltas a la manzana antes de entrar. En el bolsillo llevaba una lista de preguntas que quería hacer sobre el horario y las tareas del puesto.",
+   "questions": [
+    {
+     "id": "es.r.g03.adult.p08.q1",
+     "skill": "reading.g03.m2.s3",
+     "difficulty": 2.7,
+     "question": "Alguien leyó: «Maribel las guardó en una cartera». ¿Qué palabra dice de verdad el texto?",
+     "why": "El texto dice «las guardó en una carpeta».",
+     "choices": [
+      {
+       "text": "carpeta",
+       "correct": true
+      },
+      {
+       "text": "carreta",
+       "correct": false
+      },
+      {
+       "text": "caseta",
+       "correct": false
+      },
+      {
+       "text": "cubeta",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.adult.p08.q2",
+     "skill": "reading.g03.m3.s3",
+     "difficulty": 3,
+     "question": "¿Por qué Arturo da tres vueltas a la manzana?",
+     "why": "Salió «con tanta anticipación» que le sobró tiempo.",
+     "choices": [
+      {
+       "text": "Porque se perdió en el autobús",
+       "correct": false
+      },
+      {
+       "text": "Porque olvidó su lista",
+       "correct": false
+      },
+      {
+       "text": "Porque cerraron la puerta",
+       "correct": false
+      },
+      {
+       "text": "Porque llegó muy temprano",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.adult.p08.q3",
+     "skill": "reading.g03.m4.s3",
+     "difficulty": 3.3,
+     "question": "Según las dos partes, ¿qué hacen Maribel y Arturo?",
+     "why": "Ella practica y él revisa la ruta: los dos se preparan.",
+     "choices": [
+      {
+       "text": "Se preparan para algo importante",
+       "correct": true
+      },
+      {
+       "text": "Llegan tarde a su trabajo",
+       "correct": false
+      },
+      {
+       "text": "Practican frente al espejo",
+       "correct": false
+      },
+      {
+       "text": "Imprimen un mapa del autobús",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

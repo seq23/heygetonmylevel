@@ -79,28 +79,45 @@ export function writingSource(file, random = Math.random) {
   return pick;
 }
 
-const show = (v, question) => {
-  if (Array.isArray(v)) return v.map((x) => show(x, question)).join(/remainder \?/.test(question) ? " remainder " : " and ");
+/** What is shown for one answer. Some answers have two parts, joined in the language of the page. */
+const show = (v, question, lang) => {
+  const join = /remainder \?/.test(question) ? { en: " remainder ", es: " residuo " } : { en: " and ", es: " y " };
+  if (Array.isArray(v)) return v.map((x) => show(x, question, lang)).join(join[lang]);
   return key(v);
 };
+
+/** The question, right answer and wrong answers one draw shows. Spanish words sit beside the English
+ *  (es, esAd, aEs, wEs, adaEs, adwEs); a number needs none, and a null in wEs means "same as English". */
+function asked(x, age, lang) {
+  const adult = age !== "under13";
+  const english = String(adult && x.ad ? x.ad : x.q);
+  const question = lang === "en" ? english : adult && x.ad ? x.esAd : x.es;
+  const own = adult && x.ad && x.ada !== undefined;
+  const a = own ? x.ada : x.a;
+  const right = lang === "es" ? (own ? x.adaEs : x.aEs) ?? a : a;
+  const theirs = adult && x.ad && x.adw;
+  const w = theirs ? x.adw : x.w;
+  const said = lang === "es" ? (theirs ? x.adwEs : x.wEs) : null;
+  const wrong = w.map((v, i) => (v === null ? null : said?.[i] ?? v)).filter((v) => v !== null);
+  return { english, question, right: show(right, english, lang), wrong: wrong.map((v) => show(v, english, lang)) };
+}
 
 /** Some templates need a picture that is not drawn yet; their generators say so by starting with "Drawn:". */
 const needsDrawing = (text) => text.startsWith("Drawn:");
 
-export function mathSource(grades, age, random = Math.random) {
+export function mathSource(grades, age, random = Math.random, lang = "en") {
   must(Array.isArray(grades) && grades.length === 13 && grades.every((t) => Array.isArray(t) && t.length === 12), "math: expected 13 grades of 12 templates");
   const seeds = rng(Math.floor(random() * 2 ** 31));
   const make = (grade, t, used) => {
     for (let tries = 0; tries < 60; tries++) {
       const x = t[7](seeds);
       if (!x) continue;
-      const adult = age !== "under13" && x.ad;
-      const question = String(adult ? x.ad : x.q);
-      if (needsDrawing(question)) return null;
-      const group = `math.g${grade}.${t[0]}:${question}`;
+      const { english, question, right, wrong } = asked(x, age, lang);
+      must(typeof question === "string" && question, `math.g${grade}.${t[0]}: no question in ${lang}`);
+      if (needsDrawing(english)) return null;
+      // Grouped by the English question, so both languages count the same thing as seen.
+      const group = `math.g${grade}.${t[0]}:${english}`;
       if (used.includes(group)) continue;
-      const right = show(adult && x.ada !== undefined ? x.ada : x.a, question);
-      const wrong = (adult && x.adw ? x.adw : x.w).filter((w) => w !== null).map((w) => show(w, question));
       if (!wrong.length || new Set([right, ...wrong]).size !== wrong.length + 1) continue;
       const choices = seeds.sh([right, ...wrong]);
       return { id: `${group}#${seeds.i(0, 1e9)}`, group, skill: t[0], question, choices, answer: choices.indexOf(right) };

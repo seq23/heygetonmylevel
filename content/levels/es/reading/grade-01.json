@@ -1,0 +1,1382 @@
+{
+ "language": "es",
+ "grade": 1,
+ "passages": [
+  {
+   "id": "es.r.g01.child.p01",
+   "grade": 1,
+   "audience": "child",
+   "title": "La pelota de Lupe",
+   "kind": "story",
+   "source": "made up",
+   "text": "Lupe tiene una pelota. La pelota es roja. Lupe la patea en el patio. La pelota sube y sube. Cae en la maceta de su papá. Lupe la saca y se ríe. Su papá se ríe también.",
+   "questions": [
+    {
+     "id": "es.r.g01.child.p01.q1",
+     "skill": "reading.g01.m1.s1",
+     "difficulty": 0.7,
+     "question": "¿Qué palabra del cuento empieza con la sílaba «ma»?",
+     "why": "«Maceta» empieza con «ma»: ma-ce-ta.",
+     "choices": [
+      {
+       "text": "pelota",
+       "correct": false
+      },
+      {
+       "text": "patio",
+       "correct": false
+      },
+      {
+       "text": "roja",
+       "correct": false
+      },
+      {
+       "text": "maceta",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.child.p01.q2",
+     "skill": "reading.g01.m2.s1",
+     "difficulty": 0.7,
+     "question": "¿Qué palabra falta? «La pelota ___ roja».",
+     "why": "El cuento dice «La pelota es roja».",
+     "choices": [
+      {
+       "text": "y",
+       "correct": false
+      },
+      {
+       "text": "de",
+       "correct": false
+      },
+      {
+       "text": "la",
+       "correct": false
+      },
+      {
+       "text": "es",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.child.p01.q3",
+     "skill": "reading.g01.m3.s1",
+     "difficulty": 1,
+     "question": "¿De quién trata el cuento?",
+     "why": "El cuento empieza con «Lupe tiene una pelota» y habla de ella.",
+     "choices": [
+      {
+       "text": "De un perro",
+       "correct": false
+      },
+      {
+       "text": "De Lupe",
+       "correct": true
+      },
+      {
+       "text": "De una maestra",
+       "correct": false
+      },
+      {
+       "text": "De un bebé",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g01.child.p02",
+   "grade": 1,
+   "audience": "child",
+   "title": "Nico en el parque",
+   "kind": "story",
+   "source": "made up",
+   "text": "Hace calor. Nico va al parque con su mamá. Primero sube al tobogán. Luego corre con su amiga Sara. Al final, su mamá le da un helado de limón. Nico lo come en una banca.",
+   "questions": [
+    {
+     "id": "es.r.g01.child.p02.q1",
+     "skill": "reading.g01.m4.s1",
+     "difficulty": 0.7,
+     "question": "¿Qué hace Nico primero en el parque?",
+     "why": "El cuento dice «Primero sube al tobogán».",
+     "choices": [
+      {
+       "text": "Come un helado",
+       "correct": false
+      },
+      {
+       "text": "Corre con Sara",
+       "correct": false
+      },
+      {
+       "text": "Se sienta en una banca",
+       "correct": false
+      },
+      {
+       "text": "Sube al tobogán",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.child.p02.q2",
+     "skill": "reading.g01.m1.s2",
+     "difficulty": 1,
+     "question": "¿Qué palabra termina en consonante?",
+     "why": "«Limón» termina en n; las otras terminan en vocal.",
+     "choices": [
+      {
+       "text": "limón",
+       "correct": true
+      },
+      {
+       "text": "parque",
+       "correct": false
+      },
+      {
+       "text": "amiga",
+       "correct": false
+      },
+      {
+       "text": "banca",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.child.p02.q3",
+     "skill": "reading.g01.m2.s2",
+     "difficulty": 1,
+     "question": "¿Qué palabra empieza con una letra que no suena?",
+     "why": "La h de «helado» no suena.",
+     "choices": [
+      {
+       "text": "calor",
+       "correct": false
+      },
+      {
+       "text": "parque",
+       "correct": false
+      },
+      {
+       "text": "amiga",
+       "correct": false
+      },
+      {
+       "text": "helado",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g01.child.p03",
+   "grade": 1,
+   "audience": "child",
+   "title": "La gata Pelusa",
+   "kind": "story",
+   "source": "made up",
+   "text": "Tito tiene una gata. La gata se llama Pelusa. Un día, Pelusa se mete en una caja. Tito la busca en la cama. La busca en la mesa. Al final, ve una cola en la caja. ¡Ahí está Pelusa!",
+   "questions": [
+    {
+     "id": "es.r.g01.child.p03.q1",
+     "skill": "reading.g01.m3.s2",
+     "difficulty": 0.7,
+     "question": "¿Qué hace Pelusa?",
+     "why": "El cuento dice «Pelusa se mete en una caja».",
+     "choices": [
+      {
+       "text": "Se sube a un árbol",
+       "correct": false
+      },
+      {
+       "text": "Se moja en el río",
+       "correct": false
+      },
+      {
+       "text": "Se come un pan",
+       "correct": false
+      },
+      {
+       "text": "Se mete en una caja",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.child.p03.q2",
+     "skill": "reading.g01.m4.s2",
+     "difficulty": 1,
+     "question": "¿Qué pasa al final?",
+     "why": "El cuento dice «Al final, ve una cola en la caja».",
+     "choices": [
+      {
+       "text": "Tito se duerme en la cama",
+       "correct": false
+      },
+      {
+       "text": "Tito ve una cola en la caja",
+       "correct": true
+      },
+      {
+       "text": "Pelusa salta a la mesa",
+       "correct": false
+      },
+      {
+       "text": "Tito busca un perro",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.child.p03.q3",
+     "skill": "reading.g01.m1.s3",
+     "difficulty": 1,
+     "question": "¿Qué oración está en el cuento?",
+     "why": "Así empieza el cuento: «Tito tiene una gata».",
+     "choices": [
+      {
+       "text": "Tito tiene una lata.",
+       "correct": false
+      },
+      {
+       "text": "Tito tiene una gata.",
+       "correct": true
+      },
+      {
+       "text": "Tito tiene una rata.",
+       "correct": false
+      },
+      {
+       "text": "Tita tiene una gata.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g01.child.p04",
+   "grade": 1,
+   "audience": "child",
+   "title": "El nido",
+   "kind": "story",
+   "source": "made up",
+   "text": "Es de mañana. Ana mira por la ventana. En el árbol hay un nido. En el nido hay dos aves. Las aves pían y pían. Su mamá llega con comida. Las dos aves abren el pico.",
+   "questions": [
+    {
+     "id": "es.r.g01.child.p04.q1",
+     "skill": "reading.g01.m2.s3",
+     "difficulty": 0.7,
+     "question": "¿Qué palabra falta? «En el árbol ___ un nido».",
+     "why": "El cuento dice «En el árbol hay un nido».",
+     "choices": [
+      {
+       "text": "de",
+       "correct": false
+      },
+      {
+       "text": "con",
+       "correct": false
+      },
+      {
+       "text": "hay",
+       "correct": true
+      },
+      {
+       "text": "los",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.child.p04.q2",
+     "skill": "reading.g01.m3.s3",
+     "difficulty": 1,
+     "question": "¿Cuándo pasa el cuento?",
+     "why": "El cuento empieza con «Es de mañana».",
+     "choices": [
+      {
+       "text": "En la noche",
+       "correct": false
+      },
+      {
+       "text": "En la mañana",
+       "correct": true
+      },
+      {
+       "text": "En la tarde",
+       "correct": false
+      },
+      {
+       "text": "A la hora de dormir",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.child.p04.q3",
+     "skill": "reading.g01.m4.s3",
+     "difficulty": 1.3,
+     "question": "¿Qué oración cuenta de qué trata todo el cuento?",
+     "why": "Ana mira el árbol y el cuento habla del nido y de las aves.",
+     "choices": [
+      {
+       "text": "Ana mira un nido con dos aves.",
+       "correct": true
+      },
+      {
+       "text": "Ana pinta una ventana.",
+       "correct": false
+      },
+      {
+       "text": "Ana come en un árbol.",
+       "correct": false
+      },
+      {
+       "text": "Un gato duerme en el nido.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g01.child.p05",
+   "grade": 1,
+   "audience": "child",
+   "title": "El barco de papel",
+   "kind": "story",
+   "source": "made up",
+   "text": "Beto hace un barco de papel. Pone el barco en una tina. El barco flota. Beto sopla y el barco se va de un lado al otro. Su hermana Rosa hace otro. Ahora hay dos barcos.",
+   "questions": [
+    {
+     "id": "es.r.g01.child.p05.q1",
+     "skill": "reading.g01.m1.s1",
+     "difficulty": 0.7,
+     "question": "¿Qué palabra del cuento empieza con la sílaba «ti»?",
+     "why": "«Tina» empieza con «ti»: ti-na.",
+     "choices": [
+      {
+       "text": "lado",
+       "correct": false
+      },
+      {
+       "text": "otro",
+       "correct": false
+      },
+      {
+       "text": "tina",
+       "correct": true
+      },
+      {
+       "text": "dos",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.child.p05.q2",
+     "skill": "reading.g01.m2.s1",
+     "difficulty": 0.7,
+     "question": "¿Qué palabra falta? «Beto hace un barco ___ papel».",
+     "why": "El cuento dice «un barco de papel».",
+     "choices": [
+      {
+       "text": "y",
+       "correct": false
+      },
+      {
+       "text": "la",
+       "correct": false
+      },
+      {
+       "text": "en el",
+       "correct": false
+      },
+      {
+       "text": "de",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.child.p05.q3",
+     "skill": "reading.g01.m3.s1",
+     "difficulty": 1,
+     "question": "¿Quién hace el primer barco?",
+     "why": "El cuento empieza con «Beto hace un barco de papel».",
+     "choices": [
+      {
+       "text": "Rosa",
+       "correct": false
+      },
+      {
+       "text": "Beto",
+       "correct": true
+      },
+      {
+       "text": "El papá",
+       "correct": false
+      },
+      {
+       "text": "Un pato",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g01.child.p06",
+   "grade": 1,
+   "audience": "child",
+   "title": "La sopa del abuelo",
+   "kind": "story",
+   "source": "made up",
+   "text": "El abuelo hace sopa. Mimí lo ayuda. Primero, Mimí se lava las manos. Después pone los platos en la mesa. El abuelo sirve la sopa. Al final, los dos comen. ¡Qué rica está!",
+   "questions": [
+    {
+     "id": "es.r.g01.child.p06.q1",
+     "skill": "reading.g01.m4.s1",
+     "difficulty": 0.7,
+     "question": "¿Qué hace Mimí primero?",
+     "why": "El cuento dice «Primero, Mimí se lava las manos».",
+     "choices": [
+      {
+       "text": "Pone los platos",
+       "correct": false
+      },
+      {
+       "text": "Se lava las manos",
+       "correct": true
+      },
+      {
+       "text": "Come la sopa",
+       "correct": false
+      },
+      {
+       "text": "Sirve la sopa",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.child.p06.q2",
+     "skill": "reading.g01.m1.s2",
+     "difficulty": 1,
+     "question": "¿Cuántas sílabas tiene la palabra «mesa»?",
+     "why": "«Mesa» se divide me-sa.",
+     "choices": [
+      {
+       "text": "2",
+       "correct": true
+      },
+      {
+       "text": "1",
+       "correct": false
+      },
+      {
+       "text": "3",
+       "correct": false
+      },
+      {
+       "text": "4",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.child.p06.q3",
+     "skill": "reading.g01.m2.s2",
+     "difficulty": 1,
+     "question": "¿Qué palabra empieza con una letra que no suena?",
+     "why": "La h de «hace» no suena.",
+     "choices": [
+      {
+       "text": "sopa",
+       "correct": false
+      },
+      {
+       "text": "mesa",
+       "correct": false
+      },
+      {
+       "text": "hace",
+       "correct": true
+      },
+      {
+       "text": "platos",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g01.child.p07",
+   "grade": 1,
+   "audience": "child",
+   "title": "El robot de Dani",
+   "kind": "story",
+   "source": "made up",
+   "text": "Dani junta una caja, una lata y dos tapas. Con la caja hace el cuerpo. Con la lata hace la cabeza. Las tapas son los ojos. Al final, Dani llama Bubu a su robot.",
+   "questions": [
+    {
+     "id": "es.r.g01.child.p07.q1",
+     "skill": "reading.g01.m3.s2",
+     "difficulty": 0.7,
+     "question": "¿Qué hace Dani?",
+     "why": "El cuento habla del cuerpo, la cabeza y los ojos de «su robot».",
+     "choices": [
+      {
+       "text": "Un robot",
+       "correct": true
+      },
+      {
+       "text": "Un pastel",
+       "correct": false
+      },
+      {
+       "text": "Una casa para un perro",
+       "correct": false
+      },
+      {
+       "text": "Un avión de papel",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.child.p07.q2",
+     "skill": "reading.g01.m4.s2",
+     "difficulty": 1,
+     "question": "¿Qué hace Dani al final?",
+     "why": "El cuento dice «Al final, Dani llama Bubu a su robot».",
+     "choices": [
+      {
+       "text": "Le pone nombre al robot",
+       "correct": true
+      },
+      {
+       "text": "Junta una caja",
+       "correct": false
+      },
+      {
+       "text": "Rompe la lata",
+       "correct": false
+      },
+      {
+       "text": "Se va a dormir a su cama",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.child.p07.q3",
+     "skill": "reading.g01.m1.s3",
+     "difficulty": 1,
+     "question": "¿Qué oración está en el cuento?",
+     "why": "El cuento dice «Las tapas son los ojos».",
+     "choices": [
+      {
+       "text": "Las tapas son las orejas.",
+       "correct": false
+      },
+      {
+       "text": "Las tapas son los ojos.",
+       "correct": true
+      },
+      {
+       "text": "Las latas son los ojos.",
+       "correct": false
+      },
+      {
+       "text": "Las papas son rojas.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g01.child.p08",
+   "grade": 1,
+   "audience": "child",
+   "title": "La cometa de Lalo",
+   "kind": "story",
+   "source": "made up",
+   "text": "Por la tarde, Lalo va a la loma con su tío. Lalo lleva una cometa azul. El viento sopla mucho. La cometa sube y sube. Lalo la sujeta con un hilo. Está muy feliz.",
+   "questions": [
+    {
+     "id": "es.r.g01.child.p08.q1",
+     "skill": "reading.g01.m2.s3",
+     "difficulty": 0.7,
+     "question": "¿Qué palabra falta? «Lalo va a la loma ___ su tío».",
+     "why": "El cuento dice «con su tío».",
+     "choices": [
+      {
+       "text": "con",
+       "correct": true
+      },
+      {
+       "text": "los",
+       "correct": false
+      },
+      {
+       "text": "es",
+       "correct": false
+      },
+      {
+       "text": "un",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.child.p08.q2",
+     "skill": "reading.g01.m3.s3",
+     "difficulty": 1,
+     "question": "¿Dónde está Lalo con su cometa?",
+     "why": "El cuento dice que Lalo «va a la loma».",
+     "choices": [
+      {
+       "text": "En la loma",
+       "correct": true
+      },
+      {
+       "text": "En la playa",
+       "correct": false
+      },
+      {
+       "text": "En la cocina",
+       "correct": false
+      },
+      {
+       "text": "En el autobús",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.child.p08.q3",
+     "skill": "reading.g01.m4.s3",
+     "difficulty": 1.3,
+     "question": "¿Qué oración cuenta de qué trata todo el cuento?",
+     "why": "Lalo va con su tío y la cometa sube.",
+     "choices": [
+      {
+       "text": "Lalo pierde un zapato en la casa.",
+       "correct": false
+      },
+      {
+       "text": "El tío de Lalo pinta una pared.",
+       "correct": false
+      },
+      {
+       "text": "Lalo duerme toda la tarde.",
+       "correct": false
+      },
+      {
+       "text": "Lalo vuela su cometa con su tío.",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g01.adult.p01",
+   "grade": 1,
+   "audience": "adult",
+   "title": "El autobús",
+   "kind": "story",
+   "source": "made up",
+   "text": "Rosa sale a las seis. Va a la parada. El autobús no llega. Rosa llama a su jefe. El jefe le dice: «Gracias por avisar». Al rato, llega el autobús y Rosa sube.",
+   "questions": [
+    {
+     "id": "es.r.g01.adult.p01.q1",
+     "skill": "reading.g01.m1.s1",
+     "difficulty": 0.7,
+     "question": "¿Qué palabra del cuento empieza con la sílaba «pa»?",
+     "why": "«Parada» empieza con «pa»: pa-ra-da.",
+     "choices": [
+      {
+       "text": "jefe",
+       "correct": false
+      },
+      {
+       "text": "rato",
+       "correct": false
+      },
+      {
+       "text": "parada",
+       "correct": true
+      },
+      {
+       "text": "sube",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.adult.p01.q2",
+     "skill": "reading.g01.m2.s1",
+     "difficulty": 0.7,
+     "question": "¿Qué palabra falta? «Rosa llama ___ su jefe».",
+     "why": "El cuento dice «Rosa llama a su jefe».",
+     "choices": [
+      {
+       "text": "y",
+       "correct": false
+      },
+      {
+       "text": "el",
+       "correct": false
+      },
+      {
+       "text": "es",
+       "correct": false
+      },
+      {
+       "text": "a",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.adult.p01.q3",
+     "skill": "reading.g01.m3.s1",
+     "difficulty": 1,
+     "question": "¿De quién trata el cuento?",
+     "why": "Todo el cuento habla de lo que hace Rosa.",
+     "choices": [
+      {
+       "text": "De un niño",
+       "correct": false
+      },
+      {
+       "text": "De Rosa",
+       "correct": true
+      },
+      {
+       "text": "De un pintor",
+       "correct": false
+      },
+      {
+       "text": "De una vecina",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g01.adult.p02",
+   "grade": 1,
+   "audience": "adult",
+   "title": "La cena de Luis",
+   "kind": "story",
+   "source": "made up",
+   "text": "Luis llega a casa. Va a hacer la cena. Primero lava la olla. Luego pica un tomate. Al final, hace arroz con pollo. Su hijo pone los platos en la mesa.",
+   "questions": [
+    {
+     "id": "es.r.g01.adult.p02.q1",
+     "skill": "reading.g01.m4.s1",
+     "difficulty": 0.7,
+     "question": "¿Qué hace Luis primero en la cocina?",
+     "why": "El cuento dice «Primero lava la olla».",
+     "choices": [
+      {
+       "text": "Pica un tomate",
+       "correct": false
+      },
+      {
+       "text": "Hace arroz",
+       "correct": false
+      },
+      {
+       "text": "Pone los platos",
+       "correct": false
+      },
+      {
+       "text": "Lava la olla",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.adult.p02.q2",
+     "skill": "reading.g01.m1.s2",
+     "difficulty": 1,
+     "question": "¿Qué palabra termina en consonante?",
+     "why": "«Arroz» termina en z; las otras terminan en vocal.",
+     "choices": [
+      {
+       "text": "olla",
+       "correct": false
+      },
+      {
+       "text": "tomate",
+       "correct": false
+      },
+      {
+       "text": "arroz",
+       "correct": true
+      },
+      {
+       "text": "mesa",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.adult.p02.q3",
+     "skill": "reading.g01.m2.s2",
+     "difficulty": 1,
+     "question": "¿Qué palabra empieza con una letra que no suena?",
+     "why": "La h de «hace» no suena.",
+     "choices": [
+      {
+       "text": "tomate",
+       "correct": false
+      },
+      {
+       "text": "hace",
+       "correct": true
+      },
+      {
+       "text": "pollo",
+       "correct": false
+      },
+      {
+       "text": "cena",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g01.adult.p03",
+   "grade": 1,
+   "audience": "adult",
+   "title": "La nota de Ema",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Pepe: Salgo a las ocho. La leche está en la mesa. Pon la leche en el refrigerador, por favor. La ropa ya está seca. Vuelvo a las dos. Ema",
+   "questions": [
+    {
+     "id": "es.r.g01.adult.p03.q1",
+     "skill": "reading.g01.m3.s2",
+     "difficulty": 0.7,
+     "question": "¿Qué pide Ema?",
+     "why": "La nota dice «Pon la leche en el refrigerador, por favor».",
+     "choices": [
+      {
+       "text": "Que Pepe lave la ropa",
+       "correct": false
+      },
+      {
+       "text": "Que Pepe compre pan",
+       "correct": false
+      },
+      {
+       "text": "Que Pepe guarde la leche",
+       "correct": true
+      },
+      {
+       "text": "Que Pepe pinte la mesa",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.adult.p03.q2",
+     "skill": "reading.g01.m4.s2",
+     "difficulty": 1,
+     "question": "¿Qué hará Ema al final, después de salir?",
+     "why": "La nota dice «Vuelvo a las dos».",
+     "choices": [
+      {
+       "text": "Dormir en la sala",
+       "correct": false
+      },
+      {
+       "text": "Lavar la ropa otra vez",
+       "correct": false
+      },
+      {
+       "text": "Salir a las doce",
+       "correct": false
+      },
+      {
+       "text": "Volver a las dos",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.adult.p03.q3",
+     "skill": "reading.g01.m1.s3",
+     "difficulty": 1,
+     "question": "¿Qué oración está en la nota?",
+     "why": "La nota dice «La ropa ya está seca».",
+     "choices": [
+      {
+       "text": "La ropa ya está sucia.",
+       "correct": false
+      },
+      {
+       "text": "La ropa ya está seca.",
+       "correct": true
+      },
+      {
+       "text": "La sopa ya está seca.",
+       "correct": false
+      },
+      {
+       "text": "La ropa no está aquí.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g01.adult.p04",
+   "grade": 1,
+   "audience": "adult",
+   "title": "Los tomates de Toño",
+   "kind": "story",
+   "source": "made up",
+   "text": "Es sábado. Toño está en su patio. Siembra tomates en una maceta. Pone tierra y agua. Su vecina Lola le presta una pala. Toño le da las gracias.",
+   "questions": [
+    {
+     "id": "es.r.g01.adult.p04.q1",
+     "skill": "reading.g01.m2.s3",
+     "difficulty": 0.7,
+     "question": "¿Qué palabra falta? «Toño está ___ su patio».",
+     "why": "El cuento dice «Toño está en su patio».",
+     "choices": [
+      {
+       "text": "en",
+       "correct": true
+      },
+      {
+       "text": "y",
+       "correct": false
+      },
+      {
+       "text": "la",
+       "correct": false
+      },
+      {
+       "text": "un",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.adult.p04.q2",
+     "skill": "reading.g01.m3.s3",
+     "difficulty": 1,
+     "question": "¿Qué día es en el cuento?",
+     "why": "El cuento empieza con «Es sábado».",
+     "choices": [
+      {
+       "text": "El lunes",
+       "correct": false
+      },
+      {
+       "text": "El jueves",
+       "correct": false
+      },
+      {
+       "text": "El sábado",
+       "correct": true
+      },
+      {
+       "text": "El domingo",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.adult.p04.q3",
+     "skill": "reading.g01.m4.s3",
+     "difficulty": 1.3,
+     "question": "¿Qué oración cuenta de qué trata todo el cuento?",
+     "why": "Casi todo el cuento habla de cómo Toño siembra tomates.",
+     "choices": [
+      {
+       "text": "Toño vende una maceta.",
+       "correct": false
+      },
+      {
+       "text": "Toño siembra tomates en su patio.",
+       "correct": true
+      },
+      {
+       "text": "Lola cocina una sopa para Toño.",
+       "correct": false
+      },
+      {
+       "text": "Toño pinta su casa.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g01.adult.p05",
+   "grade": 1,
+   "audience": "adult",
+   "title": "Ropa limpia",
+   "kind": "story",
+   "source": "made up",
+   "text": "Marta va a lavar su ropa. Lleva una bolsa grande. Mete la ropa en la máquina. Pone jabón. Luego se sienta y lee una revista. La máquina pita. La ropa está limpia.",
+   "questions": [
+    {
+     "id": "es.r.g01.adult.p05.q1",
+     "skill": "reading.g01.m1.s1",
+     "difficulty": 0.7,
+     "question": "¿Qué palabra del cuento empieza con la sílaba «bol»?",
+     "why": "«Bolsa» empieza con «bol»: bol-sa.",
+     "choices": [
+      {
+       "text": "ropa",
+       "correct": false
+      },
+      {
+       "text": "jabón",
+       "correct": false
+      },
+      {
+       "text": "bolsa",
+       "correct": true
+      },
+      {
+       "text": "limpia",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.adult.p05.q2",
+     "skill": "reading.g01.m2.s1",
+     "difficulty": 0.7,
+     "question": "¿Qué palabra falta? «Mete la ropa ___ la máquina».",
+     "why": "El cuento dice «Mete la ropa en la máquina».",
+     "choices": [
+      {
+       "text": "y",
+       "correct": false
+      },
+      {
+       "text": "es",
+       "correct": false
+      },
+      {
+       "text": "en",
+       "correct": true
+      },
+      {
+       "text": "un",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.adult.p05.q3",
+     "skill": "reading.g01.m3.s1",
+     "difficulty": 1,
+     "question": "¿De quién trata el cuento?",
+     "why": "El cuento empieza con «Marta va a lavar su ropa».",
+     "choices": [
+      {
+       "text": "De un gato",
+       "correct": false
+      },
+      {
+       "text": "De un chofer",
+       "correct": false
+      },
+      {
+       "text": "De un maestro",
+       "correct": false
+      },
+      {
+       "text": "De Marta",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g01.adult.p06",
+   "grade": 1,
+   "audience": "adult",
+   "title": "El paquete",
+   "kind": "story",
+   "source": "made up",
+   "text": "Llega un paquete para Raúl. Primero, Raúl firma un papel. Después abre la caja. Adentro hay unas botas. Se las manda su hermana Inés. Raúl la llama para darle las gracias.",
+   "questions": [
+    {
+     "id": "es.r.g01.adult.p06.q1",
+     "skill": "reading.g01.m4.s1",
+     "difficulty": 0.7,
+     "question": "¿Qué hace Raúl primero?",
+     "why": "El cuento dice «Primero, Raúl firma un papel».",
+     "choices": [
+      {
+       "text": "Firma un papel",
+       "correct": true
+      },
+      {
+       "text": "Abre la caja",
+       "correct": false
+      },
+      {
+       "text": "Llama a Inés",
+       "correct": false
+      },
+      {
+       "text": "Se pone las botas",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.adult.p06.q2",
+     "skill": "reading.g01.m1.s2",
+     "difficulty": 1,
+     "question": "¿Cuántas sílabas tiene la palabra «paquete»?",
+     "why": "«Paquete» se divide pa-que-te.",
+     "choices": [
+      {
+       "text": "2",
+       "correct": false
+      },
+      {
+       "text": "4",
+       "correct": false
+      },
+      {
+       "text": "3",
+       "correct": true
+      },
+      {
+       "text": "5",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.adult.p06.q3",
+     "skill": "reading.g01.m2.s2",
+     "difficulty": 1,
+     "question": "¿Qué palabra empieza con una letra que no suena?",
+     "why": "La h de «hermana» no suena.",
+     "choices": [
+      {
+       "text": "hermana",
+       "correct": true
+      },
+      {
+       "text": "caja",
+       "correct": false
+      },
+      {
+       "text": "papel",
+       "correct": false
+      },
+      {
+       "text": "botas",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g01.adult.p07",
+   "grade": 1,
+   "audience": "adult",
+   "title": "La silla",
+   "kind": "story",
+   "source": "made up",
+   "text": "Julio arregla una silla. La silla tiene una pata floja. Julio busca un clavo y un martillo. También usa pegamento. Al final, la silla queda firme. Su nieta se sienta en ella.",
+   "questions": [
+    {
+     "id": "es.r.g01.adult.p07.q1",
+     "skill": "reading.g01.m3.s2",
+     "difficulty": 0.7,
+     "question": "¿Qué hace Julio?",
+     "why": "El cuento empieza con «Julio arregla una silla».",
+     "choices": [
+      {
+       "text": "Arregla una silla",
+       "correct": true
+      },
+      {
+       "text": "Compra una mesa",
+       "correct": false
+      },
+      {
+       "text": "Pinta una puerta",
+       "correct": false
+      },
+      {
+       "text": "Lava un carro",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.adult.p07.q2",
+     "skill": "reading.g01.m4.s2",
+     "difficulty": 1,
+     "question": "¿Qué pasa al final?",
+     "why": "El cuento dice «Al final, la silla queda firme».",
+     "choices": [
+      {
+       "text": "La silla se rompe más",
+       "correct": false
+      },
+      {
+       "text": "Julio vende la silla",
+       "correct": false
+      },
+      {
+       "text": "La silla queda firme",
+       "correct": true
+      },
+      {
+       "text": "La nieta busca el martillo",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.adult.p07.q3",
+     "skill": "reading.g01.m1.s3",
+     "difficulty": 1,
+     "question": "¿Qué oración está en el cuento?",
+     "why": "El cuento dice «La silla tiene una pata floja».",
+     "choices": [
+      {
+       "text": "La silla tiene una pata roja.",
+       "correct": false
+      },
+      {
+       "text": "La silla tiene una pata floja.",
+       "correct": true
+      },
+      {
+       "text": "La villa tiene una pata floja.",
+       "correct": false
+      },
+      {
+       "text": "La silla tiene una rata floja.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g01.adult.p08",
+   "grade": 1,
+   "audience": "adult",
+   "title": "En la biblioteca",
+   "kind": "story",
+   "source": "made up",
+   "text": "Nora va a la biblioteca de Villa Sol. Va de noche, al salir del trabajo. Busca un libro de cocina. La señora Paz la ayuda. Nora se lleva el libro a casa.",
+   "questions": [
+    {
+     "id": "es.r.g01.adult.p08.q1",
+     "skill": "reading.g01.m2.s3",
+     "difficulty": 0.7,
+     "question": "¿Qué palabra falta? «Nora se lleva el libro ___ casa».",
+     "why": "El cuento dice «el libro a casa».",
+     "choices": [
+      {
+       "text": "a",
+       "correct": true
+      },
+      {
+       "text": "y",
+       "correct": false
+      },
+      {
+       "text": "la",
+       "correct": false
+      },
+      {
+       "text": "es",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.adult.p08.q2",
+     "skill": "reading.g01.m3.s3",
+     "difficulty": 1,
+     "question": "¿Dónde busca Nora el libro?",
+     "why": "El cuento dice «Nora va a la biblioteca».",
+     "choices": [
+      {
+       "text": "En una tienda",
+       "correct": false
+      },
+      {
+       "text": "En el parque",
+       "correct": false
+      },
+      {
+       "text": "En la biblioteca",
+       "correct": true
+      },
+      {
+       "text": "En el autobús",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.adult.p08.q3",
+     "skill": "reading.g01.m4.s3",
+     "difficulty": 1.3,
+     "question": "¿Qué oración cuenta de qué trata todo el cuento?",
+     "why": "Nora va a la biblioteca, busca el libro y se lo lleva.",
+     "choices": [
+      {
+       "text": "Nora limpia toda la biblioteca.",
+       "correct": false
+      },
+      {
+       "text": "La señora Paz hace una sopa.",
+       "correct": false
+      },
+      {
+       "text": "Nora escribe un libro en su trabajo.",
+       "correct": false
+      },
+      {
+       "text": "Nora busca un libro de cocina.",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

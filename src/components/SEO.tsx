@@ -12,6 +12,7 @@ const ORGANIZATION_ID = `${SITE_URL}/#organization`;
 const OG_WIDTH = "1536";
 const OG_HEIGHT = "1024";
 const OG_ALT = "HeyGetOnMyLevel — AI-powered reading practice, shown beside an open book";
+const OG_ALT_ES = "HeyGetOnMyLevel: práctica de lectura junto a un libro abierto";
 
 export interface Crumb {
   name: string;
@@ -33,6 +34,10 @@ interface SEOProps {
    * Never a build date: a date that moves on every build teaches crawlers the dates are noise.
    */
   reviewed?: string;
+  /** The page's language. */
+  lang?: "en" | "es";
+  /** The same page's address in each language, when both exist. */
+  alternates?: { en: string; es: string };
 }
 
 /** "early-elementary" -> "Early Elementary". Used when a page gives no explicit trail. */
@@ -48,7 +53,7 @@ const trailFor = (path: string, given?: Crumb[]): Crumb[] => {
   return parts.map((slug, i) => ({ name: labelFromSlug(slug), path: `/${parts.slice(0, i + 1).join("/")}` }));
 };
 
-const SEO = ({ title, description, path, type = "website", image = DEFAULT_OG, breadcrumb, schema = [], reviewed }: SEOProps) => {
+const SEO = ({ title, description, path, type = "website", image = DEFAULT_OG, breadcrumb, schema = [], reviewed, lang = "en", alternates }: SEOProps) => {
   const url = `${SITE_URL}${path}`;
   const trail = trailFor(path, breadcrumb);
 
@@ -60,7 +65,7 @@ const SEO = ({ title, description, path, type = "website", image = DEFAULT_OG, b
     name: title,
     description,
     isPartOf: { "@type": "WebSite", "@id": `${SITE_URL}/#website`, name: SITE_NAME, url: SITE_URL },
-    inLanguage: "en",
+    inLanguage: lang,
     primaryImageOfPage: { "@type": "ImageObject", url: image, width: OG_WIDTH, height: OG_HEIGHT },
     // The publisher IS the author: entity.json publishes no Person node on purpose ("the app speaks
     // as a product, not a person"), so every page names the organization that wrote it, the same
@@ -78,7 +83,9 @@ const SEO = ({ title, description, path, type = "website", image = DEFAULT_OG, b
           "@type": "BreadcrumbList",
           "@id": `${url}#breadcrumb`,
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
+            lang === "es"
+              ? { "@type": "ListItem", position: 1, name: "Inicio", item: `${SITE_URL}/es` }
+              : { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
             ...trail.map((c, i) => ({
               "@type": "ListItem",
               position: i + 2,
@@ -93,6 +100,12 @@ const SEO = ({ title, description, path, type = "website", image = DEFAULT_OG, b
 
   return (
     <Helmet>
+      {/* Always set, so leaving a Spanish page puts the tag back to English. */}
+      <html lang={lang} />
+      {alternates && <link rel="alternate" hrefLang="en" href={`${SITE_URL}${alternates.en}`} />}
+      {alternates && <link rel="alternate" hrefLang="es" href={`${SITE_URL}${alternates.es}`} />}
+      {alternates && <link rel="alternate" hrefLang="x-default" href={`${SITE_URL}${alternates.en}`} />}
+      {lang === "es" && <meta property="og:locale" content="es_US" />}
       <title>{title}</title>
       <meta name="description" content={description} />
       <link rel="canonical" href={url} />
@@ -104,7 +117,7 @@ const SEO = ({ title, description, path, type = "website", image = DEFAULT_OG, b
       <meta property="og:image" content={image} />
       <meta property="og:image:width" content={OG_WIDTH} />
       <meta property="og:image:height" content={OG_HEIGHT} />
-      <meta property="og:image:alt" content={OG_ALT} />
+      <meta property="og:image:alt" content={lang === "es" ? OG_ALT_ES : OG_ALT} />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />

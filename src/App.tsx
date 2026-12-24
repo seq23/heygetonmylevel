@@ -14,6 +14,7 @@ import Dashboard from "./pages/Dashboard";
 import Session from "./pages/Session";
 import Summary from "./pages/Summary";
 import Privacy from "./pages/Privacy";
+import PrivacyEs from "./pages/PrivacyEs";
 import Terms from "./pages/Terms";
 import Phonics from "./pages/Phonics";
 import Curriculum from "./pages/Curriculum";
@@ -45,6 +46,11 @@ const App = ({ Router, queryClient = new QueryClient() }: { Router: ComponentTyp
             <LevelsProvider>
             <Routes>
               <Route path="/" element={<FrontDoor />} />
+              <Route path="/es" element={<FrontDoor lang="es" />} />
+              <Route path="/es/lectura" element={<SubjectDoor key="es-reading" subject="reading" lang="es" />} />
+              <Route path="/es/escritura" element={<SubjectDoor key="es-writing" subject="writing" lang="es" />} />
+              <Route path="/es/matematicas" element={<SubjectDoor key="es-math" subject="math" lang="es" />} />
+              <Route path="/es/privacidad" element={<PrivacyEs />} />
               <Route path="/reading-practice" element={<Index />} />
               <Route path="/levels/reading" element={<SubjectDoor key="reading" subject="reading" />} />
               <Route path="/levels/writing" element={<SubjectDoor key="writing" subject="writing" />} />

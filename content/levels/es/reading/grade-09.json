@@ -1,0 +1,694 @@
+{
+ "language": "es",
+ "grade": 9,
+ "passages": [
+  {
+   "id": "es.r.g09.shared.p01",
+   "grade": 9,
+   "audience": "shared",
+   "title": "El mapa de las sombras",
+   "kind": "story",
+   "source": "made up",
+   "text": "El concurso de ciencias pedía estudiar algo del barrio, y Yareli eligió las sombras. Quería saber en qué parte del parque se podía esperar el autobús en mayo sin derretirse.\nSu primer intento fue caminar por allí una tarde y apuntar: «aquí hace calor, allá menos». La señora Ibarra, que coordinaba el concurso, leyó la hoja con paciencia.\n—Esto es una impresión —dijo—. Sirve para empezar. Ahora necesitas un método.\nLe explicó que un método es un modo ordenado de obtener datos, de manera que otra persona pueda repetirlo. Yareli dividió el parque en doce cuadros. Cada sábado, a las nueve, a la una y a las cinco, anotaba cuáles estaban cubiertos por sombra. Lo hizo durante seis semanas, sin saltarse los días nublados, que marcó aparte. Un sábado llovió tanto que tuvo que dibujar bajo un paraguas prestado, y aun así escribió la hora exacta y el estado del cielo. Su hermano menor la acompañó dos veces y comprobó que, siguiendo las mismas reglas, marcaba los mismos cuadros.\nAl final analizó los resultados, es decir, separó los números por horas y los comparó. La esquina que todos preferían por la mañana quedaba a pleno sol a la una. El mejor refugio de la tarde era un rincón junto a una pared donde nadie se ponía.\nEn su conclusión no escribió que el parque fuera caluroso. Escribió que la sombra estaba mal repartida según la hora, y señaló tres cuadros donde un techo pequeño o un árbol serían más útiles. La señora Ibarra subrayó la palabra «según» y sonrió.",
+   "questions": [
+    {
+     "id": "es.r.g09.shared.p01.q1",
+     "skill": "reading.g09.m1.s1",
+     "difficulty": 8.7,
+     "question": "Según el contexto, ¿qué quiere decir «analizó los resultados»?",
+     "why": "El texto aclara: «separó los números por horas y los comparó».",
+     "choices": [
+      {
+       "text": "Los separó por partes y los comparó para entenderlos.",
+       "correct": true
+      },
+      {
+       "text": "Los cambió para que coincidieran con lo que esperaba.",
+       "correct": false
+      },
+      {
+       "text": "Los guardó sin mirarlos hasta el día del concurso.",
+       "correct": false
+      },
+      {
+       "text": "Los copió de nuevo con una letra más bonita y clara.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g09.shared.p01.q2",
+     "skill": "reading.g09.m1.s2",
+     "difficulty": 9,
+     "question": "En «el mejor refugio de la tarde», «refugio» es un sustantivo. ¿En cuál oración aparece un verbo de la misma familia?",
+     "why": "«Refugiarse» nombra la acción de buscar protección.",
+     "choices": [
+      {
+       "text": "El refugiado llegó al parque a la una de la tarde.",
+       "correct": false
+      },
+      {
+       "text": "Los vecinos se refugiaron del sol junto a la pared.",
+       "correct": true
+      },
+      {
+       "text": "La pared del rincón era un buen refugio para todos.",
+       "correct": false
+      },
+      {
+       "text": "Buscaban un lugar que sirviera de refugio a esa hora.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g09.shared.p01.q3",
+     "skill": "reading.g09.m1.s3",
+     "difficulty": 9.3,
+     "question": "La palabra «método» tiene varios usos. ¿Cuál es el sentido que tiene en este trabajo de ciencias?",
+     "why": "La señora Ibarra lo define como un modo ordenado de obtener datos que otra persona puede repetir.",
+     "choices": [
+      {
+       "text": "Un libro con ejercicios para aprender a tocar música.",
+       "correct": false
+      },
+      {
+       "text": "Una opinión que alguien defiende con mucha fuerza.",
+       "correct": false
+      },
+      {
+       "text": "Un procedimiento ordenado que otros pueden repetir.",
+       "correct": true
+      },
+      {
+       "text": "Una costumbre de pasear por el parque cada tarde.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g09.shared.p02",
+   "grade": 9,
+   "audience": "shared",
+   "title": "La banca de don Cirilo",
+   "kind": "story",
+   "source": "made up",
+   "text": "Cuando Joel tenía seis años, su abuelo Cirilo empezó a hacer una banca en el patio. El niño quería clavar de inmediato. El abuelo, en cambio, pasó una semana lijando.\n—La madera avisa —decía—, pero hay que darle tiempo para que hable.\nJoel no oyó que la madera dijera nada. Se aburrió y se fue a jugar.\nA los doce volvió a mirar. Para entonces había crecido tanto que las viejas herramientas ya le cabían en la mano. La banca seguía sin terminar porque el abuelo había descubierto una grieta en una pata y había decidido empezar esa pieza otra vez. A Joel le pareció una exageración. ¿Quién iba a mirar la parte de abajo de una banca?\n—Quien se siente encima —contestó Cirilo, sin levantar la vista.\nA los diecisiete, Joel consiguió trabajo de ayudante en una carpintería. El primer mes armó un estante con prisa para impresionar a la encargada. El estante se veía estupendo hasta que alguien puso tres libros en él. Aquella noche, ya en casa, se quedó un largo rato sentado en la banca del patio, que llevaba cuatro años terminada y no se movía ni un poco. El abuelo regaba las plantas cerca de allí y no preguntó nada.\nPasó la mano por debajo del asiento. Estaba lisa, incluso allí donde nadie miraba. Al día siguiente pidió a la encargada permiso para desarmar el estante y comenzar de nuevo. Ella le preguntó cuánto tardaría esta vez.\n—Lo que haga falta —dijo Joel, y se oyó a sí mismo con sorpresa.",
+   "questions": [
+    {
+     "id": "es.r.g09.shared.p02.q1",
+     "skill": "reading.g09.m2.s1",
+     "difficulty": 8.7,
+     "question": "¿Cuál es el tema principal del relato?",
+     "why": "La banca bien hecha dura y el estante apurado falla, y Joel termina aceptando la paciencia del abuelo.",
+     "choices": [
+      {
+       "text": "Los niños pequeños no deben acercarse nunca a las herramientas de una carpintería.",
+       "correct": false
+      },
+      {
+       "text": "Los muebles antiguos siempre son más bonitos que los muebles que se hacen hoy.",
+       "correct": false
+      },
+      {
+       "text": "El trabajo hecho con paciencia y cuidado, incluso en lo que no se ve, perdura.",
+       "correct": true
+      },
+      {
+       "text": "Conseguir un empleo pronto es más importante que aprender bien un oficio.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g09.shared.p02.q2",
+     "skill": "reading.g09.m2.s2",
+     "difficulty": 9,
+     "question": "¿Cómo cambia la actitud de Joel hacia la forma de trabajar de su abuelo?",
+     "why": "Primero se aburre, luego la cree exagerada y al final pide empezar de nuevo su estante.",
+     "choices": [
+      {
+       "text": "La rechaza desde el principio hasta el final del relato.",
+       "correct": false
+      },
+      {
+       "text": "La imita con cuidado desde que tiene apenas seis años.",
+       "correct": false
+      },
+      {
+       "text": "Pasa de admirarla mucho a considerarla una pérdida de tiempo.",
+       "correct": false
+      },
+      {
+       "text": "Pasa del aburrimiento y la duda a seguir su ejemplo.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g09.shared.p02.q3",
+     "skill": "reading.g09.m2.s3",
+     "difficulty": 9.3,
+     "question": "¿Qué aporta al tema el momento en que Joel pasa la mano por debajo del asiento?",
+     "why": "Comprueba que el abuelo cuidó también la parte que nadie mira.",
+     "choices": [
+      {
+       "text": "Muestra que la banca ya tiene una grieta que hay que arreglar.",
+       "correct": false
+      },
+      {
+       "text": "Muestra que comprende el valor de cuidar lo que nadie mira.",
+       "correct": true
+      },
+      {
+       "text": "Revela que prefiere el estante nuevo a la banca de su infancia.",
+       "correct": false
+      },
+      {
+       "text": "Indica que piensa vender la banca para comprar herramientas.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g09.shared.p03",
+   "grade": 9,
+   "audience": "shared",
+   "title": "Antes de imprimir",
+   "kind": "story",
+   "source": "made up",
+   "text": "Carta para quien empieza en el taller de impresión\nBienvenido. Te escribo lo que me habría gustado saber en mi primera semana, porque nadie lo pone en el manual.\nVas a sentir que la máquina es la parte difícil. No lo es. La máquina hace exactamente lo que recibe, y por eso el trabajo importante ocurre antes de apretar el botón. Un cartel con una fecha equivocada sale perfecto, nítido y con colores preciosos, doscientas veces.\nPor eso aquí tenemos una costumbre: nadie revisa solo su propio trabajo. Uno lee en voz alta los nombres, las fechas y los números mientras otra persona sigue el papel original con el dedo. Parece lento y hasta un poco ridículo. La primera vez me dio vergüenza. La segunda encontramos un «jueves 15» que en realidad era viernes. Desde entonces nadie en el taller se ríe de la costumbre, y yo menos que nadie.\nImprime siempre una sola hoja de prueba y enséñasela al cliente antes de hacer el resto. Si el cliente está apurado, enséñasela igual. Sobre todo si está apurado.\nY cuando te equivoques, porque te vas a equivocar, dilo enseguida. Un error avisado a las diez se arregla con una hoja. El mismo error descubierto en la tarde se arregla con una caja entera, y además con una disculpa. Aquí nadie te va a regañar por preguntar dos veces. Lo que sí nos preocupa es el silencio de quien tiene una duda y la deja pasar para no quedar mal.\nNo te escribo para asustarte. Te escribo para que llegues tranquilo sabiendo dónde poner la atención.\nNos vemos el lunes,\nRemedios",
+   "questions": [
+    {
+     "id": "es.r.g09.shared.p03.q1",
+     "skill": "reading.g09.m3.s1",
+     "difficulty": 8.7,
+     "question": "¿Para qué escribió Remedios esta carta?",
+     "why": "Quiere explicar dónde poner la atención para evitar errores antes de imprimir.",
+     "choices": [
+      {
+       "text": "Para pedir a un compañero que la sustituya en el trabajo el lunes.",
+       "correct": false
+      },
+      {
+       "text": "Para quejarse con su jefa de que el manual del taller está mal escrito.",
+       "correct": false
+      },
+      {
+       "text": "Para aconsejar a una persona nueva sobre cómo evitar errores en el taller.",
+       "correct": true
+      },
+      {
+       "text": "Para vender a un cliente una máquina de imprimir con colores más nítidos.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g09.shared.p03.q2",
+     "skill": "reading.g09.m3.s2",
+     "difficulty": 9,
+     "question": "¿Quién es el lector más probable de la carta?",
+     "why": "Comienza: «Carta para quien empieza en el taller de impresión».",
+     "choices": [
+      {
+       "text": "Alguien que va a empezar a trabajar en el taller.",
+       "correct": true
+      },
+      {
+       "text": "Alguien que lleva muchos años trabajando en el lugar.",
+       "correct": false
+      },
+      {
+       "text": "Un cliente que necesita doscientos carteles con urgencia.",
+       "correct": false
+      },
+      {
+       "text": "La persona que diseñó las máquinas de imprimir.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g09.shared.p03.q3",
+     "skill": "reading.g09.m3.s3",
+     "difficulty": 9.3,
+     "question": "¿Por qué cuenta Remedios el caso del «jueves 15»?",
+     "why": "El ejemplo muestra que la revisión entre dos personas sirve, aunque parezca lenta.",
+     "choices": [
+      {
+       "text": "Para demostrar con un caso real que revisar entre dos vale la pena.",
+       "correct": true
+      },
+      {
+       "text": "Para explicar que los viernes el taller siempre tiene más trabajo.",
+       "correct": false
+      },
+      {
+       "text": "Para probar que la máquina cambia las fechas por sí misma.",
+       "correct": false
+      },
+      {
+       "text": "Para burlarse de un cliente que no sabe leer bien un calendario.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g09.shared.p04",
+   "grade": 9,
+   "audience": "shared",
+   "title": "Cómo reservar la sala de estudio",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Biblioteca Los Álamos: sala de estudio en grupo\nLa sala tiene una mesa grande, una pizarra y espacio para ocho personas. Cualquier persona con tarjeta de la biblioteca puede reservarla. Los menores de catorce años pueden usarla solo si los acompaña una persona adulta durante toda la reserva.\nPara reservar:\nPrimero, elija día y hora en el cuaderno del mostrador o en la página de la biblioteca. Se puede reservar con un máximo de siete días de anticipación.\nSegundo, escriba el número de personas. La sala no se presta para una sola persona; para estudiar a solas están las mesas del segundo piso.\nTercero, confirme su llegada en el mostrador. Si pasan quince minutos de la hora reservada y nadie del grupo se ha presentado, la sala queda libre para quien la pida.\nCada grupo puede usar la sala dos horas por día. Podrá continuar una hora más solo si, al terminar su tiempo, nadie está esperando.\nSi no van a venir, cancelen cuanto antes. Un grupo que falte sin avisar dos veces en un mismo mes no podrá reservar hasta el mes siguiente, aunque sí podrá usar la sala cuando la encuentre libre.\nSe permite agua en botella cerrada. La comida se deja en la mochila. Antes de salir, borren la pizarra y regresen las sillas a su lugar. Si algo de la sala está roto o falta un marcador, avisen en el mostrador para que se pueda reponer antes de que llegue el siguiente grupo.",
+   "questions": [
+    {
+     "id": "es.r.g09.shared.p04.q1",
+     "skill": "reading.g09.m4.s1",
+     "difficulty": 8.7,
+     "question": "¿En qué caso puede un grupo quedarse una hora más después de sus dos horas?",
+     "why": "El texto dice que solo si, al terminar su tiempo, nadie está esperando.",
+     "choices": [
+      {
+       "text": "Solo si nadie está esperando la sala cuando termina su tiempo.",
+       "correct": true
+      },
+      {
+       "text": "Cuando hayan reservado con siete días completos de anticipación.",
+       "correct": false
+      },
+      {
+       "text": "Siempre que el grupo tenga más de ocho personas dentro de la sala.",
+       "correct": false
+      },
+      {
+       "text": "Si una persona adulta acompaña al grupo durante toda la reserva.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g09.shared.p04.q2",
+     "skill": "reading.g09.m4.s2",
+     "difficulty": 9,
+     "question": "Un grupo reservó para las cuatro. ¿Qué debe hacer al llegar?",
+     "why": "El tercer paso pide confirmar la llegada en el mostrador.",
+     "choices": [
+      {
+       "text": "Entrar directamente a la sala y escribir sus nombres en la pizarra.",
+       "correct": false
+      },
+      {
+       "text": "Volver a anotar la reserva para dentro de siete días.",
+       "correct": false
+      },
+      {
+       "text": "Subir al segundo piso y esperar allí a que alguien los llame.",
+       "correct": false
+      },
+      {
+       "text": "Confirmar su llegada en el mostrador antes de que pasen quince minutos.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g09.shared.p04.q3",
+     "skill": "reading.g09.m4.s3",
+     "difficulty": 9.3,
+     "question": "El grupo de Iris faltó sin avisar dos veces este mes. Hoy encuentra la sala vacía y sin reserva. ¿Qué dice la regla?",
+     "why": "Aunque no puede reservar hasta el mes siguiente, sí puede usar la sala si está libre.",
+     "choices": [
+      {
+       "text": "No puede entrar en la sala de ninguna manera hasta el mes siguiente.",
+       "correct": false
+      },
+      {
+       "text": "Puede reservarla para mañana si hoy pide disculpas en el mostrador.",
+       "correct": false
+      },
+      {
+       "text": "Puede usarla, aunque no puede reservarla hasta el mes siguiente.",
+       "correct": true
+      },
+      {
+       "text": "Puede usarla solo si consigue reunir a ocho personas con tarjeta.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g09.shared.p05",
+   "grade": 9,
+   "audience": "shared",
+   "title": "La palabra que faltaba en el acta",
+   "kind": "story",
+   "source": "made up",
+   "text": "A Gonzalo le tocó redactar el acta de la asociación de vecinos porque fue el último en decir «yo no». Escribió con entusiasmo: «La reunión estuvo muy movida. Todos opinaron sobre los columpios y al final quedó claro».\nLa presidenta, doña Pura, leyó la frase dos veces.\n—¿Qué quedó claro? —preguntó.\nGonzalo se quedó pensando. En ese momento le había parecido evidente.\nDoña Pura le prestó actas antiguas. En ellas no había adjetivos alegres. Había frases como «se propuso», «se aprobó por nueve votos contra dos» y «el señor Quiroga se comprometió a pedir un presupuesto antes del día 20». Cada frase se podía comprobar después, porque decía quién, qué y cuándo. También aparecía «acordar», que Gonzalo usaba para «acordarse de algo», pero que allí significaba decidir entre varios.\n—Un acta no cuenta cómo nos sentimos —explicó ella—. Registra lo decidido, quién hará qué y para cuándo. Dentro de un año, nadie recordará si la reunión estuvo movida. Querrán saber si se aprobó el arreglo.\nGonzalo reescribió la página. Puso: «Se acordó reparar los dos columpios. La aprobación fue unánime. La señora Lidia informará del avance en la próxima reunión».\nLe quedó más corta y bastante menos divertida. Al releerla descubrió que, por primera vez, él mismo entendía lo que habían decidido.",
+   "questions": [
+    {
+     "id": "es.r.g09.shared.p05.q1",
+     "skill": "reading.g09.m1.s1",
+     "difficulty": 8.7,
+     "question": "En el acta, ¿qué significa que la aprobación fue «unánime»?",
+     "why": "Antes dice «Se acordó reparar»; una aprobación unánime es la que recibe el voto de todos.",
+     "choices": [
+      {
+       "text": "Que hubo nueve votos a favor y dos en contra.",
+       "correct": false
+      },
+      {
+       "text": "Que solamente la presidenta pudo votar.",
+       "correct": false
+      },
+      {
+       "text": "Que la decisión se dejó para otra reunión.",
+       "correct": false
+      },
+      {
+       "text": "Que todas las personas estuvieron de acuerdo.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g09.shared.p05.q2",
+     "skill": "reading.g09.m1.s2",
+     "difficulty": 9,
+     "question": "«La aprobación fue unánime». ¿En cuál oración una palabra de la misma familia funciona como verbo?",
+     "why": "«Aprobaron» expresa una acción; «aprobación» nombra esa acción.",
+     "choices": [
+      {
+       "text": "El plan aprobado se guardó junto a las actas antiguas.",
+       "correct": false
+      },
+      {
+       "text": "Los vecinos aprobaron el arreglo de los columpios.",
+       "correct": true
+      },
+      {
+       "text": "La aprobación del arreglo quedó escrita en el acta.",
+       "correct": false
+      },
+      {
+       "text": "Ningún vecino negó su aprobación a la propuesta.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g09.shared.p05.q3",
+     "skill": "reading.g09.m1.s3",
+     "difficulty": 9.3,
+     "question": "¿Qué sentido tiene «acordar» en un acta como esta?",
+     "why": "El texto explica que allí significaba decidir entre varios.",
+     "choices": [
+      {
+       "text": "Tomar una decisión entre varias personas.",
+       "correct": true
+      },
+      {
+       "text": "Despertar a alguien por la mañana.",
+       "correct": false
+      },
+      {
+       "text": "Recordar algo que se había olvidado.",
+       "correct": false
+      },
+      {
+       "text": "Afinar un instrumento antes de tocar.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g09.shared.p06",
+   "grade": 9,
+   "audience": "shared",
+   "title": "El puesto de los domingos",
+   "kind": "story",
+   "source": "made up",
+   "text": "El primer domingo que Teo ayudó en el puesto de plantas de su tía Amalia, ella le dio una sola instrucción: «Si no sabes, di que no sabes».\nA él le pareció una manera extraña de vender. Cuando una señora preguntó si la lavanda crecería en su balcón sin sol, Teo sintió que debía decir que sí. Ya tenía la palabra en la boca cuando oyó a su tía.\n—Sin sol, esa planta va a sufrir. Mejor llévese este helecho.\nEl helecho valía menos. La señora se lo llevó y Teo pensó que habían salido perdiendo.\nTres domingos después, un hombre quiso saber por qué se le ponían amarillas las hojas de un limonero. La tía estaba lejos. Teo recordó la tentación de inventar. Respiró hondo.\n—No lo sé —admitió—. Si me espera cinco minutos, le pregunto a mi tía. O puede traerme una hoja el próximo domingo.\nEl hombre esperó. Se fue con la respuesta y, además, con dos macetas. Esa tarde, mientras cargaban la camioneta, Amalia le explicó por qué un limonero puede perder el color, y él lo escribió en la palma de la mano para no olvidarlo.\nEn junio volvió la señora del balcón. Traía una foto del helecho, enorme, derramándose sobre la baranda, y a una vecina que también buscaba plantas.\n—Vinimos aquí —dijo la vecina— porque me contaron que ustedes no le venden a una lo que se le va a morir.\nTeo miró a su tía. Ella seguía acomodando macetas, como si no hubiera oído nada, pero tardó mucho en acomodar la misma.",
+   "questions": [
+    {
+     "id": "es.r.g09.shared.p06.q1",
+     "skill": "reading.g09.m2.s1",
+     "difficulty": 8.7,
+     "question": "¿Cuál es el tema del relato?",
+     "why": "Decir la verdad, aunque parezca hacer perder una venta, trae de vuelta a las personas.",
+     "choices": [
+      {
+       "text": "Las plantas de interior son más fáciles de cuidar que las de exterior.",
+       "correct": false
+      },
+      {
+       "text": "Para vender mucho conviene responder que sí a todas las preguntas.",
+       "correct": false
+      },
+      {
+       "text": "Trabajar con la familia casi siempre termina en desacuerdos.",
+       "correct": false
+      },
+      {
+       "text": "La honestidad gana una confianza que vale más que una venta rápida.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g09.shared.p06.q2",
+     "skill": "reading.g09.m2.s2",
+     "difficulty": 9,
+     "question": "¿Qué hecho muestra que Teo ya ha aprendido la lección de su tía?",
+     "why": "Ante el limonero admite que no sabe, aunque siente la tentación de inventar.",
+     "choices": [
+      {
+       "text": "Le asegura a la señora que la lavanda crecerá sin sol.",
+       "correct": false
+      },
+      {
+       "text": "Le pide a su tía que atienda ella a todos los clientes.",
+       "correct": false
+      },
+      {
+       "text": "Reconoce ante un cliente que no sabe la respuesta.",
+       "correct": true
+      },
+      {
+       "text": "Piensa que la venta del helecho fue una pérdida.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g09.shared.p06.q3",
+     "skill": "reading.g09.m2.s3",
+     "difficulty": 9.3,
+     "question": "¿Cómo completa el tema el regreso de la señora del balcón?",
+     "why": "Vuelve con una vecina que llegó porque allí no venden lo que se va a morir.",
+     "choices": [
+      {
+       "text": "Muestra que la señora quiere cambiar el helecho porque no le gustó.",
+       "correct": false
+      },
+      {
+       "text": "Demuestra que la lavanda habría crecido muy bien en el balcón.",
+       "correct": false
+      },
+      {
+       "text": "Indica que la tía decide dejar el puesto en manos de su sobrino.",
+       "correct": false
+      },
+      {
+       "text": "Muestra que aquel consejo sincero produjo confianza y nuevos clientes.",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g09.shared.p07",
+   "grade": 9,
+   "audience": "shared",
+   "title": "Carta al periódico del barrio",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Sobre la cancha de la calle Cedros\nSeñora directora:\nEl periódico anunció el mes pasado que la cancha de la calle Cedros podría convertirse en estacionamiento, porque «casi nadie la usa». Escribo para pedir que, antes de decidirlo, alguien vaya a mirarla a la hora adecuada.\nQuien pase un martes a las diez de la mañana verá cemento vacío. Es natural: a esa hora los niños están en la escuela y la mayoría de los adultos trabaja. Yo vivo enfrente. Durante dos semanas apunté cuántas personas había allí entre las cinco y las ocho de la tarde. Nunca conté menos de catorce, y un viernes llegaron treinta y una. Vi fútbol, pero también vi a un grupo de señoras caminando alrededor y a un muchacho enseñando a su hermana a andar en bicicleta. Para muchas familias de estas cuadras es el único espacio abierto al que se puede llegar a pie.\nEntiendo que faltan lugares donde estacionar; yo también he dado tres vueltas a la manzana. Sin embargo, el terreno junto al antiguo depósito lleva años cerrado y nadie juega en él. Pido que se estudie primero esa opción.\nNo pido que me crean a mí. Mis anotaciones están a disposición de quien quiera revisarlas, y sería aún mejor que los responsables hicieran su propio conteo, en distintos días y a distintas horas. Después, que decidan con esos números delante.\nAtentamente,\nFabiola Montes, vecina",
+   "questions": [
+    {
+     "id": "es.r.g09.shared.p07.q1",
+     "skill": "reading.g09.m3.s1",
+     "difficulty": 8.7,
+     "question": "¿Cuál es el propósito principal de la carta?",
+     "why": "Pide que se observe la cancha a la hora adecuada y se estudie otra opción antes de decidir.",
+     "choices": [
+      {
+       "text": "Invitar a los vecinos a inscribirse en un equipo de fútbol que juega los viernes.",
+       "correct": false
+      },
+      {
+       "text": "Pedir que se revise bien el uso de la cancha antes de convertirla en estacionamiento.",
+       "correct": true
+      },
+      {
+       "text": "Felicitar al periódico por haber explicado con detalle el problema de la cancha.",
+       "correct": false
+      },
+      {
+       "text": "Anunciar que ya se decidió construir un estacionamiento junto al antiguo depósito.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g09.shared.p07.q2",
+     "skill": "reading.g09.m3.s2",
+     "difficulty": 9,
+     "question": "Además de la directora, ¿a quiénes quiere convencer sobre todo la autora?",
+     "why": "Pide que «los responsables» cuenten y decidan con los números delante.",
+     "choices": [
+      {
+       "text": "A los maestros de la escuela que dan clases los martes.",
+       "correct": false
+      },
+      {
+       "text": "A las personas que van a decidir qué pasará con la cancha.",
+       "correct": true
+      },
+      {
+       "text": "A los niños que juegan fútbol en la cancha por las tardes.",
+       "correct": false
+      },
+      {
+       "text": "A los dueños de una tienda de bicicletas de otro barrio.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g09.shared.p07.q3",
+     "skill": "reading.g09.m3.s3",
+     "difficulty": 9.3,
+     "question": "¿Para qué reconoce la autora que ella también ha dado tres vueltas buscando estacionamiento?",
+     "why": "Muestra que entiende el problema de la otra parte antes de proponer otra solución.",
+     "choices": [
+      {
+       "text": "Para admitir que está de acuerdo con quitar la cancha cuanto antes.",
+       "correct": false
+      },
+      {
+       "text": "Para mostrar que entiende el problema antes de proponer otra salida.",
+       "correct": true
+      },
+      {
+       "text": "Para demostrar que el antiguo depósito está demasiado lejos.",
+       "correct": false
+      },
+      {
+       "text": "Para quejarse de que los vecinos manejan con muy poco cuidado.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g09.shared.p08",
+   "grade": 9,
+   "audience": "shared",
+   "title": "Objetos olvidados en el centro comunitario",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Guía para quienes ayudan en la recepción\nCuando alguien entregue un objeto olvidado, siga estos pasos.\nUno. Anote en el cuaderno la fecha, el lugar donde apareció y una descripción breve. No copie datos que aparezcan dentro de una cartera o de un documento.\nDos. Decida a qué grupo pertenece.\nLos objetos comunes, como chaquetas, paraguas o loncheras, van al estante que está detrás del mostrador. Se guardan treinta días. Si nadie los reclama, pasan a la caja de donaciones.\nLos objetos delicados, como llaves, teléfonos, anteojos, carteras y documentos, no van al estante. Entréguelos en mano a la coordinadora de turno. Si no hay coordinadora en ese momento, guárdelos en el cajón con llave y avísele en cuanto llegue.\nLa comida y las bebidas abiertas se desechan al final del día y no se anotan. Los recipientes vacíos se tratan como objetos comunes. Antes de guardar cualquier cosa, pegue una etiqueta pequeña con la fecha, para que otra persona de la recepción sepa cuánto tiempo lleva esperando sin tener que revisar todo el cuaderno.\nTres. Cuando alguien pregunte por algo perdido, pida que lo describa antes de mostrarlo. Entréguelo solo si la descripción coincide. En caso de duda, no lo entregue y consulte a la coordinadora.\nRecuerde que una persona menor de edad puede reclamar ropa o loncheras, pero un teléfono o unas llaves solo se le entregan en presencia de la persona adulta responsable.\nAnte cualquier situación que esta guía no mencione, pregunte. Es preferible hacer esperar cinco minutos a alguien que entregar algo a quien no corresponde.",
+   "questions": [
+    {
+     "id": "es.r.g09.shared.p08.q1",
+     "skill": "reading.g09.m4.s1",
+     "difficulty": 8.7,
+     "question": "¿Cuál de estas cosas NO se anota en el cuaderno?",
+     "why": "La guía dice que la comida y las bebidas abiertas se desechan y no se anotan.",
+     "choices": [
+      {
+       "text": "Una lonchera vacía que quedó en el salón.",
+       "correct": false
+      },
+      {
+       "text": "Unas llaves que estaban en el patio.",
+       "correct": false
+      },
+      {
+       "text": "Una bebida abierta que alguien olvidó.",
+       "correct": true
+      },
+      {
+       "text": "Un paraguas que apareció en el pasillo.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g09.shared.p08.q2",
+     "skill": "reading.g09.m4.s2",
+     "difficulty": 9,
+     "question": "Usted encuentra unos anteojos y no hay coordinadora en ese momento. ¿Qué debe hacer?",
+     "why": "Los objetos delicados se guardan en el cajón con llave y se avisa a la coordinadora cuando llegue.",
+     "choices": [
+      {
+       "text": "Entregarlos a la primera persona que diga que son suyos.",
+       "correct": false
+      },
+      {
+       "text": "Ponerlos en el estante que está detrás del mostrador.",
+       "correct": false
+      },
+      {
+       "text": "Dejarlos en la caja de donaciones hasta que alguien pregunte.",
+       "correct": false
+      },
+      {
+       "text": "Guardarlos en el cajón con llave y avisarle cuando llegue.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g09.shared.p08.q3",
+     "skill": "reading.g09.m4.s3",
+     "difficulty": 9.3,
+     "question": "Un niño pide una chaqueta y la describe correctamente. Ningún adulto lo acompaña. Según la guía, ¿qué corresponde?",
+     "why": "Una persona menor puede reclamar ropa; el adulto se exige para teléfonos y llaves.",
+     "choices": [
+      {
+       "text": "Entregarle la chaqueta, porque la ropa sí puede reclamarla.",
+       "correct": true
+      },
+      {
+       "text": "Esperar a que llegue un adulto, como se hace con un teléfono.",
+       "correct": false
+      },
+      {
+       "text": "Pasar la chaqueta a la caja de donaciones ese mismo día.",
+       "correct": false
+      },
+      {
+       "text": "Guardarla en el cajón con llave durante treinta días.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

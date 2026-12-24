@@ -140,9 +140,9 @@ const Terms = () => {
             <h2 className="text-lg font-semibold text-foreground mb-3">Parental Guidance</h2>
             <p className="text-muted-foreground">
               While the Service is designed to be appropriate for users of all ages, we encourage parents and 
-              guardians to supervise their children's use of online services. The Service does not require or 
-              collect personal information, but children should be reminded not to share personal details through 
-              any feedback mechanisms.
+              guardians to supervise their children's use of online services. The Service does not require
+              personal information. Children should be reminded not to type personal details to the AI tutor or into the
+              feedback form.
             </p>
           </section>
 

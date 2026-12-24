@@ -1,16 +1,19 @@
 // Read aloud with the device's own voice only. A network voice would send the words (which depend on
 // the learner's grade) to another company, so it counts as no voice at all.
 
-export function deviceVoice(synth) {
+/** The device voices we like best, per language. */
+const LIKED = { en: /samantha|karen/i, es: /paulina|monica|mónica/i };
+
+export function deviceVoice(synth, lang = "en") {
   const voices = synth?.getVoices?.() ?? [];
-  const local = voices.filter((v) => v.localService === true && /^en([-_]|$)/i.test(v.lang));
-  return local.find((v) => /samantha|karen/i.test(v.name)) ?? local[0] ?? null;
+  const local = voices.filter((v) => v.localService === true && new RegExp(`^${lang}([-_]|$)`, "i").test(v.lang));
+  return local.find((v) => LIKED[lang].test(v.name)) ?? local[0] ?? null;
 }
 
 /** Speaks the text; calls onFail when this device cannot. */
-export function readAloud(win, text, onFail) {
+export function readAloud(win, text, onFail, lang = "en") {
   const synth = win?.speechSynthesis;
-  const voice = deviceVoice(synth);
+  const voice = deviceVoice(synth, lang);
   if (!synth || !voice || !win.SpeechSynthesisUtterance) return onFail();
   try {
     synth.cancel();

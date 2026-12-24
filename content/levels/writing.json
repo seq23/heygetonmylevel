@@ -1,5 +1,5 @@
 {
- "spanishStatus": "needs a fluent reader before release",
+ "spanishStatus": "Spanish pages use content/levels/es/, written by an AI model and checked by a second AI model on 2026-12-23; the *Es fields here are not shown.",
  "note": "Modules listed under planned are not built and must be labelled planned. Code checks say 'check this', never 'wrong'.",
  "grades": [
   {

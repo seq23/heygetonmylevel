@@ -115,3 +115,11 @@ test("a week measured on the old address is kept under its own name, and only th
   assert.deepEqual(windowsBefore(hist, "d1", "new"), [{ property: "old", end_date: "d1" }, { property: "new", end_date: "d0" }]);
   assert.deepEqual(windowsBefore({}, "d1", "new"), []);
 });
+
+test("no privacy wording promises a deletion the code cannot make, and the policy date is fixed", () => {
+  const pages = ["src/pages/Privacy.tsx", "src/pages/PrivacyEs.tsx"];
+  const copies = [...pages, "docs/legal/PRIVACY_POLICY.md", "docs/legal/TERMS_OF_SERVICE.md", "src/pages/Terms.tsx", "src/contexts/LanguageContext.tsx", "public/llms.txt"];
+  const promise = /no pide tu nombre|no pedimos tu nombre|automatically deleted|does not ask for your name|not ask for your name or|no name or email asked|se borran? automáticamente|ephemeral|zero-PII|has been cleared|han sido eliminados/i;
+  assert.deepEqual(copies.filter((f) => promise.test(text(f))), []);
+  assert.deepEqual(pages.filter((f) => text(f).includes("new Date(")), []);
+});

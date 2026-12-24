@@ -1,0 +1,1382 @@
+{
+ "language": "es",
+ "grade": 5,
+ "passages": [
+  {
+   "id": "es.r.g05.child.p01",
+   "grade": 5,
+   "audience": "child",
+   "title": "El volcán de la feria",
+   "kind": "story",
+   "source": "made up",
+   "text": "Yo quería que mi volcán fuera el más alto de la feria de ciencias. Mi hermano Teo, que tiene dos años más, me dijo que mejor lo hiciera pequeño y lo probara varias veces. Le contesté que un volcán chiquito no iba a impresionar a nadie. Pasé tres tardes pegando papel periódico sobre una botella. El día de la feria, mi montaña casi me llegaba al hombro, pero la espuma se quedó adentro, escondida, y solo se oyó un burbujeo. Sentí que la cara me ardía. Teo se acercó y, en vez de decir «te lo dije», le explicó al jurado que el recipiente era demasiado hondo para la mezcla. Para él, habíamos descubierto algo interesante. Para mí, todo había salido fatal. Esa noche, ya más tranquila, medí la botella y anoté la cantidad que había usado. Creo que la próxima vez voy a ensayar primero, aunque nunca se lo confesaré a Teo con esas palabras.",
+   "questions": [
+    {
+     "id": "es.r.g05.child.p01.q1",
+     "skill": "reading.g05.m4.s1",
+     "difficulty": 4.7,
+     "question": "¿Quién cuenta esta historia?",
+     "why": "Dice «Yo quería que mi volcán» y habla de «mi hermano Teo».",
+     "choices": [
+      {
+       "text": "Teo, el hermano mayor",
+       "correct": false
+      },
+      {
+       "text": "La niña que construyó el volcán",
+       "correct": true
+      },
+      {
+       "text": "Un juez de la feria de ciencias",
+       "correct": false
+      },
+      {
+       "text": "Alguien que no participa en los hechos",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.child.p01.q2",
+     "skill": "reading.g05.m4.s2",
+     "difficulty": 5,
+     "question": "¿Qué piensa la narradora al final?",
+     "why": "Escribe: «Creo que la próxima vez voy a ensayar primero».",
+     "choices": [
+      {
+       "text": "Que Teo se equivocó en todo",
+       "correct": false
+      },
+      {
+       "text": "Que nunca volverá a la feria",
+       "correct": false
+      },
+      {
+       "text": "Que el volcán debió ser todavía más alto",
+       "correct": false
+      },
+      {
+       "text": "Que conviene ensayar antes de presentar",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.child.p01.q3",
+     "skill": "reading.g05.m4.s3",
+     "difficulty": 5.3,
+     "question": "¿En qué se diferencia la opinión de Teo de la de su hermana sobre lo que pasó?",
+     "why": "El texto dice: «Para él, habíamos descubierto algo... Para mí, todo había salido fatal».",
+     "choices": [
+      {
+       "text": "Él ve un descubrimiento y ella ve un fracaso",
+       "correct": true
+      },
+      {
+       "text": "Él ve un fracaso y ella una gran victoria",
+       "correct": false
+      },
+      {
+       "text": "Los dos creen que el jurado hizo trampa",
+       "correct": false
+      },
+      {
+       "text": "Ninguno de los dos presta atención al volcán",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g05.child.p02",
+   "grade": 5,
+   "audience": "child",
+   "title": "De la cocina al huerto",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Muchas sobras de la cocina pueden volver a la tierra convertidas en composta, un abono oscuro que ayuda a las plantas.\nPrimero se escoge un recipiente con agujeros para que entre el aire. En el fondo se coloca una capa de hojas secas o cartón en trozos.\nDespués se agregan las sobras de frutas y verduras, las cáscaras de huevo y los restos de café. No conviene añadir carne ni lácteos, porque producen mal olor y atraen animales.\nLuego se tapan las sobras con más material seco. Cada semana hay que revolver la mezcla con un palo. Como el aire llega a todas partes, los microorganismos trabajan mejor. Si la composta está muy mojada, se ponen más hojas secas; si está muy seca, un poco de agua.\nPor último, al cabo de unos meses, el material se ve oscuro, se desmorona con facilidad y huele a tierra de bosque. Entonces está listo para el huerto.",
+   "questions": [
+    {
+     "id": "es.r.g05.child.p02.q1",
+     "skill": "reading.g05.m3.s1",
+     "difficulty": 5,
+     "question": "¿Cómo está organizado principalmente el texto?",
+     "why": "Usa «Primero», «Después», «Luego» y «Por último».",
+     "choices": [
+      {
+       "text": "Como una comparación entre dos huertos",
+       "correct": false
+      },
+      {
+       "text": "Como preguntas seguidas de respuestas",
+       "correct": false
+      },
+      {
+       "text": "Como un cuento con un problema entre amigos",
+       "correct": false
+      },
+      {
+       "text": "En pasos, en el orden en que se hacen",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.child.p02.q2",
+     "skill": "reading.g05.m3.s2",
+     "difficulty": 4.7,
+     "question": "¿Para qué sirve el último párrafo?",
+     "why": "Describe el color, la textura y el olor del material terminado.",
+     "choices": [
+      {
+       "text": "Para decir cómo saber que la composta está lista",
+       "correct": true
+      },
+      {
+       "text": "Para presentar qué recipiente comprar",
+       "correct": false
+      },
+      {
+       "text": "Para explicar por qué no se pone carne",
+       "correct": false
+      },
+      {
+       "text": "Para pedir que la mezcla se revuelva todos los días",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.child.p02.q3",
+     "skill": "reading.g05.m3.s3",
+     "difficulty": 5,
+     "question": "Según el texto, ¿qué pasa si se añade carne?",
+     "why": "Dice que no conviene «porque producen mal olor y atraen animales».",
+     "choices": [
+      {
+       "text": "La composta se seca enseguida",
+       "correct": false
+      },
+      {
+       "text": "Se produce mal olor y llegan animales",
+       "correct": true
+      },
+      {
+       "text": "Las hojas secas se ponen verdes otra vez",
+       "correct": false
+      },
+      {
+       "text": "El aire entra mejor en el recipiente",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g05.child.p03",
+   "grade": 5,
+   "audience": "child",
+   "title": "La tinta invisible",
+   "kind": "story",
+   "source": "made up",
+   "text": "En la biblioteca, Renata y Julio probaban una tinta invisible hecha con jugo de limón. Cada uno escribió un mensaje en una hoja en blanco. Cuando la maestra acercó el papel al calor de una lámpara, las letras de Renata aparecieron, claras y de color café. Las de Julio no se veían. Él revisó la hoja una y otra vez, decepcionado. Renata pudo haberse reído, pero prefirió preguntarle cómo había escrito. Julio confesó que había usado muy poco jugo porque temía arrugar el papel. Lo intentaron de nuevo, esta vez con el pincel bien mojado. La primera prueba tampoco fue perfecta: algunas letras quedaron borrosas. A la segunda, el mensaje se hizo visible de principio a fin. Decía: «Gracias por no burlarte». Renata sonrió y guardó la hoja entre las páginas de su cuaderno. Desde entonces, cuando algo les sale mal, uno de los dos dice en voz baja: «Más jugo», y vuelven a empezar.",
+   "questions": [
+    {
+     "id": "es.r.g05.child.p03.q1",
+     "skill": "reading.g05.m1.s1",
+     "difficulty": 5,
+     "question": "¿Qué raíz comparten «invisible», «visible» y «revisar», y con qué idea se relaciona?",
+     "why": "Las tres palabras tienen «vis» y todas se relacionan con ver.",
+     "choices": [
+      {
+       "text": "«in», relacionada con escribir",
+       "correct": false
+      },
+      {
+       "text": "«sible», relacionada con el limón",
+       "correct": false
+      },
+      {
+       "text": "«re», relacionada con el calor",
+       "correct": false
+      },
+      {
+       "text": "«vis», relacionada con ver",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.child.p03.q2",
+     "skill": "reading.g05.m2.s1",
+     "difficulty": 4.7,
+     "question": "¿Cuál de estas opciones es un mensaje del cuento y no solo de qué trata?",
+     "why": "Un mensaje es una idea completa sobre cómo actuar; las otras solo nombran cosas.",
+     "choices": [
+      {
+       "text": "Una tinta hecha con jugo de limón",
+       "correct": false
+      },
+      {
+       "text": "Ayudar sin burlarse permite volver a intentar",
+       "correct": true
+      },
+      {
+       "text": "Dos niños que hacen un experimento en una biblioteca",
+       "correct": false
+      },
+      {
+       "text": "Una lámpara que da calor",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.child.p03.q3",
+     "skill": "reading.g05.m2.s2",
+     "difficulty": 5,
+     "question": "¿Qué enseñanza apoyan mejor los hechos?",
+     "why": "Renata pregunta, lo intentan juntos y el mensaje aparece.",
+     "choices": [
+      {
+       "text": "Es mejor guardar los secretos para siempre",
+       "correct": false
+      },
+      {
+       "text": "Quien termina primero siempre gana",
+       "correct": false
+      },
+      {
+       "text": "Los experimentos solo salen bien a los adultos",
+       "correct": false
+      },
+      {
+       "text": "Un error se corrige mejor con compañía",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g05.child.p04",
+   "grade": 5,
+   "audience": "child",
+   "title": "Los túneles del jardín",
+   "kind": "story",
+   "source": "made up",
+   "text": "Nicolás encontró un montoncito de tierra junto al rosal y creyó que alguien había cavado durante la noche. Su abuela le mostró un libro sobre animales con hábitos subterráneos: topos, lombrices y algunas hormigas. Nicolás decidió observar sin molestar. Durante una semana anotó en su libreta dónde aparecían los montoncitos. Quería poner una trampa, porque el rosal le parecía en peligro. La abuela le pidió que primero mirara bien la planta. Las hojas seguían verdes y habían salido dos botones. Además, después de la lluvia, el agua ya no se quedaba encharcada en ese rincón. Los túneles la dejaban entrar. Nicolás borró la palabra «enemigo» que había escrito arriba de la página y puso «vecino». Luego clavó un letrero pequeño con un dibujo para que su primo no pisara el lugar. Algunas tardes se sienta cerca, muy quieto, a ver si la tierra vuelve a moverse.",
+   "questions": [
+    {
+     "id": "es.r.g05.child.p04.q1",
+     "skill": "reading.g05.m1.s2",
+     "difficulty": 5,
+     "question": "La palabra «subterráneo» tiene la raíz «terr», de tierra. ¿Qué quiere decir?",
+     "why": "«Sub» indica debajo y «terr» señala la tierra.",
+     "choices": [
+      {
+       "text": "Que vuela por encima de la tierra",
+       "correct": false
+      },
+      {
+       "text": "Que come solamente flores",
+       "correct": false
+      },
+      {
+       "text": "Que no puede tocar el suelo del jardín",
+       "correct": false
+      },
+      {
+       "text": "Que está o vive debajo de la tierra",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.child.p04.q2",
+     "skill": "reading.g05.m1.s3",
+     "difficulty": 4.7,
+     "question": "¿Qué detalle del texto confirma el significado de «subterráneo»?",
+     "why": "Topos, lombrices y hormigas hacen túneles bajo el suelo.",
+     "choices": [
+      {
+       "text": "Los ejemplos de animales y sus túneles",
+       "correct": true
+      },
+      {
+       "text": "El color verde de las hojas",
+       "correct": false
+      },
+      {
+       "text": "El dibujo del letrero",
+       "correct": false
+      },
+      {
+       "text": "La libreta donde Nicolás anota lo que observa",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.child.p04.q3",
+     "skill": "reading.g05.m2.s3",
+     "difficulty": 5.3,
+     "question": "¿Qué momento muestra mejor que mirar con calma puede cambiar una opinión?",
+     "why": "Después de observar, cambia la palabra con la que describe al animal.",
+     "choices": [
+      {
+       "text": "Cuando Nicolás borra «enemigo» y escribe «vecino»",
+       "correct": true
+      },
+      {
+       "text": "Cuando encuentra el primer montoncito",
+       "correct": false
+      },
+      {
+       "text": "Cuando la abuela le muestra el libro de los animales",
+       "correct": false
+      },
+      {
+       "text": "Cuando su primo llega al jardín",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g05.child.p05",
+   "grade": 5,
+   "audience": "child",
+   "title": "La nueva del equipo",
+   "kind": "story",
+   "source": "made up",
+   "text": "Desde la banca, Emilio miraba cómo Dalia, recién llegada al barrio, pasaba la pelota una y otra vez en lugar de tirar a la canasta. A él eso le parecía un desperdicio. «Si puede anotar, que anote», pensaba. La entrenadora, en cambio, aplaudía cada pase. En el descanso, Emilio se quejó con ella. La entrenadora le pidió que contara cuántos compañeros habían encestado aquella tarde. Emilio contó con los dedos y se quedó sorprendido: cinco, incluido Toño, que nunca antes lo había logrado. Dalia, mientras tanto, bebía agua sin saber que hablaban de ella. Cuando volvieron a la cancha, Emilio recibió la pelota cerca del aro. Vio a Toño libre a su derecha. Dudó un segundo, porque el tiro era fácil y le gustaba oír su nombre. Al final la pasó. El balón de Toño golpeó el tablero y entró. Emilio no dijo nada, pero chocó la mano con Dalia al pasar.",
+   "questions": [
+    {
+     "id": "es.r.g05.child.p05.q1",
+     "skill": "reading.g05.m4.s1",
+     "difficulty": 4.7,
+     "question": "¿Quién cuenta la historia?",
+     "why": "Habla de Emilio como «él» y cuenta lo que piensa.",
+     "choices": [
+      {
+       "text": "Dalia, en primera persona",
+       "correct": false
+      },
+      {
+       "text": "La entrenadora, que habla de su propio equipo",
+       "correct": false
+      },
+      {
+       "text": "Toño, que habla de sí mismo",
+       "correct": false
+      },
+      {
+       "text": "Un narrador que está fuera del cuento",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.child.p05.q2",
+     "skill": "reading.g05.m4.s2",
+     "difficulty": 5,
+     "question": "Al final, ¿qué muestra el narrador sobre la forma de pensar de Emilio?",
+     "why": "Pasa la pelota a Toño y luego choca la mano con Dalia.",
+     "choices": [
+      {
+       "text": "Que sigue convencido de que solo importa anotar",
+       "correct": false
+      },
+      {
+       "text": "Que empieza a ver el valor de pasar la pelota",
+       "correct": true
+      },
+      {
+       "text": "Que quiere dejar el equipo",
+       "correct": false
+      },
+      {
+       "text": "Que cree que Dalia juega mal",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.child.p05.q3",
+     "skill": "reading.g05.m4.s3",
+     "difficulty": 5.3,
+     "question": "Antes del descanso, ¿cómo veían los pases Emilio y la entrenadora?",
+     "why": "A Emilio le parecía un desperdicio y ella «aplaudía cada pase».",
+     "choices": [
+      {
+       "text": "Él como un desperdicio y ella como algo bueno",
+       "correct": true
+      },
+      {
+       "text": "Él como algo útil y ella como un error",
+       "correct": false
+      },
+      {
+       "text": "Los dos como una falta del reglamento",
+       "correct": false
+      },
+      {
+       "text": "Los dos como una forma de perder tiempo para descansar",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g05.child.p06",
+   "grade": 5,
+   "audience": "child",
+   "title": "Luces para las tortugas",
+   "kind": "doc",
+   "source": "made up",
+   "text": "En muchas playas, las tortugas marinas ponen sus huevos en la arena. Semanas después, las crías salen, casi siempre de noche, y deben llegar al mar. Para orientarse buscan la zona más clara, que en una playa oscura suele ser el horizonte sobre el agua.\nEl problema aparece cuando hay faroles, anuncios o ventanas encendidas cerca de la arena. Las crías pueden confundirse y caminar tierra adentro, lejos del mar. Allí se cansan y quedan expuestas al sol cuando amanece.\nPor eso, algunos pueblos costeros han tomado medidas. En temporada de anidación apagan las luces que no se necesitan. Las demás las cubren para que alumbren hacia abajo, o usan focos de color ámbar, que atraen menos a las tortugas. También hay familias que cierran las cortinas por la noche.\nSon cambios pequeños para las personas. Para una cría que cabe en la palma de la mano, pueden hacer una gran diferencia en su camino.",
+   "questions": [
+    {
+     "id": "es.r.g05.child.p06.q1",
+     "skill": "reading.g05.m3.s1",
+     "difficulty": 4.7,
+     "question": "¿Cómo está organizado principalmente el texto?",
+     "why": "El segundo párrafo dice «El problema» y el tercero las medidas.",
+     "choices": [
+      {
+       "text": "Presenta un problema y después varias soluciones",
+       "correct": true
+      },
+      {
+       "text": "Compara dos clases de tortugas",
+       "correct": false
+      },
+      {
+       "text": "Da instrucciones para criar tortugas marinas en casa",
+       "correct": false
+      },
+      {
+       "text": "Cuenta la vida de una persona año por año",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.child.p06.q2",
+     "skill": "reading.g05.m3.s2",
+     "difficulty": 5,
+     "question": "¿Qué hace el tercer párrafo?",
+     "why": "Empieza con «Por eso» y enumera apagar, cubrir y cambiar focos.",
+     "choices": [
+      {
+       "text": "Describe cómo es un huevo de tortuga",
+       "correct": false
+      },
+      {
+       "text": "Dice cuántas tortugas marinas hay en cada playa",
+       "correct": false
+      },
+      {
+       "text": "Presenta el problema por primera vez",
+       "correct": false
+      },
+      {
+       "text": "Explica las medidas que ayudan a las crías",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.child.p06.q3",
+     "skill": "reading.g05.m3.s3",
+     "difficulty": 5.3,
+     "question": "Según el texto, ¿por qué algunas crías caminan lejos del mar?",
+     "why": "Buscan la zona más clara y los faroles las engañan.",
+     "choices": [
+      {
+       "text": "Porque el agua está demasiado fría de noche",
+       "correct": false
+      },
+      {
+       "text": "Porque la arena es muy gruesa",
+       "correct": false
+      },
+      {
+       "text": "Porque las luces cercanas las confunden",
+       "correct": true
+      },
+      {
+       "text": "Porque las familias las llaman",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g05.child.p07",
+   "grade": 5,
+   "audience": "child",
+   "title": "El manual de la cometa",
+   "kind": "story",
+   "source": "made up",
+   "text": "Sofía quería armar sola la cometa que le regalaron. El paquete traía varillas, hilo, tela y un manual de dos páginas. A ella le gustaban las manualidades, así que apartó el papel sin leerlo. Ató las varillas como le pareció mejor y salió corriendo al campo. La cometa giró sobre sí misma y cayó de punta. Lo intentó cinco veces. Su vecino, don Aurelio, que arreglaba una silla en el portal, le preguntó si necesitaba otro par de manos. Sofía respondió que no, gracias. A la sexta caída se sentó en el pasto, con los ojos brillantes de coraje. Al rato caminó hasta el portal y le mostró el manual. Don Aurelio no lo leyó por ella: le pidió que lo leyera en voz alta mientras él sostenía las varillas. El nudo del centro estaba al revés. Cuando la cometa subió, Sofía soltó más hilo y miró de reojo a su vecino, que ya volvía a su silla.",
+   "questions": [
+    {
+     "id": "es.r.g05.child.p07.q1",
+     "skill": "reading.g05.m1.s1",
+     "difficulty": 4.7,
+     "question": "¿Qué raíz comparten «manual», «manualidades» y «manos»?",
+     "why": "Todas tienen «man» y hablan de algo que se hace o se usa con las manos.",
+     "choices": [
+      {
+       "text": "«ual», relacionada con el viento",
+       "correct": false
+      },
+      {
+       "text": "«dad», relacionada con el hilo",
+       "correct": false
+      },
+      {
+       "text": "«ma», relacionada con el campo",
+       "correct": false
+      },
+      {
+       "text": "«man», relacionada con las manos",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.child.p07.q2",
+     "skill": "reading.g05.m2.s1",
+     "difficulty": 5,
+     "question": "Las cometas son el asunto del cuento. ¿Cuál es su mensaje?",
+     "why": "El mensaje dice algo sobre actuar; lo demás solo nombra el asunto.",
+     "choices": [
+      {
+       "text": "Cómo se arma una cometa con varillas, hilo y tela",
+       "correct": false
+      },
+      {
+       "text": "Un vecino que arregla sillas",
+       "correct": false
+      },
+      {
+       "text": "Pedir ayuda no le quita mérito a lo que haces",
+       "correct": true
+      },
+      {
+       "text": "El viento en el campo",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.child.p07.q3",
+     "skill": "reading.g05.m2.s2",
+     "difficulty": 5.3,
+     "question": "¿Qué enseñanza apoyan los hechos?",
+     "why": "Sofía lee en voz alta, don Aurelio sostiene y la cometa sube.",
+     "choices": [
+      {
+       "text": "Los manuales nunca sirven",
+       "correct": false
+      },
+      {
+       "text": "Aceptar una mano a tiempo ayuda a aprender",
+       "correct": true
+      },
+      {
+       "text": "Solo los adultos pueden hacer cometas",
+       "correct": false
+      },
+      {
+       "text": "Quien falla muchas veces debe dejar de intentar",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g05.child.p08",
+   "grade": 5,
+   "audience": "child",
+   "title": "El concierto del auditorio",
+   "kind": "story",
+   "source": "made up",
+   "text": "La clase de quinto preparó una canción para el auditorio de la escuela. A Mateo le tocó un solo de cuatro versos. En los ensayos cantaba tan bajito que su voz apenas era audible desde la segunda fila. La maestra Ochoa no le pidió que gritara. Le propuso que cada tarde cantara un paso más lejos de ella. El lunes estaba junto al piano; el viernes, al fondo del salón. Su amiga Lía se ponía los audífonos en el recreo para escuchar la melodía con él y marcarle el ritmo con los dedos. El día del concierto, las luces no dejaban ver las caras. Mateo abrió la boca y no salió nada. Buscó a Lía, que levantó dos dedos y empezó a moverlos despacio. Él respiró y cantó el primer verso muy suave, el segundo un poco más fuerte, y para el último su voz llegó hasta la puerta. Después, el aplauso le pareció larguísimo.",
+   "questions": [
+    {
+     "id": "es.r.g05.child.p08.q1",
+     "skill": "reading.g05.m1.s2",
+     "difficulty": 5,
+     "question": "La raíz «aud» se relaciona con oír. ¿Qué quiere decir «audible»?",
+     "why": "«aud» es oír, y «audible» es lo que se alcanza a oír.",
+     "choices": [
+      {
+       "text": "Que se puede tocar",
+       "correct": false
+      },
+      {
+       "text": "Que se puede leer",
+       "correct": false
+      },
+      {
+       "text": "Que se puede oír",
+       "correct": true
+      },
+      {
+       "text": "Que se puede pintar",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.child.p08.q2",
+     "skill": "reading.g05.m1.s3",
+     "difficulty": 5.3,
+     "question": "¿Qué parte del texto te ayuda a comprobar el significado de «audible»?",
+     "why": "La voz baja explica por qué casi no se podía oír.",
+     "choices": [
+      {
+       "text": "Que era una canción de la clase de quinto",
+       "correct": false
+      },
+      {
+       "text": "Que Mateo cantaba muy bajito",
+       "correct": true
+      },
+      {
+       "text": "Que la maestra se llamaba Ochoa",
+       "correct": false
+      },
+      {
+       "text": "Que el solo tenía cuatro versos",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.child.p08.q3",
+     "skill": "reading.g05.m2.s3",
+     "difficulty": 5,
+     "question": "¿Qué momento muestra mejor que el apoyo de un amigo da valor?",
+     "why": "Se había quedado sin voz y pudo cantar al ver la señal de Lía.",
+     "choices": [
+      {
+       "text": "Cuando Lía mueve los dedos y Mateo empieza a cantar",
+       "correct": true
+      },
+      {
+       "text": "Cuando la clase escoge la canción",
+       "correct": false
+      },
+      {
+       "text": "Cuando las luces no dejan ver las caras del público",
+       "correct": false
+      },
+      {
+       "text": "Cuando el viernes Mateo está al fondo del salón",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g05.adult.p01",
+   "grade": 5,
+   "audience": "adult",
+   "title": "Las macetas del balcón",
+   "kind": "story",
+   "source": "made up",
+   "text": "Cuando nos mudamos, mi hija Valeria anunció que el balcón era demasiado estrecho para cualquier cosa. Yo pensé lo contrario desde el primer día: cabían, por lo menos, seis macetas. Ella quería poner una silla y nada más. No discutimos mucho. Compré tierra, rescaté unas latas de café vacías y sembré cilantro, cebollín y hierbabuena. Durante semanas, Valeria salía con su libro, se sentaba de lado y suspiraba cada vez que rozaba una hoja. Según ella, yo había convertido su rincón de lectura en una selva. Según yo, le estaba regalando sombra y buen olor. Una tarde de agosto la encontré regando sin que nadie se lo pidiera. Me dijo que solo lo hacía porque las plantas le daban lástima. No la contradije. Al día siguiente apareció un banquito plegable, justo del tamaño que dejaba libre la última maceta. Creo que ese banquito fue su manera de decirme que ya había sitio para las dos ideas, aunque ninguna de las dos lo haya dicho en voz alta.",
+   "questions": [
+    {
+     "id": "es.r.g05.adult.p01.q1",
+     "skill": "reading.g05.m4.s1",
+     "difficulty": 4.7,
+     "question": "¿Quién narra la historia?",
+     "why": "Dice «mi hija Valeria» y «Yo pensé lo contrario».",
+     "choices": [
+      {
+       "text": "Valeria, en primera persona",
+       "correct": false
+      },
+      {
+       "text": "Una vecina que las mira desde otro balcón",
+       "correct": false
+      },
+      {
+       "text": "La madre de Valeria, en primera persona",
+       "correct": true
+      },
+      {
+       "text": "Un narrador que no conoce a la familia",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.adult.p01.q2",
+     "skill": "reading.g05.m4.s2",
+     "difficulty": 5,
+     "question": "¿Qué cree la narradora sobre el banquito?",
+     "why": "Dice que fue «su manera de decirme que ya había sitio para las dos ideas».",
+     "choices": [
+      {
+       "text": "Que Valeria quiere tirar las macetas",
+       "correct": false
+      },
+      {
+       "text": "Que Valeria ya aceptó las plantas",
+       "correct": true
+      },
+      {
+       "text": "Que el balcón ahora es más pequeño",
+       "correct": false
+      },
+      {
+       "text": "Que fue un error sembrar hierbas",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.adult.p01.q3",
+     "skill": "reading.g05.m4.s3",
+     "difficulty": 5.3,
+     "question": "¿Cómo veía cada una las macetas al principio?",
+     "why": "Lo dicen las frases que empiezan con «Según ella» y «Según yo».",
+     "choices": [
+      {
+       "text": "Para Valeria eran un regalo; para su madre, un estorbo en el balcón",
+       "correct": false
+      },
+      {
+       "text": "Las dos las veían como un negocio",
+       "correct": false
+      },
+      {
+       "text": "A ninguna le importaban las macetas",
+       "correct": false
+      },
+      {
+       "text": "Para Valeria eran una selva; para su madre, sombra y buen olor",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g05.adult.p02",
+   "grade": 5,
+   "audience": "adult",
+   "title": "Aviso del edificio: la tubería",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Estimados vecinos:\nDesde hace dos semanas, varios departamentos del segundo y tercer piso reportan poca presión de agua. El plomero revisó la instalación y encontró que un tramo de la tubería principal está muy oxidado. El óxido reduce el espacio por donde pasa el agua y por eso llega con poca fuerza a los pisos altos.\nPara arreglarlo, cambiaremos ese tramo el próximo sábado. Habrá que cerrar la llave general de 9:00 a 3:00, así que no habrá agua en todo el edificio durante ese horario.\nLes recomendamos llenar algunos recipientes la noche anterior para cocinar y lavarse las manos. Conviene también dejar apagada la lavadora. Cuando regrese el servicio, abran primero la llave del fregadero y dejen correr el agua un momento, porque puede salir turbia al principio.\nSi necesitan ayuda para cargar cubetas, avisen en la planta baja antes del viernes.\nGracias por su paciencia.\nLa administración",
+   "questions": [
+    {
+     "id": "es.r.g05.adult.p02.q1",
+     "skill": "reading.g05.m3.s1",
+     "difficulty": 5,
+     "question": "¿Cómo está organizado principalmente el aviso?",
+     "why": "Primero la poca presión, luego el óxido y después el arreglo del sábado.",
+     "choices": [
+      {
+       "text": "Explica un problema, su causa y su arreglo",
+       "correct": true
+      },
+      {
+       "text": "Compara el agua de dos edificios",
+       "correct": false
+      },
+      {
+       "text": "Cuenta una anécdota del plomero",
+       "correct": false
+      },
+      {
+       "text": "Presenta opiniones a favor y en contra del arreglo",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.adult.p02.q2",
+     "skill": "reading.g05.m3.s2",
+     "difficulty": 4.7,
+     "question": "¿Qué función tiene el párrafo que empieza con «Les recomendamos»?",
+     "why": "Pide llenar recipientes, apagar la lavadora y dejar correr el agua.",
+     "choices": [
+      {
+       "text": "Explicar por qué se oxidan los metales",
+       "correct": false
+      },
+      {
+       "text": "Cobrar el arreglo a cada departamento",
+       "correct": false
+      },
+      {
+       "text": "Decir cómo prepararse para el corte",
+       "correct": true
+      },
+      {
+       "text": "Anunciar que el agua ya regresó",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.adult.p02.q3",
+     "skill": "reading.g05.m3.s3",
+     "difficulty": 5,
+     "question": "¿Por qué llega el agua con poca fuerza a los pisos altos?",
+     "why": "El aviso lo dice después de mencionar el tramo oxidado.",
+     "choices": [
+      {
+       "text": "Porque el óxido estrecha la tubería por dentro",
+       "correct": true
+      },
+      {
+       "text": "Porque los vecinos usan la lavadora de noche",
+       "correct": false
+      },
+      {
+       "text": "Porque el plomero cerró la llave hace dos semanas",
+       "correct": false
+      },
+      {
+       "text": "Porque los recipientes están llenos",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g05.adult.p03",
+   "grade": 5,
+   "audience": "adult",
+   "title": "La letra de la abuela",
+   "kind": "story",
+   "source": "made up",
+   "text": "Entre los papeles de la casa, Hugo halló una libreta de su abuela. Había listas de mandado, cuentas y, al final, la biografía de un hermano que emigró joven, contada en cuatro páginas torcidas. La ortografía tenía tropiezos: «avía» en lugar de «había», palabras juntas, acentos ausentes. La abuela solo pudo estudiar hasta segundo año. Hugo pensó primero en corregirlo todo y pasarlo en limpio. Empezó con entusiasmo, pero en la segunda página se detuvo. Al arreglar cada frase, la voz de ella desaparecía; sonaba como un informe de oficina. Entonces cambió de plan. Escaneó las hojas originales y debajo de cada una puso la versión clara, para que los más chicos pudieran leerla sin perder la letra de quien la escribió. En la comida familiar, su madre pasó los dedos sobre una línea y la leyó en voz alta, tal como estaba escrita. Nadie se rio de las faltas. Durante un buen rato nadie quiso levantarse de la mesa.",
+   "questions": [
+    {
+     "id": "es.r.g05.adult.p03.q1",
+     "skill": "reading.g05.m1.s1",
+     "difficulty": 5,
+     "question": "¿Qué raíz comparten «biografía» y «ortografía», y con qué idea se relaciona?",
+     "why": "Las dos tienen «graf» y las dos tratan de algo escrito.",
+     "choices": [
+      {
+       "text": "«bio», relacionada con las cuentas",
+       "correct": false
+      },
+      {
+       "text": "«graf», relacionada con escribir",
+       "correct": true
+      },
+      {
+       "text": "«orto», relacionada con la familia",
+       "correct": false
+      },
+      {
+       "text": "«fía», relacionada con confiar",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.adult.p03.q2",
+     "skill": "reading.g05.m2.s1",
+     "difficulty": 4.7,
+     "question": "¿Cuál de estas opciones es un mensaje del cuento y no solo de qué trata?",
+     "why": "Es una idea completa sobre lo que vale; las otras solo nombran cosas.",
+     "choices": [
+      {
+       "text": "Una libreta con listas y cuentas",
+       "correct": false
+      },
+      {
+       "text": "La voz de una persona también merece guardarse",
+       "correct": true
+      },
+      {
+       "text": "La biografía de un hermano que emigró cuando era joven",
+       "correct": false
+      },
+      {
+       "text": "Una comida en familia",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.adult.p03.q3",
+     "skill": "reading.g05.m2.s2",
+     "difficulty": 5,
+     "question": "¿Qué enseñanza apoyan los hechos?",
+     "why": "Hugo conserva las hojas originales junto a la versión clara.",
+     "choices": [
+      {
+       "text": "Quien no estudió no debe escribir",
+       "correct": false
+      },
+      {
+       "text": "Los papeles viejos conviene tirarlos",
+       "correct": false
+      },
+      {
+       "text": "Corregir las faltas siempre mejora cualquier texto",
+       "correct": false
+      },
+      {
+       "text": "Un recuerdo vale aunque tenga imperfecciones",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g05.adult.p04",
+   "grade": 5,
+   "audience": "adult",
+   "title": "La mochila de herramientas",
+   "kind": "story",
+   "source": "made up",
+   "text": "Rogelio repara bicicletas a domicilio. Antes tenía un local, pero el techo necesitaba arreglos y decidió hacer su taller portátil: una mochila, un soporte plegable y un carrito para transportar las piezas. Los primeros días extrañó su banco de trabajo. Olvidaba una llave, regresaba por ella y llegaba tarde. Su esposa le sugirió revisar la mochila cada noche con una lista pegada en la puerta. Con el tiempo descubrió algo que no esperaba. En las aceras, los niños se juntaban a mirar cómo ajustaba una cadena. Una señora le pidió que le enseñara a parchar una llanta, y al mes siguiente ella le enseñó a su nieta. Cuando terminaron las obras, el dueño del local le ofreció volver. Rogelio lo pensó durante el fin de semana. El lunes llamó para decir que solo quería el cuarto del fondo, para guardar refacciones. Luego se colgó la mochila, revisó la lista y salió pedaleando hacia la primera casa del día.",
+   "questions": [
+    {
+     "id": "es.r.g05.adult.p04.q1",
+     "skill": "reading.g05.m1.s2",
+     "difficulty": 5,
+     "question": "La raíz «port» se relaciona con llevar. ¿Qué quiere decir «portátil»?",
+     "why": "«port» es llevar, y un taller portátil va con Rogelio.",
+     "choices": [
+      {
+       "text": "Que se queda fijo en el mismo lugar",
+       "correct": false
+      },
+      {
+       "text": "Que tiene una puerta grande",
+       "correct": false
+      },
+      {
+       "text": "Que se puede llevar a otro lugar",
+       "correct": true
+      },
+      {
+       "text": "Que está hecho para mojarse",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.adult.p04.q2",
+     "skill": "reading.g05.m1.s3",
+     "difficulty": 4.7,
+     "question": "¿Qué parte del texto confirma ese significado de «portátil»?",
+     "why": "Son las cosas con las que lleva su taller a cada casa.",
+     "choices": [
+      {
+       "text": "El techo que necesitaba arreglos",
+       "correct": false
+      },
+      {
+       "text": "La señora que parcha llantas",
+       "correct": false
+      },
+      {
+       "text": "La mochila, el soporte plegable y el carrito",
+       "correct": true
+      },
+      {
+       "text": "El cuarto del fondo, donde guarda refacciones",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.adult.p04.q3",
+     "skill": "reading.g05.m2.s3",
+     "difficulty": 5.3,
+     "question": "¿Qué momento muestra mejor que un cambio difícil puede abrir algo bueno?",
+     "why": "Trabajar en la calle permite que otros miren y aprendan.",
+     "choices": [
+      {
+       "text": "Cuando olvida una llave y llega tarde a una casa",
+       "correct": false
+      },
+      {
+       "text": "Cuando los vecinos se acercan a aprender",
+       "correct": true
+      },
+      {
+       "text": "Cuando el techo del local se daña",
+       "correct": false
+      },
+      {
+       "text": "Cuando pega la lista en la puerta",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g05.adult.p05",
+   "grade": 5,
+   "audience": "adult",
+   "title": "El nuevo sistema de turnos",
+   "kind": "story",
+   "source": "made up",
+   "text": "Yadira llevaba doce años anotando los turnos de la lavandería en un pizarrón. Cuando el dueño instaló una aplicación, le pareció una complicación más. Fabián, que entró en primavera, la celebraba: podía ver su horario desde el autobús y pedir cambios sin perseguir a nadie. Yadira decía que en el pizarrón todos se veían las caras para ponerse de acuerdo. Fabián respondía que antes él se enteraba tarde de casi todo. Ninguno exageraba. La primera semana, dos personas llegaron a la misma hora y una tercera no llegó, porque no había abierto el aviso. Yadira sintió que el tiempo le daba la razón, pero no lo dijo. En cambio, propuso imprimir cada lunes la semana completa y pegarla junto al pizarrón viejo. Fabián le enseñó a activar las alertas en su teléfono y ella le enseñó quiénes preferían hablar antes de cambiar un turno. Desde entonces conviven la hoja impresa y la pantalla, y las confusiones han sido pocas.",
+   "questions": [
+    {
+     "id": "es.r.g05.adult.p05.q1",
+     "skill": "reading.g05.m4.s1",
+     "difficulty": 4.7,
+     "question": "¿Quién cuenta esta historia?",
+     "why": "Habla de los dos en tercera persona y no participa.",
+     "choices": [
+      {
+       "text": "Un narrador que está fuera de la historia",
+       "correct": true
+      },
+      {
+       "text": "Yadira, en primera persona",
+       "correct": false
+      },
+      {
+       "text": "Fabián, en primera persona",
+       "correct": false
+      },
+      {
+       "text": "El dueño de la lavandería, que puso la aplicación",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.adult.p05.q2",
+     "skill": "reading.g05.m4.s2",
+     "difficulty": 5,
+     "question": "¿Qué opina el narrador sobre las quejas de ambos?",
+     "why": "Lo dice con la frase «Ninguno exageraba».",
+     "choices": [
+      {
+       "text": "Que solo Yadira decía la verdad",
+       "correct": false
+      },
+      {
+       "text": "Que los dos tenían parte de razón",
+       "correct": true
+      },
+      {
+       "text": "Que solo Fabián entendía el trabajo",
+       "correct": false
+      },
+      {
+       "text": "Que ninguno debía trabajar allí",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.adult.p05.q3",
+     "skill": "reading.g05.m4.s3",
+     "difficulty": 5.3,
+     "question": "¿Cómo veían la aplicación Yadira y Fabián al principio?",
+     "why": "A ella le pareció «una complicación más» y él «la celebraba».",
+     "choices": [
+      {
+       "text": "Ella como una comodidad y él como un problema",
+       "correct": false
+      },
+      {
+       "text": "Los dos como un gasto que la lavandería no necesitaba",
+       "correct": false
+      },
+      {
+       "text": "Ella como una complicación y él como una comodidad",
+       "correct": true
+      },
+      {
+       "text": "Los dos como la única solución",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g05.adult.p06",
+   "grade": 5,
+   "audience": "adult",
+   "title": "Secar la ropa: dos maneras",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Después de lavar, hay dos formas comunes de secar la ropa: al aire libre o en secadora. Las dos funcionan, pero no de la misma manera.\nEl tendedero no gasta electricidad ni gas. La ropa suele durar más, porque no da vueltas ni recibe tanto calor. A cambio, depende del clima: en un día húmedo, una toalla gruesa puede tardar muchas horas. También necesita espacio.\nLa secadora, en cambio, termina en menos de una hora aunque llueva. Las toallas salen suaves y no ocupan el patio. Sin embargo, consume energía, y el calor puede encoger algunas telas, sobre todo el algodón.\nMuchas familias combinan ambas. Tienden las camisas y los pantalones, que se secan pronto, y usan la máquina para lo grueso en temporada de lluvias. Antes de decidir, conviene leer la etiqueta de cada prenda, donde los símbolos indican cuánto calor soporta.",
+   "questions": [
+    {
+     "id": "es.r.g05.adult.p06.q1",
+     "skill": "reading.g05.m3.s1",
+     "difficulty": 4.7,
+     "question": "¿Cómo está organizado principalmente el texto?",
+     "why": "Habla del tendedero y luego, «en cambio», de la secadora.",
+     "choices": [
+      {
+       "text": "Cuenta los pasos para reparar una secadora",
+       "correct": false
+      },
+      {
+       "text": "Narra un día de lluvia en una casa",
+       "correct": false
+      },
+      {
+       "text": "Compara dos maneras de hacer lo mismo",
+       "correct": true
+      },
+      {
+       "text": "Presenta un problema sin ofrecer opciones",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.adult.p06.q2",
+     "skill": "reading.g05.m3.s2",
+     "difficulty": 5,
+     "question": "¿Qué hace el último párrafo?",
+     "why": "Empieza con «Muchas familias combinan ambas» y menciona la etiqueta.",
+     "choices": [
+      {
+       "text": "Demuestra que el tendedero es la única opción",
+       "correct": false
+      },
+      {
+       "text": "Propone combinar las dos y revisar las etiquetas",
+       "correct": true
+      },
+      {
+       "text": "Explica cómo funciona la electricidad",
+       "correct": false
+      },
+      {
+       "text": "Dice que las toallas gruesas no se deben lavar en casa",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.adult.p06.q3",
+     "skill": "reading.g05.m3.s3",
+     "difficulty": 5.3,
+     "question": "Según el texto, ¿por qué la ropa tendida suele durar más?",
+     "why": "El segundo párrafo da esa causa.",
+     "choices": [
+      {
+       "text": "Porque se seca en menos de una hora",
+       "correct": false
+      },
+      {
+       "text": "Porque el patio tiene sombra todo el año",
+       "correct": false
+      },
+      {
+       "text": "Porque no da vueltas ni recibe tanto calor",
+       "correct": true
+      },
+      {
+       "text": "Porque la etiqueta se borra menos al aire libre",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g05.adult.p07",
+   "grade": 5,
+   "audience": "adult",
+   "title": "El ensayo del coro",
+   "kind": "story",
+   "source": "made up",
+   "text": "El coro del barrio tenía tres semanas para preparar la función de invierno y ningún orden. Cada ensayo empezaba tarde y terminaba a medias. Perla, que canta como contralto y trabaja manejando un camión de reparto, llegó un jueves con un cronómetro en el bolsillo y una hoja. Había hecho un cronograma: diez minutos para calentar la voz, veinte para la pieza difícil, quince para las demás. El director la miró con desconfianza; dijo que la música no se cocina con reloj. Perla no insistió. Solo dejó la hoja sobre el piano. Aquella noche volvieron a quedarse sin ensayar el final. El jueves siguiente, el director pidió la hoja, tachó un número, sumó cinco minutos a la pieza difícil y le preguntó si podía avisar cuando se cumpliera cada tramo. La noche de la función llegaron a la última nota juntos. Al salir, él le devolvió el cronómetro, que ya llevaba dos semanas colgado de su propio cuello.",
+   "questions": [
+    {
+     "id": "es.r.g05.adult.p07.q1",
+     "skill": "reading.g05.m1.s1",
+     "difficulty": 4.7,
+     "question": "¿Qué raíz comparten «cronómetro» y «cronograma», y con qué idea se relaciona?",
+     "why": "Las dos empiezan con «crono» y las dos sirven para organizar el tiempo.",
+     "choices": [
+      {
+       "text": "«metro», relacionada con la voz",
+       "correct": false
+      },
+      {
+       "text": "«grama», relacionada con el canto",
+       "correct": false
+      },
+      {
+       "text": "«ro», relacionada con el piano",
+       "correct": false
+      },
+      {
+       "text": "«crono», relacionada con el tiempo",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.adult.p07.q2",
+     "skill": "reading.g05.m2.s1",
+     "difficulty": 5,
+     "question": "El asunto del cuento es un coro. ¿Cuál es su mensaje?",
+     "why": "Es una idea sobre cómo actuar; las otras solo nombran el asunto.",
+     "choices": [
+      {
+       "text": "Los ensayos de un coro de barrio en invierno",
+       "correct": false
+      },
+      {
+       "text": "Una función de invierno",
+       "correct": false
+      },
+      {
+       "text": "Una buena idea convence mejor sin forzar",
+       "correct": true
+      },
+      {
+       "text": "Un director y su piano",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.adult.p07.q3",
+     "skill": "reading.g05.m2.s2",
+     "difficulty": 5.3,
+     "question": "¿Qué enseñanza apoyan los hechos?",
+     "why": "El director pide la hoja y el coro llega junto al final.",
+     "choices": [
+      {
+       "text": "Nunca se debe medir el tiempo cuando se canta en grupo",
+       "correct": false
+      },
+      {
+       "text": "El director siempre tiene la razón",
+       "correct": false
+      },
+      {
+       "text": "Cambiar de opinión a tiempo ayuda a todo el grupo",
+       "correct": true
+      },
+      {
+       "text": "Quien llega tarde canta mejor",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g05.adult.p08",
+   "grade": 5,
+   "audience": "adult",
+   "title": "La luz del pasillo",
+   "kind": "story",
+   "source": "made up",
+   "text": "En el edificio de Ernestina, el pasillo llevaba meses a oscuras. Todos lo comentaban en las escaleras y todos suponían que alguien más había avisado. Ella usaba la pantalla del teléfono para encontrar la cerradura. Una noche vio a la vecina del cuatro, que camina despacio, tanteando la pared paso a paso. Al día siguiente Ernestina escribió una nota para la administración y la llevó puerta por puerta. Juntó once firmas. No consiguió la de un señor que aseguró que no serviría de nada. Pasaron diez días sin respuesta. Volvió a entregar la nota, con una copia sellada. A la tercera semana, un electricista instaló dos focos luminosos con sensor. Esa noche el pasillo se encendió al primer paso. El señor que no quiso firmar abrió su puerta, miró hacia arriba y preguntó quién había logrado que vinieran. Ernestina le contestó que once personas, y que en la próxima carta todavía quedaba un renglón libre.",
+   "questions": [
+    {
+     "id": "es.r.g05.adult.p08.q1",
+     "skill": "reading.g05.m1.s2",
+     "difficulty": 5,
+     "question": "La raíz «lum» se relaciona con la luz. ¿Qué quiere decir «luminosos» en «focos luminosos»?",
+     "why": "«lum» es luz, y los focos alumbran el pasillo.",
+     "choices": [
+      {
+       "text": "Que dan luz",
+       "correct": true
+      },
+      {
+       "text": "Que hacen ruido",
+       "correct": false
+      },
+      {
+       "text": "Que pesan poco",
+       "correct": false
+      },
+      {
+       "text": "Que están apagados",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.adult.p08.q2",
+     "skill": "reading.g05.m1.s3",
+     "difficulty": 5.3,
+     "question": "¿Qué parte del texto confirma ese significado?",
+     "why": "Al encenderse el pasillo se ve que los focos dan luz.",
+     "choices": [
+      {
+       "text": "Que el pasillo se encendió al primer paso",
+       "correct": true
+      },
+      {
+       "text": "Que juntaron once firmas",
+       "correct": false
+      },
+      {
+       "text": "Que la vecina camina despacio",
+       "correct": false
+      },
+      {
+       "text": "Que pasaron diez días sin ninguna respuesta",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.adult.p08.q3",
+     "skill": "reading.g05.m2.s3",
+     "difficulty": 5,
+     "question": "¿Qué momento muestra mejor que alguien tiene que dar el primer paso?",
+     "why": "Deja de suponer que otro avisará y actúa.",
+     "choices": [
+      {
+       "text": "Cuando todos comentan en las escaleras",
+       "correct": false
+      },
+      {
+       "text": "Cuando el señor dice que no servirá",
+       "correct": false
+      },
+      {
+       "text": "Cuando ella usa el teléfono para ver la cerradura",
+       "correct": false
+      },
+      {
+       "text": "Cuando Ernestina va puerta por puerta con la nota",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

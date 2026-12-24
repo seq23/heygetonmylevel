@@ -1,5 +1,5 @@
 {
- "spanishStatus": "needs a fluent reader before release",
+ "spanishStatus": "Spanish pages use content/levels/es/, written by an AI model and checked by a second AI model on 2026-12-23; the *Es fields here are not shown.",
  "difficultyNote": "Question difficulty is an author estimate. Passage readability is an estimate from the Flesch-Kincaid grade formula (see check.mjs). Neither has been tried with learners.",
  "grade": 13,
  "passages": [

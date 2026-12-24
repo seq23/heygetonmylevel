@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import SEO from "@/components/SEO";
 import { useLanguage } from "@/contexts/LanguageContext";
 import site from "../../config/site.json";
+import { FRONT, PATHS, WORDS } from "./words.mjs";
 import logo from "./assets/logo.png";
 import dinosaur from "./assets/dinosaur.jpg";
 import "./levels.css";
@@ -38,15 +39,23 @@ export const Brand = () => (
   </span>
 );
 
-const FrontDoor = () => {
+const FrontDoor = ({ lang = "en" }: { lang?: "en" | "es" }) => {
   const { setLanguage } = useLanguage();
+  const t = FRONT[lang];
+  const paths = PATHS[lang];
+  const other = lang === "en" ? "es" : "en";
+  // The older pages (reading app, curriculum, install) take their language from the app, not the address.
+  const older = lang === "es" ? () => setLanguage("es") : undefined;
   return (
     <div className="lv door-app">
       <SEO
-        title="Stories and extra help in reading, writing and math — HeyGetOnMyLevel"
-        description="Pick what your child needs today: a good story, or extra help. Find a level in reading, writing or math, then practice. Free, with no account."
-        path="/"
-        schema={[
+        lang={lang}
+        alternates={{ en: PATHS.en.door, es: PATHS.es.door }}
+        title={t.title}
+        description={t.description}
+        path={paths.door}
+        breadcrumb={[]}
+        schema={lang === "es" ? [] : [
           {
             "@context": "https://schema.org",
             "@type": "SoftwareApplication",
@@ -74,51 +83,51 @@ const FrontDoor = () => {
       <div className="frame">
         <header className="top">
           <Brand />
-          <Link className="back" to="/reading-practice" lang="es" onClick={() => setLanguage("es")}>
-            Español
+          <Link className="back" to={PATHS[other].door} lang={other} hrefLang={other}>
+            {t.otherName}
           </Link>
         </header>
         <main id="main-content" className="stage">
-          <h1 className="ask f">What does your child need today?</h1>
+          <h1 className="ask f">{t.ask}</h1>
           <div className="doors">
-            <section className="door d1" aria-label="Time-2-Read: a good story">
-              <img className="art" src={dinosaur} alt="A dinosaur in a red cape flying through the clouds" />
+            <section className="door d1" aria-label={t.storyLabel}>
+              <img className="art" src={dinosaur} alt={t.art} />
               <div className="in">
                 <span className="name">Time-2-Read</span>
-                <h2 className="need f">A good story</h2>
-                <p className="say">Your child is the star of the story.</p>
+                <h2 className="need f">{t.storyNeed}</h2>
+                <p className="say">{t.storySay}</p>
                 <a className="go f" href={STORIES_URL}>
-                  Stories
+                  {t.stories}
                   <Arrow />
                 </a>
               </div>
             </section>
-            <section className="door d2" aria-label="Levels: extra help">
+            <section className="door d2" aria-label={t.levelsLabel}>
               <Stairs />
               <div className="in">
-                <span className="name">Levels</span>
-                <h2 className="need f">Extra help</h2>
-                <p className="say">Find their level, then practice.</p>
-                <nav className="three" aria-label="Extra help in">
-                  <Link className="go f" to="/levels/reading">Reading<Arrow /></Link>
-                  <Link className="go f" to="/levels/writing">Writing<Arrow /></Link>
-                  <Link className="go f" to="/levels/math">Math<Arrow /></Link>
+                <span className="name">{t.levelsName}</span>
+                <h2 className="need f">{t.helpNeed}</h2>
+                <p className="say">{t.helpSay}</p>
+                <nav className="three" aria-label={t.helpNav}>
+                  {(["reading", "writing", "math"] as const).map((subject) => (
+                    <Link className="go f" key={subject} to={paths[subject]}>{WORDS[lang].names[subject]}<Arrow /></Link>
+                  ))}
                 </nav>
               </div>
             </section>
           </div>
           <p className="hint">
-            <b>Behind in reading?</b> Tap Reading to find their level. Then pick stories that fit.
+            <b>{t.hintBold}</b> {t.hint}
           </p>
-          <p className="self">Learning for yourself? Levels goes from 1st grade to college.</p>
+          <p className="self">{t.self}</p>
         </main>
         <footer className="foot">
-          <Link to="/reading-practice">Reading practice app</Link>
-          <Link to="/curriculum">Curriculum</Link>
-          <Link to="/about">About</Link>
-          <Link to="/install">Install</Link>
-          <Link to="/privacy">Privacy</Link>
-          <Link to="/terms">Terms</Link>
+          <Link to="/reading-practice" onClick={older}>{t.foot.app}</Link>
+          <Link to="/curriculum" onClick={older}>{t.foot.curriculum}</Link>
+          <Link to="/about">{t.foot.about}</Link>
+          <Link to="/install" onClick={older}>{t.foot.install}</Link>
+          <Link to={paths.privacy}>{t.foot.privacy}</Link>
+          <Link to="/terms">{t.foot.terms}</Link>
         </footer>
       </div>
     </div>

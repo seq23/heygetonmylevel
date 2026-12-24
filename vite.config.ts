@@ -75,6 +75,8 @@ function prerender(): Plugin {
         if (!html || html.length < 200) throw new Error(`prerender: ${route} rendered empty`);
         let page = template;
         for (const re of ROUTE_HEAD_TAGS) page = page.replace(re, "");
+        // The head from the page does not carry attributes of <html>, so a Spanish page is marked here.
+        if (route === "/es" || route.startsWith("/es/")) page = page.replace("<html lang=\"en\">", "<html lang=\"es\">");
         page = page
           // The build stamp lets scripts/live-check.mjs tell a published build that is simply
           // older than this commit (Lovable publishes by hand, outside Actions) apart from an
