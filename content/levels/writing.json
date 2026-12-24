@@ -214,6 +214,214 @@
       "questionEs": "¿Qué palabra completa la oración? \"___ made the soup.\"",
       "why": "The sentence needs a \"who\". Dan is a who.",
       "whyEs": "La oración necesita un \"quién\". Dan es un quién."
+     },
+     {
+      "id": "w.g01.q09",
+      "skill": "writing.g01.m1.s1",
+      "choices": [
+       {
+        "text": "We like the park.",
+        "correct": true
+       },
+       {
+        "text": "Like park we the.",
+        "correct": false
+       },
+       {
+        "text": "The we park like.",
+        "correct": false
+       },
+       {
+        "text": "Park the like we.",
+        "correct": false
+       }
+      ],
+      "question": "Which one makes sense?",
+      "questionEs": "¿Cuál tiene sentido?",
+      "why": "It starts with who (we), then what they do (like), then what they like.",
+      "whyEs": "Empieza con quién (we), luego qué hace (like) y después qué le gusta."
+     },
+     {
+      "id": "w.g01.q10",
+      "skill": "writing.g01.m1.s1",
+      "choices": [
+       {
+        "text": "Sam a has hat.",
+        "correct": false
+       },
+       {
+        "text": "Hat a has Sam.",
+        "correct": false
+       },
+       {
+        "text": "Has a Sam hat.",
+        "correct": false
+       },
+       {
+        "text": "Sam has a hat.",
+        "correct": true
+       }
+      ],
+      "question": "Put these words in order: \"hat / has / Sam / a\"",
+      "questionEs": "Pon estas palabras en orden: \"hat / has / Sam / a\"",
+      "why": "Start with \"Sam\". Then tell what he has.",
+      "whyEs": "Empieza con \"Sam\". Luego di qué tiene."
+     },
+     {
+      "id": "w.g01.q11",
+      "skill": "writing.g01.m1.s2",
+      "choices": [
+       {
+        "text": "The green frog.",
+        "correct": false
+       },
+       {
+        "text": "The frog hops.",
+        "correct": true
+       },
+       {
+        "text": "Hops in the.",
+        "correct": false
+       },
+       {
+        "text": "A frog and a.",
+        "correct": false
+       }
+      ],
+      "question": "Which one is a whole sentence?",
+      "questionEs": "¿Cuál es una oración completa?",
+      "why": "It tells who (the frog) and what it does (hops).",
+      "whyEs": "Dice quién (the frog) y qué hace (hops)."
+     },
+     {
+      "id": "w.g01.q12",
+      "skill": "writing.g01.m1.s2",
+      "choices": [
+       {
+        "text": "The dog naps.",
+        "correct": false
+       },
+       {
+        "text": "Under the bed.",
+        "correct": true
+       },
+       {
+        "text": "I can read.",
+        "correct": false
+       },
+       {
+        "text": "Mia runs fast.",
+        "correct": false
+       }
+      ],
+      "question": "Which one is NOT a whole sentence?",
+      "questionEs": "¿Cuál NO es una oración completa?",
+      "why": "\"Under the bed\" tells where, but not who or what happens.",
+      "whyEs": "\"Under the bed\" dice dónde, pero no quién ni qué pasa."
+     },
+     {
+      "id": "w.g01.q13",
+      "skill": "writing.g01.m1.s2",
+      "choices": [
+       {
+        "text": "Gus and Bo.",
+        "correct": false
+       },
+       {
+        "text": "A big hole.",
+        "correct": false
+       },
+       {
+        "text": "In the sand.",
+        "correct": false
+       },
+       {
+        "text": "Gus digs.",
+        "correct": true
+       }
+      ],
+      "question": "Which one tells who AND what they do?",
+      "questionEs": "¿Cuál dice quién Y qué hace?",
+      "why": "\"Gus\" is who. \"Digs\" is what he does.",
+      "whyEs": "\"Gus\" es quién. \"Digs\" es lo que hace."
+     },
+     {
+      "id": "w.g01.q14",
+      "skill": "writing.g01.m1.s3",
+      "choices": [
+       {
+        "text": "Ben",
+        "correct": true
+       },
+       {
+        "text": "rides",
+        "correct": false
+       },
+       {
+        "text": "the",
+        "correct": false
+       },
+       {
+        "text": "bus",
+        "correct": false
+       }
+      ],
+      "question": "Which word tells WHO in \"Ben rides the bus\"?",
+      "questionEs": "¿Qué palabra dice QUIÉN en \"Ben rides the bus\"?",
+      "why": "Ben is the one who rides.",
+      "whyEs": "Ben es quien va en el autobús."
+     },
+     {
+      "id": "w.g01.q15",
+      "skill": "writing.g01.m1.s3",
+      "choices": [
+       {
+        "text": "and the rice",
+        "correct": false
+       },
+       {
+        "text": "the tall",
+        "correct": false
+       },
+       {
+        "text": "cooks rice",
+        "correct": true
+       },
+       {
+        "text": "with a",
+        "correct": false
+       }
+      ],
+      "question": "Which words finish the sentence? \"My dad ___.\"",
+      "questionEs": "¿Qué palabras completan la oración? \"My dad ___.\"",
+      "why": "Now it tells what Dad does.",
+      "whyEs": "Ahora dice qué hace papá."
+     },
+     {
+      "id": "w.g01.q16",
+      "skill": "writing.g01.m1.s3",
+      "choices": [
+       {
+        "text": "soft",
+        "correct": false
+       },
+       {
+        "text": "bed",
+        "correct": false
+       },
+       {
+        "text": "sleeps",
+        "correct": true
+       },
+       {
+        "text": "the",
+        "correct": false
+       }
+      ],
+      "question": "Which word finishes the sentence? \"The baby ___.\"",
+      "questionEs": "¿Qué palabra completa la oración? \"The baby ___.\"",
+      "why": "The sentence needs a word for what the baby does.",
+      "whyEs": "La oración necesita una palabra que diga qué hace el bebé."
      }
     ]
    },
@@ -482,6 +690,214 @@
       "questionEs": "Cambia \"He can swim.\" a una pregunta.",
       "why": "Move \"can\" to the front and end with a question mark.",
       "whyEs": "Pon \"can\" al principio y termina con signo de interrogación."
+     },
+     {
+      "id": "w.g02.q09",
+      "skill": "writing.g02.m1.s1",
+      "choices": [
+       {
+        "text": "The children with the beans.",
+        "correct": false
+       },
+       {
+        "text": "Planted beans in a cup.",
+        "correct": false
+       },
+       {
+        "text": "When the children planted.",
+        "correct": false
+       },
+       {
+        "text": "The children planted beans.",
+        "correct": true
+       }
+      ],
+      "question": "Which sentence is complete?",
+      "questionEs": "¿Qué oración está completa?",
+      "why": "It tells who (the children) and what they did (planted beans).",
+      "whyEs": "Dice quiénes (the children) y qué hicieron (planted beans)."
+     },
+     {
+      "id": "w.g02.q10",
+      "skill": "writing.g02.m1.s1",
+      "choices": [
+       {
+        "text": "The rain stopped.",
+        "correct": false
+       },
+       {
+        "text": "Because the rain stopped.",
+        "correct": true
+       },
+       {
+        "text": "We went outside.",
+        "correct": false
+       },
+       {
+        "text": "The grass is still wet.",
+        "correct": false
+       }
+      ],
+      "question": "Which one is NOT a complete sentence?",
+      "questionEs": "¿Cuál NO es una oración completa?",
+      "why": "\"Because\" leaves the idea waiting. What happened because of it?",
+      "whyEs": "\"Because\" deja la idea sin terminar. ¿Qué pasó por eso?"
+     },
+     {
+      "id": "w.g02.q11",
+      "skill": "writing.g02.m1.s2",
+      "choices": [
+       {
+        "text": "who it is about",
+        "correct": false
+       },
+       {
+        "text": "what the puppy does",
+        "correct": true
+       },
+       {
+        "text": "a capital letter",
+        "correct": false
+       },
+       {
+        "text": "an end mark",
+        "correct": false
+       }
+      ],
+      "question": "\"The little brown puppy.\" What is missing?",
+      "questionEs": "\"The little brown puppy.\" ¿Qué falta?",
+      "why": "We know who, but not what the puppy does.",
+      "whyEs": "Sabemos de quién habla, pero no qué hace el perrito."
+     },
+     {
+      "id": "w.g02.q12",
+      "skill": "writing.g02.m1.s2",
+      "choices": [
+       {
+        "text": "The yellow bus at the corner.",
+        "correct": false
+       },
+       {
+        "text": "At the corner, the bus.",
+        "correct": false
+       },
+       {
+        "text": "The bus and the corner.",
+        "correct": false
+       },
+       {
+        "text": "The bus stops at the corner.",
+        "correct": true
+       }
+      ],
+      "question": "Which one fixes \"The bus at the corner.\"?",
+      "questionEs": "¿Cuál corrige \"The bus at the corner.\"?",
+      "why": "It needed a verb. \"Stops\" tells what the bus does.",
+      "whyEs": "Le faltaba un verbo. \"Stops\" dice qué hace el autobús."
+     },
+     {
+      "id": "w.g02.q13",
+      "skill": "writing.g02.m1.s2",
+      "choices": [
+       {
+        "text": "My friend Jo sings.",
+        "correct": true
+       },
+       {
+        "text": "My good friend Jo.",
+        "correct": false
+       },
+       {
+        "text": "With my friend Jo.",
+        "correct": false
+       },
+       {
+        "text": "My friend Jo and me.",
+        "correct": false
+       }
+      ],
+      "question": "Which words fix \"My friend Jo.\"?",
+      "questionEs": "¿Qué palabras corrigen \"My friend Jo.\"?",
+      "why": "\"Sings\" tells what Jo does.",
+      "whyEs": "\"Sings\" dice qué hace Jo."
+     },
+     {
+      "id": "w.g02.q14",
+      "skill": "writing.g02.m1.s3",
+      "choices": [
+       {
+        "text": "Do you like plums.",
+        "correct": false
+       },
+       {
+        "text": "do you like plums?",
+        "correct": false
+       },
+       {
+        "text": "Do you like plums?",
+        "correct": true
+       },
+       {
+        "text": "Do you like plums",
+        "correct": false
+       }
+      ],
+      "question": "Which question is written correctly?",
+      "questionEs": "¿Qué pregunta está bien escrita?",
+      "why": "A question starts with a capital letter and ends with a question mark.",
+      "whyEs": "Una pregunta empieza con mayúscula y termina con signo de interrogación."
+     },
+     {
+      "id": "w.g02.q15",
+      "skill": "writing.g02.m1.s3",
+      "choices": [
+       {
+        "text": "Is the gate closed?",
+        "correct": false
+       },
+       {
+        "text": "The gate is closed.",
+        "correct": false
+       },
+       {
+        "text": "Please close the gate.",
+        "correct": true
+       },
+       {
+        "text": "What a tall gate!",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence asks someone to do something?",
+      "questionEs": "¿Qué oración pide a alguien que haga algo?",
+      "why": "\"Please close\" asks the reader to do something.",
+      "whyEs": "\"Please close\" pide que se haga algo."
+     },
+     {
+      "id": "w.g02.q16",
+      "skill": "writing.g02.m1.s3",
+      "choices": [
+       {
+        "text": "Is the store open?",
+        "correct": true
+       },
+       {
+        "text": "Is open the store?",
+        "correct": false
+       },
+       {
+        "text": "The store is open.",
+        "correct": false
+       },
+       {
+        "text": "Store is the open?",
+        "correct": false
+       }
+      ],
+      "question": "Change \"The store is open.\" into a question.",
+      "questionEs": "Cambia \"The store is open.\" a una pregunta.",
+      "why": "Move \"is\" to the front and end with a question mark.",
+      "whyEs": "Pon \"is\" al principio y termina con signo de interrogación."
      }
     ]
    },
@@ -750,6 +1166,214 @@
       "questionEs": "¿Qué oración tiene un error?",
       "why": "\"You\" takes \"were\": \"You were right.\"",
       "whyEs": "Con \"you\" se usa \"were\": \"You were right\"."
+     },
+     {
+      "id": "w.g03.q09",
+      "skill": "writing.g03.m1.s1",
+      "choices": [
+       {
+        "text": "come",
+        "correct": false
+       },
+       {
+        "text": "comes",
+        "correct": true
+       },
+       {
+        "text": "coming",
+        "correct": false
+       },
+       {
+        "text": "have come",
+        "correct": false
+       }
+      ],
+      "question": "Which verb fits? \"The mail carrier ___ at noon.\"",
+      "questionEs": "¿Qué verbo va? \"The mail carrier ___ at noon.\"",
+      "why": "The mail carrier is one person, so the verb takes -s.",
+      "whyEs": "The mail carrier es una sola persona, así que el verbo lleva -s."
+     },
+     {
+      "id": "w.g03.q10",
+      "skill": "writing.g03.m1.s1",
+      "choices": [
+       {
+        "text": "My grandmother grow tomatoes.",
+        "correct": false
+       },
+       {
+        "text": "My grandmother grows tomatoes.",
+        "correct": true
+       },
+       {
+        "text": "My grandmother growing tomatoes.",
+        "correct": false
+       },
+       {
+        "text": "My grandmother are growing tomatoes.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence is correct?",
+      "questionEs": "¿Qué oración es correcta?",
+      "why": "One grandmother, so \"grows\".",
+      "whyEs": "Es una sola abuela, así que va \"grows\"."
+     },
+     {
+      "id": "w.g03.q11",
+      "skill": "writing.g03.m1.s2",
+      "choices": [
+       {
+        "text": "makes",
+        "correct": false
+       },
+       {
+        "text": "making",
+        "correct": false
+       },
+       {
+        "text": "is making",
+        "correct": false
+       },
+       {
+        "text": "make",
+        "correct": true
+       }
+      ],
+      "question": "Which verb fits? \"The twins ___ their own beds.\"",
+      "questionEs": "¿Qué verbo va? \"The twins ___ their own beds.\"",
+      "why": "The twins are two people, so the verb has no -s.",
+      "whyEs": "The twins son dos, así que el verbo no lleva -s."
+     },
+     {
+      "id": "w.g03.q12",
+      "skill": "writing.g03.m1.s2",
+      "choices": [
+       {
+        "text": "Dogs bark at the truck.",
+        "correct": true
+       },
+       {
+        "text": "Dogs barks at the truck.",
+        "correct": false
+       },
+       {
+        "text": "Dogs barking at the truck.",
+        "correct": false
+       },
+       {
+        "text": "Dogs is barking at the truck.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence is correct?",
+      "questionEs": "¿Qué oración es correcta?",
+      "why": "More than one dog, so \"bark\".",
+      "whyEs": "Son varios perros, así que va \"bark\"."
+     },
+     {
+      "id": "w.g03.q13",
+      "skill": "writing.g03.m1.s2",
+      "choices": [
+       {
+        "text": "Mom and Grandpa walks after dinner.",
+        "correct": false
+       },
+       {
+        "text": "Mom and Grandpa is walking after dinner.",
+        "correct": false
+       },
+       {
+        "text": "Mom and Grandpa walk after dinner.",
+        "correct": true
+       },
+       {
+        "text": "Mom and Grandpa walking after dinner.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence is correct?",
+      "questionEs": "¿Qué oración es correcta?",
+      "why": "\"Mom and Grandpa\" are two people, so \"walk\".",
+      "whyEs": "\"Mom and Grandpa\" son dos personas, así que va \"walk\"."
+     },
+     {
+      "id": "w.g03.q14",
+      "skill": "writing.g03.m1.s3",
+      "choices": [
+       {
+        "text": "is",
+        "correct": false
+       },
+       {
+        "text": "are",
+        "correct": false
+       },
+       {
+        "text": "am",
+        "correct": true
+       },
+       {
+        "text": "be",
+        "correct": false
+       }
+      ],
+      "question": "Which word fits? \"I ___ nine years old now.\"",
+      "questionEs": "¿Qué palabra va? \"I ___ nine years old now.\"",
+      "why": "With \"I\", we say \"am\".",
+      "whyEs": "Con \"I\" se dice \"am\"."
+     },
+     {
+      "id": "w.g03.q15",
+      "skill": "writing.g03.m1.s3",
+      "choices": [
+       {
+        "text": "was",
+        "correct": true
+       },
+       {
+        "text": "were",
+        "correct": false
+       },
+       {
+        "text": "is",
+        "correct": false
+       },
+       {
+        "text": "be",
+        "correct": false
+       }
+      ],
+      "question": "Which word fits? \"Last night the moon ___ very bright.\"",
+      "questionEs": "¿Qué palabra va? \"Last night the moon ___ very bright.\"",
+      "why": "\"Last night\" is in the past, and there is one moon: \"was\".",
+      "whyEs": "\"Last night\" es pasado y hay una sola luna: \"was\"."
+     },
+     {
+      "id": "w.g03.q16",
+      "skill": "writing.g03.m1.s3",
+      "choices": [
+       {
+        "text": "I was tired after the game.",
+        "correct": false
+       },
+       {
+        "text": "We were at the library.",
+        "correct": false
+       },
+       {
+        "text": "She is my neighbor.",
+        "correct": false
+       },
+       {
+        "text": "They was playing outside.",
+        "correct": true
+       }
+      ],
+      "question": "Which sentence has a mistake?",
+      "questionEs": "¿Qué oración tiene un error?",
+      "why": "With \"they\", we say \"were\".",
+      "whyEs": "Con \"they\" se dice \"were\"."
      }
     ]
    },
@@ -1018,6 +1642,214 @@
       "questionEs": "¿Cuál corrección es correcta para \"My class starts soon I need a pencil.\"?",
       "why": "Each full idea gets its own capital letter and end mark. A comma alone is not enough.",
       "whyEs": "Cada idea completa lleva mayúscula y punto. Una coma sola no basta."
+     },
+     {
+      "id": "w.g04.q09",
+      "skill": "writing.g04.m1.s1",
+      "choices": [
+       {
+        "text": "My phone died, so I could not call you.",
+        "correct": false
+       },
+       {
+        "text": "My phone died I could not call you.",
+        "correct": true
+       },
+       {
+        "text": "My phone died. I could not call you.",
+        "correct": false
+       },
+       {
+        "text": "When my phone died, I could not call you.",
+        "correct": false
+       }
+      ],
+      "question": "Which one is a run-on sentence?",
+      "questionEs": "¿Cuál es una oración corrida (run-on)?",
+      "why": "Two whole sentences are stuck together with nothing between them.",
+      "whyEs": "Hay dos oraciones completas pegadas sin nada en medio."
+     },
+     {
+      "id": "w.g04.q10",
+      "skill": "writing.g04.m1.s1",
+      "choices": [
+       {
+        "text": "It was cold we wore two sweaters.",
+        "correct": false
+       },
+       {
+        "text": "I love soup my sister likes salad.",
+        "correct": false
+       },
+       {
+        "text": "The game ended everyone went home.",
+        "correct": false
+       },
+       {
+        "text": "The woman who sells flowers on our street knows everyone.",
+        "correct": true
+       }
+      ],
+      "question": "Which one is NOT a run-on sentence?",
+      "questionEs": "¿Cuál NO es una oración corrida?",
+      "why": "It is long, but it is only one sentence.",
+      "whyEs": "Es larga, pero es una sola oración."
+     },
+     {
+      "id": "w.g04.q11",
+      "skill": "writing.g04.m1.s2",
+      "choices": [
+       {
+        "text": "Dinner is ready. Wash your hands.",
+        "correct": true
+       },
+       {
+        "text": "Dinner is. Ready wash your hands.",
+        "correct": false
+       },
+       {
+        "text": "Dinner is ready wash. Your hands.",
+        "correct": false
+       },
+       {
+        "text": "Dinner is ready, wash your hands.",
+        "correct": false
+       }
+      ],
+      "question": "Which one fixes \"Dinner is ready wash your hands.\" with a period?",
+      "questionEs": "¿Cuál corrige \"Dinner is ready wash your hands.\" con un punto?",
+      "why": "The period goes where the first whole idea ends.",
+      "whyEs": "El punto va donde termina la primera idea completa."
+     },
+     {
+      "id": "w.g04.q12",
+      "skill": "writing.g04.m1.s2",
+      "choices": [
+       {
+        "text": "after \"packed\"",
+        "correct": false
+       },
+       {
+        "text": "after \"then\"",
+        "correct": false
+       },
+       {
+        "text": "after \"car\"",
+        "correct": true
+       },
+       {
+        "text": "after \"left\"",
+        "correct": false
+       }
+      ],
+      "question": "Where should the period go in \"We packed the car then we left before sunrise\"?",
+      "questionEs": "¿Dónde va el punto en \"We packed the car then we left before sunrise\"?",
+      "why": "\"We packed the car\" is the first whole sentence.",
+      "whyEs": "\"We packed the car\" es la primera oración completa."
+     },
+     {
+      "id": "w.g04.q13",
+      "skill": "writing.g04.m1.s2",
+      "choices": [
+       {
+        "text": "The library closes at six, we should hurry.",
+        "correct": false
+       },
+       {
+        "text": "The library closes at six we. Should hurry.",
+        "correct": false
+       },
+       {
+        "text": "The library closes at six. We should hurry.",
+        "correct": true
+       },
+       {
+        "text": "The library. Closes at six we should hurry.",
+        "correct": false
+       }
+      ],
+      "question": "Which fix is correct for \"The library closes at six we should hurry.\"?",
+      "questionEs": "¿Cuál corrige bien \"The library closes at six we should hurry.\"?",
+      "why": "Each sentence needs its own end. A comma alone is not enough.",
+      "whyEs": "Cada oración necesita su propio final. Una coma sola no basta."
+     },
+     {
+      "id": "w.g04.q14",
+      "skill": "writing.g04.m1.s3",
+      "choices": [
+       {
+        "text": "but",
+        "correct": true
+       },
+       {
+        "text": "so",
+        "correct": false
+       },
+       {
+        "text": "or",
+        "correct": false
+       },
+       {
+        "text": "because",
+        "correct": false
+       }
+      ],
+      "question": "Pick the best joining word: \"I brought an umbrella, ___ it did not rain at all.\"",
+      "questionEs": "Elige la mejor palabra para unir: \"I brought an umbrella, ___ it did not rain at all.\"",
+      "why": "The second part is not what you expect, so use \"but\".",
+      "whyEs": "La segunda parte no es lo que se espera, así que va \"but\"."
+     },
+     {
+      "id": "w.g04.q15",
+      "skill": "writing.g04.m1.s3",
+      "choices": [
+       {
+        "text": "The oven was hot, we waited to clean it.",
+        "correct": false
+       },
+       {
+        "text": "The oven was hot so, we waited to clean it.",
+        "correct": false
+       },
+       {
+        "text": "The oven was hot we waited, so to clean it.",
+        "correct": false
+       },
+       {
+        "text": "The oven was hot, so we waited to clean it.",
+        "correct": true
+       }
+      ],
+      "question": "Which one joins the two ideas correctly?",
+      "questionEs": "¿Cuál une bien las dos ideas?",
+      "why": "Put a comma and then \"so\" between the two ideas.",
+      "whyEs": "Va una coma y luego \"so\" entre las dos ideas."
+     },
+     {
+      "id": "w.g04.q16",
+      "skill": "writing.g04.m1.s3",
+      "choices": [
+       {
+        "text": "Leo washed the dishes Ana dried them.",
+        "correct": false
+       },
+       {
+        "text": "Leo washed the dishes, and Ana dried them.",
+        "correct": true
+       },
+       {
+        "text": "Leo washed the dishes, Ana dried them.",
+        "correct": false
+       },
+       {
+        "text": "Leo washed the dishes, but or Ana dried them.",
+        "correct": false
+       }
+      ],
+      "question": "Which one joins \"Leo washed the dishes\" and \"Ana dried them\" correctly?",
+      "questionEs": "¿Cuál une bien \"Leo washed the dishes\" y \"Ana dried them\"?",
+      "why": "A comma and \"and\" join two whole sentences.",
+      "whyEs": "Una coma y \"and\" unen dos oraciones completas."
      }
     ]
    },
