@@ -48,7 +48,7 @@ export const checks = {
 // exclamations open with ¿ ¡, days/months/languages stay lower case (only a sentence start is checked).
 const esWords = (t) => t.match(/[\p{L}\p{N}'’-]+/gu) ?? [];
 // Titles that never end a sentence, and short forms that end one only when a capital follows.
-const ES_TITLE = /(^|[^\p{L}])(Sr|Sra|Srta|Dr|Dra|Lic|Prof|p|ej|EE)\.$/u;
+const ES_TITLE = /(^|[^\p{L}])(Sr|Sra|Sres|Srta|Dr|Dra|Lic|Ing|Mtro|Mtra|Prof|p|ej|EE)\.$/u;
 const ES_SHORT = /(\.\.\.|…|(^|[^\p{L}])(etc|aprox|núm|pág|Ud|Uds|a\.\s?m|p\.\s?m|UU)\.)["'”’»)]*$/iu;
 const esSentences = (t) => {
   const out = [];
@@ -60,22 +60,38 @@ const esSentences = (t) => {
       const goesOn = /^[^\p{Lu}\p{Ll}\p{N}]*[\p{Ll}\p{N}]/u.test(part);
       // "—¿Vienes? —preguntó Ana." the narrator's tag after a dash belongs to the line before it.
       const tag = prev && /^[—–-]\s*\p{Ll}/u.test(part) && /[—–-]/.test(prev);
-      if (prev && (ES_TITLE.test(prev) || tag || (goesOn && ES_SHORT.test(prev)))) out[out.length - 1] = `${prev} ${part}`;
+      // Ana gritó «¡Corre!» y salió: a quoted or bracketed ? or ! does not end the sentence around it.
+      const inside = goesOn && /[?!…]["'”’»)]+$/.test(prev);
+      if (prev && (ES_TITLE.test(prev) || tag || inside || (goesOn && ES_SHORT.test(prev)))) out[out.length - 1] = `${prev} ${part}`;
       else out.push(part);
     }
   }
   return out;
 };
-const ES_CLOSING = /^(atentamente|muy atentamente|saludos|un saludo|un cordial saludo|reciba un cordial saludo|un abrazo|abrazos|un fuerte abrazo|con cariño|cariños|con afecto|afectuosamente|besos|gracias|muchas gracias|mil gracias|cordialmente|sinceramente|hasta pronto|hasta luego|nos vemos|con respeto|respetuosamente|tu amig[oa]|su amig[oa]|quedo atent[oa]|sin otro particular|le saluda)(?![\p{L}])/iu;
-const ES_GREETING = /^(muy\s+)?(querid[oa]s?|estimad[oa]s?|apreciad[oa]s?|hola|buenos días|buenas (tardes|noches)|a quien corresponda|señora?|señorita|sra?\.)(?![\p{L}])[^\n]*[:,]$/iu;
+const ES_CLOSING = new RegExp(
+  "^(?:(?:(?:muy )?atentamente|(?:muchos |cordiales )?saludos|(?:reciba )?un (?:cordial )?saludo|(?:un (?:fuerte |gran )?|muchos )?abrazos?|(?:un |muchos )?besos?|cariños" +
+    "|con (?:todo )?(?:mi |mucho |nuestro )?(?:cariño|amor|afecto|respeto|aprecio)|afectuosamente|respetuosamente|cordialmente|sinceramente|(?:muchas |mil )?gracias" +
+    "|hasta (?:pronto|luego|mañana|la próxima)|nos vemos|cuídate|(?:tu|su) amig[oa]|quedo (?:atent[oa]|en espera)|sin otro particular|sin más por el momento|(?:le|te) saluda|se despide" +
+    "|te (?:mando|envío) (?:un|muchos|besos|abrazos|saludos))(?![\\p{L}])" +
+    // these open many plain sentences too, so they count only when they stand alone: "Te quiero mucho," not "Te quiero contar algo."
+    "|(?:te (?:quiere|quieren|quiero)(?: mucho)?|tu (?:hij|niet|sobrin|herman|prim|alumn|abuel)[oa])\\s*(?:[,.!]|$))",
+  "iu",
+);
+const ES_GREETING = /^¡?((\p{L}+\s+){0,2}(querid|estimad|apreciad|distinguid|respetad)[oa]s?|hola|buen día|buenos días|buenas (tardes|noches)|a quien corresponda|señor(a|es|as)?|señorita|sra?\.)(?![\p{L}])[^\n]*[:,]$/iu;
+// "¡Hola, abuela!", "Hola, Ana." and a bare "Mamá:" or "Maestra Peña:" greet too, when that is the whole line.
+const esGreets = (l) =>
+  ES_GREETING.test(l) || (esWords(l).length <= 4 && (/^¡?(hola|buen día|buenos días|buenas (tardes|noches))(?![\p{L}])[^\n]*[.!]$/iu.test(l) || /^\p{Lu}[^\n]*:$/u.test(l)));
+const esEnds = (l) => /[.!?…]["'”’»)]*$/.test(l);
+// Any short line that ends in a comma with only a name under it is a sign-off, whatever its words.
+const esSigned = (above, last) => above.endsWith(",") && esWords(above).length <= 8 && esWords(last).length <= 5 && /^\p{Lu}/u.test(last) && !esEnds(last);
 const esBeforeSignOff = (t) => {
   const lines = paragraphs(t);
   const closing = (l) => ES_CLOSING.test(l);
-  const short = (l = "") => (closing(l) ? esWords(l).length <= 8 : esWords(l).length <= 5 && !/[.!?…]["'”’»)]*$/.test(l));
+  const short = (l = "") => (closing(l) ? esWords(l).length <= 8 : esWords(l).length <= 5 && !esEnds(l));
   const [above = "", last = ""] = lines.slice(-2);
   let drop = 0;
   if (short(last) && closing(last) && /[,.]/.test(last)) drop = 1;
-  else if (short(last) && short(above) && (above.endsWith(",") || closing(above))) drop = 2;
+  else if (esSigned(above, last) || (short(last) && short(above) && (above.endsWith(",") || closing(above)))) drop = 2;
   return drop && lines.length > drop ? lines.slice(0, -drop).join("\n") : t;
 };
 // Accents do not decide whether a linking word was used; ñ stays its own letter.
@@ -92,7 +108,9 @@ export const spanishChecks = {
     let open = 0;
     for (const [run] of t.replace(/\([?!]\)/g, "").matchAll(/[¿¡]+|[?!]+/g)) {
       if (/[¿¡]/.test(run)) open++;
-      else if (open-- === 0) return false;
+      else if (open === 0) return false;
+      // "?!" can close two at once: ¡Hola, ¿cómo estás?!
+      else open -= Math.min(open, new Set(run).size);
     }
     return open === 0;
   },
@@ -105,10 +123,19 @@ export const spanishChecks = {
   // quote marks of any style, or a line of dialogue that opens with a dash
   quote: (t) => /"[^"]+"|“[^”]+”|«[^»]+»|(^|:)\s*[—–-]\s*[¿¡]?\p{L}/mu.test(t),
   any: (t, list) => list.split(",").some((w) => new RegExp(`(^|[^\\p{L}])${bare(w.replaceAll("_", " "))}([^\\p{L}]|$)`, "iu").test(bare(t))),
+  // a greeting, a body and a sign-off; a place, date or address may come first and a P. D. last
   letterparts: (t) => {
-    const p = paragraphs(t);
+    let p = paragraphs(t);
+    // "P. D. Lleva el pan." is written with or without the colon
+    const ps = p.findIndex((l, i) => i > 2 && /^(p\.\s?d\.|posdata(?!\p{L})|p\.?\s?d\.?\s*:)/iu.test(l));
+    if (ps > 0) p = p.slice(0, ps);
+    const from = p.slice(0, 5).findIndex(esGreets);
+    if (from < 0 || p.slice(0, from).some((l) => esEnds(l) || esWords(l).length > 10)) return false;
+    p = p.slice(from);
+    const [above, last] = p.slice(-2);
     const closes = (l = "") => ES_CLOSING.test(l) && esWords(l).length <= 8;
-    return p.length >= 3 && ES_GREETING.test(p[0]) && (closes(p[p.length - 2]) || closes(p[p.length - 1]));
+    if (closes(above) || esSigned(above ?? "", last)) return p.length >= 4 || (p.length === 3 && !esSigned(above, last));
+    return p.length >= 3 && closes(last);
   },
 };
 

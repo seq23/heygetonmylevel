@@ -9,7 +9,7 @@
      {
       "id": "es.w.g01.q01",
       "skill": "writing.g01.m1.s1",
-      "question": "¿En cuál las palabras están en buen orden?",
+      "question": "¿En qué oración están bien ordenadas las palabras?",
       "why": "Primero va «El gato», luego «toma» y al final «leche».",
       "choices": [
        {
@@ -93,7 +93,7 @@
         "correct": false
        },
        {
-        "text": "La nena come pan.",
+        "text": "La niña come pan.",
         "correct": false
        },
        {
@@ -372,7 +372,7 @@
      {
       "id": "es.w.g02.q06",
       "skill": "writing.g02.m1.s3",
-      "question": "¿Cuál pregunta está bien escrita?",
+      "question": "¿Qué pregunta está bien escrita?",
       "why": "Lleva «¿» al empezar, «?» al final y tilde en «Dónde», «está» y «lápiz».",
       "choices": [
        {
@@ -420,7 +420,7 @@
      {
       "id": "es.w.g02.q08",
       "skill": "writing.g02.m1.s3",
-      "question": "Cambia «Tú puedes nadar» a una pregunta.",
+      "question": "Convierte «Tú puedes nadar» en una pregunta.",
       "why": "Una pregunta lleva «¿» al principio y «?» al final.",
       "choices": [
        {
@@ -519,7 +519,7 @@
      {
       "id": "es.w.g03.q02",
       "skill": "writing.g03.m1.s1",
-      "question": "¿Cuál oración está bien?",
+      "question": "¿Qué oración está bien?",
       "why": "«El perro» es uno, así que el verbo es «ladra».",
       "choices": [
        {
@@ -591,7 +591,7 @@
      {
       "id": "es.w.g03.q05",
       "skill": "writing.g03.m1.s2",
-      "question": "¿Cuál oración está bien?",
+      "question": "¿Qué oración está bien?",
       "why": "«Mi tío y yo» es lo mismo que «nosotros», y por eso va «cocinamos».",
       "choices": [
        {
@@ -810,7 +810,7 @@
      {
       "id": "es.w.g04.q04",
       "skill": "writing.g04.m1.s1",
-      "question": "¿En cuál faltan un punto y una mayúscula entre dos ideas?",
+      "question": "¿En qué opción faltan un punto y una mayúscula entre dos ideas?",
       "why": "«Hoy hace sol» y «vamos al parque» son dos ideas pegadas.",
       "choices": [
        {
@@ -1638,7 +1638,7 @@
      {
       "id": "es.w.g07.q08",
       "skill": "writing.g07.m1.s3",
-      "question": "¿Cuál anuncio está bien ordenado, si la mesa es de madera?",
+      "question": "¿Qué anuncio está bien ordenado, si la mesa es de madera?",
       "why": "La parte «de madera» va junto a «una mesa».",
       "choices": [
        {
@@ -2202,7 +2202,7 @@
      {
       "id": "es.w.g10.q01",
       "skill": "writing.g10.m1.s1",
-      "question": "¿En cuál un elemento de la serie no sigue la misma forma que los demás?",
+      "question": "¿En qué oración hay un elemento de la serie que no sigue la misma forma que los demás?",
       "why": "«nadar» y «correr» son verbos, pero «la bicicleta» es un nombre.",
       "choices": [
        {
@@ -2446,7 +2446,7 @@
      {
       "id": "es.w.g11.q01",
       "skill": "writing.g11.m1.s1",
-      "question": "¿Cuál es la forma más formal?",
+      "question": "¿Cuál es la manera más formal de decirlo?",
       "why": "«Le agradecería que me enviara» pide con cortesía y trata de usted.",
       "choices": [
        {
@@ -2835,7 +2835,7 @@
      {
       "id": "es.w.g12.q07",
       "skill": "writing.g12.m1.s3",
-      "question": "¿Cuál lista mantiene el mismo formato?",
+      "question": "¿Qué lista mantiene el mismo formato?",
       "why": "Los tres puntos de la lista empiezan con infinitivo: «Revisar», «corregir», «enviar».",
       "choices": [
        {
@@ -2984,7 +2984,7 @@
      {
       "id": "es.w.g13.q03",
       "skill": "writing.g13.m1.s2",
-      "question": "Un estudio pequeño se hizo en una sola clase. ¿Cuál conclusión es prudente?",
+      "question": "Un estudio pequeño se hizo en una sola clase. ¿Qué conclusión es prudente?",
       "why": "«sugieren», «podría» y «en este grupo» limitan lo que se afirma.",
       "choices": [
        {
@@ -3032,7 +3032,7 @@
      {
       "id": "es.w.g13.q05",
       "skill": "writing.g13.m1.s2",
-      "question": "Una encuesta preguntó solo a diez personas. ¿Cuál conclusión es correcta?",
+      "question": "Una encuesta preguntó solo a diez personas. ¿Qué conclusión es correcta?",
       "why": "Con «diez personas» solo se puede hablar de resultados «preliminares».",
       "choices": [
        {
@@ -3056,7 +3056,7 @@
      {
       "id": "es.w.g13.q06",
       "skill": "writing.g13.m1.s3",
-      "question": "Un trabajo cita así: «(Ramos, 2020)». ¿Cuál cita sigue el mismo formato?",
+      "question": "Un trabajo cita así: «(Ramos, 2020)». ¿Qué cita sigue el mismo formato?",
       "why": "Lleva paréntesis, apellido, coma y año, como «(Ramos, 2020)».",
       "choices": [
        {

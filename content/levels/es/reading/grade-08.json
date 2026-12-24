@@ -95,7 +95,7 @@
    "title": "Las plantas de la ventana",
    "kind": "story",
    "source": "made up",
-   "text": "Rubén estaba convencido de que sus plantas de frijol crecían más porque les ponía música. Se lo contó a su prima Carla con tanto entusiasmo que ella quiso ver los datos.\nÉl le mostró la maceta de su cuarto: el tallo medía veintidós centímetros. La maceta de la cocina, que no escuchaba nada, apenas llegaba a catorce.\n—La de tu cuarto está junto a la ventana —observó Carla—. La de la cocina, en un rincón.\nRubén abrió la boca y la volvió a cerrar.\n—Además, es una planta contra una planta —siguió ella—. Quizá esa semilla venía más fuerte.\nNo le dijo que la música no sirviera. Le dijo que todavía no lo sabía. Para averiguarlo, propuso sembrar diez semillas iguales, poner las diez macetas en la misma ventana, darles la misma agua y hacer sonar música solo cerca de cinco, separadas por un cartón grueso y en otra habitación con la misma luz si el sonido se colaba.\nRubén anotó todo. Luego preguntó, con menos seguridad que antes, si tendría que comprar más tierra. Carla le dijo que con media bolsa bastaba y se ofreció a medir los tallos cada viernes, sin saber de antemano qué macetas habían escuchado la música.",
+   "text": "Rubén estaba convencido de que sus plantas de frijol crecían más porque les ponía música. Se lo contó a su prima Carla con tanto entusiasmo que ella quiso ver los datos.\nÉl le mostró la maceta de su cuarto: el tallo medía veintidós centímetros. La maceta de la cocina, que no escuchaba nada, apenas llegaba a catorce.\n—La de tu cuarto está junto a la ventana —observó Carla—. La de la cocina, en un rincón.\nRubén abrió la boca y la volvió a cerrar.\n—Además, es una planta contra una planta —siguió ella—. Quizá esa semilla venía más fuerte.\nNo le dijo que la música no sirviera. Le dijo que todavía no lo sabía. Para averiguarlo, propuso sembrar diez semillas iguales, poner las diez macetas en la misma ventana, darles la misma agua y poner música solo cerca de cinco. Si el sonido llegaba a las demás, habría que pasarlas a otra habitación con la misma luz.\nRubén anotó todo. Luego preguntó, con menos seguridad que antes, si tendría que comprar más tierra. Carla le dijo que con media bolsa bastaba y se ofreció a medir los tallos cada viernes, sin saber de antemano qué macetas habían escuchado la música.",
    "questions": [
     {
      "id": "es.r.g08.teen.p02.q1",
@@ -181,7 +181,7 @@
    "title": "El último ensayo",
    "kind": "story",
    "source": "made up",
-   "text": "Faltaban dos días para la presentación y el grupo de teatro era una fiesta. La corona de cartón se caía cada vez que el rey movía la cabeza, el árbol estornudaba en mitad de los discursos y hasta la profesora Ríos tuvo que taparse la boca para no reírse.\n—Otra vez desde el principio —decía, fingiendo severidad, y todos volvían a su lugar dando saltitos.\nEntonces sonó el teléfono de la profesora. Ella escuchó sin decir casi nada. Cuando colgó, dobló el guion por la mitad y se quedó mirándolo.\nExplicó que la familia de Tomás, el narrador, se mudaba a otro estado. Se irían el sábado, antes de la función.\nNadie habló. El árbol se quitó las ramas de los brazos y las dejó en el piso, una junto a otra. El rey sostenía su corona sin saber dónde ponerla.\nTomás carraspeó.\n—Todavía es jueves —dijo—. Si quieren, hacemos la obra hoy. Con público o sin él.\nLa profesora abrió otra vez el guion y lo alisó con la mano, despacio. Luego miró el reloj, mandó a dos estudiantes a avisar en los salones vecinos y pidió que nadie se quitara el disfraz.",
+   "text": "Faltaban dos días para la presentación y el grupo de teatro era una fiesta. La corona de cartón se caía cada vez que el rey movía la cabeza, el árbol estornudaba en medio de los discursos y hasta la profesora Ríos tuvo que taparse la boca para no reírse.\n—Otra vez desde el principio —decía, fingiendo severidad, y todos volvían a su lugar dando saltitos.\nEntonces sonó el teléfono de la profesora. Ella escuchó sin decir casi nada. Cuando colgó, dobló el guion por la mitad y se quedó mirándolo.\nExplicó que la familia de Tomás, el narrador, se mudaba a otro estado. Se irían el sábado, antes de la función.\nNadie habló. El árbol se quitó las ramas de los brazos y las dejó en el piso, una junto a otra. El rey sostenía su corona sin saber dónde ponerla.\nTomás carraspeó.\n—Todavía es jueves —dijo—. Si quieren, hacemos la obra hoy. Con público o sin él.\nLa profesora abrió otra vez el guion y lo alisó con la mano, despacio. Luego miró el reloj, mandó a dos estudiantes a avisar en los salones vecinos y pidió que nadie se quitara el disfraz.",
    "questions": [
     {
      "id": "es.r.g08.teen.p03.q1",
@@ -213,7 +213,7 @@
      "skill": "reading.g08.m3.s2",
      "difficulty": 8,
      "question": "Después de la llamada, ¿qué detalles crean un ambiente de tristeza?",
-     "why": "El silencio, las ramas dejadas en el piso y la corona sin dueño muestran el desánimo.",
+     "why": "El silencio, las ramas dejadas en el piso y la corona que el rey no sabe dónde poner muestran el desánimo.",
      "choices": [
       {
        "text": "El silencio y las ramas que el árbol deja en el piso.",
@@ -237,11 +237,11 @@
      "id": "es.r.g08.teen.p03.q3",
      "skill": "reading.g08.m3.s3",
      "difficulty": 8.3,
-     "question": "¿Dónde cambia principalmente el tono del texto?",
+     "question": "¿En qué momento cambia el tono del texto?",
      "why": "La llamada interrumpe las risas y da paso a la noticia de la mudanza.",
      "choices": [
       {
-       "text": "Cuando el árbol estornuda en mitad de un discurso.",
+       "text": "Cuando el árbol estornuda en medio de un discurso.",
        "correct": false
       },
       {
@@ -353,7 +353,7 @@
    "title": "La palabra «red»",
    "kind": "story",
    "source": "made up",
-   "text": "Cuando el tío Nando oyó que su sobrina Mariela iba a «configurar la red», se ofreció enseguida a ayudar. Fue al garaje y volvió con la malla que usaba para pescar.\nNo era una broma del todo. Para él, una red siempre había sido eso: hilos anudados que atrapan peces.\nMariela le explicó que, en computación, una red es un conjunto de aparatos conectados entre sí para intercambiar información. Su teléfono, la computadora y la impresora de la casa podían formar una.\n—¿Y dónde están los hilos? —preguntó él.\n—Algunos son cables. Otros no se ven: la señal viaja por el aire.\nMariela buscó una imagen que su tío pudiera tocar. Tomó la malla y señaló los nudos. Cada nudo, dijo, era como un aparato; cada hilo, un camino por el que pueden pasar los mensajes. Si un hilo se rompe, a veces queda otro camino para llegar al mismo nudo.\nEl tío Nando examinó su malla con respeto nuevo. Después preguntó si la impresora también se enredaba, y Mariela tuvo que admitir que bastante a menudo. Esa noche el tío guardó la malla en el garaje con los nudos hacia arriba, como si temiera cortar la comunicación.",
+   "text": "Cuando el tío Nando oyó que su sobrina Mariela iba a «configurar la red», se ofreció enseguida a ayudar. Fue al garaje y volvió con la malla que usaba para pescar.\nNo era una broma del todo. Para él, una red siempre había sido eso: hilos anudados que atrapan peces.\nMariela le explicó que, en computación, una red es un conjunto de aparatos conectados entre sí para intercambiar información. Su teléfono, la computadora y la impresora de la casa podían formar una.\n—¿Y dónde están los hilos? —preguntó él.\n—Algunos son cables. Otros no se ven: la señal viaja por el aire.\nMariela buscó una imagen que su tío pudiera tocar. Tomó la malla y señaló los nudos. Cada nudo, dijo, era como un aparato; cada hilo, un camino por el que pueden pasar los mensajes. Si un hilo se rompe, a veces queda otro camino para llegar al mismo nudo.\nEl tío Nando examinó su malla con un respeto nuevo. Después preguntó si la impresora también se enredaba, y Mariela tuvo que admitir que bastante a menudo. Esa noche el tío guardó la malla en el garaje con los nudos hacia arriba, como si temiera cortar la comunicación.",
    "questions": [
     {
      "id": "es.r.g08.teen.p05.q1",
@@ -439,7 +439,7 @@
    "title": "Lo que prueba una foto",
    "kind": "story",
    "source": "made up",
-   "text": "La foto circuló por el grupo del salón un miércoles: el patio de la escuela lleno de charcos y, en el centro, un pato.\n«¡Hay patos viviendo en la escuela!», escribió Ernesto. Para él, la imagen lo decía todo.\nJimena no estaba tan segura. Una foto, contestó, muestra que en ese instante había un pato en ese lugar, siempre que sea una foto auténtica y de nuestra escuela. No muestra que viva allí.\nErnesto añadió que su amigo Saúl había oído un «cuac» el martes. Jimena respondió que alguien que cuenta que oyó algo es una pista, pero no una muy firme. Podía haber sido otro animal, un juguete o el propio Saúl.\n—Entonces, ¿qué te convencería? —preguntó Ernesto, un poco molesto.\nJimena lo pensó. Ver patos varios días, a distintas horas. Encontrar un nido. Que el conserje, que abre la escuela cada mañana, confirmara que los ve con frecuencia.\nEl viernes los dos llegaron temprano. No había ningún pato, pero Ernesto ya llevaba una libreta para anotar. En la primera página escribió la fecha, la hora y una frase corta: «Hoy no vi ninguno». Jimena la leyó y dijo que eso también era un dato.",
+   "text": "La foto circuló por el grupo del salón un miércoles: el patio de la escuela lleno de charcos y, en el centro, un pato.\n«¡Hay patos viviendo en la escuela!», escribió Ernesto. Para él, la imagen lo decía todo.\nJimena no estaba tan segura. Una foto, contestó, muestra que en ese instante había un pato en ese lugar, siempre que sea una foto auténtica y de nuestra escuela. No muestra que viva allí.\nErnesto añadió que su amigo Saúl había oído un «cuac» el martes. Jimena respondió que lo que alguien dice haber oído es una pista, pero no muy firme. Podía haber sido otro animal, un juguete o el propio Saúl.\n—Entonces, ¿qué te convencería? —preguntó Ernesto, un poco molesto.\nJimena lo pensó. Ver patos varios días, a distintas horas. Encontrar un nido. Que el conserje, que abre la escuela cada mañana, confirmara que los ve con frecuencia.\nEl viernes los dos llegaron temprano. No había ningún pato, pero Ernesto ya llevaba una libreta para anotar. En la primera página escribió la fecha, la hora y una frase corta: «Hoy no vi ninguno». Jimena la leyó y dijo que eso también era un dato.",
    "questions": [
     {
      "id": "es.r.g08.teen.p06.q1",
@@ -511,7 +511,7 @@
        "correct": true
       },
       {
-       "text": "Que Ernesto repita su opinión con más fuerza.",
+       "text": "La opinión de Ernesto, repetida con más fuerza.",
        "correct": false
       }
      ]
@@ -525,7 +525,7 @@
    "title": "Carta desde el campamento",
    "kind": "doc",
    "source": "made up",
-   "text": "Querida abuela:\nMe preguntaste si me iba a adaptar. Los primeros días habría contestado que no. La cabaña olía a calcetín mojado, el despertador era un señor con una campana y yo no conocía ni un solo nombre. Conté las noches que faltaban: trece. Las conté dos veces, por si me había equivocado a mi favor.\nEl cuarto día me tocó remar con una niña llamada Abril. Ella no hablaba mucho y yo tampoco, así que al principio solo se oía el agua. Dimos tres vueltas en el mismo sitio antes de entender que las dos remábamos hacia lados contrarios. Nos reímos tanto que casi se nos va un remo.\nDesde entonces las cosas cambiaron de color. La cabaña sigue oliendo igual, pero ahora es «nuestra» cabaña. El señor de la campana se llama Fermín y cuenta unos chistes malísimos que ya me sé. Hasta la sopa de los miércoles, que al principio me parecía agua triste, ahora me la termino.\nAyer aprendí a encender la linterna sin despertar a nadie, que aquí es un talento muy respetado.\nAnoche volví a contar las noches. Quedan cinco, y me parecieron poquísimas.\nGuárdame un poco de tu arroz con leche.\nTu nieta que rema torcido,\nCamila",
+   "text": "Querida abuela:\nMe preguntaste si me iba a adaptar. Los primeros días habría contestado que no. La cabaña olía a calcetín mojado, el despertador era un señor con una campana y yo no conocía ni un solo nombre. Conté las noches que faltaban: trece. Las conté dos veces, por si me había equivocado y eran menos.\nEl cuarto día me tocó remar con una niña llamada Abril. Ella no hablaba mucho y yo tampoco, así que al principio solo se oía el agua. Dimos tres vueltas en el mismo sitio antes de entender que las dos remábamos hacia lados contrarios. Nos reímos tanto que casi se nos va un remo.\nDesde entonces las cosas tomaron otro color. La cabaña sigue oliendo igual, pero ahora es «nuestra» cabaña. El señor de la campana se llama Fermín y cuenta unos chistes malísimos que ya me sé. Hasta la sopa de los miércoles, que al principio me parecía agua triste, ahora me la termino.\nAyer aprendí a encender la linterna sin despertar a nadie, que aquí es un talento muy respetado.\nAnoche volví a contar las noches. Quedan cinco, y me parecieron poquísimas.\nGuárdame un poco de tu arroz con leche.\nTu nieta que rema torcido,\nCamila",
    "questions": [
     {
      "id": "es.r.g08.teen.p07.q1",
@@ -568,7 +568,7 @@
        "correct": false
       },
       {
-       "text": "«Las conté dos veces, por si me había equivocado a mi favor».",
+       "text": "«Las conté dos veces, por si me había equivocado y eran menos».",
        "correct": true
       },
       {
@@ -582,7 +582,7 @@
      "skill": "reading.g08.m3.s3",
      "difficulty": 8.3,
      "question": "¿Qué momento marca el cambio de tono?",
-     "why": "Después de la risa con Abril, «las cosas cambiaron de color».",
+     "why": "Después de la risa con Abril, «las cosas tomaron otro color».",
      "choices": [
       {
        "text": "La llegada a una cabaña que huele a calcetín mojado.",
@@ -611,7 +611,7 @@
    "title": "Un árbol para el patio",
    "kind": "doc",
    "source": "made up",
-   "text": "Propuesta al consejo estudiantil\nDeberíamos usar los fondos de la venta de galletas para plantar un árbol en la esquina sur del patio, en lugar de comprar otro trofeo para la vitrina.\nLa razón principal es la sombra. En septiembre y en mayo, esa esquina recibe sol toda la tarde. Ayer a las dos puse la mano sobre la banca de metal y tuve que quitarla enseguida. Un árbol, con los años, permitiría sentarse allí, leer o esperar el autobús sin buscar otro lugar.\nOtra razón es que un árbol lo disfrutarían estudiantes que todavía no han llegado a la escuela. El trofeo, en cambio, se queda detrás de un vidrio y pocos se detienen a mirarlo.\nAlguien podría objetar que tarda mucho en crecer y que quienes juntamos el dinero casi no veremos su sombra. Es verdad. Pero la banca donde nos sentamos, los libros de la biblioteca y la cancha también los consiguieron personas que se fueron antes. Nos toca hacer lo mismo. El club de jardinería ya ofreció enseñarnos a regarlo y a protegerlo durante los primeros veranos.\nPor último, quienes prefieren el trofeo deben saber que mi hermano opina que los trofeos son aburridos.",
+   "text": "Propuesta al consejo estudiantil\nDeberíamos usar los fondos de la venta de galletas para plantar un árbol en la esquina sur del patio, en lugar de comprar otro trofeo para la vitrina.\nLa razón principal es la sombra. En septiembre y en mayo, esa esquina recibe sol toda la tarde. Ayer a las dos puse la mano sobre la banca de metal y tuve que quitarla enseguida. Un árbol, con los años, permitiría sentarse allí, leer o esperar el autobús sin buscar otro lugar.\nOtra razón es que el árbol lo disfrutarían estudiantes que todavía no han llegado a la escuela. El trofeo, en cambio, se queda detrás de un vidrio y pocos se detienen a mirarlo.\nAlguien podría objetar que tarda mucho en crecer y que quienes juntamos el dinero casi no veremos su sombra. Es verdad. Pero la banca donde nos sentamos, los libros de la biblioteca y la cancha también los consiguieron personas que se fueron antes. Nos toca hacer lo mismo. El club de jardinería ya ofreció enseñarnos a regarlo y a protegerlo durante los primeros veranos.\nPor último, quienes prefieren el trofeo deben saber que mi hermano opina que los trofeos son aburridos.",
    "questions": [
     {
      "id": "es.r.g08.teen.p08.q1",
@@ -697,7 +697,7 @@
    "title": "Qué significa «depreciación»",
    "kind": "story",
    "source": "made up",
-   "text": "En el curso nocturno de contabilidad básica, Ramona tropezó con la palabra «depreciación». Sabía que «apreciar» es estimar a alguien, así que supuso que se trataba de dejar de querer una cosa.\nEl instructor, el señor Peña, tomó como ejemplo la furgoneta de una panadería. El día en que se compra vale cierta cantidad. Cinco años después, con muchos kilómetros encima, vale bastante menos, aunque siga funcionando. Las llantas, el motor y la pintura han trabajado cada madrugada llevando pan a las tiendas del barrio.\nLa depreciación, explicó, es la forma en que los libros de un negocio reparten el costo de un bien a lo largo de los años en que se usa. No se anota todo como gasto el primer mes, porque la furgoneta servirá durante mucho tiempo. Se anota una parte cada año, y así se ve mejor cuánto costó de verdad trabajar en cada período.\n—Piensen en una vela —añadió—. No se consume de golpe al encenderla; cada hora gasta un pedacito.\nRamona anotó la comparación y, al margen, escribió que en este salón «depreciar» no tenía nada que ver con el cariño. Aunque, pensó al salir, su vieja mochila cumplía los dos sentidos: valía poquísimo y ella la quería muchísimo.",
+   "text": "En el curso nocturno de contabilidad básica, Ramona tropezó con la palabra «depreciación». Sabía que «apreciar» es estimar a alguien, así que supuso que se trataba de dejar de querer una cosa.\nEl instructor, el señor Peña, tomó como ejemplo la camioneta de una panadería. El día en que se compra vale cierta cantidad. Cinco años después, con muchos kilómetros encima, vale bastante menos, aunque siga funcionando. Las llantas, el motor y la pintura han trabajado cada madrugada llevando pan a las tiendas del barrio.\nLa depreciación, explicó, es la forma en que los libros de un negocio reparten el costo de un bien a lo largo de los años en que se usa. No se anota todo como gasto el primer mes, porque la camioneta servirá durante mucho tiempo. Se anota una parte cada año, y así se ve mejor cuánto costó de verdad trabajar en cada período.\n—Piensen en una vela —añadió—. No se consume de golpe al encenderla; cada hora se gasta un pedacito.\nRamona anotó la comparación y, al margen, escribió que en aquel salón «depreciar» no tenía nada que ver con el cariño. Aunque, pensó al salir, su vieja mochila cumplía los dos sentidos: valía poquísimo y ella la quería muchísimo.",
    "questions": [
     {
      "id": "es.r.g08.adult.p01.q1",
@@ -711,7 +711,7 @@
        "correct": false
       },
       {
-       "text": "Como el dinero que un negocio gana cada vez que vende una furgoneta.",
+       "text": "Como el dinero que un negocio gana cada vez que vende una camioneta.",
        "correct": false
       },
       {
@@ -757,7 +757,7 @@
      "why": "Anota que allí «depreciar» no tiene nada que ver con el cariño.",
      "choices": [
       {
-       "text": "En la vida diaria solo se aplica a las furgonetas.",
+       "text": "En la vida diaria solo se aplica a las camionetas.",
        "correct": false
       },
       {
@@ -783,7 +783,7 @@
    "title": "El experimento del mostrador",
    "kind": "story",
    "source": "made up",
-   "text": "Gloria, dueña de una pequeña papelería, afirmaba que mover los cuadernos junto a la caja había subido las ventas. Como prueba señalaba un sábado excelente: había vendido treinta y ocho, cuando lo normal eran unos quince.\nSu sobrino Iker, que estudiaba de noche, le preguntó qué fecha había sido. Resultó ser el último sábado antes del comienzo de las clases.\n—Ese día habrías vendido muchos cuadernos aunque los guardaras en el techo —dijo él.\nGloria se rio, pero no se dio por vencida. Una clienta le había comentado que ahora «se ven más».\nIker reconoció que el comentario contaba, aunque era una sola voz. Le propuso algo más paciente: anotar las ventas durante ocho semanas corrientes, cuatro con los cuadernos junto a la caja y cuatro en su estante de siempre, alternando una y una, y sin cambiar los precios. También convenía apuntar si había alguna feria, lluvia fuerte o cualquier cosa rara en la calle.\n—Ocho semanas es mucho —protestó ella.\n—Menos que reorganizar la tienda entera por un solo sábado.\nGloria abrió el calendario y marcó la primera semana.",
+   "text": "Gloria, dueña de una pequeña papelería, afirmaba que mover los cuadernos junto a la caja había aumentado las ventas. Como prueba señalaba un sábado excelente: había vendido treinta y ocho, cuando lo normal eran unos quince.\nSu sobrino Iker, que estudiaba de noche, le preguntó qué fecha había sido. Resultó ser el último sábado antes del comienzo de las clases.\n—Ese día habrías vendido muchos cuadernos aunque los guardaras en el techo —dijo él.\nGloria se rio, pero no se dio por vencida. Una clienta le había comentado que ahora «se ven más».\nIker reconoció que el comentario contaba, aunque era una sola voz. Le propuso algo más paciente: anotar las ventas durante ocho semanas normales, cuatro con los cuadernos junto a la caja y cuatro en su estante de siempre, alternándolas y sin cambiar los precios. También convenía apuntar si había alguna feria, lluvia fuerte o cualquier cosa rara en la calle.\n—Ocho semanas es mucho —protestó ella.\n—Menos que reorganizar la tienda entera por un solo sábado.\nGloria abrió el calendario y marcó la primera semana.",
    "questions": [
     {
      "id": "es.r.g08.adult.p02.q1",
@@ -840,7 +840,7 @@
      "skill": "reading.g08.m2.s3",
      "difficulty": 8.3,
      "question": "¿Qué prueba daría una respuesta más confiable?",
-     "why": "Iker propone comparar ocho semanas corrientes, alternando el lugar y sin cambiar precios.",
+     "why": "Iker propone comparar ocho semanas normales, alternando el lugar y sin cambiar precios.",
      "choices": [
       {
        "text": "Mover los cuadernos y bajar al mismo tiempo su precio.",
@@ -869,13 +869,13 @@
    "title": "Aviso en el edificio",
    "kind": "doc",
    "source": "made up",
-   "text": "Estimados residentes:\nLes damos una excelente noticia, al menos en teoría: el ascensor, ese viejo amigo que desde hace meses decide por su cuenta en qué piso detenerse, será renovado.\nSí, ese mismo que la semana pasada llevó a un vecino a pasear tres veces por el sótano cuando solo quería llegar a su cocina.\nLos trabajos comenzarán el lunes 8 y durarán tres semanas. Durante ese tiempo no habrá ascensor. Sabemos que las escaleras son muy populares entre quienes no tienen que usarlas.\nAhora hablamos en serio. Si usted o alguien de su hogar no puede subir o bajar escaleras, comuníquese con la administración antes del viernes. Vamos a organizar, caso por caso, ayuda con las compras, la basura y las entregas, y a estudiar otras soluciones para quienes no puedan salir. Nadie debe quedarse sin atender. La oficina recibe avisos en persona, por teléfono o con una nota debajo de la puerta.\nLes pedimos también no dejar objetos en los descansos. Una bicicleta mal puesta puede convertirse en un obstáculo peligroso para todos. La empresa encargada colocará un cartel en la entrada con las fechas y avisará si hay algún cambio.\nGracias por su paciencia y, desde ya, por sus piernas.\nLa administración",
+   "text": "Estimados residentes:\nLes damos una excelente noticia, al menos en teoría: el ascensor, ese viejo amigo que desde hace meses decide por su cuenta en qué piso detenerse, será renovado.\nSí, ese mismo que la semana pasada llevó a un vecino a pasear tres veces por el sótano cuando solo quería llegar a su cocina.\nLos trabajos comenzarán el lunes 8 y durarán tres semanas. Durante ese tiempo no habrá ascensor. Sabemos que las escaleras son muy populares entre quienes no tienen que usarlas.\nAhora hablamos en serio. Si usted o alguien de su hogar no puede subir o bajar escaleras, comuníquese con la administración antes del viernes. Vamos a organizar, caso por caso, ayuda con las compras, la basura y las entregas, y a estudiar otras soluciones para quienes no puedan salir. Nadie debe quedarse sin ayuda. La oficina recibe avisos en persona, por teléfono o con una nota debajo de la puerta.\nLes pedimos también no dejar objetos en los descansos de la escalera. Una bicicleta mal puesta puede convertirse en un obstáculo peligroso para todos. La empresa encargada colocará un cartel en la entrada con las fechas y avisará si hay algún cambio.\nGracias por su paciencia y, desde ya, por sus piernas.\nLa administración",
    "questions": [
     {
      "id": "es.r.g08.adult.p03.q1",
      "skill": "reading.g08.m3.s1",
      "difficulty": 7.7,
-     "question": "¿Cuál es el tono de los dos primeros párrafos?",
+     "question": "¿Cuál es el tono de la primera parte del aviso?",
      "why": "El «viejo amigo» que se detiene donde quiere y las escaleras «populares» son bromas.",
      "choices": [
       {
@@ -955,7 +955,7 @@
    "title": "Carta sobre el horario de la biblioteca",
    "kind": "doc",
    "source": "made up",
-   "text": "A la dirección de la biblioteca del barrio\nPido que la biblioteca abra hasta las nueve de la noche los martes y jueves.\nMuchas personas que trabajamos salimos después de las seis, la hora actual de cierre. Para nosotros, una biblioteca que cierra a esa hora es como una puerta pintada en la pared.\nDurante dos semanas conté, con permiso del personal, cuántas personas llegaban entre las seis y las seis y media y encontraban cerrado. Fueron cuarenta y una.\nEntiendo que abrir más tarde exige personal y cuesta dinero. Se podría compensar abriendo a las once en vez de las nueve esos dos días, porque en la mañana, según he observado, la sala suele estar casi vacía. Propongo probarlo de septiembre a diciembre y revisar después cuántas personas usan el nuevo horario. Así las horas de trabajo serían las mismas.\nAlgunos dirán que ya existe el préstamo en línea. No todos tienen conexión en casa, y una pantalla tampoco ofrece una mesa tranquila donde estudiar.\nPor último, el edificio es de ladrillo rojo, lo cual es razón suficiente para ampliar el horario.\nCordialmente,\nArturo Benítez",
+   "text": "A la dirección de la biblioteca del barrio\nPido que la biblioteca abra hasta las nueve de la noche los martes y jueves.\nMuchas personas que trabajamos salimos después de las seis, la hora actual de cierre. Para nosotros, una biblioteca que cierra a esa hora es como una puerta pintada en la pared.\nDurante dos semanas conté, con permiso del personal, cuántas personas llegaban entre las seis y las seis y media y encontraban cerrado. Fueron cuarenta y una.\nEntiendo que abrir más tarde exige personal y cuesta dinero. Se podría compensar abriendo a las doce en vez de las nueve esos dos días, porque en la mañana, según he observado, la sala suele estar casi vacía. Así las horas de trabajo serían las mismas. Propongo probarlo de septiembre a diciembre y revisar después cuántas personas usan el nuevo horario.\nAlgunos dirán que ya existe el préstamo en línea. No todos tienen conexión en casa, y una pantalla tampoco ofrece una mesa tranquila donde estudiar.\nPor último, el edificio es de ladrillo rojo, lo cual es razón suficiente para ampliar el horario.\nCordialmente,\nArturo Benítez",
    "questions": [
     {
      "id": "es.r.g08.adult.p04.q1",
@@ -1012,7 +1012,7 @@
      "skill": "reading.g08.m4.s3",
      "difficulty": 8.3,
      "question": "¿Cómo responde Arturo al problema del costo?",
-     "why": "Propone abrir más tarde en la mañana para que las horas de trabajo sean las mismas.",
+     "why": "Propone abrir a las doce esos dos días para que las horas de trabajo sean las mismas.",
      "choices": [
       {
        "text": "Propone cambiar horas de la mañana por horas de la noche.",
@@ -1127,7 +1127,7 @@
    "title": "¿Quién dejó abierta la llave?",
    "kind": "story",
    "source": "made up",
-   "text": "El huerto comunitario amaneció inundado y don Plácido ya tenía culpable.\n—Fue Wilson —anunció—. Siempre riega los domingos.\nLa coordinadora, Nieves, no discutió. Preguntó qué se sabía con certeza. Se sabía que el lunes a las siete la llave estaba abierta. Se sabía que Wilson solía regar los domingos, pero la costumbre no decía que hubiera ido ese domingo.\nPlácido agregó que había visto huellas de botas junto a la manguera y que Wilson usaba botas. Nieves miró los pies del propio Plácido, luego los suyos: botas, como casi todos allí.\nEntonces revisaron el cuaderno donde cada persona apunta la hora en que entra y sale. El domingo no aparecía el nombre de Wilson. Tampoco eso cerraba el asunto, observó Nieves, porque más de uno olvida escribir. Don Plácido reconoció, en voz muy baja, que él mismo se había saltado el cuaderno dos veces ese mes. Haría falta preguntarle directamente, o hablar con la señora de la casa de al lado, que desde su ventana ve la entrada.\nLa vecina contó que el domingo Wilson estaba en una boda en otra ciudad y que ella misma había ayudado a cuidar a su perro.\nPlácido se rascó la cabeza y fue a buscar un trapeador.",
+   "text": "El huerto comunitario amaneció inundado y don Plácido ya tenía culpable.\n—Fue Wilson —anunció—. Siempre riega los domingos.\nLa coordinadora, Nieves, no discutió. Preguntó qué se sabía con certeza. Se sabía que el lunes a las siete la llave del agua estaba abierta. Se sabía que Wilson solía regar los domingos, pero la costumbre no probaba que hubiera ido ese domingo.\nPlácido agregó que había visto huellas de botas junto a la manguera y que Wilson usaba botas. Nieves miró los pies del propio Plácido, luego los suyos: botas, como casi todos allí.\nEntonces revisaron el cuaderno donde cada persona apunta la hora en que entra y sale. El domingo no aparecía el nombre de Wilson. Tampoco eso cerraba el asunto, observó Nieves, porque más de uno olvida escribir. Don Plácido reconoció, en voz muy baja, que él mismo había olvidado anotarse dos veces ese mes. Haría falta preguntarle directamente, o hablar con la señora de la casa de al lado, que desde su ventana ve la entrada.\nLa vecina contó que el domingo Wilson estaba en una boda en otra ciudad y que ella misma había ayudado a cuidar a su perro.\nPlácido se rascó la cabeza y fue a buscar un balde.",
    "questions": [
     {
      "id": "es.r.g08.adult.p06.q1",
@@ -1213,7 +1213,7 @@
    "title": "Última noche en la panadería",
    "kind": "story",
    "source": "made up",
-   "text": "Treinta y un años abrió don Evaristo la panadería de la esquina, y la última noche la cerró como todas. Pasó el trapo por el mostrador en círculos. Contó las monedas. Revisó dos veces que el horno estuviera apagado. Después descolgó el delantal, lo dobló en cuatro y lo dejó sobre una silla, sin saber si debía llevárselo.\nAfuera llovía sin ganas. En la vitrina quedaba un solo pan dulce, y nadie iba a venir ya por él.\nSe sentó en el banco donde descansaba a media mañana. La silla de su mujer, la que ella usaba para hacer las cuentas, estaba vacía desde hacía dos inviernos, y él no había tenido ánimo de moverla.\nEntonces golpearon el vidrio. Eran los gemelos de la casa azul, empapados, y detrás su madre, y detrás el cartero, y la maestra jubilada, y media cuadra con paraguas. Alguien traía una olla de chocolate caliente.\n—¿Pensaba irse sin convidarnos? —preguntó la maestra.\nEvaristo quiso contestar y no le salió la voz. Abrió la puerta de par en par, encendió todas las luces y empezó a partir el pan dulce en pedazos muy pequeños, para que alcanzara.",
+   "text": "Durante treinta y un años, don Evaristo abrió la panadería de la esquina, y la última noche la cerró como todas. Pasó el trapo por el mostrador en círculos. Contó las monedas. Revisó dos veces que el horno estuviera apagado. Después descolgó el delantal, lo dobló en cuatro y lo dejó sobre una silla, sin saber si debía llevárselo.\nAfuera llovía sin ganas. En la vitrina quedaba un solo pan dulce, y nadie iba a venir ya por él.\nSe sentó en el banco donde descansaba a media mañana. La silla de su mujer, la que ella usaba para hacer las cuentas, estaba vacía desde hacía dos inviernos, y él no había tenido ánimo de moverla.\nEntonces golpearon el vidrio. Eran los gemelos de la casa azul, empapados, y detrás su madre, y detrás el cartero, y la maestra jubilada, y media cuadra con paraguas. Alguien traía una olla de chocolate caliente.\n—¿Pensaba irse sin convidarnos? —preguntó la maestra.\nEvaristo quiso contestar y no le salió la voz. Abrió la puerta de par en par, encendió todas las luces y empezó a partir el pan dulce en pedazos muy pequeños, para que alcanzara.",
    "questions": [
     {
      "id": "es.r.g08.adult.p07.q1",
@@ -1223,7 +1223,7 @@
      "why": "La lluvia sin ganas, el único pan y la silla vacía transmiten tristeza y añoranza.",
      "choices": [
       {
-       "text": "Furioso y amargo.",
+       "text": "Furioso y muy amargo.",
        "correct": false
       },
       {
@@ -1231,7 +1231,7 @@
        "correct": true
       },
       {
-       "text": "Burlón y ligero.",
+       "text": "Burlón y despreocupado.",
        "correct": false
       },
       {
@@ -1299,7 +1299,7 @@
    "title": "Trabajar un día desde casa",
    "kind": "doc",
    "source": "made up",
-   "text": "Propuesta a la coordinación del equipo de facturación\nProponemos que cada persona del equipo pueda trabajar desde casa un día por semana.\nEn primer lugar, la revisión de facturas exige concentración, y en la oficina abierta las interrupciones son constantes. Durante la prueba de cuatro semanas que ya autorizaron para dos compañeras, ellas procesaron en casa un promedio de cincuenta y dos facturas diarias, frente a cuarenta y cuatro en la oficina, con la misma cantidad de errores.\nEn segundo lugar, se ahorra el tiempo de traslado, que para algunos suma casi dos horas entre ida y vuelta.\nReconocemos dos límites. Dos personas son muy poca gente para sacar conclusiones sobre todo el equipo, y quienes acaban de entrar necesitan aprender cerca de los demás. Tampoco sabemos todavía si el resultado se mantiene en las semanas de cierre de mes, cuando llega mucho más trabajo. Por eso pedimos ampliar la prueba a todo el equipo durante tres meses y dejar fuera, por ahora, a quienes lleven menos de noventa días. Cada viernes compartiríamos los números con la coordinación, y si los errores aumentan o los compañeros nuevos quedan desatendidos, el equipo volvería al horario actual sin discusión.\nQuienes se opongan seguramente nunca han querido trabajar en zapatillas, así que su opinión no debe contar.",
+   "text": "Propuesta a la coordinación del equipo de facturación\nProponemos que cada persona del equipo pueda trabajar desde casa un día por semana.\nEn primer lugar, la revisión de facturas exige concentración, y en una oficina sin divisiones las interrupciones son constantes. Durante la prueba de cuatro semanas que ya autorizaron para dos compañeras, ellas procesaron en casa un promedio de cincuenta y dos facturas diarias, frente a cuarenta y cuatro en la oficina, con la misma cantidad de errores.\nEn segundo lugar, se ahorra el tiempo de traslado, que para algunos suma casi dos horas entre ida y vuelta.\nReconocemos dos límites. Dos personas son muy pocas para sacar conclusiones sobre todo el equipo, y quienes acaban de entrar necesitan aprender cerca de los demás. Tampoco sabemos todavía si el resultado se mantiene en las semanas de cierre de mes, cuando llega mucho más trabajo. Por eso pedimos ampliar la prueba a todo el equipo durante tres meses y dejar fuera, por ahora, a quienes lleven menos de noventa días. Cada viernes compartiríamos los números con la coordinación, y si los errores aumentan o los compañeros nuevos quedan desatendidos, el equipo volvería al horario actual sin discusión.\nQuienes se opongan seguramente nunca han querido trabajar en pantuflas, así que su opinión no debe contar.",
    "questions": [
     {
      "id": "es.r.g08.adult.p08.q1",
@@ -1331,14 +1331,14 @@
      "skill": "reading.g08.m4.s2",
      "difficulty": 8,
      "question": "¿Qué parte del texto contiene un razonamiento que no se sostiene?",
-     "why": "Que alguien no quiera trabajar en zapatillas no es motivo para ignorar su opinión.",
+     "why": "Que alguien no quiera trabajar en pantuflas no es motivo para ignorar su opinión.",
      "choices": [
       {
-       "text": "La que reconoce que dos personas son poca gente.",
+       "text": "La que reconoce que dos personas son muy pocas.",
        "correct": false
       },
       {
-       "text": "La que descarta a los opositores por las zapatillas.",
+       "text": "La que descarta a los opositores por las pantuflas.",
        "correct": true
       },
       {

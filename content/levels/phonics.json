@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "spanishStatus": "Spanish needs a fluent reader before release.",
+  "spanishStatus": "Spanish pages use content/levels/es/, written by an AI model and checked by a second AI model on 2026-12-23; the *Es fields here are not shown.",
   "note": "Written by hand, not yet tried with learners. Say each consonant sound clean, with no extra vowel after it. Vowel teams are taught one team at a time.",
   "consonants": [
     {"letters": "b", "say": "/b/ a short lip pop, then stop", "tip": "Press your lips together and pop them open. Stop at once.", "tipEs": "Junta los labios y ábrelos de golpe. Para enseguida."},

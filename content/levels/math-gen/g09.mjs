@@ -37,7 +37,7 @@ export default [
     "a second set = looked for repeated outputs instead of repeated inputs; a third set = missed the repeated input, or saw one that is not there; a fourth set = guessed without checking each input",
     (r) => { const not = r.b(), one = (fn) => { const xs = r.sh([-6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9]).slice(0, 4), ys = r.sh([-6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9]).slice(0, 4); ys[1] = ys[0]; if (!fn) xs[3] = xs[0]; return r.sh(xs.map((x, i) => [x, ys[i]])); };
       const isF = (P) => { const s = P.map((p) => p[0]).sort((a, b) => a - b); return s.every((x, i) => !i || x !== s[i - 1]); }, show = (P) => P.map((p) => pt(...p)).join(", "), K = one(!not), W = [one(not), one(not), one(not)];
-      return { v: {}, q: `Which set of pairs is ${not ? "not " : ""}a function?`, es: `¿Cuál conjunto de pares ${not ? "no " : ""}es una función?`, a: show(K), ok: isF(K) === !not && W.every((P) => isF(P) === not), w: W.map(show) }; }, { neg: true, few: 2 }],
+      return { v: {}, q: `Which set of pairs is ${not ? "not " : ""}a function?`, es: `¿Qué conjunto de pares ${not ? "no " : ""}es una función?`, a: show(K), ok: isF(K) === !not && W.every((P) => isF(P) === not), w: W.map(show) }; }, { neg: true, few: 2 }],
   ["m2.s3", "Rate of change from a table",
     "\"x: {four values}. y: {four values}. What is the rate of change?\" Typed. Real-life form: \"Hours: ... Dollars: ... How many dollars an hour?\"",
     "the x values go up by step 2..5; the rate is -8 to 9 (not 0), or a half; the first y is -20 to 60.", "change in y over change in x.", "every pair of rows gives the same rate.",

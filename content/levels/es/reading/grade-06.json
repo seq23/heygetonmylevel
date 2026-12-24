@@ -69,7 +69,7 @@
      "why": "La carta explica que salen cerca de cien estudiantes y que las mesas no alcanzan.",
      "choices": [
       {
-       "text": "Las doce mesas no alcanzan para todos los que salen a almorzar.",
+       "text": "Las doce mesas no alcanzan para todos los que almuerzan.",
        "correct": true
       },
       {
@@ -134,7 +134,7 @@
        "correct": false
       },
       {
-       "text": "Cuenta un problema y después los cambios que hicieron para resolverlo.",
+       "text": "Cuenta un problema y los cambios que hicieron para resolverlo.",
        "correct": true
       },
       {
@@ -181,7 +181,7 @@
    "title": "La caja sin nombre",
    "kind": "story",
    "source": "made up",
-   "text": "El lunes apareció una caja sobre el escritorio de la biblioteca. No tenía nombre ni nota. La señora Paz, la bibliotecaria, pidió a Yesenia que la ayudara a averiguar de quién era.\nDentro había tres cuadernos de música, un lápiz muy gastado y un boleto de autobús de la ruta 7.\n—Vamos a hacer un inventario —dijo la señora Paz—, o sea, una lista de todo lo que hay, cosa por cosa.\nYesenia abrió los cuadernos. Las canciones estaban escritas para un instrumento de viento, porque en varias páginas alguien había anotado: «Respirar aquí». En la última hoja había un dibujo de un atril junto a una ventana redonda.\nYesenia conocía esa ventana. Era la única así en toda la escuela y estaba en el salón de música, donde la banda ensayaba los viernes por la tarde.\n—Ya sé dónde preguntar —dijo.\nEl viernes, un muchacho de octavo grado vio la caja y soltó un suspiro largo. La había dejado en la biblioteca mientras buscaba un libro y llevaba cuatro días preguntándose dónde estaría.",
+   "text": "El lunes apareció una caja sobre el escritorio de la biblioteca. No tenía nombre ni nota. La señora Paz, la bibliotecaria, le pidió a Yesenia que la ayudara a averiguar de quién era.\nDentro había tres cuadernos de música, un lápiz muy gastado y un boleto de autobús de la ruta 7.\n—Vamos a hacer un inventario —dijo la señora Paz—, o sea, una lista de todo lo que hay, cosa por cosa.\nYesenia abrió los cuadernos. Las canciones estaban escritas para un instrumento de viento, porque en varias páginas alguien había anotado: «Respirar aquí». En la última hoja había un dibujo de un atril junto a una ventana redonda.\nYesenia conocía esa ventana. Era la única así en toda la escuela y estaba en el salón de música, donde la banda ensayaba los viernes por la tarde.\n—Ya sé dónde preguntar —dijo.\nEl viernes, un muchacho de octavo grado vio la caja y soltó un suspiro largo. La había dejado en la biblioteca mientras buscaba un libro y llevaba cuatro días preguntándose dónde estaría.",
    "questions": [
     {
      "id": "es.r.g06.teen.p03.q1",
@@ -267,7 +267,7 @@
    "title": "El último tramo",
    "kind": "story",
    "source": "made up",
-   "text": "La pista de la escuela nunca le había parecido tan larga a Josué. El sol caía de lado y las gradas estaban casi vacías. Solo su abuela agitaba un pañuelo amarillo desde la tercera fila.\nEn la primera vuelta corrió con los demás. En la segunda, el grupo empezó a alejarse. Para la tercera, sus piernas eran dos sacos de arena y cada bocanada de aire le costaba el doble.\n«Puedo salirme ahora», pensó. Nadie lo iba a regañar. El entrenador había dicho que era su primera carrera y que lo importante era aprender.\nEntonces oyó la voz de su abuela, que no gritaba su lugar ni el tiempo. Gritaba solamente:\n—¡Un paso, Josué! ¡Ahora otro!\nJosué dejó de mirar a los que iban adelante. Miró la línea blanca a un metro de sus zapatos, luego la siguiente y luego la siguiente.\nCruzó la meta de último. La abuela ya había bajado de las gradas y lo esperaba con los brazos abiertos, como si acabara de ganar una medalla.",
+   "text": "La pista de la escuela nunca le había parecido tan larga a Josué. El sol caía de lado y las gradas estaban casi vacías. Solo su abuela agitaba un pañuelo amarillo desde la tercera fila.\nEn la primera vuelta corrió con los demás. En la segunda, el grupo empezó a alejarse. Para la tercera, sus piernas eran dos sacos de arena y cada bocanada de aire le costaba el doble.\n«Puedo salirme ahora», pensó. Nadie lo iba a regañar. El entrenador había dicho que era su primera carrera y que lo importante era aprender.\nEntonces oyó la voz de su abuela, que no gritaba su lugar ni el tiempo. Gritaba solamente:\n—¡Un paso, Josué! ¡Ahora otro!\nJosué dejó de mirar a los que iban adelante. Miró la línea blanca a un metro de sus zapatos, luego la siguiente y luego la siguiente.\nCruzó la meta en último lugar. La abuela ya había bajado de las gradas y lo esperaba con los brazos abiertos, como si acabara de ganar una medalla.",
    "questions": [
     {
      "id": "es.r.g06.teen.p04.q1",
@@ -289,7 +289,7 @@
        "correct": false
       },
       {
-       "text": "Que Josué corre casi sin público que lo anime.",
+       "text": "Que Josué corre casi sin público.",
        "correct": true
       }
      ]
@@ -331,7 +331,7 @@
        "correct": false
       },
       {
-       "text": "El entrenador se enojó porque Josué llegó de último.",
+       "text": "El entrenador se enojó por el resultado.",
        "correct": true
       },
       {
@@ -593,7 +593,7 @@
        "correct": false
       },
       {
-       "text": "Entró a su cuarto y volvió con una camiseta blanca.",
+       "text": "Entró a su cuarto y volvió con una camiseta.",
        "correct": true
       },
       {
@@ -697,7 +697,7 @@
    "title": "Un horario con más tiempo",
    "kind": "doc",
    "source": "made up",
-   "text": "A la gerencia de la tienda\nEl horario de trabajo se publica los viernes por la tarde, apenas tres días antes de que comience la semana. Solicito que se publique con dos semanas de anticipación.\nMuchos de nosotros tenemos otras responsabilidades. Varias personas de mi turno cuidan a niños o a familiares mayores, y ese cuidado no se puede organizar de un día para otro. El mes pasado hubo cuatro cambios de turno de último momento y uno de esos turnos quedó sin cubrir.\nCon un horario más temprano podríamos fijar nuestras citas en los días libres. Probablemente también habría menos mensajes urgentes los domingos por la noche, que imagino que a ustedes les gustan tan poco como a nosotros. La tienda podría seguir haciendo cambios cuando llegue tarde una entrega, siempre que primero consulte a la persona afectada.\nEstoy convencida de que este cambio beneficiaría a todo el equipo. ¿Podríamos probarlo durante dos meses y comparar cuántos turnos quedan sin cubrir?\nGracias por su atención,\nMarisol Ferrer",
+   "text": "A la gerencia de la tienda\nEl horario de trabajo se publica los viernes por la tarde, apenas tres días antes de que comience la semana. Solicito que se publique con dos semanas de anticipación.\nMuchos de nosotros tenemos otras responsabilidades. Varias personas de mi turno cuidan a niños o a familiares mayores, y ese cuidado no se puede organizar de un día para otro. El mes pasado hubo cuatro cambios de turno de último momento y uno de esos turnos quedó sin cubrir.\nSi supiéramos el horario con más tiempo, podríamos fijar nuestras citas en los días libres. Probablemente también habría menos mensajes urgentes los domingos por la noche, que, me imagino, a ustedes les gustan tan poco como a nosotros. La tienda podría seguir haciendo cambios cuando llegue tarde una entrega, siempre que primero consulte a la persona afectada.\nEstoy convencida de que este cambio beneficiaría a todo el equipo. ¿Podríamos probarlo durante dos meses y comparar cuántos turnos quedan sin cubrir?\nGracias por su atención,\nMarisol Ferrer",
    "questions": [
     {
      "id": "es.r.g06.adult.p01.q1",
@@ -715,7 +715,7 @@
        "correct": false
       },
       {
-       "text": "El mes pasado hubo cuatro cambios de turno de último momento.",
+       "text": "El mes pasado hubo cuatro cambios de turno a última hora.",
        "correct": true
       },
       {
@@ -769,7 +769,7 @@
        "correct": false
       },
       {
-       "text": "Algunos compañeros necesitan tiempo para organizar el cuidado de su familia.",
+       "text": "Algunos compañeros deben organizar el cuidado de su familia.",
        "correct": true
       }
      ]
@@ -783,7 +783,7 @@
    "title": "La biblioteca de herramientas",
    "kind": "story",
    "source": "made up",
-   "text": "En el barrio Las Acacias, un taladro nuevo podía pasar años dentro de un clóset. Se compraba para colgar un estante, se usaba una tarde y después quedaba olvidado.\nUn grupo de vecinos decidió juntar esas herramientas en un cuarto del centro comunitario. Cada persona podía donar lo que casi no usaba. A cambio, podía pedir prestado lo que necesitara durante una semana.\nAl principio hubo dudas. ¿Y si las cosas volvían rotas? ¿Y si no volvían? Los voluntarios crearon un cuaderno de préstamos y pidieron que cada herramienta se revisara al salir y al regresar. Quien encontraba una falla la anotaba, y un vecino que sabe de motores ofreció los sábados para reparar.\nUn año después, la colección tiene escaleras, sierras, una máquina de coser y hasta una carretilla. Pero muchos dicen que lo mejor no son los objetos. Mientras esperan su turno, los vecinos conversan, se explican cómo hacer un arreglo y a veces quedan en ayudarse el fin de semana.",
+   "text": "En el barrio Las Acacias, un taladro nuevo podía pasar años dentro de un clóset. Se compraba para colgar un estante, se usaba una tarde y después quedaba olvidado.\nUn grupo de vecinos decidió juntar esas herramientas en un cuarto del centro comunitario. Cada persona podía donar lo que casi no usaba. A cambio, podía pedir prestado lo que necesitara durante una semana.\nAl principio hubo dudas. ¿Y si las cosas volvían rotas? ¿Y si no volvían? Los voluntarios crearon un cuaderno de préstamos y pidieron que cada herramienta se revisara al salir y al regresar. Quien encontraba una falla la anotaba, y un vecino que sabe de motores se ofreció a repararlas los sábados.\nUn año después, la colección tiene escaleras, sierras, una máquina de coser y hasta una carretilla. Pero muchos dicen que lo mejor no son los objetos. Mientras esperan su turno, los vecinos conversan, se explican cómo hacer un arreglo y a veces quedan en ayudarse el fin de semana.",
    "questions": [
     {
      "id": "es.r.g06.adult.p02.q1",
@@ -851,7 +851,7 @@
        "correct": false
       },
       {
-       "text": "Unos vecinos crearon un sistema de préstamo de herramientas que creció y los unió.",
+       "text": "Unos vecinos crearon un préstamo de herramientas que creció y los unió.",
        "correct": true
       },
       {
@@ -937,7 +937,7 @@
        "correct": false
       },
       {
-       "text": "La noche dejaba las cajas en la zona seis y las anotaba en la cuatro.",
+       "text": "El turno de la noche dejaba cajas en la seis y las anotaba en la cuatro.",
        "correct": true
       },
       {
@@ -990,7 +990,7 @@
      "why": "Amparo está tan cansada que le cuesta fijar la vista en la línea.",
      "choices": [
       {
-       "text": "Que por el cansancio le costaba enfocar lo que leía.",
+       "text": "Que por el cansancio le costaba leer.",
        "correct": true
       },
       {
@@ -998,7 +998,7 @@
        "correct": false
       },
       {
-       "text": "Que la lección del libro trataba sobre nadar.",
+       "text": "Que la lección del cuaderno trataba sobre nadar.",
        "correct": false
       },
       {
@@ -1027,7 +1027,7 @@
        "correct": false
       },
       {
-       "text": "El chofer y Amparo son amigos desde hace muchos años.",
+       "text": "El chofer y Amparo son amigos desde hace años.",
        "correct": true
       }
      ]
@@ -1098,10 +1098,10 @@
      "skill": "reading.g06.m4.s3",
      "difficulty": 6.3,
      "question": "¿Cómo responde la carta a la posible preocupación de que la banca estorbe?",
-     "why": "La carta dice que la acera es ancha en ese punto y no se estorbaría el paso.",
+     "why": "La carta dice que la acera es ancha en ese punto y la banca no estorbaría el paso.",
      "choices": [
       {
-       "text": "Explica que la acera es ancha y quedaría espacio para pasar.",
+       "text": "Explica que la acera es ancha y quedaría espacio.",
        "correct": true
       },
       {
@@ -1127,7 +1127,7 @@
    "title": "Aprender a preguntar",
    "kind": "story",
    "source": "made up",
-   "text": "Cuando Efraín empezó en la cocina del restaurante, decía «sí» a todo. Temía que una pregunta lo hiciera parecer lento. El segundo día, el jefe le pidió que picara la cebolla «en juliana» y Efraín la cortó en cubitos. Tuvieron que empezar de nuevo.\nAquella noche escribió en una libreta la palabra que no había entendido. Al día siguiente se acercó a Olga, la cocinera de más experiencia, y le pidió que le mostrara. Ella cortó media cebolla en tiras finas, sin burlarse.\nDesde entonces, Efraín cambió de costumbre. Si no entendía una orden, la repetía con sus propias palabras: «¿Tiras finas para la sopa de mañana?». A veces acertaba y a veces no, pero el error se corregía antes de tocar el cuchillo.\nDos meses después llegó un ayudante nuevo que también decía «sí» demasiado rápido. Efraín lo notó enseguida. Puso una cebolla sobre la tabla y le dijo:\n—Primero te la muestro yo. Después me preguntas lo que quieras.",
+   "text": "Cuando Efraín empezó en la cocina del restaurante, decía «sí» a todo. Temía que una pregunta lo hiciera parecer lento. El segundo día, el jefe le pidió que cortara la cebolla «en juliana» y Efraín la cortó en cubitos. Tuvieron que empezar de nuevo.\nAquella noche escribió en una libreta la palabra que no había entendido. Al día siguiente se acercó a Olga, la cocinera de más experiencia, y le pidió que le mostrara. Ella cortó media cebolla en tiras finas, sin burlarse.\nDesde entonces, Efraín cambió de costumbre. Si no entendía una orden, la repetía con sus propias palabras: «¿Tiras finas para la sopa de mañana?». A veces acertaba y a veces no, pero el error se corregía antes de tocar el cuchillo.\nDos meses después llegó un ayudante nuevo que también decía «sí» demasiado rápido. Efraín lo notó enseguida. Puso una cebolla sobre la tabla y le dijo:\n—Primero te la muestro yo. Después me preguntas lo que quieras.",
    "questions": [
     {
      "id": "es.r.g06.adult.p06.q1",
@@ -1199,7 +1199,7 @@
        "correct": false
       },
       {
-       "text": "Efraín fingía entender, empezó a preguntar y después ayudó a un ayudante nuevo.",
+       "text": "Efraín fingía entender, empezó a preguntar y después le enseñó a otro.",
        "correct": true
       }
      ]
@@ -1285,7 +1285,7 @@
        "correct": false
       },
       {
-       "text": "Se sentó a su lado y elogió cómo había doblado la ropa.",
+       "text": "Se sentó junto a la joven y elogió cómo había doblado.",
        "correct": true
       }
      ]
@@ -1299,14 +1299,14 @@
    "title": "El jardín de enfrente",
    "kind": "story",
    "source": "made up",
-   "text": "Desde que se mudó, Baltasar miraba con desconfianza el terreno de enfrente. Era un rectángulo de hierba alta y botellas vacías que parecía bostezar de aburrimiento entre dos edificios.\nUna mañana vio a la vecina del segundo piso agachada entre la maleza, con guantes y una bolsa. No le preguntó nada. Cerró la cortina.\nAl día siguiente había dos personas. El jueves, cinco. El sábado, Baltasar bajó «solo a mirar» y terminó cargando piedras hasta el mediodía.\nLa vecina, que se llamaba Irma, le explicó que el dueño del terreno les había dado permiso por escrito para sembrar durante dos años. Nadie sabía qué pasaría después.\n—¿Y si luego lo quitan? —preguntó Baltasar.\nIrma se encogió de hombros y le pasó una manguera.\n—Habremos tenido dos años de tomates.\nEn julio, el rectángulo gris era una mancha verde. Baltasar abría la cortina antes de preparar el café, para ver cómo había amanecido.",
+   "text": "Desde que se mudó, Baltasar miraba con desconfianza el terreno de enfrente. Era un rectángulo de hierba seca y botellas vacías que parecía bostezar de aburrimiento entre dos edificios.\nUna mañana vio a la vecina del segundo piso agachada entre la maleza, con guantes y una bolsa. No le preguntó nada. Cerró la cortina.\nAl día siguiente había dos personas. El jueves, cinco. El sábado, Baltasar bajó «solo a mirar» y terminó cargando piedras hasta el mediodía.\nLa vecina, que se llamaba Irma, le explicó que el dueño del terreno les había dado permiso por escrito para sembrar durante dos años. Nadie sabía qué pasaría después.\n—¿Y si luego lo quitan? —preguntó Baltasar.\nIrma se encogió de hombros y le pasó una manguera.\n—Habremos tenido dos años de tomates.\nEn julio, el rectángulo gris era una mancha verde. Baltasar abría la cortina antes de preparar el café, para ver cómo había amanecido.",
    "questions": [
     {
      "id": "es.r.g06.adult.p08.q1",
      "skill": "reading.g06.m1.s2",
      "difficulty": 5.7,
      "question": "¿Qué efecto produce decir que el terreno «parecía bostezar de aburrimiento»?",
-     "why": "La imagen presenta el terreno como un lugar abandonado y sin vida antes del jardín.",
+     "why": "«Bostezar de aburrimiento» hace pensar en un sitio donde no pasa nada.",
      "choices": [
       {
        "text": "Hace verlo como un sitio alegre donde jugar.",
@@ -1331,7 +1331,7 @@
      "skill": "reading.g06.m1.s3",
      "difficulty": 6,
      "question": "¿Qué quiere decir la frase «el rectángulo gris era una mancha verde»?",
-     "why": "Para julio, el terreno sembrado se había llenado de plantas.",
+     "why": "Antes había hierba seca; en julio ya crecían tomates y otras plantas.",
      "choices": [
       {
        "text": "Que alguien había pintado el suelo de verde.",

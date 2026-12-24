@@ -216,7 +216,7 @@
      "why": "El cuento dice que el globo sube hasta una rama y Renata no puede alcanzarlo.",
      "choices": [
       {
-       "text": "Su globo queda en la rama de un árbol",
+       "text": "Su globo queda en un árbol",
        "correct": true
       },
       {
@@ -525,14 +525,14 @@
    "title": "La llave de Memo",
    "kind": "story",
    "source": "made up",
-   "text": "Memo tiene una caja donde guarda sus carritos. La caja se abre con una llave chiquita. Un viernes, la llave no estaba. Memo buscó debajo de la cama y entre los libros. Su mamá le dijo que mirara en sus pantalones. ¡Allí estaba la llave, en la bolsa de atrás! Memo abrió la caja y jugó con sus carritos toda la tarde.",
+   "text": "Memo tiene una caja donde guarda sus carritos. La caja se abre con una llave chiquita. Un viernes, la llave no estaba. Memo buscó debajo de la cama y entre los libros. Su mamá le dijo que mirara en sus pantalones. ¡Allí estaba la llave, en el bolsillo de atrás! Memo abrió la caja y jugó con sus carritos toda la tarde.",
    "questions": [
     {
      "id": "es.r.g02.child.p07.q1",
      "skill": "reading.g02.m3.s2",
      "difficulty": 2,
      "question": "¿Cuál es la idea principal del cuento?",
-     "why": "El cuento cuenta que la llave no estaba y que Memo la halló.",
+     "why": "El cuento cuenta que la llave no estaba y que Memo la encontró.",
      "choices": [
       {
        "text": "Memo arma un carrito nuevo",
@@ -564,7 +564,7 @@
        "correct": false
       },
       {
-       "text": "No encuentra la llave de su caja",
+       "text": "No encuentra su llave",
        "correct": true
       },
       {
@@ -611,7 +611,7 @@
    "title": "El pastel caído",
    "kind": "story",
    "source": "made up",
-   "text": "Tere y su tío hornearon un pastel para el cumpleaños de la abuela. Cuando Tere lo llevaba a la mesa, tropezó con un juguete. Un lado del pastel quedó aplastado. Tere casi llora. Su tío le dijo: «Tengo una idea». Cubrieron el lado roto con fresas y crema. La abuela dijo que era el pastel más bonito del mundo.",
+   "text": "Tere y su tío hornearon un pastel para el cumpleaños de la abuela. Cuando Tere lo llevaba a la mesa, tropezó con un juguete. Un lado del pastel quedó aplastado. Tere casi llora. Su tío le dijo: «Tengo una idea». Cubrieron el lado aplastado con fresas y crema. La abuela dijo que era el pastel más bonito del mundo.",
    "questions": [
     {
      "id": "es.r.g02.child.p08.q1",
@@ -668,14 +668,14 @@
      "skill": "reading.g02.m4.s3",
      "difficulty": 2.3,
      "question": "¿Cómo arreglan el pastel?",
-     "why": "El cuento dice «Cubrieron el lado roto con fresas y crema».",
+     "why": "El cuento dice «Cubrieron el lado aplastado con fresas y crema».",
      "choices": [
       {
        "text": "Hornean otro pastel",
        "correct": false
       },
       {
-       "text": "Cubren el lado roto con fresas y crema",
+       "text": "Lo cubren con fresas y crema",
        "correct": true
       },
       {
@@ -769,7 +769,7 @@
        "correct": true
       },
       {
-       "text": "De la compra de una banca",
+       "text": "De la compra de una banca para el parque",
        "correct": false
       }
      ]
@@ -783,7 +783,7 @@
    "title": "Un mueble nuevo",
    "kind": "story",
    "source": "made up",
-   "text": "Adela compró un librero para su sala. Venía en una caja plana. Primero sacó todas las piezas. Luego leyó las instrucciones con calma. Después unió los lados con tornillos. Al final, puso las tablas y colocó sus libros. Tardó una hora, pero quedó muy derecho. Su gato se subió enseguida a la tabla de arriba.",
+   "text": "Adela compró un librero para su sala. Venía en una caja plana. Primero sacó todas las piezas. Luego leyó las instrucciones con calma. Después unió los lados con tornillos. Al final, puso las tablas y colocó sus libros. Tardó una hora, pero el librero quedó muy derecho. Su gato se subió enseguida a la tabla de arriba.",
    "questions": [
     {
      "id": "es.r.g02.adult.p02.q1",
@@ -869,7 +869,7 @@
    "title": "La ropa en el balcón",
    "kind": "story",
    "source": "made up",
-   "text": "Ramón lavó sus camisas y las colgó en el balcón. Más tarde, el cielo se puso gris. Él estaba en el trabajo y no podía volver. Entonces le escribió a su vecina Gloria. Ella tiene una copia de la llave. Gloria entró, metió las camisas en una canasta y cerró la puerta. Cuando empezó a llover, la ropa ya estaba seca y guardada.",
+   "text": "Ramón lavó sus camisas y las colgó en el balcón. Más tarde, el cielo se puso gris. Ramón estaba en el trabajo y no podía volver. Entonces le escribió a su vecina Gloria. Ella tiene una copia de la llave. Gloria entró, metió las camisas en una canasta y cerró la puerta. Cuando empezó a llover, la ropa ya estaba seca y guardada.",
    "questions": [
     {
      "id": "es.r.g02.adult.p03.q1",
@@ -887,7 +887,7 @@
        "correct": false
       },
       {
-       "text": "Gloria ayuda a Ramón a salvar su ropa de la lluvia",
+       "text": "Gloria salva la ropa de la lluvia",
        "correct": true
       },
       {
@@ -1023,11 +1023,11 @@
        "correct": false
       },
       {
-       "text": "Se lo dio a las aves",
+       "text": "Se lo dio a los pájaros",
        "correct": false
       },
       {
-       "text": "Pan tostado",
+       "text": "Hizo pan tostado",
        "correct": true
       }
      ]
@@ -1041,7 +1041,7 @@
    "title": "El rompecabezas",
    "kind": "story",
    "source": "made up",
-   "text": "Los sábados, Olga arma un rompecabezas con su papá. Este tiene un barco, muchas nubes y un faro. Primero buscan las piezas de las orillas. El papá junta las azules porque son del mar. Olga prefiere las del barco. A veces pasan varios minutos sin hablar. Cuando ponen la última pieza, él prepara chocolate caliente.",
+   "text": "Los sábados, Olga arma un rompecabezas con su papá. El de hoy tiene un barco, muchas nubes y un faro. Primero buscan las piezas de las orillas. Su papá junta las azules porque son del mar. Olga prefiere las del barco. A veces pasan varios minutos sin hablar. Cuando ponen la última pieza, él prepara chocolate caliente.",
    "questions": [
     {
      "id": "es.r.g02.adult.p05.q1",
@@ -1109,7 +1109,7 @@
        "correct": false
       },
       {
-       "text": "De cómo hacer chocolate",
+       "text": "De cómo hacer chocolate para toda la familia",
        "correct": false
       },
       {
@@ -1235,7 +1235,7 @@
        "correct": false
       },
       {
-       "text": "Darío aprende su nuevo trabajo con la ayuda de Irma",
+       "text": "Darío aprende su nuevo trabajo",
        "correct": true
       }
      ]
@@ -1252,7 +1252,7 @@
        "correct": false
       },
       {
-       "text": "No sabe usar la máquina de café",
+       "text": "No sabe usar la máquina",
        "correct": true
       },
       {
@@ -1273,11 +1273,11 @@
      "why": "La «r» al principio de «rápido» suena fuerte.",
      "choices": [
       {
-       "text": "primer",
+       "text": "ahora",
        "correct": false
       },
       {
-       "text": "mejor",
+       "text": "pero",
        "correct": false
       },
       {
@@ -1285,7 +1285,7 @@
        "correct": true
       },
       {
-       "text": "Irma",
+       "text": "Darío",
        "correct": false
       }
      ]
@@ -1299,7 +1299,7 @@
    "title": "La bicicleta",
    "kind": "story",
    "source": "made up",
-   "text": "Efraín va al trabajo en bicicleta. Un lunes, la rueda de atrás estaba sin aire. No quería llegar tarde. Su vecino Saúl salió con un inflador en la mano. Entre los dos inflaron la rueda en pocos minutos. Efraín le dio las gracias y salió pedaleando. Esa tarde, le llevó a Saúl unas naranjas de su patio.",
+   "text": "Efraín va al trabajo en bicicleta. Un lunes, la rueda de atrás no tenía aire. No quería llegar tarde. Su vecino Saúl salió con un inflador en la mano. Entre los dos inflaron la rueda en pocos minutos. Efraín le dio las gracias y salió pedaleando. Esa tarde, le llevó a Saúl unas naranjas de su patio.",
    "questions": [
     {
      "id": "es.r.g02.adult.p08.q1",
@@ -1363,7 +1363,7 @@
        "correct": false
       },
       {
-       "text": "Efraín y Saúl la inflan con un inflador",
+       "text": "Efraín y Saúl la inflan",
        "correct": true
       },
       {

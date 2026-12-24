@@ -23,7 +23,7 @@
        "correct": false
       },
       {
-       "text": "La niña que construyó el volcán, en primera persona",
+       "text": "La niña que construyó el volcán",
        "correct": true
       },
       {
@@ -142,7 +142,7 @@
        "correct": false
       },
       {
-       "text": "Para pedir que se revuelva cada día",
+       "text": "Para pedir que la mezcla se revuelva todos los días",
        "correct": false
       }
      ]
@@ -163,7 +163,7 @@
        "correct": true
       },
       {
-       "text": "Las hojas se ponen verdes",
+       "text": "Las hojas secas se ponen verdes otra vez",
        "correct": false
       },
       {
@@ -188,7 +188,7 @@
      "skill": "reading.g05.m1.s1",
      "difficulty": 5,
      "question": "¿Qué raíz comparten «invisible», «visible» y «revisar», y con qué idea se relaciona?",
-     "why": "Las tres palabras tienen «vis» y todas hablan de lo que se ve.",
+     "why": "Las tres palabras tienen «vis» y todas se relacionan con ver.",
      "choices": [
       {
        "text": "«in», relacionada con escribir",
@@ -224,7 +224,7 @@
        "correct": true
       },
       {
-       "text": "Dos niños en una biblioteca",
+       "text": "Dos niños que hacen un experimento en una biblioteca",
        "correct": false
       },
       {
@@ -253,7 +253,7 @@
        "correct": false
       },
       {
-       "text": "Un error se corrige más fácil cuando alguien acompaña",
+       "text": "Un error se corrige mejor con compañía",
        "correct": true
       }
      ]
@@ -285,7 +285,7 @@
        "correct": false
       },
       {
-       "text": "Que no puede tocar el suelo",
+       "text": "Que no puede tocar el suelo del jardín",
        "correct": false
       },
       {
@@ -302,7 +302,7 @@
      "why": "Topos, lombrices y hormigas hacen túneles bajo el suelo.",
      "choices": [
       {
-       "text": "Los ejemplos de animales y sus túneles bajo el jardín",
+       "text": "Los ejemplos de animales y sus túneles",
        "correct": true
       },
       {
@@ -314,7 +314,7 @@
        "correct": false
       },
       {
-       "text": "La libreta donde Nicolás anota",
+       "text": "La libreta donde Nicolás anota lo que observa",
        "correct": false
       }
      ]
@@ -335,7 +335,7 @@
        "correct": false
       },
       {
-       "text": "Cuando la abuela abre el libro",
+       "text": "Cuando la abuela le muestra el libro de los animales",
        "correct": false
       },
       {
@@ -367,7 +367,7 @@
        "correct": false
       },
       {
-       "text": "La entrenadora, en primera persona",
+       "text": "La entrenadora, que habla de su propio equipo",
        "correct": false
       },
       {
@@ -375,7 +375,7 @@
        "correct": false
       },
       {
-       "text": "Un narrador de fuera que sigue sobre todo a Emilio",
+       "text": "Un narrador que está fuera del cuento",
        "correct": true
       }
      ]
@@ -413,7 +413,7 @@
      "why": "A Emilio le parecía un desperdicio y ella «aplaudía cada pase».",
      "choices": [
       {
-       "text": "Él como un desperdicio y ella como algo digno de aplauso",
+       "text": "Él como un desperdicio y ella como algo bueno",
        "correct": true
       },
       {
@@ -439,7 +439,7 @@
    "title": "Luces para las tortugas",
    "kind": "doc",
    "source": "made up",
-   "text": "En muchas playas, las tortugas marinas ponen sus huevos en la arena. Semanas después, las crías salen, casi siempre de noche, y deben llegar al mar. Para orientarse buscan la zona más clara, que en una playa oscura suele ser el horizonte sobre el agua.\nEl problema aparece cuando hay faroles, anuncios o ventanas encendidas cerca de la arena. Las crías pueden confundirse y caminar tierra adentro, lejos del mar. Allí se cansan y quedan expuestas al sol cuando amanece.\nPor eso, algunos pueblos costeros han tomado medidas. En temporada de anidación apagan las luces que no se necesitan. Otras las cubren para que apunten hacia abajo, o usan focos de color ámbar, que atraen menos a las tortugas. También hay familias que cierran las cortinas por la noche.\nSon cambios pequeños para las personas. Para una cría que cabe en la palma de la mano, pueden hacer una gran diferencia en su camino.",
+   "text": "En muchas playas, las tortugas marinas ponen sus huevos en la arena. Semanas después, las crías salen, casi siempre de noche, y deben llegar al mar. Para orientarse buscan la zona más clara, que en una playa oscura suele ser el horizonte sobre el agua.\nEl problema aparece cuando hay faroles, anuncios o ventanas encendidas cerca de la arena. Las crías pueden confundirse y caminar tierra adentro, lejos del mar. Allí se cansan y quedan expuestas al sol cuando amanece.\nPor eso, algunos pueblos costeros han tomado medidas. En temporada de anidación apagan las luces que no se necesitan. Las demás las cubren para que alumbren hacia abajo, o usan focos de color ámbar, que atraen menos a las tortugas. También hay familias que cierran las cortinas por la noche.\nSon cambios pequeños para las personas. Para una cría que cabe en la palma de la mano, pueden hacer una gran diferencia en su camino.",
    "questions": [
     {
      "id": "es.r.g05.child.p06.q1",
@@ -457,7 +457,7 @@
        "correct": false
       },
       {
-       "text": "Da instrucciones para criar tortugas en casa",
+       "text": "Da instrucciones para criar tortugas marinas en casa",
        "correct": false
       },
       {
@@ -478,7 +478,7 @@
        "correct": false
       },
       {
-       "text": "Dice cuántas tortugas hay en el mar",
+       "text": "Dice cuántas tortugas marinas hay en cada playa",
        "correct": false
       },
       {
@@ -499,7 +499,7 @@
      "why": "Buscan la zona más clara y los faroles las engañan.",
      "choices": [
       {
-       "text": "Porque el agua está demasiado fría",
+       "text": "Porque el agua está demasiado fría de noche",
        "correct": false
       },
       {
@@ -560,7 +560,7 @@
      "why": "El mensaje dice algo sobre actuar; lo demás solo nombra el asunto.",
      "choices": [
       {
-       "text": "Cómo se arma una cometa de tela",
+       "text": "Cómo se arma una cometa con varillas, hilo y tela",
        "correct": false
       },
       {
@@ -568,7 +568,7 @@
        "correct": false
       },
       {
-       "text": "Pedir ayuda no quita el mérito de hacer algo uno mismo",
+       "text": "Pedir ayuda no le quita mérito a lo que haces",
        "correct": true
       },
       {
@@ -597,7 +597,7 @@
        "correct": false
       },
       {
-       "text": "Quien cae muchas veces debe rendirse",
+       "text": "Quien falla muchas veces debe dejar de intentar",
        "correct": false
       }
      ]
@@ -642,7 +642,7 @@
      "id": "es.r.g05.child.p08.q2",
      "skill": "reading.g05.m1.s3",
      "difficulty": 5.3,
-     "question": "¿Qué parte de la frase te ayuda a comprobar el significado de «audible»?",
+     "question": "¿Qué parte del texto te ayuda a comprobar el significado de «audible»?",
      "why": "La voz baja explica por qué casi no se podía oír.",
      "choices": [
       {
@@ -650,7 +650,7 @@
        "correct": false
       },
       {
-       "text": "Que cantaba tan bajito que apenas llegaba a la segunda fila",
+       "text": "Que Mateo cantaba muy bajito",
        "correct": true
       },
       {
@@ -679,7 +679,7 @@
        "correct": false
       },
       {
-       "text": "Cuando las luces tapan las caras",
+       "text": "Cuando las luces no dejan ver las caras del público",
        "correct": false
       },
       {
@@ -697,7 +697,7 @@
    "title": "Las macetas del balcón",
    "kind": "story",
    "source": "made up",
-   "text": "Cuando nos mudamos, mi hija Valeria anunció que el balcón era demasiado estrecho para cualquier cosa. Yo pensé lo contrario desde el primer día: cabían, por lo menos, seis macetas. Ella quería poner una silla y nada más. No discutimos mucho. Compré tierra, rescaté unos botes de pintura vacíos y sembré cilantro, cebollín y hierbabuena. Durante semanas, Valeria salía con su libro, se sentaba de lado y suspiraba cada vez que rozaba una hoja. Según ella, yo había convertido su rincón de lectura en una selva. Según yo, le estaba regalando sombra y buen olor. Una tarde de agosto la encontré regando sin que nadie se lo pidiera. Me dijo que solo lo hacía porque las plantas le daban lástima. No la contradije. Al día siguiente apareció un banquito plegable, justo del tamaño que dejaba libre la última maceta. Creo que ese banquito fue su manera de decirme que ya había sitio para las dos ideas, aunque ninguna de las dos lo haya dicho en voz alta.",
+   "text": "Cuando nos mudamos, mi hija Valeria anunció que el balcón era demasiado estrecho para cualquier cosa. Yo pensé lo contrario desde el primer día: cabían, por lo menos, seis macetas. Ella quería poner una silla y nada más. No discutimos mucho. Compré tierra, rescaté unas latas de café vacías y sembré cilantro, cebollín y hierbabuena. Durante semanas, Valeria salía con su libro, se sentaba de lado y suspiraba cada vez que rozaba una hoja. Según ella, yo había convertido su rincón de lectura en una selva. Según yo, le estaba regalando sombra y buen olor. Una tarde de agosto la encontré regando sin que nadie se lo pidiera. Me dijo que solo lo hacía porque las plantas le daban lástima. No la contradije. Al día siguiente apareció un banquito plegable, justo del tamaño que dejaba libre la última maceta. Creo que ese banquito fue su manera de decirme que ya había sitio para las dos ideas, aunque ninguna de las dos lo haya dicho en voz alta.",
    "questions": [
     {
      "id": "es.r.g05.adult.p01.q1",
@@ -711,11 +711,11 @@
        "correct": false
       },
       {
-       "text": "Una vecina que mira desde fuera",
+       "text": "Una vecina que las mira desde otro balcón",
        "correct": false
       },
       {
-       "text": "La madre o el padre de Valeria, en primera persona",
+       "text": "La madre de Valeria, en primera persona",
        "correct": true
       },
       {
@@ -728,7 +728,7 @@
      "id": "es.r.g05.adult.p01.q2",
      "skill": "reading.g05.m4.s2",
      "difficulty": 5,
-     "question": "¿Qué cree quien narra sobre el banquito?",
+     "question": "¿Qué cree la narradora sobre el banquito?",
      "why": "Dice que fue «su manera de decirme que ya había sitio para las dos ideas».",
      "choices": [
       {
@@ -736,7 +736,7 @@
        "correct": false
       },
       {
-       "text": "Que es una señal de que Valeria aceptó las plantas",
+       "text": "Que Valeria ya aceptó las plantas",
        "correct": true
       },
       {
@@ -757,7 +757,7 @@
      "why": "Lo dicen las frases que empiezan con «Según ella» y «Según yo».",
      "choices": [
       {
-       "text": "Para Valeria eran un regalo; para quien narra, un estorbo",
+       "text": "Para Valeria eran un regalo; para su madre, un estorbo en el balcón",
        "correct": false
       },
       {
@@ -769,7 +769,7 @@
        "correct": false
       },
       {
-       "text": "Para Valeria eran una selva; para quien narra, sombra y buen olor",
+       "text": "Para Valeria eran una selva; para su madre, sombra y buen olor",
        "correct": true
       }
      ]
@@ -793,7 +793,7 @@
      "why": "Primero la poca presión, luego el óxido y después el arreglo del sábado.",
      "choices": [
       {
-       "text": "Explica un problema, su causa y el plan para arreglarlo",
+       "text": "Explica un problema, su causa y su arreglo",
        "correct": true
       },
       {
@@ -805,7 +805,7 @@
        "correct": false
       },
       {
-       "text": "Presenta opiniones a favor y en contra",
+       "text": "Presenta opiniones a favor y en contra del arreglo",
        "correct": false
       }
      ]
@@ -826,7 +826,7 @@
        "correct": false
       },
       {
-       "text": "Decir a los vecinos cómo prepararse para el corte",
+       "text": "Decir cómo prepararse para el corte",
        "correct": true
       },
       {
@@ -843,7 +843,7 @@
      "why": "El aviso lo dice después de mencionar el tramo oxidado.",
      "choices": [
       {
-       "text": "Porque el óxido reduce el espacio dentro de la tubería",
+       "text": "Porque el óxido estrecha la tubería por dentro",
        "correct": true
       },
       {
@@ -908,11 +908,11 @@
        "correct": false
       },
       {
-       "text": "La forma de hablar de una persona también merece guardarse",
+       "text": "La voz de una persona también merece guardarse",
        "correct": true
       },
       {
-       "text": "La biografía de un hermano",
+       "text": "La biografía de un hermano que emigró cuando era joven",
        "correct": false
       },
       {
@@ -937,11 +937,11 @@
        "correct": false
       },
       {
-       "text": "Corregir siempre mejora cualquier texto",
+       "text": "Corregir las faltas siempre mejora cualquier texto",
        "correct": false
       },
       {
-       "text": "Cuidar un recuerdo no significa borrar sus imperfecciones",
+       "text": "Un recuerdo vale aunque tenga imperfecciones",
        "correct": true
       }
      ]
@@ -965,7 +965,7 @@
      "why": "«port» es llevar, y un taller portátil va con Rogelio.",
      "choices": [
       {
-       "text": "Que se queda fijo en un lugar",
+       "text": "Que se queda fijo en el mismo lugar",
        "correct": false
       },
       {
@@ -973,7 +973,7 @@
        "correct": false
       },
       {
-       "text": "Que se puede llevar de un lado a otro",
+       "text": "Que se puede llevar a otro lugar",
        "correct": true
       },
       {
@@ -1002,7 +1002,7 @@
        "correct": true
       },
       {
-       "text": "El cuarto del fondo del local",
+       "text": "El cuarto del fondo, donde guarda refacciones",
        "correct": false
       }
      ]
@@ -1015,11 +1015,11 @@
      "why": "Trabajar en la calle permite que otros miren y aprendan.",
      "choices": [
       {
-       "text": "Cuando olvida una llave y llega tarde",
+       "text": "Cuando olvida una llave y llega tarde a una casa",
        "correct": false
       },
       {
-       "text": "Cuando los vecinos se acercan a aprender mientras él trabaja",
+       "text": "Cuando los vecinos se acercan a aprender",
        "correct": true
       },
       {
@@ -1051,7 +1051,7 @@
      "why": "Habla de los dos en tercera persona y no participa.",
      "choices": [
       {
-       "text": "Un narrador de fuera que presenta a Yadira y a Fabián",
+       "text": "Un narrador que está fuera de la historia",
        "correct": true
       },
       {
@@ -1063,7 +1063,7 @@
        "correct": false
       },
       {
-       "text": "El dueño de la lavandería",
+       "text": "El dueño de la lavandería, que puso la aplicación",
        "correct": false
       }
      ]
@@ -1105,7 +1105,7 @@
        "correct": false
       },
       {
-       "text": "Los dos como un gasto inútil",
+       "text": "Los dos como un gasto que la lavandería no necesitaba",
        "correct": false
       },
       {
@@ -1145,7 +1145,7 @@
        "correct": false
       },
       {
-       "text": "Compara dos maneras, con sus ventajas y desventajas",
+       "text": "Compara dos maneras de hacer lo mismo",
        "correct": true
       },
       {
@@ -1174,7 +1174,7 @@
        "correct": false
       },
       {
-       "text": "Dice que las toallas no se deben lavar",
+       "text": "Dice que las toallas gruesas no se deben lavar en casa",
        "correct": false
       }
      ]
@@ -1199,7 +1199,7 @@
        "correct": true
       },
       {
-       "text": "Porque la etiqueta se borra menos",
+       "text": "Porque la etiqueta se borra menos al aire libre",
        "correct": false
       }
      ]
@@ -1213,7 +1213,7 @@
    "title": "El ensayo del coro",
    "kind": "story",
    "source": "made up",
-   "text": "El coro del barrio tenía tres semanas para preparar la función de invierno y ningún orden. Cada ensayo empezaba tarde y terminaba a medias. Perla, que canta de contralto y trabaja manejando un camión de reparto, llegó un jueves con un cronómetro en el bolsillo y una hoja. Había hecho un cronograma: diez minutos para calentar la voz, veinte para la pieza difícil, quince para las demás. El director la miró con desconfianza; dijo que la música no se cocina con reloj. Perla no insistió. Solo dejó la hoja sobre el piano. Aquella noche volvieron a quedarse sin ensayar el final. El jueves siguiente, el director pidió la hoja, tachó un número, sumó cinco minutos a la pieza difícil y le preguntó si podía avisar cuando se cumpliera cada tramo. La noche de la función llegaron a la última nota juntos. Al salir, él le devolvió el cronómetro, que ya llevaba dos semanas colgado de su propio cuello.",
+   "text": "El coro del barrio tenía tres semanas para preparar la función de invierno y ningún orden. Cada ensayo empezaba tarde y terminaba a medias. Perla, que canta como contralto y trabaja manejando un camión de reparto, llegó un jueves con un cronómetro en el bolsillo y una hoja. Había hecho un cronograma: diez minutos para calentar la voz, veinte para la pieza difícil, quince para las demás. El director la miró con desconfianza; dijo que la música no se cocina con reloj. Perla no insistió. Solo dejó la hoja sobre el piano. Aquella noche volvieron a quedarse sin ensayar el final. El jueves siguiente, el director pidió la hoja, tachó un número, sumó cinco minutos a la pieza difícil y le preguntó si podía avisar cuando se cumpliera cada tramo. La noche de la función llegaron a la última nota juntos. Al salir, él le devolvió el cronómetro, que ya llevaba dos semanas colgado de su propio cuello.",
    "questions": [
     {
      "id": "es.r.g05.adult.p07.q1",
@@ -1248,7 +1248,7 @@
      "why": "Es una idea sobre cómo actuar; las otras solo nombran el asunto.",
      "choices": [
       {
-       "text": "Los ensayos de un coro de barrio",
+       "text": "Los ensayos de un coro de barrio en invierno",
        "correct": false
       },
       {
@@ -1256,7 +1256,7 @@
        "correct": false
       },
       {
-       "text": "Una buena idea puede convencer si se ofrece sin forzar",
+       "text": "Una buena idea convence mejor sin forzar",
        "correct": true
       },
       {
@@ -1273,7 +1273,7 @@
      "why": "El director pide la hoja y el coro llega junto al final.",
      "choices": [
       {
-       "text": "Nunca se debe medir el tiempo al cantar",
+       "text": "Nunca se debe medir el tiempo cuando se canta en grupo",
        "correct": false
       },
       {
@@ -1299,7 +1299,7 @@
    "title": "La luz del pasillo",
    "kind": "story",
    "source": "made up",
-   "text": "En el edificio de Ernestina, el pasillo llevaba meses a oscuras. Todos lo comentaban en las escaleras y todos suponían que alguien más había avisado. Ella usaba la pantalla del teléfono para encontrar la cerradura. Una noche vio a la vecina del cuatro, que camina despacio, tanteando la pared escalón por escalón. Al día siguiente Ernestina escribió una nota para la administración y la llevó puerta por puerta. Juntó once firmas. No consiguió la de un señor que aseguró que no serviría de nada. Pasaron diez días sin respuesta. Volvió a entregar la nota, con una copia sellada. A la tercera semana, un electricista instaló dos focos luminosos con sensor. Esa noche el pasillo se encendió al primer paso. El señor que no quiso firmar abrió su puerta, miró hacia arriba y preguntó quién había logrado que vinieran. Ernestina le contestó que once personas, y que en la próxima carta todavía quedaba un renglón libre.",
+   "text": "En el edificio de Ernestina, el pasillo llevaba meses a oscuras. Todos lo comentaban en las escaleras y todos suponían que alguien más había avisado. Ella usaba la pantalla del teléfono para encontrar la cerradura. Una noche vio a la vecina del cuatro, que camina despacio, tanteando la pared paso a paso. Al día siguiente Ernestina escribió una nota para la administración y la llevó puerta por puerta. Juntó once firmas. No consiguió la de un señor que aseguró que no serviría de nada. Pasaron diez días sin respuesta. Volvió a entregar la nota, con una copia sellada. A la tercera semana, un electricista instaló dos focos luminosos con sensor. Esa noche el pasillo se encendió al primer paso. El señor que no quiso firmar abrió su puerta, miró hacia arriba y preguntó quién había logrado que vinieran. Ernestina le contestó que once personas, y que en la próxima carta todavía quedaba un renglón libre.",
    "questions": [
     {
      "id": "es.r.g05.adult.p08.q1",
@@ -1346,7 +1346,7 @@
        "correct": false
       },
       {
-       "text": "Que pasaron diez días sin respuesta",
+       "text": "Que pasaron diez días sin ninguna respuesta",
        "correct": false
       }
      ]
@@ -1371,7 +1371,7 @@
        "correct": false
       },
       {
-       "text": "Cuando Ernestina escribe la nota y va puerta por puerta",
+       "text": "Cuando Ernestina va puerta por puerta con la nota",
        "correct": true
       }
      ]

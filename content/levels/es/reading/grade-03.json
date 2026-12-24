@@ -73,7 +73,7 @@
        "correct": false
       },
       {
-       "text": "Barre la entrada y saluda al cartero",
+       "text": "Barre la entrada",
        "correct": true
       },
       {
@@ -95,21 +95,21 @@
    "title": "Dos tardes de juego",
    "kind": "story",
    "source": "made up",
-   "text": "Parte 1. Julia sacó su cuerda de saltar al patio. Contó en voz alta hasta treinta sin tropezar. Su vecino Teo la miraba desde la reja. —¿Puedo intentarlo? —preguntó él en voz bajita. Julia le prestó la cuerda y contó con él. Teo se enredó tres veces, pero a la cuarta logró dar diez saltos seguidos.\nParte 2. Marcos quería armar una torre con bloques. La torre se caía una y otra vez. Su prima Ana se sentó a su lado. —Vamos a rehacerla desde abajo —dijo ella con calma—. Pusieron los bloques grandes en la base y los chiquitos arriba. Esta vez, la torre se quedó de pie.",
+   "text": "Parte 1. Julia sacó su cuerda de saltar al patio. Contó en voz alta hasta treinta sin tropezar. Su vecino Teo la miraba desde la reja. —¿Puedo intentarlo? —preguntó él en voz bajita. Julia le prestó la cuerda y contó con él. Teo se enredó tres veces, pero a la cuarta logró dar diez saltos seguidos.\nParte 2. Marcos quería armar una torre con bloques. La torre se caía una y otra vez. Su prima Ana se sentó a su lado. —Vamos a rehacerla desde abajo —dijo ella con calma. Pusieron los bloques grandes en la base y los chiquitos arriba. Esta vez, la torre se quedó de pie.",
    "questions": [
     {
      "id": "es.r.g03.child.p02.q1",
      "skill": "reading.g03.m4.s1",
      "difficulty": 2.7,
      "question": "¿En qué se parecen las dos partes?",
-     "why": "Julia presta su cuerda y Ana ayuda a Marcos: en las dos hay ayuda al jugar.",
+     "why": "Julia le presta su cuerda a Teo y Ana ayuda a Marcos a armar la torre.",
      "choices": [
       {
        "text": "Los dos niños saltan la cuerda",
        "correct": false
       },
       {
-       "text": "Un niño comparte el juego con otro",
+       "text": "Una niña ayuda a un niño",
        "correct": true
       },
       {
@@ -267,7 +267,7 @@
    "title": "Antes del partido",
    "kind": "story",
    "source": "made up",
-   "text": "Parte 1. El sábado, Rubí se despertó antes que el despertador. Revisó sus tenis, llenó su botella de agua y dobló su camiseta morada. En el desayuno casi no habló. Miraba el reloj a cada rato y movía los pies debajo de la mesa. Antes de salir, se amarró las agujetas dos veces.\nParte 2. Esa mañana, Benja buscó sus guantes por toda la casa. Los encontró dentro de una mochila vieja. Después practicó en el pasillo, atrapando una pelota de calcetines. Su abuelo le lanzaba la pelota y contaba cada atrapada. Benja sonreía, pero también se mordía el labio y preguntaba cuánto faltaba para irse.",
+   "text": "Parte 1. El sábado, Rubí se despertó antes de que sonara el despertador. Revisó sus tenis, llenó su botella de agua y dobló su camiseta morada. En el desayuno casi no habló. Miraba el reloj a cada rato y movía los pies debajo de la mesa. Antes de salir, se amarró las agujetas dos veces.\nParte 2. Esa mañana, Benja buscó sus guantes por toda la casa. Los encontró dentro de una mochila vieja. Después practicó en el pasillo, atrapando una pelota de calcetines. Su abuelo le lanzaba la pelota y contaba cada atrapada. Benja sonreía, pero también se mordía el labio y preguntaba cuánto faltaba para irse.",
    "questions": [
     {
      "id": "es.r.g03.child.p04.q1",
@@ -327,7 +327,7 @@
      "why": "Rubí revisa sus cosas y Benja practica: ambos se preparan con nervios.",
      "choices": [
       {
-       "text": "Los dos se preparan para algo que les importa",
+       "text": "Los dos se preparan para algo importante",
        "correct": true
       },
       {
@@ -335,11 +335,11 @@
        "correct": false
       },
       {
-       "text": "Los dos practican con su abuelo",
+       "text": "Los dos practican con su abuelo en el patio",
        "correct": false
       },
       {
-       "text": "Los dos se quedan dormidos tarde",
+       "text": "Los dos se despiertan tarde",
        "correct": false
       }
      ]
@@ -353,7 +353,7 @@
    "title": "La carta para el futuro",
    "kind": "story",
    "source": "made up",
-   "text": "La maestra Ofelia propuso algo distinto. Cada alumno escribiría una carta para leerla a fin de año. Santi pensó un rato y empezó a escribir. Contó que quería aprender a nadar y leer un libro sin dibujos. Al final de la página, escribió que ojalá su equipo aprendiera a cuidar el huerto. También dibujó a su perro con orejas enormes. Cuando terminó, dobló la hoja en tres partes y la metió en un sobre. La maestra guardó todos los sobres en una lata roja y la puso en el estante más alto del salón.",
+   "text": "La maestra Ofelia propuso algo distinto. Cada alumno escribiría una carta para leerla a fin de año. Santi pensó un rato y empezó a escribir. Contó que quería aprender a nadar y leer un libro sin dibujos. Al final de la página, escribió que ojalá su grupo aprendiera a cuidar el huerto. También dibujó a su perro con orejas enormes. Cuando terminó, dobló la hoja en tres partes y la metió en un sobre. La maestra guardó todos los sobres en una lata roja y la puso en el estante más alto del salón.",
    "questions": [
     {
      "id": "es.r.g03.child.p05.q1",
@@ -439,7 +439,7 @@
    "title": "Dos mascotas",
    "kind": "story",
    "source": "made up",
-   "text": "Parte 1. El conejo de Dulce se llama Copo. Es blanco y muy veloz. Por la tarde, Dulce limpia su jaula y le pone agua limpia y hojas frescas. Después lo deja correr en el pasillo, donde Copo da saltos y se esconde detrás de una maceta.\n—¡Copo, no te escondas! —grita Dulce riéndose.\nParte 2. La tortuga de Omar se llama Lenteja. Camina despacio y toma el sol sobre una piedra. Omar cambia el agua de su pecera dos veces por semana. Antes de darle de comer, destapa el frasco del alimento. También le deja hojas verdes. Cuando Lenteja se asusta, se mete en su caparazón.",
+   "text": "Parte 1. El conejo de Dulce se llama Copo. Es blanco y muy veloz. Por la tarde, Dulce limpia su jaula y le pone agua y hojas frescas. Después lo deja correr en el pasillo, donde Copo da saltos y se esconde detrás de una maceta.\n—¡Copo, no te escondas! —grita Dulce riéndose.\nParte 2. La tortuga de Omar se llama Lenteja. Camina despacio y toma el sol sobre una piedra. Omar cambia el agua de su pecera dos veces por semana. Antes de darle de comer, destapa el frasco del alimento. También le deja hojas verdes. Cuando Lenteja se asusta, se mete en su caparazón.",
    "questions": [
     {
      "id": "es.r.g03.child.p06.q1",
@@ -453,7 +453,7 @@
        "correct": false
       },
       {
-       "text": "Un niño cuida a su mascota",
+       "text": "Las dos mascotas reciben cuidados",
        "correct": true
       },
       {
@@ -470,7 +470,7 @@
      "id": "es.r.g03.child.p06.q2",
      "skill": "reading.g03.m1.s2",
      "difficulty": 3,
-     "question": "En «destapa», ¿qué quiere decir la palabra?",
+     "question": "¿Qué quiere decir «destapa»?",
      "why": "El comienzo «des-» cambia «tapar» a lo contrario: quitar la tapa.",
      "choices": [
       {
@@ -525,7 +525,7 @@
    "title": "Dos maneras de llegar",
    "kind": "story",
    "source": "made up",
-   "text": "Parte 1. Mateo va a la escuela en autobús. Espera en la esquina con su mochila verde. El viaje dura media hora, así que a veces mira por la ventana y cuenta los perros que ve. Su récord es de once en una sola mañana. Cuando llega, guarda el número en la cabeza para contárselo a sus amigos.\nParte 2. Lucía vive muy cerca y va caminando con su tía. En el camino pasan por un puente de madera y saludan a la señora de las flores. Tardan diez minutos. Si llueve, caminan bajo un paraguas grandísimo de rayas y brincan los charcos juntas.",
+   "text": "Parte 1. Mateo va a la escuela en autobús. Espera en la esquina con su mochila verde. El viaje dura media hora, así que a veces mira por la ventana y cuenta los perros que ve. Su récord es de once en una sola mañana. Cuando llega, se aprende el número de memoria para contárselo a sus amigos.\nParte 2. Lucía vive muy cerca y va caminando con su tía. En el camino pasan por un puente de madera y saludan a la señora de las flores. Tardan diez minutos. Si llueve, caminan bajo un paraguas grandísimo de rayas y brincan los charcos juntas.",
    "questions": [
     {
      "id": "es.r.g03.child.p07.q1",
@@ -642,11 +642,11 @@
      "id": "es.r.g03.child.p08.q2",
      "skill": "reading.g03.m3.s3",
      "difficulty": 3,
-     "question": "¿Por qué Joel repasa las letras dos veces?",
+     "question": "¿Para qué repasa Joel las letras dos veces?",
      "why": "El texto dice «para que se leyeran desde lejos».",
      "choices": [
       {
-       "text": "Porque se le acabó la tiza",
+       "text": "Para gastar la tiza",
        "correct": false
       },
       {
@@ -654,11 +654,11 @@
        "correct": false
       },
       {
-       "text": "Para que otros puedan leerlas de lejos",
+       "text": "Para que se lean de lejos",
        "correct": true
       },
       {
-       "text": "Porque quiere borrar un planeta",
+       "text": "Para borrar un planeta",
        "correct": false
       }
      ]
@@ -801,7 +801,7 @@
        "correct": false
       },
       {
-       "text": "Los dos piden un favor con cortesía",
+       "text": "Los dos piden un favor",
        "correct": true
       },
       {
@@ -904,7 +904,7 @@
      "why": "La parte 1 dice «los domingos» y la parte 2 «cada noche».",
      "choices": [
       {
-       "text": "Ella come fuera y él en casa",
+       "text": "Ella come en la calle y él en su casa",
        "correct": false
       },
       {
@@ -926,7 +926,7 @@
      "skill": "reading.g03.m1.s3",
      "difficulty": 2.7,
      "question": "¿Qué quiere decir «sabroso» en el texto?",
-     "why": "La terminación «-oso» viene de «sabor»: algo lleno de gusto.",
+     "why": "«Sabroso» viene de «sabor». Aquí habla de un momento que se disfruta mucho.",
      "choices": [
       {
        "text": "Que se disfruta mucho",
@@ -1015,7 +1015,7 @@
      "why": "Fabiola tiene las manos frías y Ernesto mira la alberca antes de entrar.",
      "choices": [
       {
-       "text": "Ya son expertos en la materia",
+       "text": "Los dos ya son expertos",
        "correct": false
       },
       {
@@ -1023,11 +1023,11 @@
        "correct": false
       },
       {
-       "text": "Los dos se sientan al fondo",
+       "text": "Los dos se sientan al fondo del salón",
        "correct": false
       },
       {
-       "text": "Empiezan con dudas algo que es nuevo",
+       "text": "Los dos empiezan algo nuevo con dudas",
        "correct": true
       }
      ]
@@ -1299,7 +1299,7 @@
    "title": "Antes de la entrevista",
    "kind": "story",
    "source": "made up",
-   "text": "Parte 1. Maribel planchó su blusa la noche anterior. Imprimió dos copias de su hoja de trabajo y las guardó en una carpeta. También dejó sus zapatos junto a la puerta. Luego practicó sus respuestas frente al espejo hasta que le salieron con voz firme.\nParte 2. Arturo revisó el mapa para saber qué autobús tomar. Puso dos alarmas en su reloj. Por la mañana salió con tanta anticipación que tuvo que dar tres vueltas a la manzana antes de entrar. En el bolsillo llevaba una lista de preguntas que quería hacer sobre el horario y las tareas del puesto.",
+   "text": "Parte 1. Maribel planchó su blusa la noche anterior. Imprimió dos copias de su currículum y las guardó en una carpeta. También dejó sus zapatos junto a la puerta. Luego practicó sus respuestas frente al espejo hasta que le salieron con voz firme.\nParte 2. Arturo revisó el mapa para saber qué autobús tomar. Puso dos alarmas en su reloj. Por la mañana salió con tanta anticipación que tuvo que dar tres vueltas a la manzana antes de entrar. En el bolsillo llevaba una lista de preguntas que quería hacer sobre el horario y las tareas del puesto.",
    "questions": [
     {
      "id": "es.r.g03.adult.p08.q1",
@@ -1359,7 +1359,7 @@
      "why": "Ella practica y él revisa la ruta: los dos se preparan.",
      "choices": [
       {
-       "text": "Se preparan bien para una cita importante",
+       "text": "Se preparan para algo importante",
        "correct": true
       },
       {

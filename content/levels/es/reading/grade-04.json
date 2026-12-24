@@ -6,7 +6,7 @@
    "id": "es.r.g04.child.p01",
    "grade": 4,
    "audience": "child",
-   "title": "El último turno en el columpio",
+   "title": "El turno en el columpio",
    "kind": "story",
    "source": "made up",
    "text": "En el parque de Villa Jacaranda solo hay un columpio grande. Esa tarde, Inés llevaba veinte minutos esperando. Cuando por fin le tocó, vio llegar a un niño más pequeño que caminaba con muletas. Él se quedó mirando el columpio, apretó los labios y bajó la vista. Inés ya tenía las manos en las cadenas. Miró al niño, miró el columpio y suspiró.\n—Ve tú primero —dijo, y detuvo el asiento para que él pudiera sentarse sin prisa.\nEl niño se llamaba Simón. Le explicó que casi nunca alcanzaba turno porque tardaba en llegar. Inés lo empujó despacio y contó en voz alta cada vaivén. Al rato, Simón le propuso turnarse de diez en diez. Ella aceptó con una sonrisa enorme.",
@@ -27,7 +27,7 @@
        "correct": false
       },
       {
-       "text": "Le cede el turno porque nota que él quiere subir",
+       "text": "Le cede el turno porque él quiere subir",
        "correct": true
       },
       {
@@ -77,7 +77,7 @@
        "correct": false
       },
       {
-       "text": "Porque había esperado mucho y le costaba decidir",
+       "text": "Porque le costaba dejar el columpio",
        "correct": true
       },
       {
@@ -187,7 +187,7 @@
      "id": "es.r.g04.child.p03.q1",
      "skill": "reading.g04.m1.s1",
      "difficulty": 4,
-     "question": "En «se mueven en la penumbra», ¿qué quiere decir «penumbra»?",
+     "question": "En «moverse en la penumbra», ¿qué quiere decir «penumbra»?",
      "why": "El texto habla de la noche y de «la poca luz de la luna».",
      "choices": [
       {
@@ -241,7 +241,7 @@
      "why": "Los ojos del búho y el eco del murciélago sirven para moverse de noche.",
      "choices": [
       {
-       "text": "La luna es redonda y las hojas son verdes",
+       "text": "La luna es redonda y las hojas de los árboles son verdes",
        "correct": false
       },
       {
@@ -277,7 +277,7 @@
      "why": "El texto opone «áspera» a «lisa como la cáscara de un huevo».",
      "choices": [
       {
-       "text": "Que raspa al tocarla, lo contrario de lisa",
+       "text": "Que raspa al tocarla",
        "correct": true
       },
       {
@@ -327,7 +327,7 @@
      "why": "El resumen junta el problema, el arreglo y el final.",
      "choices": [
       {
-       "text": "El abuelo pinta una puerta azul para la fiesta",
+       "text": "El abuelo pinta una puerta azul para la fiesta y luego invita a la vecina",
        "correct": false
       },
       {
@@ -335,7 +335,7 @@
        "correct": true
       },
       {
-       "text": "Una vecina vende un banco nuevo a la familia",
+       "text": "Una vecina vende un banco nuevo a la familia y Paula lo pinta de azul",
        "correct": false
       },
       {
@@ -353,7 +353,7 @@
    "title": "El perro que no era suyo",
    "kind": "story",
    "source": "made up",
-   "text": "Durante tres días, un perro color miel apareció frente a la casa de Julián. Él le puso agua en un plato hondo y le habló desde los escalones. Al cuarto día, el perro movió la cola apenas lo vio. Julián ya le había escogido un nombre: Canelo. Esa tarde encontró en un poste un cartel con una foto. «Se busca a Toffee», decía, y abajo había un dibujo hecho con crayones. Julián leyó el cartel dos veces. Se quedó quieto, con la correa vieja en la mano. Después arrancó una tira con el número y caminó muy despacio hasta su casa. Pidió a su papá que llamara. Cuando la familia llegó, una niña abrazó al perro y se puso a llorar de alegría. Julián sonrió, aunque se le humedecieron los ojos.",
+   "text": "Durante tres días, un perro color miel apareció frente a la casa de Julián. Él le puso agua en un plato hondo y le habló desde los escalones. Al cuarto día, el perro movió la cola apenas lo vio. Julián ya le había escogido un nombre: Canelo. Esa tarde encontró en un poste un cartel con una foto. «Se busca a Coco», decía, y abajo había un dibujo hecho con crayones. Julián leyó el cartel dos veces. Se quedó quieto, con la correa vieja en la mano. Después arrancó una tira con el número y caminó muy despacio hasta su casa. Pidió a su papá que llamara. Cuando la familia llegó, una niña abrazó al perro y se puso a llorar de alegría. Julián sonrió, aunque se le humedecieron los ojos.",
    "questions": [
     {
      "id": "es.r.g04.child.p05.q1",
@@ -396,7 +396,7 @@
        "correct": false
       },
       {
-       "text": "Aburrido, porque no pasa nada",
+       "text": "Aburrido, porque no tiene con quién jugar",
        "correct": false
       },
       {
@@ -439,7 +439,7 @@
    "title": "Horario de la biblioteca",
    "kind": "doc",
    "source": "made up",
-   "text": "La biblioteca de Río Claro preparó actividades para las vacaciones. La señorita Ávila colgó una tabla en la entrada para que las familias escojan. Los lugares son limitados, así que conviene anotarse temprano. Cada niño puede inscribirse hasta en dos actividades, siempre que no sean el mismo día.\nActividad - Día - Hora - Lugares\nCuentos en voz alta - lunes - 10:00 - 25\nTaller de cómics - martes - 11:00 - 12\nClub de ajedrez - jueves - 10:00 - 16\nTeatro de títeres - viernes - 4:00 - 30\nAna quiere ir al taller de cómics y también al teatro. Su hermano Beto prefiere el ajedrez, pero por las mañanas del jueves tiene clase de natación. La señorita Ávila le sugirió probar los cuentos del lunes, aunque Beto puso cara de duda.",
+   "text": "La biblioteca de Río Claro preparó actividades para las vacaciones. La señorita Ávila colgó una tabla en la entrada para que las familias escogieran. Los lugares son limitados, así que conviene anotarse temprano. Cada niño puede inscribirse hasta en dos actividades, siempre que no sean el mismo día.\nActividad - Día - Hora - Lugares\nCuentos en voz alta - lunes - 10:00 - 25\nTaller de cómics - martes - 11:00 - 12\nClub de ajedrez - jueves - 10:00 - 16\nTeatro de títeres - viernes - 4:00 - 30\nAna quiere ir al taller de cómics y también al teatro. Su hermano Beto prefiere el ajedrez, pero los jueves por la mañana tiene clase de natación. La señorita Ávila le sugirió probar los cuentos del lunes, aunque Beto puso cara de duda.",
    "questions": [
     {
      "id": "es.r.g04.child.p06.q1",
@@ -568,7 +568,7 @@
        "correct": false
       },
       {
-       "text": "De las formas en que viajan las semillas",
+       "text": "De cómo viajan las semillas",
        "correct": true
       },
       {
@@ -589,7 +589,7 @@
        "correct": false
       },
       {
-       "text": "Las playas tienen arena y las aves plumas",
+       "text": "Las playas tienen arena y las aves tienen muchas plumas",
        "correct": false
       },
       {
@@ -617,7 +617,7 @@
      "id": "es.r.g04.child.p08.q1",
      "skill": "reading.g04.m1.s2",
      "difficulty": 4,
-     "question": "En «una punta diminuta», ¿qué quiere decir «diminuta»? Fíjate en el ejemplo.",
+     "question": "En «una punta verde, diminuta», ¿qué quiere decir «diminuta»? Fíjate en el ejemplo.",
      "why": "El texto la compara con «la uña de su dedo meñique».",
      "choices": [
       {
@@ -675,7 +675,7 @@
        "correct": false
       },
       {
-       "text": "La abuela de Camila escribe cartas a sus vecinos",
+       "text": "La abuela de Camila escribe cartas a sus vecinos y las reparte por el río",
        "correct": false
       },
       {
@@ -697,7 +697,7 @@
    "title": "El cambio de turno",
    "kind": "story",
    "source": "made up",
-   "text": "Amparo trabaja en una panadería industrial y sale a las tres. Ese viernes ya tenía la bolsa al hombro cuando vio a Noé, el muchacho nuevo, frente a la máquina de empacar. Las bolsas salían torcidas y se amontonaban en la banda. Noé miraba a un lado y a otro, con las orejas rojas, sin atreverse a llamar al encargado. Amparo revisó la hora: su autobús pasaba en diez minutos y el siguiente tardaba media hora. Dejó la bolsa en una silla.\n—A mí también se me atoraba —dijo, y le enseñó a ajustar la guía antes de encenderla.\nPracticaron juntos hasta que salieron veinte paquetes parejos. Amparo perdió el autobús. Mientras esperaba el otro, recibió un mensaje de Noé con una sola palabra: «Gracias». Lo leyó dos veces y guardó el teléfono sonriendo.",
+   "text": "Amparo trabaja en una panadería industrial y sale a las tres. Ese viernes ya tenía la bolsa al hombro cuando vio a Noé, el muchacho nuevo, frente a la máquina de empacar. Las bolsas salían torcidas y se amontonaban en la banda. Noé miraba a un lado y a otro, con las orejas rojas, sin atreverse a llamar al encargado. Amparo revisó la hora: su autobús pasaba en diez minutos y el siguiente tardaba media hora. Dejó la bolsa en una silla.\n—A mí también se me atoraba —dijo, y le enseñó a ajustar la guía antes de encender la máquina.\nPracticaron juntos hasta que salieron veinte paquetes parejos. Amparo perdió el autobús. Mientras esperaba el otro, recibió un mensaje de Noé con una sola palabra: «Gracias». Lo leyó dos veces y guardó el teléfono sonriendo.",
    "questions": [
     {
      "id": "es.r.g04.adult.p01.q1",
@@ -753,11 +753,11 @@
      "id": "es.r.g04.adult.p01.q3",
      "skill": "reading.g04.m4.s3",
      "difficulty": 4.3,
-     "question": "¿Por qué decide Amparo decir «A mí también se me atoraba»?",
+     "question": "¿Para qué le dice Amparo a Noé «A mí también se me atoraba»?",
      "why": "Al contar que ella pasó por lo mismo, le quita pena a Noé.",
      "choices": [
       {
-       "text": "Para presumir que ella nunca falla",
+       "text": "Para presumir de que trabaja rápido",
        "correct": false
       },
       {
@@ -783,7 +783,7 @@
    "title": "Rutas del autobús",
    "kind": "doc",
    "source": "made up",
-   "text": "La ciudad de San Telmo cambió algunas rutas de autobús desde este mes. En la parada central pegaron una tabla para que los pasajeros sepan qué autobús les conviene. Los horarios son de lunes a viernes. Los fines de semana todas las rutas pasan cada cuarenta minutos.\nRuta - Primer viaje - Pasa cada - Llega hasta\n12 - 5:30 - 15 minutos - Mercado Norte\n18 - 6:00 - 30 minutos - Hospital Central\n24 - 5:00 - 20 minutos - Parque Industrial\n31 - 6:30 - 10 minutos - Centro\nDoña Lucha entra a trabajar a las seis en el Parque Industrial. Antes tomaba la ruta 12 y luego caminaba un buen rato. Ahora una compañera le avisó que hay un autobús que la deja en la puerta, y decidió probarlo el lunes. También le dijo que saliera con tiempo la primera vez.",
+   "text": "La ciudad de San Telmo cambió algunas rutas de autobús este mes. En la parada central pegaron una tabla para que los pasajeros sepan qué autobús les conviene. Los horarios son de lunes a viernes. Los fines de semana todas las rutas pasan cada cuarenta minutos.\nRuta - Primer viaje - Pasa cada - Llega hasta\n12 - 5:30 - 15 minutos - Mercado Norte\n18 - 6:00 - 30 minutos - Hospital Central\n24 - 5:00 - 20 minutos - Parque Industrial\n31 - 6:30 - 10 minutos - Centro\nDoña Lucha entra a trabajar a las seis en el Parque Industrial. Antes tomaba la ruta 12 y luego caminaba un buen rato. Ahora una compañera le avisó que hay un autobús que la deja en la puerta, y decidió probarlo el lunes. También le dijo que saliera con tiempo la primera vez.",
    "questions": [
     {
      "id": "es.r.g04.adult.p02.q1",
@@ -843,7 +843,7 @@
      "why": "Trabaja en el Parque Industrial a las 6 y la 24 sale desde las 5:00.",
      "choices": [
       {
-       "text": "La 31, porque llega al Centro cada diez minutos",
+       "text": "La 31, porque llega al Centro y pasa cada diez minutos",
        "correct": false
       },
       {
@@ -851,7 +851,7 @@
        "correct": false
       },
       {
-       "text": "La 24, porque llega al Parque Industrial y empieza temprano",
+       "text": "La 24, porque llega al Parque Industrial temprano",
        "correct": true
       },
       {
@@ -869,7 +869,7 @@
    "title": "El arte de escuchar",
    "kind": "story",
    "source": "made up",
-   "text": "Muchas veces creemos que escuchamos, pero en realidad esperamos nuestro turno para hablar. Escuchar con atención pide otra cosa. Primero, dejar a un lado lo que distrae: el aparato en la mano o la televisión encendida. Segundo, mirar a la persona sin interrumpirla, aunque haga una pausa larga. Las pausas sirven para ordenar las ideas. Tercero, repetir con tus palabras lo que entendiste: «Entonces te preocupa llegar tarde». Si te equivocaste, la otra persona podrá corregirte. Por último, preguntar antes de aconsejar. A veces alguien no busca una solución, solo quiere desahogarse, o sea, soltar lo que trae guardado. Quien escucha así evita malentendidos en casa y en el trabajo. No hace falta ser experto. Basta con un poco de paciencia y ganas de comprender.",
+   "text": "Muchas veces creemos que escuchamos, pero en realidad esperamos nuestro turno para hablar. Escuchar con atención pide otra cosa. Primero, dejar a un lado lo que distrae: el teléfono en la mano o la televisión encendida. Segundo, mirar a la persona sin interrumpirla, aunque haga una pausa larga. Las pausas sirven para ordenar las ideas. Tercero, repetir con tus palabras lo que entendiste: «Entonces te preocupa llegar tarde». Si te equivocaste, la otra persona podrá corregirte. Por último, preguntar antes de aconsejar. A veces alguien no busca una solución, solo quiere desahogarse, o sea, soltar lo que trae guardado. Quien escucha así evita malentendidos en casa y en el trabajo. No hace falta ser experto. Basta con un poco de paciencia y ganas de comprender.",
    "questions": [
     {
      "id": "es.r.g04.adult.p03.q1",
@@ -973,7 +973,7 @@
        "correct": false
       },
       {
-       "text": "Sin frescura, lo contrario de firmes",
+       "text": "Caídas y sin frescura",
        "correct": true
       },
       {
@@ -1027,7 +1027,7 @@
        "correct": false
       },
       {
-       "text": "Los compañeros se burlan y tiran la planta",
+       "text": "Los compañeros se burlan de Baltasar y tiran la planta a la basura",
        "correct": false
       }
      ]
@@ -1097,7 +1097,7 @@
      "id": "es.r.g04.adult.p05.q3",
      "skill": "reading.g04.m4.s3",
      "difficulty": 4.3,
-     "question": "¿Por qué anota Gilberto cada frase de su tía?",
+     "question": "¿Para qué anota Gilberto cada frase de su tía?",
      "why": "La receta nunca se escribió y él quiere guardarla.",
      "choices": [
       {
@@ -1195,7 +1195,7 @@
        "correct": false
       },
       {
-       "text": "Cocina y computación",
+       "text": "Cocina sencilla y conversación en inglés",
        "correct": false
       },
       {
@@ -1252,7 +1252,7 @@
        "correct": false
       },
       {
-       "text": "De lo que se gana al caminar por el barrio",
+       "text": "De lo que se gana al caminar",
        "correct": true
       },
       {
@@ -1285,7 +1285,7 @@
        "correct": true
       },
       {
-       "text": "Las aves se juntan en un árbol al atardecer",
+       "text": "Las aves se juntan en un árbol y cantan todas al atardecer",
        "correct": false
       }
      ]
@@ -1299,29 +1299,29 @@
    "title": "El toldo",
    "kind": "story",
    "source": "made up",
-   "text": "El puesto de flores de Hortensia está junto a una parada. Una tarde empezó a llover de golpe, con un viento que sacudía los letreros. Ella corrió a cubrir las cubetas. Al bajar el toldo, vio a un señor mayor empapado, abrazando una bolsa de papel contra el pecho. El toldo apenas alcanzaba para las flores. Hortensia movió dos cubetas a la lluvia y le hizo una seña para que se acercara. El hombre dijo que en la bolsa llevaba fotos de su familia para mostrárselas a su nieto. No quería que se mojaran. Esperaron juntos casi una hora. Él le contó quién era cada persona de las fotos. Cuando escampó, las flores de las cubetas seguían enteras, incluso más frescas. El señor compró una sola margarita y prometió volver.",
+   "text": "El puesto de flores de Hortensia está junto a una parada. Una tarde empezó a llover de golpe, con un viento que sacudía los letreros. Ella corrió a cubrir las cubetas. Al bajar el toldo, vio a un señor mayor empapado, sin un hilo seco en la ropa, abrazando una bolsa de papel contra el pecho. El toldo apenas alcanzaba para las flores. Hortensia movió dos cubetas a la lluvia y le hizo una seña para que se acercara. El hombre dijo que en la bolsa llevaba fotos de su familia para mostrárselas a su nieto. No quería que se mojaran. Esperaron juntos casi una hora. Él le contó quién era cada persona de las fotos. Cuando escampó, las flores de las cubetas seguían enteras, incluso más frescas. El señor compró una sola margarita y prometió volver.",
    "questions": [
     {
      "id": "es.r.g04.adult.p08.q1",
      "skill": "reading.g04.m1.s2",
      "difficulty": 4,
-     "question": "¿Qué hace Hortensia con dos cubetas y por qué?",
-     "why": "El toldo apenas alcanzaba, así que mueve las cubetas y llama al hombre.",
+     "question": "¿Qué quiere decir «empapado»? Fíjate en la pista que sigue.",
+     "why": "La pista es «sin un hilo seco en la ropa»: lo contrario de estar seco.",
      "choices": [
       {
-       "text": "Las saca a la lluvia para hacer lugar al señor",
+       "text": "Muy mojado",
        "correct": true
       },
       {
-       "text": "Las guarda para que no se roben las flores",
+       "text": "Muy cansado",
        "correct": false
       },
       {
-       "text": "Las vacía porque pesan demasiado",
+       "text": "Muy enojado",
        "correct": false
       },
       {
-       "text": "Las lleva a la parada para venderlas",
+       "text": "Bien abrigado",
        "correct": false
       }
      ]
@@ -1330,23 +1330,23 @@
      "id": "es.r.g04.adult.p08.q2",
      "skill": "reading.g04.m1.s3",
      "difficulty": 3.7,
-     "question": "¿Cómo se siente el señor por sus fotos al principio?",
-     "why": "Abraza la bolsa contra el pecho y no quiere que se mojen.",
+     "question": "En «el puesto de flores», ¿qué significa «puesto»?",
+     "why": "Allí Hortensia vende flores. En otros textos, «puesto» puede ser un empleo o un lugar en una carrera.",
      "choices": [
       {
-       "text": "Contento de que se mojen",
+       "text": "Un empleo en una oficina",
        "correct": false
       },
       {
-       "text": "Preocupado de que se arruinen",
+       "text": "Un lugar pequeño donde se vende",
        "correct": true
       },
       {
-       "text": "Cansado de llevarlas",
+       "text": "El lugar que se gana en una carrera",
        "correct": false
       },
       {
-       "text": "Avergonzado de mostrarlas",
+       "text": "Una prenda que alguien lleva",
        "correct": false
       }
      ]
@@ -1355,23 +1355,23 @@
      "id": "es.r.g04.adult.p08.q3",
      "skill": "reading.g04.m2.s3",
      "difficulty": 4,
-     "question": "¿Por qué compra el señor una flor y promete volver?",
-     "why": "Ella le dio refugio y compañía durante casi una hora.",
+     "question": "¿Cuál es el mejor resumen?",
+     "why": "Dice lo más importante: ella le da refugio y él le cuenta de sus fotos.",
      "choices": [
       {
-       "text": "Porque las flores se iban a secar",
+       "text": "Hortensia vende todas sus flores justo antes de que empiece a llover",
        "correct": false
       },
       {
-       "text": "Porque Hortensia le exige pagar el toldo",
+       "text": "Un señor pierde las fotos de su familia y Hortensia se las devuelve",
        "correct": false
       },
       {
-       "text": "Porque olvidó sus fotos en el puesto",
+       "text": "El viento se lleva el toldo y Hortensia tiene que cerrar su puesto",
        "correct": false
       },
       {
-       "text": "Porque agradece la ayuda que recibió",
+       "text": "Hortensia protege a un señor de la lluvia y conversan hasta que escampa",
        "correct": true
       }
      ]

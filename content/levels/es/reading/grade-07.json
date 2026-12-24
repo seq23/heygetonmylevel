@@ -9,7 +9,7 @@
    "title": "Dos avisos sobre el parque",
    "kind": "doc",
    "source": "made up",
-   "text": "Aviso 1, publicado por la administración del parque Los Pinos\nLa cancha de baloncesto estará cerrada del 3 al 14 de marzo. Durante esas dos semanas se reparará el piso, que tiene varias grietas, y se cambiarán los dos aros. El resto del parque seguirá abierto en su horario habitual, de siete de la mañana a siete de la tarde. Pedimos a los visitantes que no crucen la cinta de protección. Las personas que tengan dudas pueden preguntar en la caseta de la entrada, donde también encontrarán el calendario de actividades del mes.\n\nAviso 2, mensaje de un vecino en el grupo del barrio\n¡Atención! Me dijeron que van a cerrar la cancha del parque del 3 al 14 de marzo para arreglar el piso. ¡Por fin! Yo me torcí un pie allí el año pasado. Mientras tanto, mis hijos tendrán que practicar sus tiros en el patio de la casa. Eso sí, escuché que todo el parque quedará cerrado, así que busquen otro lugar para caminar. No sé si van a tocar los aros, ojalá que sí, porque uno está chueco. Si alguien tiene más datos, que avise, por favor.",
+   "text": "Aviso 1, publicado por la administración del parque Los Pinos\nLa cancha de baloncesto estará cerrada del 3 al 14 de marzo. Durante esas dos semanas se reparará el piso, que tiene varias grietas, y se cambiarán los dos aros. El resto del parque seguirá abierto en su horario habitual, de siete de la mañana a siete de la tarde. Pedimos a los visitantes que no crucen la cinta de protección. Las personas que tengan dudas pueden preguntar en la caseta de la entrada, donde también encontrarán el calendario de actividades del mes.\n\nAviso 2, mensaje de un vecino en el grupo del barrio\n¡Atención! Me dijeron que van a cerrar la cancha del parque del 3 al 14 de marzo para arreglar el piso. ¡Por fin! Yo me torcí el tobillo allí el año pasado. Mientras tanto, mis hijos tendrán que practicar sus tiros en el patio de la casa. Eso sí, escuché que todo el parque quedará cerrado, así que busquen otro lugar para caminar. No sé si van a tocar los aros, ojalá que sí, porque uno está chueco. Si alguien tiene más datos, que avise, por favor.",
    "questions": [
     {
      "id": "es.r.g07.teen.p01.q1",
@@ -95,7 +95,7 @@
    "title": "La nueva máquina de la cafetería",
    "kind": "doc",
    "source": "made up",
-   "text": "Artículo para el periódico estudiantil\nLa escuela por fin se atrevió a salir de la prehistoria: desde el lunes hay en la cafetería una máquina para recargar botellas de agua. Los pocos que todavía defienden la vieja fuente, ese chorrito triste que apenas mojaba los labios, tendrán que buscarse otro pasatiempo. La máquina es alta, brillante y tan sencilla que basta con acercar la botella para que el agua empiece a caer.\nLa nueva máquina llena una botella en pocos segundos y muestra un contador con las botellas que ya se han recargado. En su primera semana, el número pasó de seiscientas. Es evidente que todos están encantados.\nAlgunos se quejan de que ahora se forma una fila a la hora del almuerzo. Exageran. Cualquier persona sensata sabe que esperar un ratito es un precio ridículo a cambio de agua fresca.\nLa directora anunció que, si la máquina funciona bien, podría instalarse otra junto al gimnasio el próximo año. Ojalá no tarde. Quienes practican deporte merecen lo mismo que quienes almuerzan. Mientras llega ese día, lo mejor que podemos hacer es traer una botella, ponernos en la fila con buena cara y celebrar que, por una vez, algo cambió para bien.",
+   "text": "Artículo para el periódico estudiantil\nLa escuela por fin se atrevió a salir de la prehistoria: desde el lunes hay en la cafetería una máquina para recargar botellas de agua. Los pocos que todavía defienden el viejo bebedero, ese chorrito triste que apenas mojaba los labios, tendrán que buscarse otro pasatiempo. La máquina es alta, brillante y tan sencilla que basta con acercar la botella para que el agua empiece a caer.\nLa nueva máquina llena una botella en pocos segundos y muestra un contador con las botellas que ya se han recargado. En su primera semana, el contador pasó de seiscientas. Es evidente que todos están encantados.\nAlgunos se quejan de que ahora se forma una fila a la hora del almuerzo. Exageran. Cualquier persona sensata sabe que esperar un ratito es un precio ridículo a cambio de agua fresca.\nLa directora anunció que, si la máquina funciona bien, podría instalarse otra junto al gimnasio el próximo año. Ojalá no tarde. Quienes practican deporte merecen lo mismo que quienes almuerzan. Mientras llega ese día, lo mejor que podemos hacer es traer una botella, ponernos en la fila con buena cara y celebrar que, por una vez, algo cambió para bien.",
    "questions": [
     {
      "id": "es.r.g07.teen.p02.q1",
@@ -130,7 +130,7 @@
      "why": "El contador dice cuántas botellas se llenaron, pero no lo que opinan las personas.",
      "choices": [
       {
-       "text": "Qué opinan los estudiantes, porque contar botellas no lo dice.",
+       "text": "Qué opinan los estudiantes sobre la nueva máquina.",
        "correct": true
       },
       {
@@ -142,7 +142,7 @@
        "correct": false
       },
       {
-       "text": "Quién anunció que el próximo año podría haber otra junto al gimnasio.",
+       "text": "Quién anunció que podría haber otra máquina el próximo año.",
        "correct": false
       }
      ]
@@ -181,7 +181,7 @@
    "title": "Cómo nació el mural",
    "kind": "story",
    "source": "made up",
-   "text": "La pared del gimnasio era gris desde que cualquiera podía recordar. Este año dejó de serlo, pero no de un día para otro.\nPrimero, la maestra de arte invitó a los estudiantes a entregar bocetos. Llegaron veintisiete, desde un dragón hasta un mapa del barrio. Después, un grupo de todos los grados eligió tres ideas y las unió en un solo diseño: manos que sostienen libros, herramientas y semillas. La idea, según explicó el grupo, era mostrar que en la escuela se aprende de muchas maneras distintas.\nA continuación vino la parte menos vistosa. Hubo que lavar la pared, dejarla secar y cubrirla con una capa de pintura blanca. Sin esa base, explicó la maestra, los colores se habrían descascarado en pocos meses.\nLuego dibujaron una cuadrícula sobre el boceto y otra, mucho más grande, sobre la pared. Cada equipo copió su cuadro, línea por línea. Así, hasta quienes aseguraban que no sabían dibujar lograron trazar dedos, páginas y hojas del tamaño de una puerta.\nPor último, pintaron. El día de la inauguración, varios padres preguntaron quién era el artista. Los estudiantes se miraron entre sí y levantaron la mano todos a la vez.",
+   "text": "La pared del gimnasio era gris desde que cualquiera podía recordar. Este año dejó de serlo, pero no de un día para otro.\nPrimero, la maestra de arte invitó a los estudiantes a entregar bocetos. Llegaron veintisiete, desde un dragón hasta un mapa del barrio. Después, un grupo de todos los grados eligió tres ideas y las unió en un solo diseño: manos que sostienen libros, herramientas y semillas. La idea, según explicó el grupo, era mostrar que en la escuela se aprende de muchas maneras distintas.\nA continuación vino la parte menos vistosa. Hubo que lavar la pared, dejarla secar y cubrirla con una capa de pintura blanca. Sin esa base, explicó la maestra, la pintura se habría descascarado en pocos meses.\nLuego dibujaron una cuadrícula sobre el boceto y otra, mucho más grande, sobre la pared. Cada equipo copió su cuadro, línea por línea. Así, hasta quienes aseguraban que no sabían dibujar lograron trazar dedos, páginas y hojas del tamaño de una puerta.\nPor último, pintaron. El día de la inauguración, varios padres preguntaron quién era el artista. Los estudiantes se miraron entre sí y levantaron la mano todos a la vez.",
    "questions": [
     {
      "id": "es.r.g07.teen.p03.q1",
@@ -213,7 +213,7 @@
      "skill": "reading.g07.m2.s2",
      "difficulty": 7,
      "question": "¿Por qué incluye el autor el párrafo sobre lavar la pared y ponerle una base?",
-     "why": "La maestra explica que sin la base los colores se habrían descascarado.",
+     "why": "La maestra explica que sin la base la pintura se habría descascarado.",
      "choices": [
       {
        "text": "Para mostrar que la preparación fue necesaria para que la pintura durara.",
@@ -267,7 +267,7 @@
    "title": "La pregunta de Julián",
    "kind": "story",
    "source": "made up",
-   "text": "Julián no era un muchacho entrometido, pero sí curioso, y en su casa sabían distinguir una cosa de la otra. El curioso pregunta cómo funciona la radio; el entrometido quiere saber con quién habló su hermana y a qué hora.\nAquella tarde, su abuelo estaba reparando una lámpara. La habían encontrado en el fondo de un armario, sin pantalla y con el cable pelado. Trabajaba sin prisa, con los lentes en la punta de la nariz y los tornillos alineados sobre un trapo.\n—¿Por qué los pones en fila? —preguntó Julián.\n—Porque el último que sale es el primero que entra.\nJulián no entendió la respuesta de inmediato. Se quedó mirando hasta que vio al abuelo recoger el tornillo del extremo y ponerlo en su sitio, y después el siguiente.\nEl abuelo era ahorrativo. Algunos vecinos decían tacaño, pero se equivocaban: guardaba cada cable y cada clavo, y sin embargo nunca dudaba en regalarlos a quien los necesitara.\nCuando la bombilla se encendió, el abuelo no dijo nada. Solo le pasó el destornillador a Julián, mango por delante, y empujó hacia él una segunda lámpara, mucho más vieja. El muchacho la miró con una mezcla de susto y orgullo, se sentó derecho y empezó por buscar un trapo limpio.",
+   "text": "Julián no era un muchacho entrometido, pero sí curioso, y en su casa sabían distinguir una cosa de la otra. El curioso pregunta cómo funciona la radio; el entrometido quiere saber con quién habló su hermana y a qué hora.\nAquella tarde, su abuelo estaba reparando una lámpara. La habían encontrado en el fondo de un armario, sin pantalla y con el cable pelado. Trabajaba sin prisa, con los lentes en la punta de la nariz y los tornillos alineados sobre un trapo.\n—¿Por qué los pones en fila? —preguntó Julián.\n—Porque el último que sale es el primero que entra.\nJulián no entendió la respuesta de inmediato. Se quedó mirando hasta que vio al abuelo recoger el tornillo del extremo y ponerlo en su sitio, y después el siguiente.\nEl abuelo era ahorrativo. Algunos vecinos decían tacaño, pero se equivocaban: guardaba cada cable y cada clavo, y sin embargo nunca dudaba en regalarlos a quien los necesitara.\nCuando la lámpara se encendió, el abuelo no dijo nada. Solo le pasó el destornillador a Julián, mango por delante, y empujó hacia él una segunda lámpara, mucho más vieja. El muchacho la miró con una mezcla de susto y orgullo, se sentó derecho y empezó por buscar un trapo limpio.",
    "questions": [
     {
      "id": "es.r.g07.teen.p04.q1",
@@ -314,7 +314,7 @@
        "correct": false
       },
       {
-       "text": "Porque el abuelo prefería gastar su dinero en cosas siempre nuevas.",
+       "text": "Porque el abuelo prefería gastar su dinero en cosas nuevas.",
        "correct": false
       }
      ]
@@ -353,14 +353,14 @@
    "title": "Dos relatos de una excursión",
    "kind": "doc",
    "source": "made up",
-   "text": "Del informe de la maestra Robles\nEl jueves, treinta y un estudiantes de séptimo visitaron el acuario. Salimos de la escuela a las ocho y cuarto y regresamos a las dos. El autobús tardó más de lo previsto a la ida por una calle cerrada. Los alumnos completaron la guía de observación; la sala de las medusas fue donde más preguntas hicieron. Antes de salir, cada equipo entregó un dibujo de su animal preferido con tres datos anotados. Un estudiante olvidó su almuerzo y compartimos con él.\n\nDel cuaderno de Mateo, alumno de séptimo\n¡El mejor jueves del año! El viaje de ida fue eterno, creo que pasamos como tres horas en el autobús. Las medusas parecían bolsas de luz flotando y me quedé mirándolas hasta que la maestra me llamó dos veces. Yo olvidé mi almuerzo, qué vergüenza, pero terminé comiendo mejor que nadie porque todos me dieron algo. También dibujé un pulpo, aunque me salió con siete brazos y tuve que añadir otro a última hora. Volvimos a las dos. Ojalá pudiéramos ir cada mes.",
+   "text": "Del informe de la maestra Robles\nEl jueves, treinta y un estudiantes de séptimo visitaron el acuario. Salimos de la escuela a las ocho y cuarto y regresamos a las dos. El autobús tardó más de lo previsto a la ida por una calle cerrada. Los alumnos completaron la guía de observación; la sala de las medusas fue donde más preguntas hicieron. Antes de salir, cada equipo entregó un dibujo de su animal preferido con tres datos anotados. Un estudiante olvidó su almuerzo y compartimos con él.\n\nDel cuaderno de Mateo, alumno de séptimo\n¡El mejor jueves del año! El viaje de ida fue eterno, creo que pasamos como tres horas en el autobús. Las medusas parecían bolsas de luz flotando y me quedé mirándolas hasta que la maestra me llamó dos veces. Yo olvidé mi almuerzo, qué vergüenza, pero terminé comiendo mejor que nadie porque todos me dieron algo. También dibujé un pulpo, aunque me salió con siete brazos y tuve que agregarle otro a última hora. Volvimos a las dos. Ojalá pudiéramos ir cada mes.",
    "questions": [
     {
      "id": "es.r.g07.teen.p05.q1",
      "skill": "reading.g07.m4.s1",
      "difficulty": 6.7,
      "question": "¿Qué hecho aparece tanto en el informe como en el cuaderno?",
-     "why": "La maestra dice que un estudiante olvidó su almuerzo y compartieron; Mateo cuenta que fue él.",
+     "why": "La maestra dice que un estudiante olvidó su almuerzo y que compartieron con él; Mateo cuenta que fue él.",
      "choices": [
       {
        "text": "En la excursión participaron treinta y un estudiantes.",
@@ -417,7 +417,7 @@
        "correct": true
       },
       {
-       "text": "Ninguna, porque ninguno de los dos textos menciona jamás una hora.",
+       "text": "Ninguna, porque los dos textos evitan mencionar la hora.",
        "correct": false
       },
       {
@@ -439,7 +439,7 @@
    "title": "Adiós a la mochila de ladrillos",
    "kind": "doc",
    "source": "made up",
-   "text": "Carta de un grupo de estudiantes\nA quien organiza los horarios:\nTodos los días arrastramos mochilas que parecen rellenas de ladrillos. Es un castigo absurdo. Cargamos libros para seis materias aunque algunas clases apenas los abren. Hay días en que subimos las escaleras con el libro de ciencias, el de historia y dos cuadernos gruesos, y luego ninguno sale de la mochila.\nHicimos una prueba sencilla: diez voluntarios pesaron sus mochilas un martes. La más liviana pesaba cuatro kilos y la más pesada, nueve. Anotamos los resultados en una hoja que pueden pedirnos cuando quieran revisarla.\nProponemos que cada salón tenga un juego de libros que se quede allí. Así los ejemplares personales podrían permanecer en casa para hacer las tareas. Cualquiera con dos dedos de frente entiende que es la solución perfecta.\nSabemos que las espaldas de los estudiantes importan más que cualquier otra cosa. Por eso esperamos una respuesta pronto. Si la escuela dice que no, quedará claro que prefiere vernos caminar doblados como camellos cansados.\nGracias por leernos,\nValeria y compañeros de 7.º B",
+   "text": "Carta de un grupo de estudiantes\nA quien organiza los horarios:\nTodos los días arrastramos mochilas que parecen rellenas de ladrillos. Es un castigo absurdo. Cargamos libros para seis materias aunque en algunas clases apenas los abrimos. Hay días en que subimos las escaleras con el libro de ciencias, el de historia y dos cuadernos gruesos, y luego ninguno sale de la mochila.\nHicimos una prueba sencilla: diez voluntarios pesaron sus mochilas un martes. La más liviana pesaba cuatro kilos y la más pesada, nueve. Anotamos los resultados en una hoja que pueden pedirnos cuando quieran revisarla.\nProponemos que cada salón tenga un juego de libros que se quede allí. Así los ejemplares personales podrían permanecer en casa para hacer las tareas. Cualquiera con dos dedos de frente entiende que es la solución perfecta.\nSabemos que las espaldas de los estudiantes importan más que cualquier otra cosa. Por eso esperamos una respuesta pronto. Si la escuela dice que no, quedará claro que prefiere vernos caminar doblados como camellos cansados.\nGracias por leernos,\nValeria y compañeros de 7.º B",
    "questions": [
     {
      "id": "es.r.g07.teen.p06.q1",
@@ -642,7 +642,7 @@
      "id": "es.r.g07.teen.p08.q2",
      "skill": "reading.g07.m1.s2",
      "difficulty": 7,
-     "question": "¿Cuál de estas palabras del texto presenta a una persona de forma positiva?",
+     "question": "¿Cuál de estas palabras presenta a una persona de forma positiva?",
      "why": "«Persistente» elogia que Aisha siga intentando con método.",
      "choices": [
       {
@@ -654,11 +654,11 @@
        "correct": true
       },
       {
-       "text": "Fallamos",
+       "text": "Entrometido",
        "correct": false
       },
       {
-       "text": "Floja",
+       "text": "Caprichoso",
        "correct": false
       }
      ]
@@ -744,7 +744,7 @@
        "correct": false
       },
       {
-       "text": "Que una clienta no supo del cargo extra hasta que le afectó.",
+       "text": "Que una clienta no supo del cargo extra hasta ver la factura.",
        "correct": true
       }
      ]
@@ -783,7 +783,7 @@
    "title": "Una app para todo, dicen",
    "kind": "doc",
    "source": "made up",
-   "text": "Columna de opinión de un boletín vecinal\nEl administrador del edificio nos invita, con entusiasmo de vendedor ambulante, a reportar las averías en una aplicación nueva. Adiós a la libreta de la portería, ese objeto tan peligrosamente fácil de usar. Según parece, escribir «gotea la llave del segundo piso» con un bolígrafo era una costumbre que ya no podíamos tolerar.\nLa aplicación, según el anuncio, ordena los reportes, guarda la fecha y avisa cuando el arreglo está terminado. Suena maravilloso. Lo que el anuncio no grita es que en el edificio viven personas sin teléfono inteligente y otras que apenas leen la pantalla sin lentes.\nSe nos dice que «cualquiera aprende en un minuto». Invito al autor de la frase a pasar una tarde con mi vecino del quinto, que todavía llama al televisor «el aparato». Cuando termine la tarde, si aún conserva la paciencia, podrá repetir su frase mirándolo a los ojos.\nNo pido que se entierre la tecnología. Pido algo muy modesto: que la libreta siga en su sitio y que quien la use reciba la misma atención que quien toque botones.",
+   "text": "Columna de opinión de un boletín vecinal\nEl administrador del edificio nos invita, con entusiasmo de vendedor ambulante, a reportar los desperfectos en una aplicación nueva. Adiós a la libreta de la portería, ese objeto tan peligrosamente fácil de usar. Según parece, escribir «gotea la llave del segundo piso» con un bolígrafo era una costumbre que ya no podíamos tolerar.\nLa aplicación, según el anuncio, ordena los reportes, guarda la fecha y avisa cuando el arreglo está terminado. Suena maravilloso. Lo que el anuncio no grita es que en el edificio viven personas sin teléfono inteligente y otras que apenas leen la pantalla sin lentes.\nSe nos dice que «cualquiera aprende en un minuto». Invito al autor de la frase a pasar una tarde con mi vecino del quinto, que todavía llama al televisor «el aparato». Cuando termine la tarde, si aún conserva la paciencia, podrá repetir su frase mirándolo a los ojos.\nNo pido que se entierre la tecnología. Pido algo muy modesto: que la libreta siga en su sitio y que quien la use reciba la misma atención que quien toque botones.",
    "questions": [
     {
      "id": "es.r.g07.adult.p02.q1",
@@ -822,7 +822,7 @@
        "correct": false
       },
       {
-       "text": "Dónde se anotaban antes las averías.",
+       "text": "Dónde se anotaban antes los desperfectos.",
        "correct": false
       },
       {
@@ -941,7 +941,7 @@
        "correct": false
       },
       {
-       "text": "Cuenta las actividades de descanso de Berta.",
+       "text": "Cuenta qué hace Berta en sus ratos libres.",
        "correct": false
       }
      ]
@@ -955,7 +955,7 @@
    "title": "Franco o grosero",
    "kind": "story",
    "source": "made up",
-   "text": "En la recepción del taller mecánico trabajan dos personas que dicen la verdad, pero no de la misma manera. Los dos conocen bien el taller, saben cuánto tarda cada reparación y revisan la agenda antes de contestar.\nCuando un cliente pregunta si su camioneta estará lista hoy, Gustavo responde: «Imposible. ¿No ve la fila?». Él se considera franco. Dice que así nadie pierde el tiempo con ilusiones. Sus compañeros usan otra palabra: grosero.\nYadira, en el mismo caso, contesta: «Hoy no llegamos. Puedo asegurarle que la tendrá mañana antes del mediodía, y le llamo si algo cambia». Tampoco adorna la realidad ni promete lo que no puede cumplir. Sencillamente, piensa en quién la escucha.\nEl dueño, don Ramiro, no quiere empleados aduladores, de esos que dicen «claro que sí» y luego quedan mal. Quiere empleados amables. La diferencia le parece enorme: el adulador busca quedar bien en el momento; el amable busca que la otra persona pueda organizar su día.\nPor eso les pidió a los dos que, antes de dar una mala noticia, pensaran qué podían ofrecer junto con ella: una hora probable, una llamada o una alternativa.\nEl viernes, un cliente furioso salió de la oficina de Yadira más tranquilo de lo que entró, aunque la respuesta seguía siendo no.",
+   "text": "En la recepción del taller mecánico trabajan dos personas que dicen la verdad, pero no de la misma manera. Los dos conocen bien el taller, saben cuánto tarda cada reparación y revisan la agenda antes de contestar.\nCuando un cliente pregunta si su camioneta estará lista hoy, Gustavo responde: «Imposible. ¿No ve la fila?». Él se considera franco. Dice que así nadie pierde el tiempo con ilusiones. Sus compañeros usan otra palabra: grosero.\nYadira, en el mismo caso, contesta: «Hoy no llegamos. Puedo asegurarle que la tendrá mañana antes del mediodía, y lo llamo si algo cambia». Tampoco adorna la realidad ni promete lo que no puede cumplir. Sencillamente, piensa en quién la escucha.\nEl dueño, don Ramiro, no quiere empleados aduladores, de esos que dicen «claro que sí» y luego quedan mal. Quiere empleados amables. La diferencia le parece enorme: el adulador busca quedar bien en el momento; el amable busca que la otra persona pueda organizar su día.\nPor eso les pidió a los dos que, antes de dar una mala noticia, pensaran qué podían ofrecer junto con ella: una hora probable, una llamada o una alternativa.\nEl viernes, un cliente furioso habló con Yadira y salió más tranquilo de lo que había entrado, aunque la respuesta seguía siendo no.",
    "questions": [
     {
      "id": "es.r.g07.adult.p04.q1",
@@ -969,7 +969,7 @@
        "correct": false
       },
       {
-       "text": "El adulador quiere quedar bien ya; el amable ayuda a que el otro se organice.",
+       "text": "El adulador solo quiere quedar bien; el amable ayuda al otro a organizarse.",
        "correct": true
       },
       {
@@ -1011,7 +1011,7 @@
      "id": "es.r.g07.adult.p04.q3",
      "skill": "reading.g07.m1.s3",
      "difficulty": 7.3,
-     "question": "En el texto, ¿qué significa que Yadira «no adorna la realidad»?",
+     "question": "En el texto, ¿qué significa que Yadira tampoco «adorna la realidad»?",
      "why": "La frase sigue: tampoco «promete lo que no puede cumplir».",
      "choices": [
       {
@@ -1027,7 +1027,7 @@
        "correct": true
       },
       {
-       "text": "Que no pone flores ni cuadros en su oficina.",
+       "text": "Que no pone flores ni cuadros en la recepción.",
        "correct": false
       }
      ]
@@ -1041,7 +1041,7 @@
    "title": "Dos horarios para el centro comunitario",
    "kind": "doc",
    "source": "made up",
-   "text": "Cartel en la puerta del Centro Comunitario La Ribera\nHorario de invierno. Lunes a viernes, de 9 a 20 h. Sábados, de 10 a 14 h. Domingos cerrado. La sala de computadoras cierra una hora antes que el resto del edificio. Las clases de inglés de los martes y jueves comienzan a las 18:30. Inscripción en recepción. Las personas inscritas deben traer un cuaderno. El préstamo de computadoras es gratuito y dura un máximo de una hora por visita.\n\nMensaje de texto de Nelson a su prima\nPrima, fui al centro el martes y la clase de inglés está buenísima, empieza a las 6:30 de la tarde. El profe explica con calma. Nos hizo practicar cómo pedir un pasaje y todos terminamos riéndonos de nuestros acentos. Creo que los sábados abren hasta la tarde, así que podrías ir a las computadoras después de tu turno de las tres. Entre semana cierran a las 8, pero llega temprano porque siempre hay gente. No te olvides de anotarte, a mí me inscribieron en la recepción en cinco minutos.",
+   "text": "Cartel en la puerta del Centro Comunitario La Ribera\nHorario de invierno. Lunes a viernes, de 9 a 20 h. Sábados, de 10 a 14 h. Domingos cerrado. La sala de computadoras cierra una hora antes que el resto del edificio. Las clases de inglés de los martes y jueves comienzan a las 18:30. Inscripción en recepción. Las personas inscritas deben traer un cuaderno. El préstamo de computadoras es gratuito y dura un máximo de una hora por visita.\n\nMensaje de texto de Nelson a su prima\nPrima, fui al centro el martes y la clase de inglés está buenísima, empieza a las 6:30 de la tarde. El profe explica con calma. Nos hizo practicar cómo pedir un pasaje y todos terminamos riéndonos de nuestros acentos. Creo que los sábados abren hasta la tarde, así que podrías ir a las computadoras cuando salgas del trabajo, a las tres. Entre semana cierran a las 8, pero llega temprano porque siempre hay gente. No te olvides de anotarte, a mí me inscribieron en la recepción en cinco minutos.",
    "questions": [
     {
      "id": "es.r.g07.adult.p05.q1",
@@ -1072,7 +1072,7 @@
      "id": "es.r.g07.adult.p05.q2",
      "skill": "reading.g07.m4.s2",
      "difficulty": 7,
-     "question": "¿Qué dato del mensaje contradice el cartel?",
+     "question": "¿Qué dato del mensaje no concuerda con el cartel?",
      "why": "El cartel dice que los sábados se abre hasta las 14 h, así que a las tres ya estará cerrado.",
      "choices": [
       {
@@ -1127,7 +1127,7 @@
    "title": "El mercado que queremos",
    "kind": "doc",
    "source": "made up",
-   "text": "Volante repartido en la plaza\n¡Salvemos el alma del barrio! Algunos quieren mudar el mercado de los domingos al estacionamiento de la zona industrial, ese desierto de cemento donde ni las palomas se detienen. Allí no hay un solo árbol, ni una fuente, ni una banca donde descansar las piernas.\nDesde hace años, en la plaza, los puestos de frutas, pan y artesanías reúnen a familias enteras. Los niños corren entre las bancas y los mayores conversan a la sombra. Allí el panadero ya sabe cuál es tu pan favorito antes de que abras la boca, y la señora de las flores te guarda el ramo más bonito. ¿De verdad vamos a cambiar todo eso por un rincón gris?\nQuienes apoyan el traslado hablan de «orden». Nosotros hablamos de vida.\nEs cierto que la plaza queda algo apretada. Pero un poco de estrechez es el precio de la alegría, y cualquier vecino de corazón lo sabe.\nFirme en el puesto de jugos este domingo. Traiga a su familia, a sus amigos y a todo el que alguna vez haya sido feliz bajo estos árboles. Entre más firmas, más difícil será que nos quiten lo nuestro.\nComité de amigos de la plaza",
+   "text": "Volante repartido en la plaza\n¡Salvemos el alma del barrio! Algunos quieren mudar el mercado de los domingos al estacionamiento de la zona industrial, ese desierto de cemento donde ni las palomas se detienen. Allí no hay un solo árbol, ni una fuente, ni una banca donde descansar las piernas.\nDesde hace años, en la plaza, los puestos de frutas, pan y artesanías reúnen a familias enteras. Los niños corren entre las bancas y los mayores conversan a la sombra. Aquí el panadero ya sabe cuál es su pan favorito antes de que usted abra la boca, y la señora de las flores le guarda el ramo más bonito. ¿De verdad vamos a cambiar todo eso por un rincón gris?\nQuienes apoyan el traslado hablan de «orden». Nosotros hablamos de vida.\nEs cierto que la plaza queda algo apretada. Pero un poco de estrechez es el precio de la alegría, y cualquier vecino de corazón lo sabe.\nFirme en el puesto de jugos este domingo. Traiga a su familia, a sus amigos y a todo el que alguna vez haya sido feliz bajo estos árboles. Cuantas más firmas haya, más difícil será que nos quiten lo nuestro.\nComité de amigos de la plaza",
    "questions": [
     {
      "id": "es.r.g07.adult.p06.q1",
@@ -1213,7 +1213,7 @@
    "title": "Antes de reclamar",
    "kind": "story",
    "source": "made up",
-   "text": "Las quejas por un producto defectuoso suelen perderse por falta de orden. Un reclamo claro avanza mucho más que uno furioso, y prepararlo toma menos tiempo del que parece.\nLo primero es reunir las pruebas: el recibo, una foto del daño y la fecha en que se notó. Sin eso, la conversación se convierte en una palabra contra otra. También ayuda revisar la garantía y las condiciones de la tienda, que suelen indicar cuántos días hay para reclamar.\nLo segundo es decidir qué se quiere. ¿Un cambio, una reparación, la devolución? Quien no lo sabe acepta a menudo la primera oferta y luego se arrepiente.\nCon las pruebas y la meta, llega el momento de escribir. Conviene un mensaje breve, en orden: qué se compró, qué falló y qué se pide. Los insultos sobran; quien lee es, casi siempre, alguien que no fabricó nada. Un tono cortés no quita firmeza y hace más probable que la respuesta llegue pronto.\nPor último, hay que anotar cada respuesta, con día y nombre. Si la primera persona no puede resolverlo, la segunda no tendrá que empezar de cero, y el cliente tampoco.",
+   "text": "Las quejas por un producto defectuoso suelen perderse por falta de orden. Un reclamo claro avanza mucho más que uno furioso, y prepararlo toma menos tiempo del que parece.\nLo primero es reunir las pruebas: el recibo, una foto del daño y la fecha en que se notó. Sin eso, la conversación se convierte en la palabra de uno contra la del otro. También ayuda revisar la garantía y las condiciones de la tienda, que suelen indicar cuántos días hay para reclamar.\nLo segundo es decidir qué se quiere. ¿Un cambio, una reparación, la devolución del dinero? Quien no lo sabe acepta a menudo la primera oferta y luego se arrepiente.\nCon las pruebas y la meta, llega el momento de escribir. Conviene un mensaje breve, en orden: qué se compró, qué falló y qué se pide. Los insultos sobran; quien lee es, casi siempre, alguien que no fabricó nada. Un tono cortés no quita firmeza y hace más probable que la respuesta llegue pronto.\nPor último, hay que anotar cada respuesta, con día y nombre. Si la primera persona no puede resolverlo, la segunda no tendrá que empezar de cero, y el cliente tampoco.",
    "questions": [
     {
      "id": "es.r.g07.adult.p07.q1",
@@ -1306,7 +1306,7 @@
      "skill": "reading.g07.m1.s1",
      "difficulty": 6.7,
      "question": "¿Qué diferencia marca Ofelia entre «rápido» y «apresurado»?",
-     "why": "Habría usado «rápido» como premio; «apresurado» señala que la prisa causa errores.",
+     "why": "«Rápido» habría sonado como un premio; «apresurado» señala que la prisa causa errores.",
      "choices": [
       {
        "text": "«Apresurado» describe a quien trabaja despacio y con mucho cuidado.",
@@ -1321,7 +1321,7 @@
        "correct": false
       },
       {
-       "text": "No marca ninguna diferencia entre las dos, como le explica con calma a su colega.",
+       "text": "No marca ninguna: para ella las dos palabras significan lo mismo.",
        "correct": false
       }
      ]
@@ -1334,7 +1334,7 @@
      "why": "«Cuidadoso» presenta su ritmo como algo bueno, ya que sus envíos no fallan.",
      "choices": [
       {
-       "text": "Indica que Iván debe trabajar más deprisa.",
+       "text": "Indica que Iván debe trabajar más rápido.",
        "correct": false
       },
       {

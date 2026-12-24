@@ -59,6 +59,24 @@ test("correct Spanish letters pass the letter parts and end marks", () => {
   }
 });
 
+test("letters laid out the ways Spanish writers lay them out pass", () => {
+  for (const text of [
+    "¡Hola, abuela!\nHoy vi un pato en el parque.\nTe quiero mucho,\nSofía",
+    "Mamá:\nYa hice la tarea.\nTu hija,\nAna",
+    "Houston, 3 de mayo\nQuerido tío Juan:\nGracias por los libros.\nCon mucho cariño,\nLuis",
+    "Querida Marta:\nMañana llego a las tres.\nNos vemos pronto,\nJosé\nP. D. Lleva el pan.",
+    "Estimada maestra Ruiz:\nMi hijo no puede ir el lunes.\nMuchas gracias,\nLa señora Peña",
+  ]) {
+    assert.equal(run("letterparts", text), true, text);
+  }
+});
+
+test("a quoted question or shout does not end the sentence around it", () => {
+  for (const text of ["Ana gritó «¡Corre!» y salió.", "El niño preguntó «¿ya?» con calma.", "¡Hola, ¿cómo estás?!"]) {
+    for (const spec of ["capitals", "openmarks", "endmarks"]) assert.equal(run(spec, text), true, `${spec}: ${text}`);
+  }
+});
+
 test("counting, linking words and quotes read Spanish", () => {
   assert.equal(run("minwords:5", "El niño comió una piña."), true);
   assert.equal(run("minsentences:2", "¿Llueve? Sí, mucho."), true);
@@ -95,6 +113,8 @@ test("each Spanish check is red on a real mistake", () => {
     ["letterparts", "Necesito el viernes libre."],
     ["letterparts", "Querida abuela:\nTe escribo hoy.\nMe voy a dormir."],
     ["letterparts", "Te escribo hoy.\nOtra línea.\nAtentamente,"],
+    ["letterparts", "Querida abuela:\nHoy llueve.\nTe quiero contar algo."],
+    ["letterparts", "Ayer fui al parque con mi perro y jugamos toda la tarde.\nHola, Ana:\nTe escribo.\nUn abrazo,\nLuis"],
   ];
   for (const [spec, text] of wrong) assert.equal(run(spec, text), false, `${spec} let a mistake through: ${text}`);
 });

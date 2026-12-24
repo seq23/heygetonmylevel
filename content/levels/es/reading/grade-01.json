@@ -572,7 +572,7 @@
        "correct": false
       },
       {
-       "text": "Se va a dormir",
+       "text": "Se va a dormir a su cama",
        "correct": false
       }
      ]
@@ -754,7 +754,7 @@
      "skill": "reading.g01.m3.s1",
      "difficulty": 1,
      "question": "¿De quién trata el cuento?",
-     "why": "El cuento cuenta lo que hace Rosa.",
+     "why": "Todo el cuento habla de lo que hace Rosa.",
      "choices": [
       {
        "text": "De un niño",
@@ -955,7 +955,7 @@
    "title": "Los tomates de Toño",
    "kind": "story",
    "source": "made up",
-   "text": "Es sábado. Toño está en su patio. Él siembra tomates en una maceta. Pone tierra y agua. Su vecina Lola le presta una pala. Toño le da las gracias.",
+   "text": "Es sábado. Toño está en su patio. Siembra tomates en una maceta. Pone tierra y agua. Su vecina Lola le presta una pala. Toño le da las gracias.",
    "questions": [
     {
      "id": "es.r.g01.adult.p04.q1",
@@ -986,7 +986,7 @@
      "id": "es.r.g01.adult.p04.q2",
      "skill": "reading.g01.m3.s3",
      "difficulty": 1,
-     "question": "¿Qué día pasa el cuento?",
+     "question": "¿Qué día es en el cuento?",
      "why": "El cuento empieza con «Es sábado».",
      "choices": [
       {
@@ -1023,7 +1023,7 @@
        "correct": true
       },
       {
-       "text": "Lola cocina para Toño.",
+       "text": "Lola cocina una sopa para Toño.",
        "correct": false
       },
       {
@@ -1371,7 +1371,7 @@
        "correct": false
       },
       {
-       "text": "Nora busca un libro de cocina en la biblioteca.",
+       "text": "Nora busca un libro de cocina.",
        "correct": true
       }
      ]

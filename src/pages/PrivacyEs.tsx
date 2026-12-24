@@ -55,8 +55,8 @@ const PrivacyEs = () => (
           <ul className="list-disc list-inside text-muted-foreground space-y-2">
             <li>Nombres, correos electrónicos ni datos de contacto</li>
             <li>Edad, fecha de nacimiento ni datos demográficos</li>
-            <li>Ubicación ni direcciones IP para seguirte</li>
-            <li>Identificadores ni huellas del aparato</li>
+            <li>Ubicación ni direcciones IP para rastrearte</li>
+            <li>Identificadores ni huella digital del aparato</li>
             <li>Historial de navegación ni actividad en otros sitios</li>
             <li>Ninguna información que pueda identificarte personalmente</li>
           </ul>
@@ -77,7 +77,7 @@ const PrivacyEs = () => (
           <p className="text-muted-foreground mb-4">Usamos estos servicios para que la aplicación funcione:</p>
           <ul className="list-disc list-inside text-muted-foreground space-y-2">
             <li><strong>Creación de contenido con IA:</strong> las lecturas y las preguntas se generan con inteligencia artificial.
-              No se envía información personal a estos servicios; solo pedidos de contenido educativo.</li>
+              No se envía información personal a estos servicios; solo solicitudes de contenido educativo.</li>
             <li><strong>Envío de comentarios:</strong> si mandas un comentario, se envía por correo electrónico.
               No guardamos los comentarios en ninguna base de datos.</li>
           </ul>
@@ -87,7 +87,7 @@ const PrivacyEs = () => (
           <Title>Cookies</Title>
           <p className="text-muted-foreground">
             Usamos una sola cookie: una <strong>cookie de preferencia de la barra lateral</strong> que recuerda si
-            la cerraste. Es una cookie estrictamente funcional que no te sigue ni contiene información personal.
+            la ocultaste. Es una cookie estrictamente funcional que no te rastrea ni contiene información personal.
             Las normas de privacidad no piden un aviso de consentimiento para este tipo de cookie.
           </p>
         </section>
@@ -96,7 +96,7 @@ const PrivacyEs = () => (
           <Title>Estadísticas del sitio</Title>
           <p className="text-muted-foreground">
             Contamos las visitas a las páginas con <strong>Cloudflare Web Analytics</strong>, que no usa cookies,
-            no toma la huella de tu aparato y no te sigue en otros sitios. Solo informa totales, como cuántas
+            no toma la huella digital de tu aparato y no te rastrea en otros sitios. Solo muestra totales generales, como cuántas
             veces se visitó una página.
           </p>
         </section>
@@ -131,7 +131,7 @@ const PrivacyEs = () => (
         </section>
 
         <section className="card-elevated mb-6">
-          <Title>Cambios a esta política</Title>
+          <Title>Cambios en esta política</Title>
           <p className="text-muted-foreground">
             Si hacemos cambios importantes en la forma de manejar los datos, actualizaremos esta política y la
             fecha de «Última actualización» de arriba. Te animamos a revisarla de vez en cuando.
