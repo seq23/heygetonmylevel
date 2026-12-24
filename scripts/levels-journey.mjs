@@ -132,6 +132,10 @@ const ORACIONES = "Me gusta mucho el pulpo. Tiene ocho brazos, dos ojos, y cambi
 const TEXTO = `Querido amigo:\n${Array.from({ length: 8 }, () => ORACIONES.repeat(3)).join("\n\n")}\n\nUn abrazo,\nSam`;
 
 /** The Spanish doors: the same walk in Spanish, on its own addresses, with nothing new sent. */
+// The page's head is written a frame after the page itself, so wait for the value; one that never
+// arrives still fails the step.
+const speaks = (page, lang) => page.waitForFunction((l) => document.documentElement.lang === l, lang, { timeout: 5000 });
+
 async function spanishWalk() {
   const w = WORDS.es;
   await step("the Spanish front door and its own addresses", async () => {
@@ -141,12 +145,12 @@ async function spanishWalk() {
       await page.getByRole("link", { name: FRONT.en.otherName }).first().click();
       await page.getByRole("heading", { name: FRONT.es.ask }).waitFor();
       assert.equal(new URL(page.url()).pathname, PATHS.es.door);
-      assert.equal(await page.evaluate(() => document.documentElement.lang), "es");
+      await speaks(page, "es");
       for (const s of ["reading", "writing", "math"]) assert.equal(await page.locator(`a[href="${PATHS.es[s]}"]`).count(), 1, s);
       await safety(page, `Spanish front door at ${width}`);
       await page.getByRole("link", { name: FRONT.es.otherName }).first().click();
       await page.getByRole("heading", { name: FRONT.en.ask }).waitFor();
-      assert.equal(await page.evaluate(() => document.documentElement.lang), "en");
+      await speaks(page, "en");
       assert.deepEqual(errors, []);
       await context.close();
     }
@@ -226,7 +230,7 @@ async function spanishWalk() {
       const { context, page, errors } = await open(width);
       await page.goto(BASE + PATHS.es.privacy);
       await page.getByRole("heading", { level: 1 }).waitFor();
-      assert.equal(await page.evaluate(() => document.documentElement.lang), "es");
+      await speaks(page, "es");
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), `privacy scrolls sideways at ${width}`);
       await shot(page, "es-10-privacy");
       assert.deepEqual(errors, []);
