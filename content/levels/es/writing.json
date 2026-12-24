@@ -3786,7 +3786,7 @@
       "why": "Va punto y coma antes de «sin embargo» y coma después.",
       "choices": [
        {
-        "text": "La receta parece difícil, sin embargo, toma diez minutos.",
+        "text": "La receta parece difícil sin embargo; toma diez minutos.",
         "correct": false
        },
        {
