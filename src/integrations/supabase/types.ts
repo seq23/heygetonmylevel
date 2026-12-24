@@ -343,6 +343,22 @@ export type Database = {
         }
         Relationships: []
       }
+      writing_spend: {
+        Row: {
+          day: string
+          micro_usd: number
+        }
+        ComputedFields: never
+        Insert: {
+          day: string
+          micro_usd?: number
+        }
+        Update: {
+          day?: string
+          micro_usd?: number
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
@@ -458,6 +474,7 @@ export type Database = {
         Args: { p_age: string; p_code_hash: string }
         Returns: string
       }
+      levels_writing_who: { Args: { p_code_hash: string }; Returns: Json }
       passage_is_open: { Args: { passage_uuid: string }; Returns: boolean }
       purge_old_sessions: {
         Args: { p_delete?: boolean; p_limit?: number }
@@ -486,6 +503,7 @@ export type Database = {
         }
         Returns: undefined
       }
+      writing_spend_add: { Args: { p_micro: number }; Returns: number }
     }
     Enums: {
       [_ in never]: never
