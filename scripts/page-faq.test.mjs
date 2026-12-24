@@ -5,13 +5,15 @@ import { readFileSync } from "node:fs";
 import { ABOUT, BANDS, DOORS } from "../src/content/faqs.mjs";
 import { GUIDE } from "../src/levels/guide.mjs";
 import { PATHS } from "../src/levels/words.mjs";
+import { stripTags } from "./learn-build.mjs";
 import { levelGuide } from "./level-guide.mjs";
 import { midSentenceCapitals } from "./sentence-case.mjs";
 
 const doors = ["en", "es"].flatMap((lang) => ["reading", "writing", "math"].map((s) => [PATHS[lang][s], DOORS[lang][s].faq]));
 const pages = [...doors, ["/about", ABOUT], ...Object.entries(BANDS.en).map(([slug, faq]) => [`/curriculum/${slug}`, faq])];
-const text = (html) => html.replace(/<!-- -->/g, "").replace(/<script\b[\s\S]*?<\/script>/g, " ").replace(/<[^>]+>/g, " ")
-  .replace(/&quot;/g, '"').replace(/&#x27;/g, "'").replace(/&#39;/g, "'").replace(/&amp;/g, "&").replace(/\s+/g, " ");
+// The words a person sees: the prerendered root, up to the first script after it (JSON-LD sits in the head).
+const text = (html) => stripTags(html.split('<div id="root">')[1].split("<script")[0])
+  .replace(/&quot;/g, '"').replace(/&#x27;/g, "'").replace(/&amp;/g, "&");
 
 test("every FAQ has 3 to 6 questions with answers of 40 to 60 words, in both languages", () => {
   const all = [...pages.map(([, faq]) => faq), ...Object.values(BANDS.es)];
