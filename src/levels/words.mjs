@@ -102,7 +102,7 @@ export const WORDS = {
       notice: [
         "This help comes from AI, not a person. It can be wrong.",
         "If you press Send, your writing and the writing task go to our server and on to Cloudflare, which runs the AI model.",
-        "Cloudflare says it does not train AI on them and does not keep them after it has answered. We do not save or log your writing.",
+        "Cloudflare says it does not train AI on them and does not keep them after it has answered, unless the law requires it. We do not save or log your writing.",
         "Do not include your name or where you live.",
       ],
       send: "Send",
@@ -233,7 +233,7 @@ export const WORDS = {
       notice: [
         "Esta ayuda la da una inteligencia artificial (IA), no una persona. Se puede equivocar.",
         "Si pulsas Enviar, tu texto y la tarea van a nuestro servidor y de ahí a Cloudflare, que hace funcionar el modelo de IA.",
-        "Cloudflare dice que no entrena IA con ellos y que no los conserva después de responder. Nosotros no guardamos ni registramos lo que escribes.",
+        "Cloudflare dice que no entrena IA con ellos y que no los conserva después de responder, salvo que la ley lo exija. Nosotros no guardamos ni registramos lo que escribes.",
         "No pongas tu nombre ni dónde vives.",
       ],
       send: "Enviar",
