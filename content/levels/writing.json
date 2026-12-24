@@ -3550,6 +3550,214 @@
       "questionEs": "¿Qué oración pasiva está bien como está?",
       "why": "No one knows who took the bike, so the bike is the right subject.",
       "whyEs": "No se sabe quién se llevó la bicicleta, así que es el sujeto adecuado."
+     },
+     {
+      "id": "w.g08.q09",
+      "skill": "writing.g08.m1.s1",
+      "choices": [
+       {
+        "text": "The fence was painted by a volunteer.",
+        "correct": false
+       },
+       {
+        "text": "The fence has been painted.",
+        "correct": false
+       },
+       {
+        "text": "A volunteer painted the fence.",
+        "correct": true
+       },
+       {
+        "text": "The fence is being painted by a volunteer.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence is in the active voice?",
+      "questionEs": "¿Qué oración está en voz activa?",
+      "why": "The subject, \"a volunteer\", does the action.",
+      "whyEs": "El sujeto, \"a volunteer\", hace la acción."
+     },
+     {
+      "id": "w.g08.q10",
+      "skill": "writing.g08.m1.s1",
+      "choices": [
+       {
+        "text": "The window was broken during the storm.",
+        "correct": true
+       },
+       {
+        "text": "The storm broke the window.",
+        "correct": false
+       },
+       {
+        "text": "The window rattled all night.",
+        "correct": false
+       },
+       {
+        "text": "We were sweeping up the glass.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence is in the passive voice?",
+      "questionEs": "¿Qué oración está en voz pasiva?",
+      "why": "\"The window\" receives the action: \"was broken\".",
+      "whyEs": "\"The window\" recibe la acción: \"was broken\"."
+     },
+     {
+      "id": "w.g08.q11",
+      "skill": "writing.g08.m1.s1",
+      "choices": [
+       {
+        "text": "the letters",
+        "correct": false
+       },
+       {
+        "text": "delivered",
+        "correct": false
+       },
+       {
+        "text": "no one",
+        "correct": false
+       },
+       {
+        "text": "Ms. Okafor",
+        "correct": true
+       }
+      ],
+      "question": "In \"The letters are delivered by Ms. Okafor,\" who does the action?",
+      "questionEs": "En \"The letters are delivered by Ms. Okafor\", ¿quién hace la acción?",
+      "why": "The person after \"by\" does the delivering.",
+      "whyEs": "La persona después de \"by\" es quien entrega."
+     },
+     {
+      "id": "w.g08.q12",
+      "skill": "writing.g08.m1.s2",
+      "choices": [
+       {
+        "text": "The race won a student from our town.",
+        "correct": false
+       },
+       {
+        "text": "A student from our town won the race.",
+        "correct": true
+       },
+       {
+        "text": "The race was won in our town by a student.",
+        "correct": false
+       },
+       {
+        "text": "A student from our town was won by the race.",
+        "correct": false
+       }
+      ],
+      "question": "Change to active: \"The race was won by a student from our town.\"",
+      "questionEs": "Cambia a voz activa: \"The race was won by a student from our town.\"",
+      "why": "Start with the one who did it, then the verb.",
+      "whyEs": "Empieza con quien hizo la acción y luego el verbo."
+     },
+     {
+      "id": "w.g08.q13",
+      "skill": "writing.g08.m1.s2",
+      "choices": [
+       {
+        "text": "The clerk checks the forms.",
+        "correct": false
+       },
+       {
+        "text": "The clerk will check the forms.",
+        "correct": true
+       },
+       {
+        "text": "The forms will check the clerk.",
+        "correct": false
+       },
+       {
+        "text": "The clerk checked the forms.",
+        "correct": false
+       }
+      ],
+      "question": "Change to active and keep the tense: \"The forms will be checked by the clerk.\"",
+      "questionEs": "Cambia a voz activa sin cambiar el tiempo: \"The forms will be checked by the clerk.\"",
+      "why": "\"Will\" stays, and the clerk becomes the subject.",
+      "whyEs": "\"Will\" se queda y \"the clerk\" pasa a ser el sujeto."
+     },
+     {
+      "id": "w.g08.q14",
+      "skill": "writing.g08.m1.s2",
+      "choices": [
+       {
+        "text": "My uncle frosted the cake.",
+        "correct": false
+       },
+       {
+        "text": "The cake is frosting my uncle.",
+        "correct": false
+       },
+       {
+        "text": "My uncle has frosted the cake.",
+        "correct": false
+       },
+       {
+        "text": "My uncle is frosting the cake.",
+        "correct": true
+       }
+      ],
+      "question": "Change to active and keep the tense: \"The cake is being frosted by my uncle.\"",
+      "questionEs": "Cambia a voz activa sin cambiar el tiempo: \"The cake is being frosted by my uncle.\"",
+      "why": "\"Is being frosted\" becomes \"is frosting\": it is still going on.",
+      "whyEs": "\"Is being frosted\" pasa a \"is frosting\": todavía está pasando."
+     },
+     {
+      "id": "w.g08.q15",
+      "skill": "writing.g08.m1.s3",
+      "choices": [
+       {
+        "text": "The sample was heated to 80 degrees.",
+        "correct": true
+       },
+       {
+        "text": "I heated the sample to 80 degrees.",
+        "correct": false
+       },
+       {
+        "text": "Someone in our group heated it to 80 degrees.",
+        "correct": false
+       },
+       {
+        "text": "We decided that we would heat the sample.",
+        "correct": false
+       }
+      ],
+      "question": "In a lab report, which sentence puts the focus on the sample, not on the person?",
+      "questionEs": "En un informe de laboratorio, ¿qué oración pone la atención en la muestra y no en la persona?",
+      "why": "The passive puts \"the sample\" first and leaves out who did it.",
+      "whyEs": "La voz pasiva pone \"the sample\" al principio y no dice quién lo hizo."
+     },
+     {
+      "id": "w.g08.q16",
+      "skill": "writing.g08.m1.s3",
+      "choices": [
+       {
+        "text": "We lost your payment.",
+        "correct": false
+       },
+       {
+        "text": "Our clerk lost your payment.",
+        "correct": false
+       },
+       {
+        "text": "Your payment was lost.",
+        "correct": true
+       },
+       {
+        "text": "The bank lost your payment.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence hides who is responsible?",
+      "questionEs": "¿Qué oración esconde quién es responsable?",
+      "why": "It does not say who lost it.",
+      "whyEs": "No dice quién lo perdió."
      }
     ]
    },
@@ -3819,6 +4027,214 @@
       "questionEs": "¿Qué signo va bien? \"She had one rule __ never skip breakfast.\"",
       "why": "The colon points to the rule that was promised.",
       "whyEs": "Los dos puntos presentan la regla que se anunció."
+     },
+     {
+      "id": "w.g09.q09",
+      "skill": "writing.g09.m1.s1",
+      "choices": [
+       {
+        "text": "Our bus driver, who grew up nearby, knows every street.",
+        "correct": true
+       },
+       {
+        "text": "Our bus driver who grew up nearby, knows every street.",
+        "correct": false
+       },
+       {
+        "text": "Our bus driver, who grew up nearby knows every street.",
+        "correct": false
+       },
+       {
+        "text": "Our bus driver who grew up, nearby, knows every street.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence uses commas correctly?",
+      "questionEs": "¿Qué oración usa bien las comas?",
+      "why": "Extra information gets a comma before it and after it.",
+      "whyEs": "La información extra lleva una coma antes y otra después."
+     },
+     {
+      "id": "w.g09.q10",
+      "skill": "writing.g09.m1.s1",
+      "choices": [
+       {
+        "text": "after \"store\"",
+        "correct": false
+       },
+       {
+        "text": "after \"try\"",
+        "correct": false
+       },
+       {
+        "text": "after \"If\"",
+        "correct": false
+       },
+       {
+        "text": "after \"closed\"",
+        "correct": true
+       }
+      ],
+      "question": "Where does the comma go in \"If the store is closed we will try the market\"?",
+      "questionEs": "¿Dónde va la coma en \"If the store is closed we will try the market\"?",
+      "why": "The comma comes after the opening \"if\" clause.",
+      "whyEs": "La coma va después de la cláusula inicial con \"if\"."
+     },
+     {
+      "id": "w.g09.q11",
+      "skill": "writing.g09.m1.s1",
+      "choices": [
+       {
+        "text": "The tenants, who have pets, paid a fee.",
+        "correct": false
+       },
+       {
+        "text": "The tenants who have pets paid a fee.",
+        "correct": true
+       },
+       {
+        "text": "The tenants, who have pets paid a fee.",
+        "correct": false
+       },
+       {
+        "text": "The tenants who have, pets, paid a fee.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence means that only SOME of the tenants paid a fee?",
+      "questionEs": "¿Qué oración dice que solo ALGUNOS inquilinos pagaron una cuota?",
+      "why": "With no commas, \"who have pets\" picks out which tenants.",
+      "whyEs": "Sin comas, \"who have pets\" indica cuáles inquilinos."
+     },
+     {
+      "id": "w.g09.q12",
+      "skill": "writing.g09.m1.s2",
+      "choices": [
+       {
+        "text": "I wanted to stay longer; because the show was good.",
+        "correct": false
+       },
+       {
+        "text": "I wanted to stay longer; the last train would not wait.",
+        "correct": true
+       },
+       {
+        "text": "I wanted; to stay longer.",
+        "correct": false
+       },
+       {
+        "text": "Although I wanted to stay; the train would not wait.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence uses a semicolon correctly?",
+      "questionEs": "¿Qué oración usa bien el punto y coma?",
+      "why": "A semicolon joins two whole sentences that belong together.",
+      "whyEs": "El punto y coma une dos oraciones completas relacionadas."
+     },
+     {
+      "id": "w.g09.q13",
+      "skill": "writing.g09.m1.s2",
+      "choices": [
+       {
+        "text": "The recipe looks hard, in fact, it takes ten minutes.",
+        "correct": false
+       },
+       {
+        "text": "The recipe looks hard in fact it takes ten minutes.",
+        "correct": false
+       },
+       {
+        "text": "The recipe looks hard; in fact; it takes ten minutes.",
+        "correct": false
+       },
+       {
+        "text": "The recipe looks hard; in fact, it takes ten minutes.",
+        "correct": true
+       }
+      ],
+      "question": "Which one is punctuated correctly?",
+      "questionEs": "¿Cuál está bien puntuada?",
+      "why": "Use a semicolon before \"in fact\" and a comma after it.",
+      "whyEs": "Va punto y coma antes de \"in fact\" y coma después."
+     },
+     {
+      "id": "w.g09.q14",
+      "skill": "writing.g09.m1.s2",
+      "choices": [
+       {
+        "text": "We stopped in Lima, Peru; Quito, Ecuador; and Bogota, Colombia.",
+        "correct": true
+       },
+       {
+        "text": "We stopped in Lima, Peru, Quito, Ecuador, and Bogota, Colombia.",
+        "correct": false
+       },
+       {
+        "text": "We stopped in Lima; Peru, Quito; Ecuador, and Bogota; Colombia.",
+        "correct": false
+       },
+       {
+        "text": "We stopped in Lima Peru; Quito Ecuador and; Bogota Colombia.",
+        "correct": false
+       }
+      ],
+      "question": "Which list of cities and countries is punctuated correctly?",
+      "questionEs": "¿Qué lista de ciudades y países está bien puntuada?",
+      "why": "Semicolons separate the items when the items already have commas.",
+      "whyEs": "El punto y coma separa los elementos que ya tienen comas."
+     },
+     {
+      "id": "w.g09.q15",
+      "skill": "writing.g09.m1.s3",
+      "choices": [
+       {
+        "text": "The sign had: one word, closed.",
+        "correct": false
+       },
+       {
+        "text": "The: sign had one word closed.",
+        "correct": false
+       },
+       {
+        "text": "The sign had one word: closed.",
+        "correct": true
+       },
+       {
+        "text": "The sign: had one word closed.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence uses a colon correctly?",
+      "questionEs": "¿Qué oración usa bien los dos puntos?",
+      "why": "A colon comes after a whole sentence and points to what follows.",
+      "whyEs": "Los dos puntos van después de una oración completa y señalan lo que sigue."
+     },
+     {
+      "id": "w.g09.q16",
+      "skill": "writing.g09.m1.s3",
+      "choices": [
+       {
+        "text": "She packed: socks, a map and a flashlight.",
+        "correct": false
+       },
+       {
+        "text": "She packed socks: a map and a flashlight.",
+        "correct": false
+       },
+       {
+        "text": "She packed what she needed: socks, a map and a flashlight.",
+        "correct": true
+       },
+       {
+        "text": "She packed what she needed, socks: a map and a flashlight.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence introduces a list correctly?",
+      "questionEs": "¿Qué oración presenta bien una lista?",
+      "why": "The words before the colon make a complete sentence.",
+      "whyEs": "Las palabras antes de los dos puntos forman una oración completa."
      }
     ]
    },
@@ -4088,6 +4504,214 @@
       "questionEs": "¿Qué oración es correcta?",
       "why": "A describing word follows each half of the pair.",
       "whyEs": "Un adjetivo sigue a cada mitad del par."
+     },
+     {
+      "id": "w.g10.q09",
+      "skill": "writing.g10.m1.s1",
+      "choices": [
+       {
+        "text": "to arrive early",
+        "correct": false
+       },
+       {
+        "text": "to stretch",
+        "correct": false
+       },
+       {
+        "text": "The coach asked us",
+        "correct": false
+       },
+       {
+        "text": "drinking water",
+        "correct": true
+       }
+      ],
+      "question": "Which part does not match? \"The coach asked us to arrive early, to stretch and drinking water.\"",
+      "questionEs": "¿Qué parte no coincide? \"The coach asked us to arrive early, to stretch and drinking water.\"",
+      "why": "The others start with \"to\", so it should be \"to drink water\".",
+      "whyEs": "Las otras empiezan con \"to\", así que debería ser \"to drink water\"."
+     },
+     {
+      "id": "w.g10.q10",
+      "skill": "writing.g10.m1.s1",
+      "choices": [
+       {
+        "text": "My goals are to save money, to read more and to sleep earlier.",
+        "correct": false
+       },
+       {
+        "text": "My goals are saving money, reading more and to sleep earlier.",
+        "correct": true
+       },
+       {
+        "text": "My goals are saving money, reading more and sleeping earlier.",
+        "correct": false
+       },
+       {
+        "text": "My goals are more money, more books and more sleep.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence is NOT parallel?",
+      "questionEs": "¿Qué oración NO es paralela?",
+      "why": "It mixes \"saving\" and \"reading\" with \"to sleep\".",
+      "whyEs": "Mezcla \"saving\" y \"reading\" con \"to sleep\"."
+     },
+     {
+      "id": "w.g10.q11",
+      "skill": "writing.g10.m1.s2",
+      "choices": [
+       {
+        "text": "has a friendly way",
+        "correct": false
+       },
+       {
+        "text": "friendly",
+        "correct": true
+       },
+       {
+        "text": "she is friendly",
+        "correct": false
+       },
+       {
+        "text": "being friendly",
+        "correct": false
+       }
+      ],
+      "question": "Make it parallel: \"The new clerk is quick, careful and ___.\"",
+      "questionEs": "Hazla paralela: \"The new clerk is quick, careful and ___.\"",
+      "why": "\"Quick\" and \"careful\" are describing words, so add one more.",
+      "whyEs": "\"Quick\" y \"careful\" son adjetivos, así que va otro adjetivo."
+     },
+     {
+      "id": "w.g10.q12",
+      "skill": "writing.g10.m1.s2",
+      "choices": [
+       {
+        "text": "He fixes bikes, tunes pianos and is a radio repairer.",
+        "correct": false
+       },
+       {
+        "text": "He fixes bikes, tuning pianos and repairs radios.",
+        "correct": false
+       },
+       {
+        "text": "He is fixing bikes, tunes pianos and radios are repaired.",
+        "correct": false
+       },
+       {
+        "text": "He fixes bikes, tunes pianos and repairs radios.",
+        "correct": true
+       }
+      ],
+      "question": "Which revision is parallel?",
+      "questionEs": "¿Qué versión es paralela?",
+      "why": "All three parts are a verb and an object.",
+      "whyEs": "Las tres partes son verbo más objeto."
+     },
+     {
+      "id": "w.g10.q13",
+      "skill": "writing.g10.m1.s2",
+      "choices": [
+       {
+        "text": "Close the gate. Latch the lock. Turn off the light.",
+        "correct": true
+       },
+       {
+        "text": "Close the gate. The lock should be latched. Turning off the light.",
+        "correct": false
+       },
+       {
+        "text": "Closing the gate. Latch the lock. Lights off.",
+        "correct": false
+       },
+       {
+        "text": "Close the gate. You latch the lock. The light.",
+        "correct": false
+       }
+      ],
+      "question": "Which set of notices is parallel?",
+      "questionEs": "¿Qué grupo de avisos es paralelo?",
+      "why": "Each notice starts with a command verb.",
+      "whyEs": "Cada aviso empieza con un verbo en imperativo."
+     },
+     {
+      "id": "w.g10.q14",
+      "skill": "writing.g10.m1.s3",
+      "choices": [
+       {
+        "text": "or the scanner works",
+        "correct": false
+       },
+       {
+        "text": "and the scanner works",
+        "correct": false
+       },
+       {
+        "text": "nor the scanner works",
+        "correct": true
+       },
+       {
+        "text": "but also the scanner works",
+        "correct": false
+       }
+      ],
+      "question": "Complete it: \"Neither the printer ___.\"",
+      "questionEs": "Complétala: \"Neither the printer ___.\"",
+      "why": "\"Neither\" goes with \"nor\".",
+      "whyEs": "\"Neither\" va con \"nor\"."
+     },
+     {
+      "id": "w.g10.q15",
+      "skill": "writing.g10.m1.s3",
+      "choices": [
+       {
+        "text": "We want both to rest and exploring.",
+        "correct": false
+       },
+       {
+        "text": "We want to both rest and to exploring.",
+        "correct": false
+       },
+       {
+        "text": "We want both to rest and to explore.",
+        "correct": true
+       },
+       {
+        "text": "We both want to rest as well to explore.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence is correct?",
+      "questionEs": "¿Qué oración es correcta?",
+      "why": "The same form follows \"both\" and \"and\".",
+      "whyEs": "Después de \"both\" y de \"and\" va la misma forma."
+     },
+     {
+      "id": "w.g10.q16",
+      "skill": "writing.g10.m1.s3",
+      "choices": [
+       {
+        "text": "He would rather walk than drive.",
+        "correct": true
+       },
+       {
+        "text": "He would rather walk than driving.",
+        "correct": false
+       },
+       {
+        "text": "He would rather walking than drive.",
+        "correct": false
+       },
+       {
+        "text": "He would rather walk than to driving.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence is correct?",
+      "questionEs": "¿Qué oración es correcta?",
+      "why": "After \"would rather\" and \"than\", use the same plain verb.",
+      "whyEs": "Con \"would rather ... than\" los dos verbos van en la forma simple."
      }
     ]
    },

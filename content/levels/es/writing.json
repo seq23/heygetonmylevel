@@ -3246,6 +3246,198 @@
         "correct": false
        }
       ]
+     },
+     {
+      "id": "es.w.g08.q09",
+      "skill": "writing.g08.m1.s1",
+      "question": "¿Cuál está en voz activa?",
+      "why": "El sujeto, «un voluntario», hace la acción.",
+      "choices": [
+       {
+        "text": "La cerca fue pintada por un voluntario.",
+        "correct": false
+       },
+       {
+        "text": "Un voluntario pintó la cerca.",
+        "correct": true
+       },
+       {
+        "text": "La cerca ha sido pintada.",
+        "correct": false
+       },
+       {
+        "text": "La cerca está siendo pintada por un voluntario.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g08.q10",
+      "skill": "writing.g08.m1.s1",
+      "question": "¿Cuál está en voz pasiva?",
+      "why": "«La ventana» recibe la acción: «fue rota».",
+      "choices": [
+       {
+        "text": "La tormenta rompió la ventana.",
+        "correct": false
+       },
+       {
+        "text": "La ventana fue rota durante la tormenta.",
+        "correct": true
+       },
+       {
+        "text": "La ventana sonó toda la noche.",
+        "correct": false
+       },
+       {
+        "text": "Nosotros barrimos los vidrios.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g08.q11",
+      "skill": "writing.g08.m1.s1",
+      "question": "«Las cartas son entregadas por la señora Díaz». ¿Quién hace la acción?",
+      "why": "Quien va después de «por» hace la entrega.",
+      "choices": [
+       {
+        "text": "las cartas",
+        "correct": false
+       },
+       {
+        "text": "entregadas",
+        "correct": false
+       },
+       {
+        "text": "nadie",
+        "correct": false
+       },
+       {
+        "text": "la señora Díaz",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g08.q12",
+      "skill": "writing.g08.m1.s2",
+      "question": "Pasa a voz activa: «La carrera fue ganada por una estudiante del barrio».",
+      "why": "Se empieza con quien hizo la acción y luego va el verbo.",
+      "choices": [
+       {
+        "text": "Una estudiante del barrio ganó la carrera.",
+        "correct": true
+       },
+       {
+        "text": "La carrera ganó a una estudiante del barrio.",
+        "correct": false
+       },
+       {
+        "text": "La carrera fue ganada en el barrio por una estudiante.",
+        "correct": false
+       },
+       {
+        "text": "Una estudiante del barrio fue ganada por la carrera.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g08.q13",
+      "skill": "writing.g08.m1.s2",
+      "question": "Pasa a voz activa sin cambiar el tiempo: «Los formularios serán revisados por el secretario».",
+      "why": "«Serán revisados» está en futuro, así que va «revisará».",
+      "choices": [
+       {
+        "text": "El secretario revisa los formularios.",
+        "correct": false
+       },
+       {
+        "text": "Los formularios revisarán al secretario.",
+        "correct": false
+       },
+       {
+        "text": "El secretario revisará los formularios.",
+        "correct": true
+       },
+       {
+        "text": "El secretario revisó los formularios.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g08.q14",
+      "skill": "writing.g08.m1.s2",
+      "question": "Pasa a voz activa sin cambiar el tiempo: «El pastel está siendo decorado por mi tío».",
+      "why": "La acción todavía está pasando: «está decorando».",
+      "choices": [
+       {
+        "text": "Mi tío decoró el pastel.",
+        "correct": false
+       },
+       {
+        "text": "El pastel está decorando a mi tío.",
+        "correct": false
+       },
+       {
+        "text": "Mi tío está decorando el pastel.",
+        "correct": true
+       },
+       {
+        "text": "Mi tío ha decorado el pastel.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g08.q15",
+      "skill": "writing.g08.m1.s3",
+      "question": "En un informe de laboratorio, ¿cuál pone la atención en la muestra y no en la persona?",
+      "why": "Con «se calentó» no hace falta decir quién.",
+      "choices": [
+       {
+        "text": "La muestra se calentó a 80 grados.",
+        "correct": true
+       },
+       {
+        "text": "Yo calenté la muestra a 80 grados.",
+        "correct": false
+       },
+       {
+        "text": "Alguien del equipo la calentó a 80 grados.",
+        "correct": false
+       },
+       {
+        "text": "Decidimos que íbamos a calentar la muestra.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g08.q16",
+      "skill": "writing.g08.m1.s3",
+      "question": "¿Cuál esconde quién es responsable?",
+      "why": "No dice quién lo extravió.",
+      "choices": [
+       {
+        "text": "Extraviamos su pago.",
+        "correct": false
+       },
+       {
+        "text": "Nuestro cajero extravió su pago.",
+        "correct": false
+       },
+       {
+        "text": "El banco extravió su pago.",
+        "correct": false
+       },
+       {
+        "text": "Su pago fue extraviado.",
+        "correct": true
+       }
+      ]
      }
     ]
    },
@@ -3487,6 +3679,198 @@
        },
        {
         "text": "estimada Señora Ruiz:",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g09.q09",
+      "skill": "writing.g09.m1.s1",
+      "question": "¿Cuál usa bien las comas?",
+      "why": "La información extra lleva una coma antes y otra después.",
+      "choices": [
+       {
+        "text": "Nuestro chofer que creció cerca, conoce todas las calles.",
+        "correct": false
+       },
+       {
+        "text": "Nuestro chofer, que creció cerca, conoce todas las calles.",
+        "correct": true
+       },
+       {
+        "text": "Nuestro chofer, que creció cerca conoce todas las calles.",
+        "correct": false
+       },
+       {
+        "text": "Nuestro chofer que creció, cerca, conoce todas las calles.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g09.q10",
+      "skill": "writing.g09.m1.s1",
+      "question": "¿Dónde va la coma en «Si la tienda está cerrada iremos al mercado»?",
+      "why": "La coma va al terminar la parte que empieza con «Si».",
+      "choices": [
+       {
+        "text": "después de «tienda»",
+        "correct": false
+       },
+       {
+        "text": "después de «iremos»",
+        "correct": false
+       },
+       {
+        "text": "después de «Si»",
+        "correct": false
+       },
+       {
+        "text": "después de «cerrada»",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g09.q11",
+      "skill": "writing.g09.m1.s1",
+      "question": "¿Cuál quiere decir que solo ALGUNOS inquilinos pagaron una cuota?",
+      "why": "Sin comas, «que tienen mascota» indica cuáles inquilinos.",
+      "choices": [
+       {
+        "text": "Los inquilinos que tienen mascota pagaron una cuota.",
+        "correct": true
+       },
+       {
+        "text": "Los inquilinos, que tienen mascota, pagaron una cuota.",
+        "correct": false
+       },
+       {
+        "text": "Los inquilinos, que tienen mascota pagaron una cuota.",
+        "correct": false
+       },
+       {
+        "text": "Los inquilinos que tienen, mascota, pagaron una cuota.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g09.q12",
+      "skill": "writing.g09.m1.s2",
+      "question": "¿Cuál usa bien el punto y coma?",
+      "why": "El punto y coma une dos oraciones completas relacionadas.",
+      "choices": [
+       {
+        "text": "Quería quedarme más; porque la función era buena.",
+        "correct": false
+       },
+       {
+        "text": "Quería; quedarme más.",
+        "correct": false
+       },
+       {
+        "text": "Quería quedarme más; el último tren no iba a esperar.",
+        "correct": true
+       },
+       {
+        "text": "Aunque quería quedarme; el tren no iba a esperar.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g09.q13",
+      "skill": "writing.g09.m1.s2",
+      "question": "¿Cuál está bien puntuada?",
+      "why": "Va punto y coma antes de «sin embargo» y coma después.",
+      "choices": [
+       {
+        "text": "La receta parece difícil, sin embargo, toma diez minutos.",
+        "correct": false
+       },
+       {
+        "text": "La receta parece difícil sin embargo toma diez minutos.",
+        "correct": false
+       },
+       {
+        "text": "La receta parece difícil; sin embargo, toma diez minutos.",
+        "correct": true
+       },
+       {
+        "text": "La receta parece difícil; sin embargo; toma diez minutos.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g09.q14",
+      "skill": "writing.g09.m1.s2",
+      "question": "¿Cuál separa bien las ciudades y sus países?",
+      "why": "El punto y coma separa los elementos que ya llevan coma.",
+      "choices": [
+       {
+        "text": "Pasamos por Lima, Perú; Quito, Ecuador; y Bogotá, Colombia.",
+        "correct": true
+       },
+       {
+        "text": "Pasamos por Lima, Perú, Quito, Ecuador, y Bogotá, Colombia.",
+        "correct": false
+       },
+       {
+        "text": "Pasamos por Lima; Perú, Quito; Ecuador, y Bogotá; Colombia.",
+        "correct": false
+       },
+       {
+        "text": "Pasamos por Lima Perú; Quito Ecuador y; Bogotá Colombia.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g09.q15",
+      "skill": "writing.g09.m1.s3",
+      "question": "¿Cuál usa bien los dos puntos?",
+      "why": "Los dos puntos van después de una oración completa y anuncian lo que sigue.",
+      "choices": [
+       {
+        "text": "El letrero tenía: una sola palabra, cerrado.",
+        "correct": false
+       },
+       {
+        "text": "El: letrero tenía una sola palabra cerrado.",
+        "correct": false
+       },
+       {
+        "text": "El letrero: tenía una sola palabra cerrado.",
+        "correct": false
+       },
+       {
+        "text": "El letrero tenía una sola palabra: cerrado.",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g09.q16",
+      "skill": "writing.g09.m1.s3",
+      "question": "¿Cuál presenta bien una lista?",
+      "why": "Antes de los dos puntos hay una oración completa.",
+      "choices": [
+       {
+        "text": "Empacó: calcetines, un mapa y una linterna.",
+        "correct": false
+       },
+       {
+        "text": "Empacó lo que necesitaba: calcetines, un mapa y una linterna.",
+        "correct": true
+       },
+       {
+        "text": "Empacó calcetines: un mapa y una linterna.",
+        "correct": false
+       },
+       {
+        "text": "Empacó lo que necesitaba, calcetines: un mapa y una linterna.",
         "correct": false
        }
       ]
@@ -3732,6 +4116,198 @@
        {
         "text": "No tengo ni tiempo ni ganas de salir.",
         "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g10.q09",
+      "skill": "writing.g10.m1.s1",
+      "question": "«El entrenador pidió llegar temprano, estirar y que tomemos agua». ¿Qué parte rompe la serie?",
+      "why": "Las otras son infinitivos, así que debería decir «tomar agua».",
+      "choices": [
+       {
+        "text": "llegar temprano",
+        "correct": false
+       },
+       {
+        "text": "estirar",
+        "correct": false
+       },
+       {
+        "text": "El entrenador pidió",
+        "correct": false
+       },
+       {
+        "text": "que tomemos agua",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g10.q10",
+      "skill": "writing.g10.m1.s1",
+      "question": "¿Cuál NO es paralela?",
+      "why": "Mezcla «ahorrar» y «leer» con un sustantivo, «el sueño».",
+      "choices": [
+       {
+        "text": "Mis metas son ahorrar dinero, leer más y el sueño.",
+        "correct": true
+       },
+       {
+        "text": "Mis metas son ahorrar dinero, leer más y dormir temprano.",
+        "correct": false
+       },
+       {
+        "text": "Mis metas son más dinero, más libros y más sueño.",
+        "correct": false
+       },
+       {
+        "text": "Mis metas son el ahorro, la lectura y el descanso.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g10.q11",
+      "skill": "writing.g10.m1.s2",
+      "question": "«La nueva cajera es rápida, cuidadosa y ___». ¿Qué mantiene la serie?",
+      "why": "«Rápida» y «cuidadosa» son adjetivos, así que va otro adjetivo.",
+      "choices": [
+       {
+        "text": "tiene un trato amable",
+        "correct": false
+       },
+       {
+        "text": "ella es amable",
+        "correct": false
+       },
+       {
+        "text": "amable",
+        "correct": true
+       },
+       {
+        "text": "siendo amable",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g10.q12",
+      "skill": "writing.g10.m1.s2",
+      "question": "¿Cuál es paralela?",
+      "why": "Las tres partes son verbo más objeto.",
+      "choices": [
+       {
+        "text": "Arregla bicicletas, afina pianos y es reparador de radios.",
+        "correct": false
+       },
+       {
+        "text": "Arregla bicicletas, afinando pianos y repara radios.",
+        "correct": false
+       },
+       {
+        "text": "Arregla bicicletas, afina pianos y repara radios.",
+        "correct": true
+       },
+       {
+        "text": "Está arreglando bicicletas, afina pianos y los radios son reparados.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g10.q13",
+      "skill": "writing.g10.m1.s2",
+      "question": "¿Qué grupo de avisos es paralelo?",
+      "why": "Cada aviso empieza con un verbo que da una instrucción.",
+      "choices": [
+       {
+        "text": "Cierre la puerta. Ponga el seguro. Apague la luz.",
+        "correct": true
+       },
+       {
+        "text": "Cierre la puerta. El seguro debe ponerse. Apagando la luz.",
+        "correct": false
+       },
+       {
+        "text": "Cerrando la puerta. Ponga el seguro. Luces apagadas.",
+        "correct": false
+       },
+       {
+        "text": "Cierre la puerta. Usted pone el seguro. La luz.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g10.q14",
+      "skill": "writing.g10.m1.s3",
+      "question": "¿Cómo termina bien «Ni la impresora ___»?",
+      "why": "«Ni» va en pareja con otro «ni».",
+      "choices": [
+       {
+        "text": "o el escáner funcionan",
+        "correct": false
+       },
+       {
+        "text": "y el escáner funcionan",
+        "correct": false
+       },
+       {
+        "text": "sino también el escáner funciona",
+        "correct": false
+       },
+       {
+        "text": "ni el escáner funcionan",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g10.q15",
+      "skill": "writing.g10.m1.s3",
+      "question": "¿Cuál usa bien «o... o»?",
+      "why": "Después de cada «o» va un infinitivo.",
+      "choices": [
+       {
+        "text": "Podemos o caminar o tomando el autobús.",
+        "correct": false
+       },
+       {
+        "text": "Podemos o caminar o tomar el autobús.",
+        "correct": true
+       },
+       {
+        "text": "Podemos o caminando o tomar el autobús.",
+        "correct": false
+       },
+       {
+        "text": "Podemos o caminar o que tomemos el autobús.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g10.q16",
+      "skill": "writing.g10.m1.s3",
+      "question": "¿Cuál compara bien las dos acciones?",
+      "why": "Las dos partes de la comparación son infinitivos.",
+      "choices": [
+       {
+        "text": "Es mejor prevenir que lamentando.",
+        "correct": false
+       },
+       {
+        "text": "Es mejor prevenir que lamentar.",
+        "correct": true
+       },
+       {
+        "text": "Es mejor previniendo que lamentar.",
+        "correct": false
+       },
+       {
+        "text": "Es mejor prevenir que el lamento.",
+        "correct": false
        }
       ]
      }
