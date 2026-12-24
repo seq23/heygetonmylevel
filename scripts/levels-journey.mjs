@@ -38,6 +38,24 @@ async function open(width = 390, scheme = "light") {
 }
 
 /** Rules for every screen of the front door and the level doors. */
+// Runs in the page. A door button whose words or arrow spill out of it, or a name in the header that
+// breaks onto two lines: neither makes the page scroll sideways, so the width check cannot see them.
+function cutOff() {
+  const bad = [];
+  for (const el of document.querySelectorAll(".lv .go")) {
+    const box = el.getBoundingClientRect();
+    const card = (el.closest(".door") || el).getBoundingClientRect();
+    if (el.scrollWidth > el.clientWidth || box.right > card.right + 0.5) bad.push(el.textContent.trim());
+  }
+  const brand = document.querySelector(".lv .brand");
+  if (brand) {
+    const words = document.createRange();
+    words.selectNodeContents(brand.lastChild);
+    if (words.getClientRects().length > 1) bad.push("Time-2-Read on two lines");
+  }
+  return bad;
+}
+
 async function safety(page, where) {
   const found = await page.evaluate(() => {
     const root = document.querySelector(".lv");
@@ -52,6 +70,13 @@ async function safety(page, where) {
       text: root.innerText,
     };
   });
+  const size = page.viewportSize();
+  for (const width of [320, 360]) {
+    await page.setViewportSize({ width, height: size.height });
+    await page.evaluate(() => document.fonts.ready);
+    assert.deepEqual(await page.evaluate(cutOff), [], `${where}: words cut off or split at ${width}px`);
+  }
+  await page.setViewportSize(size);
   assert.deepEqual(found.small, [], `${where}: tap targets under 44px`);
   assert.ok(found.wide <= 0, `${where}: scrolls sideways by ${found.wide}px`);
   assert.equal(found.bubble, 0, `${where}: the feedback box is on a children's screen`);
