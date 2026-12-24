@@ -550,7 +550,7 @@ try {
       await seen.page.goto(BASE + at.code);
       await seen.page.locator("input.typed").fill(code);
       await button(seen.page, k.open).click();
-      await seen.page.getByText(k.refresh).waitFor();
+      await seen.page.locator(".levels-list").getByText(k.refresh).waitFor();
       await safety(seen.page, `${lang} welcome back, refresh`);
       await shot(seen.page, `${lang}-return-refresh`);
       await seen.page.locator(`a[href="${at.reading}"]`).click();
