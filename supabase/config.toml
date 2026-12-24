@@ -11,3 +11,5 @@ verify_jwt = true
 
 [functions.cost-report]
 verify_jwt = true
+[functions.levels]
+verify_jwt = true

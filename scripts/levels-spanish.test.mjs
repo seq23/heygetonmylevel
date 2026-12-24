@@ -6,6 +6,7 @@ import { rng } from "../content/levels/math-gen/lib.mjs";
 import math from "../src/levels/data/math.mjs";
 import { mathSource } from "../src/levels/questions.mjs";
 import { deviceVoice } from "../src/levels/speech.mjs";
+import { KEEP } from "../src/levels/keepWords.mjs";
 import { FRONT, PATHS, WORDS } from "../src/levels/words.mjs";
 import { midSentenceCapitals } from "./sentence-case.mjs";
 
@@ -133,8 +134,9 @@ const paths = (o, at = "") => Object.entries(o).flatMap(([k, v]) =>
 test("Spanish has every screen string English has, and no page address is shared", () => {
   assert.deepEqual(paths(WORDS.es), paths(WORDS.en));
   assert.deepEqual(paths(FRONT.es), paths(FRONT.en));
+  assert.deepEqual(paths(KEEP.es), paths(KEEP.en));
   assert.deepEqual(Object.keys(PATHS.es), Object.keys(PATHS.en));
-  assert.equal(new Set([...Object.values(PATHS.en), ...Object.values(PATHS.es)]).size, 10);
+  assert.equal(new Set([...Object.values(PATHS.en), ...Object.values(PATHS.es)]).size, 14);
 });
 
 /** Every string a table can put on a screen; a function is called with sample values. */
@@ -149,7 +151,7 @@ const strings = (v) => {
 };
 
 test("Spanish screen strings do not use English capital rules", () => {
-  const shown = [...strings(WORDS.es), ...strings(FRONT.es)];
+  const shown = [...strings(WORDS.es), ...strings(FRONT.es), ...strings(KEEP.es)];
   assert.ok(shown.length > 80, `only ${shown.length} strings read`);
   // Product names and the Enter key keep their capitals.
   const keep = /HeyGetOnMyLevel|Time-2-Read|Enter|English/g;

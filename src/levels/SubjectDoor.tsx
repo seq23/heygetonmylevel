@@ -14,6 +14,10 @@ import {
   TOP, answer, finishPiece, nextGrade, practiceGrade, record, startCheck, startMove, stop,
   type Age, type Item, type Rec, type Run, type Subject,
 } from "./engine.mjs";
+import { KEEP } from "./keepWords.mjs";
+import { Continue } from "./parts";
+import SaveCard from "./SaveCard";
+import { storiesLink } from "./saved.mjs";
 import { PATHS, WORDS } from "./words.mjs";
 import "./levels.css";
 
@@ -96,6 +100,7 @@ const SubjectDoor = ({ subject, lang = "en" }: { subject: Subject; lang?: Lang }
   if (!age) {
     return (
       <Shell subject={subject} lang={lang}>
+        <Continue lang={lang} />
         <h2>{w.who}</h2>
         <div className="stack">
           {AGES.map((value) => (
@@ -276,8 +281,12 @@ const SubjectDoor = ({ subject, lang = "en" }: { subject: Subject; lang?: Lang }
                 : <button type="button" className="btn plain" onClick={() => { leaveResult(); setScreen("piece"); }}>{w.writeFor(next)}</button>)}
             </>
           )}
+          {subject === "reading" && lang === "en" && storiesLink(rec.level) && (
+            <a className="btn plain" href={storiesLink(rec.level)!}>{KEEP.en.stories}</a>
+          )}
         </div>
       )}
+      {rec.level !== null && <SaveCard lang={lang} />}
       {rec.level === null && (
         <div className="stack">
           <button type="button" className={rec.picked === null ? "btn" : "btn plain"} onClick={() => { leaveResult(); setScreen("askGrade"); }}>{w.findLevel}</button>
