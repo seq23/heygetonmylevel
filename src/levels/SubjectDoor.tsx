@@ -274,7 +274,6 @@ const SubjectDoor = ({ subject, lang = "en" }: { subject: Subject; lang?: Lang }
               <p className="note">{w.notChecked} {w.notAGrade}</p>
             </>
           )}
-          {rec.refresh && <p className="note">{w.refresh}</p>}
           {offersEasier(rec) && (
             <div className="stack">
               <p className="note">{w.easierOffer}</p>

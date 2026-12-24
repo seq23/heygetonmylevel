@@ -542,6 +542,25 @@ try {
       await second.context.close();
     });
 
+    await step(`${lang}: a saved level that needs a refresh says so on the welcome page and on the door`, async () => {
+      const server = savedServer();
+      const code = "23456789ABCDEFGH";
+      server.add(code, "0-0", "teen", { [lang]: { reading: { level: 4, passed: [], pieces: [], refresh: true } } });
+      const seen = await openSaved(server);
+      await seen.page.goto(BASE + at.code);
+      await seen.page.locator("input.typed").fill(code);
+      await button(seen.page, k.open).click();
+      await seen.page.getByText(k.refresh).waitFor();
+      await safety(seen.page, `${lang} welcome back, refresh`);
+      await shot(seen.page, `${lang}-return-refresh`);
+      await seen.page.locator(`a[href="${at.reading}"]`).click();
+      await seen.page.getByText(w.refresh).waitFor();
+      await safety(seen.page, `${lang} door, refresh`);
+      await shot(seen.page, `${lang}-door-refresh`);
+      assert.deepEqual(seen.errors, []);
+      await seen.context.close();
+    });
+
     await step(`${lang}: a leader makes a group, a learner joins, the sheets print without the leader code`, async () => {
       const server = savedServer();
       const lead = await openSaved(server, 1280);
