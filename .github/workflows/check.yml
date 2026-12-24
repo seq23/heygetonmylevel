@@ -72,7 +72,14 @@ jobs:
           "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium
           bunx vite preview --port 4173 --strictPort > "$RUNNER_TEMP/preview.log" 2>&1 &
           timeout 60 bash -c 'until curl -fs -o /dev/null http://localhost:4173/; do sleep 1; done' || { cat "$RUNNER_TEMP/preview.log"; exit 1; }
-          PLAYWRIGHT_PATH="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" node scripts/levels-journey.mjs
+          SHOTS="$RUNNER_TEMP/shots" PLAYWRIGHT_PATH="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" node scripts/levels-journey.mjs
+      - name: Keep the walk's pictures (320 to 1280, light and dark)
+        uses: actions/upload-artifact@v4
+        with:
+          name: levels-walk
+          path: ${{ runner.temp }}/shots
+          retention-days: 7
+          if-no-files-found: error
       - name: No dead address comes back (source, static files and the built site), and a dead host is never a pass
         run: node --test scripts/site-address.test.mjs scripts/no-blank-redirect.test.mjs
       - name: The published Organization node matches entity.json (+ self-test)
