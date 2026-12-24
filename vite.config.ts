@@ -70,7 +70,10 @@ function prerender(): Plugin {
       const template = fs.readFileSync(path.join(outDir, "index.html"), "utf8");
       const routes: string[] = mod.PRERENDER_ROUTES;
       if (!routes?.length) throw new Error("prerender: no routes");
-      for (const route of routes) {
+      // Pages with their own address that stay out of search (and so out of the
+      // route list and the sitemap) still need a file: a host without SPA fallback
+      // would answer them 404.
+      for (const route of [...routes, ...(mod.NOINDEX_ROUTES ?? [])]) {
         const { html, head } = mod.render(route);
         if (!html || html.length < 200) throw new Error(`prerender: ${route} rendered empty`);
         let page = template;

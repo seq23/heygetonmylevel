@@ -1,8 +1,8 @@
 # Privacy Policy
 
 **Effective Date:** January 2026  
-**Last Updated:** December 23, 2026  
-**Version:** 1.2
+**Last Updated:** December 24, 2026  
+**Version:** 1.3
 
 ---
 
@@ -39,6 +39,12 @@ We collect only what's necessary for the app to function:
 
 - **Aggregated Usage Counts:** We track daily counts of AI feature usage by type (e.g., "15 passage requests, 8 tutor requests on April 10"). No individual session or user is identifiable from this data.
 
+- **Saved levels (only if you choose to save one):** A made-up name the app picks, your age group (under 13, 13 to 17, or 18 or older), the level for each skill with the date you reached it, the dates it was made and last used, and a scrambled (one-way hashed) form of your return code. No real name, answers or writing.
+
+- **Group pages (only if a leader makes one):** The made-up names and levels of the learners in the group, the dates the group was made and last used, the date the leader confirmed they are an adult who leads it, and, where learners under 13 join, the date the leader confirmed a parent's permission or a school's authorization.
+
+- **Misuse counts:** To stop people guessing codes, short counts kept for a few days under your internet (IP) address and under a scrambled form of the code.
+
 ---
 
 ## What We Don't Collect
@@ -46,7 +52,7 @@ We collect only what's necessary for the app to function:
 We do not ask you to send us any of these:
 
 - Names, email addresses, or contact information
-- Age, birthdate, or demographic information
+- Birthdate or demographic information. The Levels pages ask which age group you are in; it is kept only if you save a level
 - Your exact location, or an IP address to track you with (note: anonymous country/region/city from CDN headers is collected in aggregate only — see "What We Collect")
 - Device identifiers or fingerprints
 - Browsing history or behavior across other sites
@@ -65,7 +71,9 @@ The reading practice app keeps a practice session on our server under a random I
 
 If that request does not get through (for example, the connection drops, or a phone closes the page before it can send it), the session can stay on our server, still with no name attached.
 
-The Levels pages do not save your answers at all. To ask about a deletion, write to privacy@time-2-read.com.
+The Levels pages do not keep your answers or your writing. A level is saved only if you choose to save it. It stays until you press Delete my code, until a group leader removes a learner who was saved by joining their group or deletes that group, or until it has not been opened or saved for 12 months, when it is deleted automatically. A leader who deletes a group also deletes the learners who were saved by joining it; a learner who had a code before joining keeps it. Deleted entries may stay in our database host's backups until those backups are replaced.
+
+To ask about a deletion, write to privacy@time-2-read.com.
 
 ---
 
@@ -94,7 +102,7 @@ The application is hosted on Lovable Cloud, which provides secure infrastructure
 
 The only cookie in the app's code is a **sidebar preference cookie**, which remembers whether a sidebar is collapsed. It does not track you.
 
-Your browser also keeps a few things in its own storage: the language you chose, the ID of your current reading session, and the first name you give the AI tutor, if you give one, with a note that you have seen its welcome. The app does not send that name to us. The tutor can read its messages out loud, your name included, with your browser's voice, and some browser voices work over the internet. Pressing Replay tutorial in the tutor, or clearing this site's data in your browser, removes the name.
+Your browser also keeps a few things in its own storage: the language you chose, the ID of your current reading session, and the first name you give the AI tutor, if you give one, with a note that you have seen its welcome. On the Levels pages your return code and made-up name are kept in the browser only if you turn on Remember me on this device. The app does not send that name to us. The tutor can read its messages out loud, your name included, with your browser's voice, and some browser voices work over the internet. Pressing Replay tutorial in the tutor, or clearing this site's data in your browser, removes the name.
 
 ---
 
@@ -104,13 +112,13 @@ HeyGetOnMyLevel is open to users of all ages, including children. Our privacy pr
 
 ### What We Ask of Children
 
-We do not ask children or anyone else to send us personal information.
+We do not ask children or anyone else to send us a name, contact details or a birthday. A child can save a level: what is kept is listed under What We Collect, and none of it says who they are. A parent or guardian can delete it with its code or write to us. Before learners under 13 can join a group, the leader confirms they have a parent's permission or a school's authorization.
 
 ### Our Child-Safe Practices
 
 - No registration or account creation required
 - We do not ask anyone to send us their name, age, or contact information
-- No social features or user-to-user communication
+- No chat or messages between users. A group leader can see the made-up names and levels of the learners in their group
 - No advertisements or third-party tracking
 - AI-generated content is designed to be age-appropriate
 
@@ -168,3 +176,4 @@ If you have questions about this privacy policy or our practices, please email u
 |---------|------|---------|
 | 1.0 | January 2026 | Initial policy |
 | 1.2 | December 23, 2026 | Says what the code does about deletion, the AI tutor and browser storage |
+| 1.3 | December 24, 2026 | Saved levels, return codes and group pages: what is kept, for how long and how to delete it |
