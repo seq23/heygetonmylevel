@@ -52,7 +52,7 @@ export const DOORS = {
       intro: "Respondes preguntas sobre oraciones y, para subir, también escribes un texto corto. La lista muestra las destrezas que se usan en cada grado.",
       faq: [
         ["¿Qué es el texto corto?", "Es una tarea del grado al que quieres subir, como explicar los pasos para hacer algo o dar tu opinión con razones. La página revisa lo que se puede contar, como mayúsculas, puntos y extensión. Después vuelves a leer tu trabajo y marcas una casilla."],
-        ["¿Se guarda o se envía lo que escribo?", "La revisión se hace en tu aparato y no guardamos lo que escribes. Solo se envía si tienes 13 años o más, pides ayuda con la escritura y pulsas Enviar. Entonces el texto y la tarea van a nuestro servidor y a Cloudflare, donde un modelo informático escribe la respuesta. Si cierras o recargas la página, tus palabras desaparecen."],
+        ["¿Se guarda o se envía lo que escribo?", "La revisión se hace en tu aparato y no guardamos lo que escribes. Solo se envía si tienes 13 años o más, pides ayuda con la escritura y pulsas «Enviar». Entonces el texto y la tarea van a nuestro servidor y a Cloudflare, donde un modelo informático escribe la respuesta. Si cierras o recargas la página, tus palabras desaparecen."],
         ["¿La página califica mis ideas?", "No. La revisión busca cosas que se pueden contar, como oraciones, párrafos, comas y palabras de enlace. No puede saber si un argumento convence o si un cuento es interesante. Pide a un maestro, un tutor o un amigo que lea tu texto para eso."],
       ],
     },
