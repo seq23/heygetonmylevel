@@ -13,3 +13,6 @@ verify_jwt = true
 verify_jwt = true
 [functions.levels]
 verify_jwt = true
+
+[functions.writing-help]
+verify_jwt = true

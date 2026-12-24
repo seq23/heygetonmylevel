@@ -69,7 +69,8 @@ const grades = (v) => Array.isArray(v) && v.length <= TOP_GRADE && v.every(grade
 export function isLevels(levels) {
   return only(levels, LANGS) && Object.values(levels).every((subjects) =>
     only(subjects, SKILLS) && Object.values(subjects).every((s) =>
-      only(s, ["level", "passed", "pieces"]) &&
+      only(s, ["level", "passed", "pieces", "refresh"]) &&
+      (s.refresh === undefined || typeof s.refresh === "boolean") &&
       (s.level === null || (Number.isInteger(s.level) && s.level >= 0 && s.level <= TOP_GRADE)) &&
       grades(s.passed) && grades(s.pieces)));
 }

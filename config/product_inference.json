@@ -19,6 +19,21 @@
       "gated_by": "supabase/functions/_shared/guard.ts guardPaid(): no anonymous caller and no caller over the limit reaches the gateway. supabase/functions/_shared/guard.test.ts proves both with the paid call mocked, and runs in check.yml.",
       "guard": "scripts/check-llm-routing.mjs keeps this lane listed here: a provider endpoint called from server code that is in neither this manifest nor the free router fails the build, so a new paid call site cannot appear unrecorded.",
       "open_question_2026_11_03": "The Lovable AI gateway serves Google Gemini models, and the Gemini API Additional Terms (ai.google.dev/gemini-api/terms) say the API is not for services directed to, or likely to be accessed by, individuals under 18. dailystory removed the Lovable gateway from Time-2-Read's children's text chain on 26 Oct 2026 for exactly that clause. This app is a reading product for ages 5-85+, so the same clause reads across to it. Recorded here, not changed: which provider a children's product may call is the owner's ruling and the risk brain's rule, not an audit pass's call. Raised with her on 3 Nov 2026."
+    },
+    {
+      "id": "writing-help",
+      "status": "free_daily_allowance_first_hard_capped_under_5_dollars_a_month",
+      "where": "supabase/functions/writing-help",
+      "purpose": "AI writing help for learners 13 and over: a read for harm or danger, then one thing that works, one to fix and one question about their own words. Never under 13.",
+      "provider_endpoints": [
+        "api.cloudflare.com"
+      ],
+      "provider_model_ids": [
+        "@cf/openai/gpt-oss-120b"
+      ],
+      "why_not_free": "Cloudflare Workers AI. Calls inside the account's free daily allowance cost nothing; past it Cloudflare charges $0.35 per million input tokens and $0.75 per million output tokens. The function reserves the worst cost of each call before making it and stops at 160,000 millionths of a dollar a day, which is $4.96 across 31 days. The count is its own and does not assume any free allowance.",
+      "gated_by": "supabase/functions/writing-help/handler.ts: age band, saved profile, daily limits, then the money cap, all before any model call. supabase/tests/writing_help.test.ts proves each and runs in check.yml.",
+      "guard": "scripts/check-llm-routing.mjs keeps this lane listed here, as it does the lane above."
     }
   ]
 }
