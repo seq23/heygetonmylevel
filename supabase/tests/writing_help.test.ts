@@ -85,6 +85,8 @@ Deno.test("13 and over gets feedback on their own words, from one Workers AI mod
     assertEquals(call.model, MODEL);
     assertEquals(call.url, "https://api.cloudflare.com/client/v4/accounts/acct/ai/v1/chat/completions");
   }
+  // The coach thinks harder than the danger read: at low effort it named rules the writing followed.
+  assertEquals([sent[0].reasoning_effort, sent[1].reasoning_effort], ["low", "medium"]);
   // Both calls settled at what they really used: 400 x 0.35 + 200 x 0.75 = 290 each.
   assertEquals(await spent(), 580);
 });

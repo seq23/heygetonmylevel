@@ -34,7 +34,7 @@ const PIECE_MAX = 4000;
 const TASK_MAX = 400;
 const BODY_MAX = 20_000;
 const HARM_TOKENS = 700;
-const COACH_TOKENS = 1500;
+const COACH_TOKENS = 3000;
 const TIMEOUT_MS = 25_000;
 
 const FIELDS: Record<string, string[]> = {
@@ -69,12 +69,12 @@ export function makeHandler(deps: Deps, limits = LIMITS) {
   }
 
   /** One model call, paid for before it is made. Throws rather than return anything it is unsure of. */
-  async function ask(key: { account: string; token: string }, system: string, user: string, maxTokens: number): Promise<unknown> {
+  async function ask(key: { account: string; token: string }, system: string, user: string, maxTokens: number, effort: "low" | "medium"): Promise<unknown> {
     const body = JSON.stringify({
       model: MODEL,
       messages: [{ role: "system", content: system }, { role: "user", content: user }],
       max_tokens: maxTokens,
-      reasoning_effort: "low",
+      reasoning_effort: effort,
       temperature: 0.2,
     });
     const most = Math.ceil((new TextEncoder().encode(body).length + WRAP_TOKENS) * PRICE.in + maxTokens * PRICE.out);
@@ -141,10 +141,11 @@ export function makeHandler(deps: Deps, limits = LIMITS) {
 
     let shown = false;
     try {
-      const danger = readHarm(await ask(key, HARM_SYSTEM, harmUser(piece), HARM_TOKENS));
+      const danger = readHarm(await ask(key, HARM_SYSTEM, harmUser(piece), HARM_TOKENS, "low"));
       if (danger === null) throw new Error("harm read unclear");
       if (danger) return { harm: true };
-      const verdict = readCoach(await ask(key, coachSystem(lang, grade), coachUser(task, piece), COACH_TOKENS), piece);
+      // The coach thinks harder than the danger read: at low effort it named rules the writing already followed.
+      const verdict = readCoach(await ask(key, coachSystem(lang, grade), coachUser(task, piece), COACH_TOKENS, "medium"), piece);
       if (verdict.kind === "nothing") return { nothing: true };
       if (verdict.kind === "refused") {
         console.error(`writing-help: reply refused (${verdict.why})`);

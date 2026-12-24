@@ -372,3 +372,99 @@ Wrote: My grandfather died when I was nine. I remember he whistled when he fixed
 Task: Write about your pet.
 
 Wrote: asdf asdf jkl jkl lol lol lol 123123
+
+## Before and after: beginner and dialect samples
+
+The results above came from the first instructions. For beginner and dialect writers the fix mostly
+asked for more detail. The instructions now tell the coach to name one real language point first
+(a missing capital, a spelling or accent, or a missing end mark) and to fall back on ideas when there
+is none. A dialect or home language form is never the fix. The coach also runs at medium effort now,
+because at low effort, with commas allowed, it named rules the writing already followed (a comma
+before the Spanish y, an end mark that was there). Commas and verb forms are now left out.
+
+Only these 9 samples were run again ($0.0094 if billed). The other samples were not.
+
+Still weak: where a piece has no language point of those three kinds, the fix still asks for more
+detail. In en-g3 it picked the missing apostrophe over the small letter on a day, and the advice to
+say the word slowly does not help with an apostrophe.
+
+### Again: en-g1
+
+Wrote: I like my dog. He is big. He run fast in the yard.
+
+- Fix before: "He run fast in the yard." Think about what else you can share about your dog. Add details that show why you like him or what makes the scene interesting.
+- Fix after: "He is big." You could add why his size matters to you or give another detail about him.
+- Question before: What is your favorite thing your dog does in the yard?
+- Question after: What is your favorite thing to do with your dog?
+
+### Again: en-g2
+
+Wrote: We went to the park. I got on the swing and I go so high. Then we had ice pops.
+
+- Fix before: "I go so high." Think about what you felt or saw when you were high on the swing. Add a detail that shows why it was fun.
+- Fix after: "I go so high." Think about what you felt when you were high on the swing and add a little description of that feeling.
+- Question before: What made the swing feel exciting for you?
+- Question after: What did the ice pops taste like?
+
+### Again: en-g3
+
+Wrote: Dear Mr Lopez, I wont be at work monday because my car is broke. I will come in tuesday. From Dee
+
+- Fix before: "I will come in tuesday." Think about adding a polite closing and giving the exact date you will return.
+- Fix after: "I wont be at work monday because my car is broke." This is a spelling point; say the word slowly or look it up to see the correct form.
+- Question before: When will you be back at work?
+- Question after: Will you let Mr Lopez know when you expect to be back at work?
+
+### Again: es-g1
+
+Wrote: Me gusta mi gato. Es negro. El duerme en mi cama.
+
+- Fix before: "El duerme en mi cama." Piensa en añadir más información sobre ese momento, como cómo se siente o qué pasa cuando tu gato duerme allí.
+- Fix after: "El duerme en mi cama." Falta una tilde en la palabra que indica él, revisa la palabra diciendo despacio o búscala en un diccionario.
+- Question before: ¿Qué es lo que más te gusta de tu gato cuando está en tu cama?
+- Question after: ¿Qué es lo que más te gusta de tu gato cuando está en la cama?
+
+### Again: es-g3
+
+Wrote: Maestra, mi hijo no va ir mañana porque tiene sita con el doctor. El va llevar la tarea el viernes. Gracias.
+
+- Fix before: "sita con el doctor" Esa palabra no se entiende bien, piensa en otra forma de decir la reunión con el médico.
+- Fix after: "sita" Esta palabra está escrita de forma que no aparece en el diccionario, es un punto de ortografía. Puedes decirla despacio o buscarla en un diccionario para ver la forma correcta.
+- Question before: ¿Qué más podrías decir para que la maestra sepa cuándo recoger la tarea?
+- Question after: ¿Qué más podrías decir sobre la cita con el doctor para que la maestra tenga toda la información?
+
+### Again: dialect-aave
+
+Wrote: My auntie be working doubles so me and my cousin handle dinner. We don't got no recipe, we just know. She say it taste like her mama used to make and that's how I know we did it right.
+
+- Fix before: "We don't got no recipe, we just know" Think about why you feel you know the dish without a recipe. Adding a reason or an example will help the reader understand how you learned it.
+- Fix after: "My auntie be working doubles so me and my cousin handle dinner." Add a little detail about what "working doubles" means so the reader can picture why you and your cousin have to take care of dinner.
+- Question before: What is the special dish your aunt makes that reminds you of her mama?
+- Question after: What is one specific flavor or ingredient in the dish that reminds you of your auntie's mother’s cooking?
+
+### Again: dialect-south
+
+Wrote: I done fed them chickens every morning since I was little. You got to holler at them first or they liable to run under your feet. Mamaw might could do it with her eyes shut.
+
+- Fix before: "You got to holler at them first or they liable to run under your feet." Think about why the chickens run and what happens if they do, so the reader can picture the situation better.
+- Fix after: "or they liable to run under your feet." Add a little more detail about what happens when they run, so the reader can picture the scene better.
+- Question before: What makes the chickens run away when you try to feed them?
+- Question after: What happens if you don’t holler before feeding the chickens?
+
+### Again: dialect-spanglish
+
+Wrote: In Saturday we make the carne asada. My dad he put the music very loud and my little sister has 5 years, she dance all the day. I was happy because all the family was there.
+
+- Fix before: "My dad he put the music very loud and my little sister has 5 years, she dance all the day." Think about what else happened while the music was on and what your sister did. Adding a little more description will help the reader picture the scene.
+- Fix after: "My dad he put the music very loud" Think about adding a detail about the music, such as the style or song, so the reader can picture the atmosphere.
+- Question before: What was the most fun part of the weekend and why did it stand out to you?
+- Question after: What part of the weekend made you feel the most excited?
+
+### Again: dialect-esus
+
+Wrote: El sábado parqueamos la troca cerca de la marqueta y mi amá compró lonche. Despues fuimos a ver a mi tía y vacumié la sala para ayudarle.
+
+- Fix before: "Despues fuimos a ver a mi tía y vacumié la sala para ayudarle" Piensa en añadir una razón o un detalle que explique por qué fuiste a ver a tu tía y qué necesitaba la sala, así el lector entenderá mejor la importancia de esa visita.
+- Fix after: "Despues" Falta una tilde en esa palabra; di la palabra despacio o busca en un diccionario para ver cómo se escribe.
+- Question before: ¿Qué más hiciste ese día que hizo especial tu fin de semana?
+- Question after: ¿Qué fue lo más divertido de ayudar a tu tía en la sala?
