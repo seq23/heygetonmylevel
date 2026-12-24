@@ -281,8 +281,11 @@ const SubjectDoor = ({ subject, lang = "en" }: { subject: Subject; lang?: Lang }
                 : <button type="button" className="btn plain" onClick={() => { leaveResult(); setScreen("piece"); }}>{w.writeFor(next)}</button>)}
             </>
           )}
-          {subject === "reading" && lang === "en" && storiesLink(rec.level) && (
-            <a className="btn plain" href={storiesLink(rec.level)!}>{KEEP.en.stories}</a>
+          {subject === "reading" && storiesLink(rec.level) && (
+            <>
+              <a className="btn plain" href={storiesLink(rec.level)!}>{KEEP[lang].stories}</a>
+              <p className="note">{KEEP[lang].storiesPick(rec.level === 0 ? KEEP[lang].startFirst : w.gradeName(rec.level!))}</p>
+            </>
           )}
         </div>
       )}

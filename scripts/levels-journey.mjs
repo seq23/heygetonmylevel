@@ -470,7 +470,7 @@ try {
       await answerAll(first.page, () => 0, lang);
       await first.page.getByRole("heading", { name: k.offerTitle }).waitFor();
       assert.equal(server.sent.length, 0, "sent before Save was pressed");
-      if (lang === "en") assert.match(await first.page.getByRole("link", { name: k.stories }).getAttribute("href"), STORIES);
+      assert.match(await first.page.getByRole("link", { name: k.stories }).getAttribute("href"), STORIES);
       await safety(first.page, `${lang} save offer`);
       await shot(first.page, `${lang}-save-offer`);
 

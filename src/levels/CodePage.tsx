@@ -61,8 +61,10 @@ const CodePage = ({ lang = "en" }: { lang?: Lang }) => {
   const rows = SKILLS.map((skill) => ({ skill, shown: shownLevel(levels, skill, lang) }));
   const words = (s: NonNullable<ReturnType<typeof shownLevel>>) =>
     `${s.level === 0 ? k.startFirst : w.gradeName(s.level)}${s.from === lang ? "" : ` (${k.otherLang})`}`;
-  // Stories are picked by the English reading level: a Spanish one says nothing about English.
-  const stories = storiesLink(all.en.reading.level);
+  // Stories go by the reading level in the page's language: one language says nothing about the other.
+  const readingLevel = all[lang].reading.level;
+  const stories = storiesLink(readingLevel);
+  const storiesPick = stories ? k.storiesPick(readingLevel === 0 ? k.startFirst : w.gradeName(readingLevel!)) : "";
   const name = labelName(saved.label, lang);
 
   const deleteCode = async () => {
@@ -97,7 +99,7 @@ const CodePage = ({ lang = "en" }: { lang?: Lang }) => {
           <p role="status" className="note">{saved.status === "saving" ? k.saving : saved.status === "failed" ? k.saveFailed : k.savedAs(name)}</p>
           {saved.status === "failed" && <button type="button" className="btn" onClick={retry}>{k.tryAgain}</button>}
           {SKILLS.map((skill) => <Link className="btn plain" key={skill} to={PATHS[lang][skill]}>{w.names[skill]}</Link>)}
-          {stories && <a className="btn plain" href={stories}>{k.stories}</a>}
+          {stories && <><a className="btn plain" href={stories}>{k.stories}</a><p className="note">{storiesPick}</p></>}
         </div>
         <div className="card">
           {codeShown && <CodeBox lang={lang} label={k.yourCode} code={saved.code} />}
@@ -133,7 +135,7 @@ const CodePage = ({ lang = "en" }: { lang?: Lang }) => {
             ))}
           </tbody>
         </table>
-        {stories && <p>{k.storiesAt} {stories.replace("https://", "")}</p>}
+        {stories && <p>{k.storiesAt} {stories.replace("https://", "")}. {storiesPick}</p>}
         {onSheet && <p className="code">{k.yourCode}: {showCode(saved.code)}</p>}
         {onSheet && <p>{k.writeDown}</p>}
         <p>{k.notGrade}</p>
