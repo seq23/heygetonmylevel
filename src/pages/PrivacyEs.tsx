@@ -11,7 +11,7 @@ const PrivacyEs = () => (
       lang="es"
       alternates={{ en: "/privacy", es: "/es/privacidad" }}
       title="Política de privacidad — HeyGetOnMyLevel"
-      description="HeyGetOnMyLevel no recopila información personal ni tiene cuentas. Las sesiones son temporales y sin datos personales. Lee el compromiso completo."
+      description="HeyGetOnMyLevel no tiene cuentas y no te pide que le envíes tu nombre ni tu correo. Lee qué se guarda, qué se envía a un servicio de IA y cómo pedir que se borre."
       path="/es/privacidad"
       breadcrumb={[{ name: "Privacidad", path: "/es/privacidad" }]}
     />
@@ -27,7 +27,7 @@ const PrivacyEs = () => (
     <main id="main-content" className="container max-w-4xl py-8 px-6 flex-1">
       <div className="prose prose-slate dark:prose-invert max-w-none">
         <p className="text-muted-foreground text-sm mb-8">
-          Última actualización: {new Date().toLocaleDateString("es-US", { month: "long", year: "numeric" })}
+          Última actualización: 23 de diciembre de 2026
         </p>
 
         <section className="card-elevated mb-6">
@@ -43,15 +43,17 @@ const PrivacyEs = () => (
           <Title>Lo que recopilamos</Title>
           <p className="text-muted-foreground mb-4">Recopilamos solo lo necesario para que la aplicación funcione:</p>
           <ul className="list-disc list-inside text-muted-foreground space-y-2">
-            <li><strong>Identificador de sesión:</strong> un código al azar que existe solo mientras usas la aplicación</li>
-            <li><strong>Nivel de lectura elegido:</strong> el grado que eliges para practicar</li>
-            <li><strong>Respuestas de práctica:</strong> tus respuestas durante las sesiones de lectura (no se califican ni se guardan de forma permanente)</li>
+            <li><strong>Identificador de sesión:</strong> un código al azar para una sesión de práctica, sin ningún nombre</li>
+            <li><strong>Nivel de lectura:</strong> el grado que eliges para practicar, o el que sugiere la prueba de nivel</li>
+            <li><strong>Respuestas de práctica:</strong> las respuestas que eliges al practicar la lectura y si fueron correctas</li>
+            <li><strong>Preguntas al tutor de IA:</strong> lo que le escribes al tutor se envía a un servicio de IA para responderte, junto con el pasaje y la pregunta en que estás</li>
+            <li><strong>Conteos y límites:</strong> contamos las solicitudes a la IA por país, región y ciudad. Para evitar abusos, también guardamos durante unos días un conteo de las solicitudes de tu dirección de internet (IP)</li>
           </ul>
         </section>
 
         <section className="card-elevated mb-6">
           <Title>Lo que no recopilamos</Title>
-          <p className="text-muted-foreground mb-4">A propósito, no recopilamos:</p>
+          <p className="text-muted-foreground mb-4">No te pedimos que nos envíes nada de esto:</p>
           <ul className="list-disc list-inside text-muted-foreground space-y-2">
             <li>Nombres, correos electrónicos ni datos de contacto</li>
             <li>Edad, fecha de nacimiento ni datos demográficos</li>
@@ -60,15 +62,32 @@ const PrivacyEs = () => (
             <li>Historial de navegación ni actividad en otros sitios</li>
             <li>Ninguna información que pueda identificarte personalmente</li>
           </ul>
-          <p className="text-muted-foreground mt-4 font-medium">No vendemos, compartimos ni alquilamos información a terceros.</p>
+          <p className="text-muted-foreground mt-4 font-medium">
+            El tutor de IA pregunta cómo quieres que te llame. Ese nombre se guarda en tu navegador y la aplicación no
+            nos lo envía. Por favor, no le escribas datos personales al tutor de IA ni en el formulario de comentarios.
+          </p>
+          <p className="text-muted-foreground mt-4 font-medium">
+            No vendemos ni alquilamos información. Solo la enviamos a otras empresas para que el sitio funcione.
+          </p>
         </section>
 
         <section className="card-elevated mb-6">
           <Title>Cuánto tiempo guardamos los datos</Title>
+          <p className="text-muted-foreground mb-4">
+            La aplicación de práctica de lectura guarda cada sesión en nuestro servidor con un código al azar, sin ningún
+            nombre. Cuando empiezas una sesión nueva desde la pantalla de resumen, o cierras la página, la aplicación
+            intenta borrarla.
+          </p>
+          <p className="text-muted-foreground mb-4">
+            Si esa solicitud no llega (por ejemplo, si se corta la conexión o el teléfono cierra la página antes de
+            enviarla), la sesión puede quedarse en nuestro servidor, todavía sin ningún nombre.
+          </p>
+          <p className="text-muted-foreground mb-4">
+            Las páginas de niveles no guardan tus respuestas.
+          </p>
           <p className="text-muted-foreground">
-            Los datos de tu sesión son <strong>temporales</strong>: existen solo mientras usas la aplicación.
-            Cuando cierras el navegador o sales de la página, tu sesión se borra automáticamente. No guardamos
-            registros permanentes de tu práctica de lectura.
+            Para preguntar por un borrado, escribe a{" "}
+            <a href="mailto:privacy@time-2-read.com" className="text-primary hover:underline">privacy@time-2-read.com</a>.
           </p>
         </section>
 
@@ -76,19 +95,34 @@ const PrivacyEs = () => (
           <Title>Servicios de terceros</Title>
           <p className="text-muted-foreground mb-4">Usamos estos servicios para que la aplicación funcione:</p>
           <ul className="list-disc list-inside text-muted-foreground space-y-2">
-            <li><strong>Creación de contenido con IA:</strong> las lecturas y las preguntas se generan con inteligencia artificial.
-              No se envía información personal a estos servicios; solo solicitudes de contenido educativo.</li>
+            <li><strong>Contenido y tutor con IA:</strong> las lecturas y las preguntas se crean con inteligencia artificial.
+              Cuando le preguntas algo al tutor de IA, tu pregunta se envía a un servicio de IA para responderte, junto con
+              el pasaje que estás leyendo. La aplicación no añade tu nombre. Por favor, no le escribas datos personales al
+              tutor.</li>
             <li><strong>Envío de comentarios:</strong> si mandas un comentario, se envía por correo electrónico.
               No guardamos los comentarios en ninguna base de datos.</li>
           </ul>
         </section>
 
         <section className="card-elevated mb-6">
-          <Title>Cookies</Title>
-          <p className="text-muted-foreground">
-            Usamos una sola cookie: una <strong>cookie de preferencia de la barra lateral</strong> que recuerda si
-            la ocultaste. Es una cookie estrictamente funcional que no te rastrea ni contiene información personal.
-            Las normas de privacidad no piden un aviso de consentimiento para este tipo de cookie.
+          <Title>Cookies y almacenamiento del navegador</Title>
+          <p className="text-muted-foreground mb-4">
+            La única cookie en el código de la aplicación es una <strong>cookie de preferencia de la barra lateral</strong>,
+            que recuerda si una barra lateral está oculta. No te rastrea. Las normas de privacidad no piden un aviso de
+            consentimiento para este tipo de cookie.
+          </p>
+          <p className="text-muted-foreground mb-4">
+            Tu navegador también guarda algunas cosas en su propio almacenamiento:
+          </p>
+          <ul className="list-disc list-inside text-muted-foreground space-y-2">
+            <li>El idioma que elegiste</li>
+            <li>El código de tu sesión de lectura actual</li>
+            <li>El nombre que le das al tutor de IA, si le das uno, y una nota de que ya viste su bienvenida</li>
+          </ul>
+          <p className="text-muted-foreground mt-4">
+            La aplicación no nos envía ese nombre. El tutor puede leer sus mensajes en voz alta, con tu nombre, usando la
+            voz de tu navegador, y algunas voces del navegador funcionan por internet. Si presionas «Repetir el tutorial»
+            en el tutor, o borras los datos de este sitio en tu navegador, el nombre se elimina.
           </p>
         </section>
 
@@ -104,29 +138,29 @@ const PrivacyEs = () => (
         <section className="card-elevated mb-6">
           <Title>Privacidad de menores</Title>
           <p className="text-muted-foreground">
-            HeyGetOnMyLevel está abierto a personas de todas las edades, incluidos niños y niñas. Como no
-            recopilamos información personal, no hace falta un trato especial de datos para los usuarios más
-            jóvenes. Animamos a padres, madres y tutores a supervisar lo que sus hijos hacen en internet y
-            recordamos a todas las personas que no compartan información personal en los formularios de
-            comentarios.
+            HeyGetOnMyLevel está abierto a personas de todas las edades, incluidos niños y niñas. No pedimos a nadie que
+            nos envíe información personal, así que tratamos a todas las personas igual. Animamos a padres, madres y
+            tutores a supervisar lo que sus hijos hacen en internet y pedimos a todas las personas que no escriban datos
+            personales al tutor de IA ni en el formulario de comentarios.
           </p>
         </section>
 
         <section className="card-elevated mb-6">
           <Title>Tus derechos</Title>
           <p className="text-muted-foreground mb-4">
-            Como no recopilamos información personal, los derechos habituales sobre los datos (acceso, corrección
-            y borrado) no se aplican de la forma usual. De todos modos, siempre puedes:
+            No te pedimos que nos envíes tu nombre ni tus datos de contacto, y las sesiones no llevan nombre. Aun así, puedes escribirnos
+            para preguntar por tus datos o pedir que se borren. Como una sesión no lleva nombre, puede que no podamos saber
+            cuál es la tuya. Siempre puedes:
           </p>
           <ul className="list-disc list-inside text-muted-foreground space-y-2">
-            <li>Salir de la aplicación en cualquier momento: los datos de tu sesión se borran automáticamente</li>
-            <li>Usar la aplicación sin dar información personal</li>
+            <li>Cerrar la página cuando quieras: la aplicación intenta entonces borrar tu sesión (mira cuánto tiempo guardamos los datos)</li>
+            <li>Usar la aplicación sin darnos tu nombre ni tus datos de contacto</li>
             <li>Escribirnos con preguntas o dudas sobre la privacidad</li>
           </ul>
           <p className="text-muted-foreground mt-4 text-sm">
-            <strong>Para todas las jurisdicciones</strong> (UE/RGPD, California/CCPA, Virginia/VCDPA,
-            Colorado/CPA, Brasil/LGPD, Canadá/PIPEDA y otras): como no recopilamos datos personales, tus derechos
-            sobre los datos se cumplen desde el principio. No vendemos, compartimos ni alquilamos información.
+            <strong>Para todas las jurisdicciones</strong> (UE/RGPD, California/CCPA, Virginia/VCDPA, Colorado/CPA,
+            Brasil/LGPD, Canadá/PIPEDA y otras): vivas donde vivas, puedes escribirnos para preguntar qué guardamos,
+            corregirlo o borrarlo. No vendemos ni alquilamos información.
           </p>
         </section>
 

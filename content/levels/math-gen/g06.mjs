@@ -13,7 +13,7 @@ export default [
     "p 1..8, q 2..9, k 2..6; p is less than q.", "p*k.", "cross products match: answer*q = p*(q*k).",
     "p+(q*k-q) = added the same amount to both sides; k = gave the multiplier; p = left the first number alone",
     (r) => { const p = r.i(1, 8), q = r.i(2, 9), k = r.i(2, 6); if (p >= q) return null; const a = p * k;
-      return { v: { p, q, k }, q: `${p}:${q} = ?:${q * k}`, ad: `A recipe uses ${p === 1 ? "1 cup" : `${p} cups`} of rice for ${q} cups of water. How many cups of rice go with ${q * k} cups of water?`, a, ok: a * q === p * q * k, w: [p + q * k - q, k, p], es: `${p}:${q} = ¿?:${q * k}`, esAd: `Una receta usa ${p === 1 ? "1 taza" : `${p} tazas`} de arroz por cada ${q} tazas de agua. ¿Cuántas tazas de arroz van con ${q * k} tazas de agua?` }; }],
+      return { v: { p, q, k }, q: `${p}:${q} = ?:${q * k}`, ad: `A recipe uses ${p === 1 ? "1 cup" : `${p} cups`} of rice for ${q} cups of water. How many cups of rice go with ${q * k} cups of water?`, a, ok: a * q === p * q * k, w: [p + q * k - q, k, p], es: `${p}:${q} = ?:${q * k}`, esAd: `Una receta usa ${p === 1 ? "1 taza" : `${p} tazas`} de arroz por cada ${q} tazas de agua. ¿Cuántas tazas de arroz van con ${q * k} tazas de agua?` }; }],
   ["m1.s3", "Use a unit rate",
     "child: \"A machine fills {t} bottles in {n} minutes. How many in {m} minutes at the same rate?\" Adult: \"{n} pounds of fish cost ${t}. How many dollars do {m} pounds cost at the same price?\" Typed.",
     "n 2..6, m 3..10 (not n and not a multiple of n), rate 3..12 (bottles a minute, or dollars a pound).", "rate*m.", "scale by m/n: t*m/n.",

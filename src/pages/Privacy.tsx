@@ -10,7 +10,7 @@ const Privacy = () => {
     <div className="min-h-screen bg-background flex flex-col">
       <SEO
         title="Privacy Policy — HeyGetOnMyLevel"
-        description="HeyGetOnMyLevel collects no personal information and keeps no account. Sessions are ephemeral and zero-PII. Read the full privacy commitment."
+        description="HeyGetOnMyLevel has no accounts and does not ask you to send it your name or email. Read what is kept, what is sent to an AI service, and how to ask for a deletion."
         path="/privacy"
         alternates={{ en: "/privacy", es: "/es/privacidad" }}
       />
@@ -31,7 +31,7 @@ const Privacy = () => {
       <main id="main-content" className="container max-w-4xl py-8 px-6 flex-1">
         <div className="prose prose-slate dark:prose-invert max-w-none">
           <p className="text-muted-foreground text-sm mb-8">
-            Last updated: {new Date().toLocaleDateString('en-US', { month: 'long', year: 'numeric' })}
+            Last updated: December 23, 2026
           </p>
 
           <section className="card-elevated mb-6">
@@ -49,16 +49,18 @@ const Privacy = () => {
               We collect only what's necessary for the app to function:
             </p>
             <ul className="list-disc list-inside text-muted-foreground space-y-2">
-              <li><strong>Session ID:</strong> A random identifier that exists only while you use the app</li>
-              <li><strong>Reading level selection:</strong> The grade level you choose to practice</li>
-              <li><strong>Practice responses:</strong> Your answers during reading sessions (not graded or stored permanently)</li>
+              <li><strong>Session ID:</strong> A random number for a practice session, with no name attached</li>
+              <li><strong>Reading level:</strong> The grade level you choose to practice, or that the level check picks</li>
+              <li><strong>Practice answers:</strong> The answers you pick during reading practice, and whether they were right</li>
+              <li><strong>AI tutor questions:</strong> What you type to the AI tutor is sent to an AI service to answer it, with the passage and question you are on</li>
+              <li><strong>Traffic counts and limits:</strong> We count AI requests by country, region and city. To stop misuse, we also keep a count of requests from your internet (IP) address for a few days</li>
             </ul>
           </section>
 
           <section className="card-elevated mb-6">
             <h2 className="text-lg font-semibold text-foreground mb-3">What We Don't Collect</h2>
             <p className="text-muted-foreground mb-4">
-              We intentionally do not collect:
+              We do not ask you to send us any of these:
             </p>
             <ul className="list-disc list-inside text-muted-foreground space-y-2">
               <li>Names, email addresses, or contact information</li>
@@ -69,16 +71,30 @@ const Privacy = () => {
               <li>Any information that could identify you personally</li>
             </ul>
             <p className="text-muted-foreground mt-4 font-medium">
-              We do not sell, share, or rent any information to third parties.
+              The AI tutor asks what to call you. That first name is saved in your browser, and the app does not send
+              it to us. Please do not type personal details to the AI tutor or into the feedback form.
+            </p>
+            <p className="text-muted-foreground mt-4 font-medium">
+              We do not sell or rent any information. We send it to other companies only to run the site.
             </p>
           </section>
 
           <section className="card-elevated mb-6">
             <h2 className="text-lg font-semibold text-foreground mb-3">How Long We Keep Data</h2>
+            <p className="text-muted-foreground mb-4">
+              The reading practice app keeps a practice session on our server under a random ID, with no name attached.
+              When you start a new session from the summary screen, or close the page, the app tries to delete it.
+            </p>
+            <p className="text-muted-foreground mb-4">
+              If that request does not get through (for example, the connection drops, or a phone closes the page before
+              it can send it), the session can stay on our server, still with no name attached.
+            </p>
+            <p className="text-muted-foreground mb-4">
+              The Levels pages do not save your answers at all.
+            </p>
             <p className="text-muted-foreground">
-              Your session data is <strong>ephemeral</strong> — it exists only while you're actively using the app. 
-              When you close your browser or navigate away, your session is automatically deleted. We don't maintain 
-              any persistent records of your reading practice.
+              To ask about a deletion, write to{' '}
+              <a href="mailto:privacy@time-2-read.com" className="text-primary hover:underline">privacy@time-2-read.com</a>.
             </p>
           </section>
 
@@ -88,19 +104,33 @@ const Privacy = () => {
               We use the following services to provide our functionality:
             </p>
             <ul className="list-disc list-inside text-muted-foreground space-y-2">
-              <li><strong>AI Content Generation:</strong> Reading passages and questions are generated using AI. 
-                  No personal information is sent to these services — only requests for educational content.</li>
+              <li><strong>AI Content and Tutor:</strong> Reading passages and questions are made with AI. When you ask the
+                  AI tutor something, your question is sent to an AI service to answer it, with the passage you are reading.
+                  The app does not add your name. Please do not type personal details to the tutor.</li>
               <li><strong>Feedback Delivery:</strong> If you submit feedback, it's sent via email. 
                   We don't store feedback submissions in any database.</li>
             </ul>
           </section>
 
           <section className="card-elevated mb-6">
-            <h2 className="text-lg font-semibold text-foreground mb-3">Cookies</h2>
-            <p className="text-muted-foreground">
-              We use only one cookie: a <strong>sidebar preference cookie</strong> that remembers whether you've 
-              collapsed the sidebar. This is a strictly functional cookie that doesn't track you or contain 
-              personal information. No consent banner is required for this type of cookie under privacy regulations.
+            <h2 className="text-lg font-semibold text-foreground mb-3">Cookies and Browser Storage</h2>
+            <p className="text-muted-foreground mb-4">
+              The only cookie in the app's code is a <strong>sidebar preference cookie</strong>, which remembers whether a
+              sidebar is collapsed. It does not track you. No consent banner is required for this type of cookie under
+              privacy regulations.
+            </p>
+            <p className="text-muted-foreground mb-4">
+              Your browser also keeps a few things in its own storage:
+            </p>
+            <ul className="list-disc list-inside text-muted-foreground space-y-2">
+              <li>The language you chose</li>
+              <li>The ID of your current reading session</li>
+              <li>The first name you give the AI tutor, if you give one, and a note that you have seen its welcome</li>
+            </ul>
+            <p className="text-muted-foreground mt-4">
+              The app does not send that name to us. The tutor can read its messages out loud, your name included, with
+              your browser's voice, and some browser voices work over the internet. Pressing Replay tutorial in the tutor,
+              or clearing this site's data in your browser, removes the name.
             </p>
           </section>
 
@@ -116,28 +146,29 @@ const Privacy = () => {
           <section className="card-elevated mb-6">
             <h2 className="text-lg font-semibold text-foreground mb-3">Children's Privacy</h2>
             <p className="text-muted-foreground">
-              HeyGetOnMyLevel is open to users of all ages, including children. Because we don't collect any 
-              personal information, there is no special data handling required for younger users. We encourage 
-              parents and guardians to supervise their children's online activities and remind users of all ages 
-              not to share personal information through feedback forms.
+              HeyGetOnMyLevel is open to users of all ages, including children. We do not ask anyone to send us personal
+              information, so we treat every user the same way. We encourage parents and guardians to supervise their
+              children's online activities, and we ask users of all ages not to type personal details to the AI tutor
+              or into the feedback form.
             </p>
           </section>
 
           <section className="card-elevated mb-6">
             <h2 className="text-lg font-semibold text-foreground mb-3">Your Rights</h2>
             <p className="text-muted-foreground">
-              Since we don't collect personal information, traditional data rights (access, correction, deletion) 
-              don't apply in the usual sense. However, you can always:
+              We do not ask you to send us your name or contact details, and sessions carry no name. You can still write to us to ask
+              about your data or to have it deleted. Because a session has no name on it, we may not be able to tell which
+              one is yours. You can always:
             </p>
             <ul className="list-disc list-inside text-muted-foreground space-y-2 mt-4">
-              <li>Leave the app at any time — your session data is automatically deleted</li>
-              <li>Use the app without providing any personal information</li>
+              <li>Close the page at any time. The app then tries to delete your session (see How Long We Keep Data)</li>
+              <li>Use the app without giving us your name or contact details</li>
               <li>Contact us with any privacy questions or concerns</li>
             </ul>
             <p className="text-muted-foreground mt-4 text-sm">
-              <strong>For all jurisdictions</strong> (EU/GDPR, California/CCPA, Virginia/VCDPA, Colorado/CPA, 
-              Brazil/LGPD, Canada/PIPEDA, and others): Because we collect no personal data, your data rights 
-              are satisfied by default. We do not sell, share, or rent any information.
+              <strong>For all jurisdictions</strong> (EU/GDPR, California/CCPA, Virginia/VCDPA, Colorado/CPA,
+              Brazil/LGPD, Canada/PIPEDA, and others): wherever you live, you can write to us to ask what we hold, to
+              correct it or to delete it. We do not sell or rent any information.
             </p>
           </section>
 

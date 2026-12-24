@@ -2,6 +2,10 @@
 
 This directory contains all legal documentation for HeyGetOnMyLevel, a free reading practice application designed for users of all ages.
 
+## Read this first (December 23, 2026)
+
+The current privacy policy is the page at /privacy (copied in PRIVACY_POLICY.md). The other documents in this folder are older drafts. Where they say sessions are deleted by themselves, that no personal information can be sent, or that data rights are met by default, they are out of date and must not be quoted or sent to anyone until rewritten.
+
 ## Document Index
 
 ### Core Legal Documents
@@ -37,8 +41,8 @@ This directory contains all legal documentation for HeyGetOnMyLevel, a free read
 
 ## Quick Reference
 
-- **Data Collection**: Ephemeral, anonymous session data only
-- **PII Storage**: None
+- **Data Collection**: Practice session data under a random ID, with no name attached
+- **Personal data**: No name or email asked for on our server; IP addresses are counted for a few days to stop misuse
 - **User Accounts**: None required
 - **Age Restrictions**: None (designed for all ages)
 - **Monetization**: None (free service)

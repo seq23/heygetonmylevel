@@ -1,8 +1,8 @@
 # Privacy Policy
 
 **Effective Date:** January 2026  
-**Last Updated:** April 2026  
-**Version:** 1.1
+**Last Updated:** December 23, 2026  
+**Version:** 1.2
 
 ---
 
@@ -25,15 +25,17 @@ HeyGetOnMyLevel is designed with privacy at its core. We believe in providing a 
 
 We collect only what's necessary for the app to function:
 
-- **Session ID:** A random identifier (UUID) that exists only while you use the app. This is not tied to your identity in any way.
+- **Session ID:** A random identifier (UUID) for a practice session, with no name attached.
 
 - **Reading Level Selection:** The grade level you choose to practice (e.g., Grade 3, Grade 5).
 
-- **Practice Responses:** Your answers during reading sessions. These are used only for immediate feedback and are not graded or stored permanently.
+- **Practice Responses:** The answers you pick during reading practice, and whether they were right.
 
-- **Assessment Results:** If you take an optional reading assessment, the results are used only to suggest an appropriate reading level and are stored only for your current session.
+- **AI Tutor Questions:** What you type to the AI tutor is sent to an AI service to answer it, with the passage and question you are on.
 
-- **Anonymous Geographic Data:** When you use AI-powered features (reading passages, assessments, tutoring), we record the country, region, and city derived from CDN infrastructure headers (Cloudflare). This data is aggregated as daily counts (e.g., "10 requests from US, California, Los Angeles on April 10"). No IP addresses are stored or logged. This data is used solely for operator traffic monitoring and cost management.
+- **Assessment Results:** If you take an optional reading assessment, the results are used only to suggest an appropriate reading level and are stored with the practice session.
+
+- **Anonymous Geographic Data:** When you use AI-powered features (reading passages, assessments, tutoring), we record the country, region, and city derived from CDN infrastructure headers (Cloudflare). This data is aggregated as daily counts (e.g., "10 requests from US, California, Los Angeles on April 10"). To stop misuse, the server also keeps a count of requests under your IP address for a few days. This data is used solely for operator traffic monitoring and cost management.
 
 - **Aggregated Usage Counts:** We track daily counts of AI feature usage by type (e.g., "15 passage requests, 8 tutor requests on April 10"). No individual session or user is identifiable from this data.
 
@@ -41,7 +43,7 @@ We collect only what's necessary for the app to function:
 
 ## What We Don't Collect
 
-We intentionally do not collect:
+We do not ask you to send us any of these:
 
 - Names, email addresses, or contact information
 - Age, birthdate, or demographic information
@@ -49,21 +51,21 @@ We intentionally do not collect:
 - Device identifiers or fingerprints
 - Browsing history or behavior across other sites
 - Any information that could identify you personally
-- Voice recordings (speech recognition, when used, runs entirely in your browser)
+- Voice recordings (read-aloud practice uses your browser's speech recognition; we do not receive or keep the sound)
 
-**We do not sell, share, or rent any information to third parties.** This applies to all users, regardless of location.
+The AI tutor asks what to call you. That first name is saved in your browser, and the app does not send it to us.
+
+**We do not sell or rent any information.** We send it to other companies only to run the site.
 
 ---
 
 ## How Long We Keep Data
 
-Your session data is **ephemeral** — it exists only while you're actively using the app. When you close your browser or navigate away, your session is automatically deleted. We don't maintain any persistent records of your reading practice.
+The reading practice app keeps a practice session on our server under a random ID, with no name attached. When you start a new session from the summary screen, or close the page, the app tries to delete it.
 
-Specifically:
-- Session data is deleted when your browser session ends
-- We do not create user profiles
-- We do not maintain reading history
-- We do not track progress over time
+If that request does not get through (for example, the connection drops, or a phone closes the page before it can send it), the session can stay on our server, still with no name attached.
+
+The Levels pages do not save your answers at all. To ask about a deletion, write to privacy@time-2-read.com.
 
 ---
 
@@ -73,7 +75,7 @@ We use the following services to provide our functionality:
 
 ### AI Content Generation
 
-Reading passages and comprehension questions are generated using artificial intelligence. No personal information is sent to these services — only requests for educational content at a specific grade level.
+Reading passages and comprehension questions are made with artificial intelligence. When you ask the AI tutor something, your question is sent to an AI service to answer it, with the passage you are reading. The app does not add your name. Please do not type personal details to the tutor.
 
 ### Feedback Delivery
 
@@ -88,16 +90,11 @@ The application is hosted on Lovable Cloud, which provides secure infrastructure
 
 ---
 
-## Cookies
+## Cookies and Browser Storage
 
-We use only one cookie: a **sidebar preference cookie** that remembers whether you've collapsed the navigation sidebar. This is a strictly functional cookie that:
+The only cookie in the app's code is a **sidebar preference cookie**, which remembers whether a sidebar is collapsed. It does not track you.
 
-- Does not track you
-- Does not contain personal information
-- Is not shared with any third parties
-- Is not required for the app to function
-
-No consent banner is required for this type of cookie under privacy regulations including GDPR and ePrivacy Directive.
+Your browser also keeps a few things in its own storage: the language you chose, the ID of your current reading session, and the first name you give the AI tutor, if you give one, with a note that you have seen its welcome. The app does not send that name to us. The tutor can read its messages out loud, your name included, with your browser's voice, and some browser voices work over the internet. Pressing Replay tutorial in the tutor, or clearing this site's data in your browser, removes the name.
 
 ---
 
@@ -105,14 +102,14 @@ No consent banner is required for this type of cookie under privacy regulations 
 
 HeyGetOnMyLevel is open to users of all ages, including children. Our privacy practices are designed with young users in mind:
 
-### Why We Don't Need Parental Consent
+### What We Ask of Children
 
-Because we don't collect any personal information from anyone (including children), the special consent requirements under COPPA (Children's Online Privacy Protection Act) and similar regulations do not apply.
+We do not ask children or anyone else to send us personal information.
 
 ### Our Child-Safe Practices
 
 - No registration or account creation required
-- No collection of names, ages, or contact information
+- We do not ask anyone to send us their name, age, or contact information
 - No social features or user-to-user communication
 - No advertisements or third-party tracking
 - AI-generated content is designed to be age-appropriate
@@ -121,51 +118,14 @@ Because we don't collect any personal information from anyone (including childre
 
 We encourage parents and guardians to:
 - Supervise their children's online activities
-- Remind children not to share personal information in feedback forms
+- Remind children not to type personal details to the AI tutor or into the feedback form
 - Use the application together with their children for a shared learning experience
 
 ---
 
 ## Your Rights
 
-Since we don't collect personal information, traditional data rights (access, correction, deletion) don't apply in the usual sense. However, you can always:
-
-- **Leave the app at any time** — your session data is automatically deleted
-- **Use the app without providing any personal information** — this is the only way to use the app
-- **Contact us with any privacy questions or concerns** — email privacy@time-2-read.com
-
-### For EU/EEA Residents
-
-Under GDPR, you have rights regarding personal data. Because we don't collect personal data, these rights are satisfied by default:
-- Right to access: No personal data exists to access
-- Right to rectification: No personal data exists to correct
-- Right to erasure: No personal data is stored
-- Right to data portability: No personal data to transfer
-
-### For California Residents (CCPA/CPRA)
-
-Under CCPA/CPRA, you have specific rights. Our practices satisfy these:
-- Right to know: This policy discloses all data practices
-- Right to delete: No personal information is stored
-- Right to opt-out of sale: **We do not sell or share any information**
-- Right to non-discrimination: Service is free for everyone
-- Right to limit use of sensitive information: No sensitive information collected
-
-### For Residents of Virginia, Colorado, Connecticut, and Other U.S. States
-
-State privacy laws (VCDPA, CPA, CTDPA, and others) provide similar rights to CCPA. Because we do not collect personal information, these rights are satisfied by default:
-- Right to access, correct, and delete: No personal data exists
-- Right to opt out of targeted advertising: No advertising conducted
-- Right to opt out of sale: No data sold or shared
-- Right to appeal: Contact us at privacy@time-2-read.com
-
-### For Brazilian Residents (LGPD)
-
-Under the Lei Geral de Proteção de Dados, our practices comply because no personal data is collected. The same privacy-by-design principles that satisfy GDPR also satisfy LGPD requirements.
-
-### For Canadian Residents (PIPEDA)
-
-Our transparency and consent practices meet PIPEDA requirements. Since no personal information is collected, consent obligations are satisfied by design.
+We do not ask you to send us your name or contact details, and sessions carry no name. Wherever you live (EU/GDPR, California/CCPA, Virginia/VCDPA, Colorado/CPA, Brazil/LGPD, Canada/PIPEDA, and others), you can write to privacy@time-2-read.com to ask what we hold, to correct it or to delete it. Because a session has no name on it, we may not be able to tell which one is yours. We do not sell or rent any information.
 
 ---
 
@@ -182,7 +142,7 @@ We implement appropriate technical measures to protect the data we do handle:
 
 ## International Data Transfers
 
-The Service is hosted on cloud infrastructure that may process data in various locations. Because we don't collect personal information, international data transfer restrictions under GDPR and other regulations do not apply.
+The Service is hosted on cloud infrastructure that may process data in various locations.
 
 ---
 
@@ -207,3 +167,4 @@ If you have questions about this privacy policy or our practices, please email u
 | Version | Date | Changes |
 |---------|------|---------|
 | 1.0 | January 2026 | Initial policy |
+| 1.2 | December 23, 2026 | Says what the code does about deletion, the AI tutor and browser storage |

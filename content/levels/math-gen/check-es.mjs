@@ -24,7 +24,11 @@ export function problems(x) {
     if (ENGLISH.test(es)) out.push(`${name} has English left in: ${es}`);
     if (/remainder \?/.test(en) && !/residuo/.test(es)) out.push(`${name} must ask for the "residuo": ${es}`);
     if (/[a-záéíóúüñ]{2,}\s+\?/i.test(es)) out.push(`${name} has a space before "?": ${es}`);
-    if ((es.match(/\?/g) ?? []).length > (es.match(/¿/g) ?? []).length) out.push(`${name} has a ? without ¿: ${es}`);
+    // A "?" that stands alone is the missing number and takes no "¿"; "¿?" there looks broken to a child.
+    if (/¿\s*\?/.test(es)) out.push(`${name} shows "¿?" for a missing number, use a plain "?": ${es}`);
+    if (/\?\s*\?/.test(es)) out.push(`${name} has two question marks together: ${es}`);
+    const asked = es.replace(/(^|[\s=:/($])\?(?![\p{L}\d])/gu, "$1");
+    if ((asked.match(/\?/g) ?? []).length > (asked.match(/¿/g) ?? []).length) out.push(`${name} has a ? without ¿: ${es}`);
   }
   for (const [en, es, name] of [[x.a, x.aEs, "aEs"], [x.ada, x.adaEs, "adaEs"]]) {
     if (en === undefined) continue;
@@ -82,14 +86,22 @@ export const BROKEN = [
   ["other numbers", "has other numbers", { es: "Hay 3 gatos y 5 perros. ¿Cuántas mascotas hay?" }],
   ["English left in", "English left in", { es: "Hay 3 gatos and 4 perros. ¿Cuántas mascotas hay?" }],
   ["no opening mark", "without ¿", { es: "Hay 3 gatos y 4 perros. Cuántas mascotas hay?" }],
+  ["an upside down mark for a missing number", "missing number", { es: "3 gatos + ¿? = 4 perros" }],
+  ["two question marks together", "two question marks", { es: "¿Cuánto es 3 gatos y 4 perros y ??" }],
   ["a space before the mark", "space before", { es: "Hay 3 gatos y 4 perros. ¿Cuántas mascotas hay ?" }],
   ["an answer in words left in English", "aEs is missing", { aEs: undefined }],
   ["a wrong answer in words left in English", "wEs is missing", { wEs: [null, null, "12"] }],
   ["two choices that read the same", "read the same", { wEs: ["7 mascotas", null, "12"], w: ["1 pet", null, "12"] }],
 ];
 
+/** A plain "?" standing for a missing number is good Spanish math and takes no "¿". */
+const GAPS = ["? + 3 = 7", "7 x 8 = ?", "1/2 = ?/12", "2:9 = ?:45", "Hay 63° y ?°. ¿Cuánto mide el otro?"];
+
 export function selfTest() {
-  if (problems(GOOD).length) return [`a good draw is refused: ${problems(GOOD)[0]}`];
+  for (const es of [GOOD.es, ...GAPS]) {
+    const bad = problems(es === GOOD.es ? GOOD : { q: es, es });
+    if (bad.length) return [`a good draw is refused: ${bad[0]}`];
+  }
   return BROKEN.flatMap(([name, words, change]) =>
     problems({ ...GOOD, ...change }).some((e) => e.includes(words)) ? [] : [`not caught: ${name}`]);
 }

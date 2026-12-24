@@ -22,7 +22,7 @@ export default [
     "t+a = added the two numbers shown; t = copied the total; t-a+1 = counted the starting number",
     (r) => { const a = r.i(2, 12), m = r.i(2, 9), t = a + m; if (t > 20) return null; let c = 0; while (a + c !== t) c++;
       const q = r.b() ? `${a} + ? = ${t}` : `? + ${a} = ${t}`;
-      return { v: { a, m }, q, ad: `You need ${t} chairs and have ${a}. How many more do you need?`, a: t - a, c, w: [t + a, t, m + 1], es: q.replace("?", "¿?"), esAd: `Necesitas ${t} sillas y tienes ${a}. ¿Cuántas sillas más necesitas?` }; }],
+      return { v: { a, m }, q, ad: `You need ${t} chairs and have ${a}. How many more do you need?`, a: t - a, c, w: [t + a, t, m + 1], es: q, esAd: `Necesitas ${t} sillas y tienes ${a}. ¿Cuántas sillas más necesitas?` }; }],
   ["m2.s1", "How many tens and ones",
     "\"How many tens and ones are in {n}?\" Two typed boxes. Picture: rods of ten and single cubes. Adult form: \"You have ${n} in ten-dollar bills and one-dollar bills, with as many tens as you can. How many of each?\"",
     "t 1..9, o 1..9, t is not o; n = 10*t+o.", "[t tens, o ones].", "take 10 away from n until less than 10 is left; count the tens taken and what is left.",

@@ -184,7 +184,7 @@ While HeyGetOnMyLevel is designed to be safe for users of all ages:
 
 - We encourage supervised use for younger children
 - AI-generated content, while designed to be appropriate, should be reviewed
-- No personal information is collected, but children should be reminded not to share personal details in feedback
+- No personal information is required. Children should be reminded not to type personal details to the AI tutor or into the feedback form
 
 ### No Substitute for Education
 
@@ -215,7 +215,7 @@ We may update these Terms from time to time. Changes will be indicated by updati
 
 ### By You
 
-You may stop using the Service at any time. Your session data will be automatically deleted.
+You may stop using the Service at any time. When you start a new session from the summary screen, or close the page, the reading practice app tries to delete your session. If that request does not get through, the session can stay on our server, still with no name attached.
 
 ### By Us
 

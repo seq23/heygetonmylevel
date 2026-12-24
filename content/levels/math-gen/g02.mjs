@@ -12,13 +12,13 @@ export default [
     "a 12..79, b 11..79; a+b is 100 or less; about 2 in 3 need a new ten.", "a+b.", "add the tens, add the ones, then join them.",
     "the new ten dropped, or 10 too many when none is needed = regrouping slip; a+b+1 or a+b-1 = fact slip in the ones; the bigger take away the smaller = subtracted",
     (r) => { const a = r.i(12, 79), b = r.i(11, 79); if (a + b > 100) return null; const re = (a % 10) + (b % 10) > 9; if (!re && r.b()) return null;
-      return { v: { a, b }, q: `${a} + ${b} = ?`, ad: `Groceries are $${a} and gas is $${b}. How much together?`, a: a + b, c: columns(a, b), w: [a + b + (re ? -10 : 10), a + b + r.p([1, -1]), Math.abs(a - b)], es: `${a} + ${b} = ¿?`, esAd: `Las compras del supermercado cuestan $${a} y la gasolina cuesta $${b}. ¿Cuánto es en total?` }; }],
+      return { v: { a, b }, q: `${a} + ${b} = ?`, ad: `Groceries are $${a} and gas is $${b}. How much together?`, a: a + b, c: columns(a, b), w: [a + b + (re ? -10 : 10), a + b + r.p([1, -1]), Math.abs(a - b)], es: `${a} + ${b} = ?`, esAd: `Las compras del supermercado cuestan $${a} y la gasolina cuesta $${b}. ¿Cuánto es en total?` }; }],
   ["m1.s2", "Subtract two-digit numbers",
     "\"{a} - {b} = ?\" Typed. Picture: rods and cubes. Adult form: \"You have ${a} and spend ${b}. How much is left?\"",
     "a 31..99, b 12..79; a is at least 5 more than b; about 2 in 3 need a ten broken up.", "a-b.", "count up from b: ones to the next ten, then tens, then ones.",
     "smaller digit taken from bigger digit in each column (or 10 too few when no ten is broken) = did not break up a ten; a-b+10 = broke up a ten but did not cross it off; a+b = added",
     (r) => { const a = r.i(31, 99), b = r.i(12, 79); if (a - b < 5) return null; const re = a % 10 < b % 10; if (!re && r.b()) return null; let x = b, c = 0; while (x % 10 && x < a) { x++; c++; } while (x + 10 <= a) { x += 10; c += 10; } while (x < a) { x++; c++; }
-      return { v: { a, b }, q: `${a} - ${b} = ?`, ad: `You have $${a} and spend $${b}. How much is left?`, a: a - b, c, w: [re ? (Math.floor(a / 10) - Math.floor(b / 10)) * 10 + (b % 10) - (a % 10) : a - b - 10, a - b + 10, a + b], es: `${a} - ${b} = ¿?`, esAd: `Tienes $${a} y gastas $${b}. ¿Cuánto te queda?` }; }],
+      return { v: { a, b }, q: `${a} - ${b} = ?`, ad: `You have $${a} and spend $${b}. How much is left?`, a: a - b, c, w: [re ? (Math.floor(a / 10) - Math.floor(b / 10)) * 10 + (b % 10) - (a % 10) : a - b - 10, a - b + 10, a + b], es: `${a} - ${b} = ?`, esAd: `Tienes $${a} y gastas $${b}. ¿Cuánto te queda?` }; }],
   ["m1.s3", "One-step word problem within 100",
     "one of three kinds, chosen by code. join: \"{name} had {a} stickers and got {b} more.\" left: \"A box had {t} screws. {b} were used. How many are left?\" start: \"Some people were on a bus. {b} more got on. Now there are {t}. How many were on at first?\" Typed.",
     "a 12..60, b 11..39; t = a+b and t is 100 or less.", "join: a+b; left and start: t-b.", "put the answer back in the story and see that the other number comes out.",

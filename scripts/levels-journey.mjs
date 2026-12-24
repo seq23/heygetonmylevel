@@ -250,16 +250,18 @@ async function spanishWalk() {
     }
   });
 
-  await step("the Spanish privacy page", async () => {
-    for (const width of [320, 390]) {
-      const { context, page, errors } = await open(width);
-      await page.goto(BASE + PATHS.es.privacy);
-      await page.getByRole("heading", { level: 1 }).waitFor();
-      await speaks(page, "es");
-      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), `privacy scrolls sideways at ${width}`);
-      await shot(page, "es-10-privacy");
-      assert.deepEqual(errors, []);
-      await context.close();
+  await step("the privacy page, both languages", async () => {
+    for (const [lang, name] of [["es", "es-10-privacy"], ["en", "10-privacy"]]) {
+      for (const width of [320, 390]) {
+        const { context, page, errors } = await open(width);
+        await page.goto(BASE + PATHS[lang].privacy);
+        await page.getByRole("heading", { level: 1 }).waitFor();
+        await speaks(page, lang);
+        assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), `${lang} privacy scrolls sideways at ${width}`);
+        await shot(page, name);
+        assert.deepEqual(errors, []);
+        await context.close();
+      }
     }
   });
 }

@@ -212,7 +212,7 @@ const translations: Record<string, Record<Language, string>> = {
   "summary.overallAccuracy": { en: "Overall Accuracy", es: "Precisión general" },
   "summary.skillsPracticed": { en: "Skills Practiced", es: "Habilidades practicadas" },
   "summary.startNew": { en: "Start New Session", es: "Iniciar nueva sesión" },
-  "summary.privacy": { en: "Your session data has been cleared. We don't store any personal information.", es: "Los datos de tu sesión han sido eliminados. No almacenamos información personal." },
+  "summary.privacy": { en: "Your session has no name on it. We try to delete it when you start a new one or close this page.", es: "Tu sesión no lleva tu nombre. Intentamos borrarla cuando empiezas una nueva o cierras esta página." },
 
   // Footer
   "footer.rights": { en: "All rights reserved.", es: "Todos los derechos reservados." },
