@@ -4554,6 +4554,198 @@
         "correct": false
        }
       ]
+     },
+     {
+      "id": "es.w.g11.q09",
+      "skill": "writing.g11.m1.s1",
+      "question": "¿Qué saludo conviene en una carta a la junta escolar?",
+      "why": "Una carta formal empieza con «Estimados» y a quién va.",
+      "choices": [
+       {
+        "text": "Estimados miembros de la junta:",
+        "correct": true
+       },
+       {
+        "text": "¡Hola a todos! ¿Cómo andan?",
+        "correct": false
+       },
+       {
+        "text": "Oigan, los de la junta:",
+        "correct": false
+       },
+       {
+        "text": "Bueno, sobre la reunión...",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g11.q10",
+      "skill": "writing.g11.m1.s1",
+      "question": "¿Qué expresión es demasiado informal para un informe a la alcaldía?",
+      "why": "«Un montón» es lenguaje de conversación.",
+      "choices": [
+       {
+        "text": "numerosas quejas",
+        "correct": false
+       },
+       {
+        "text": "una gran cantidad de quejas",
+        "correct": false
+       },
+       {
+        "text": "un montón de quejas",
+        "correct": true
+       },
+       {
+        "text": "varias quejas formales",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g11.q11",
+      "skill": "writing.g11.m1.s2",
+      "question": "«El museo se complace en anunciar una nueva sala. ___» ¿Qué oración mantiene el tono?",
+      "why": "Es serena y formal, como la primera oración.",
+      "choices": [
+       {
+        "text": "Va a estar súper padre.",
+        "correct": false
+       },
+       {
+        "text": "¡No se la pueden perder, chavos!",
+        "correct": false
+       },
+       {
+        "text": "El público podrá visitarla a partir de junio.",
+        "correct": true
+       },
+       {
+        "text": "La verdad, se tardaron un buen.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g11.q12",
+      "skill": "writing.g11.m1.s2",
+      "question": "¿Qué oración rompe el tono amistoso de un recado para un vecino?",
+      "why": "«Por medio de la presente» es lenguaje rígido de oficina.",
+      "choices": [
+       {
+        "text": "Por medio de la presente le informo que su paquete fue recibido.",
+        "correct": true
+       },
+       {
+        "text": "¡Hola! Llegó tu caja cuando no estabas.",
+        "correct": false
+       },
+       {
+        "text": "La dejé junto a mi puerta.",
+        "correct": false
+       },
+       {
+        "text": "Toca cuando llegues a tu casa.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g11.q13",
+      "skill": "writing.g11.m1.s2",
+      "question": "«Coordiné los horarios de un equipo de seis personas». En una carta de presentación, ¿qué oración siguiente mantiene el tono?",
+      "why": "Da un dato concreto con la misma voz profesional.",
+      "choices": [
+       {
+        "text": "Me salió de maravilla, la mera verdad.",
+        "correct": false
+       },
+       {
+        "text": "Para alguien como yo fue pan comido.",
+        "correct": false
+       },
+       {
+        "text": "Soy buenísimo para eso, ya van a ver.",
+        "correct": false
+       },
+       {
+        "text": "Ese año no quedó ningún turno sin cubrir.",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g11.q14",
+      "skill": "writing.g11.m1.s3",
+      "question": "Un reglamento dice «Los usuarios deberán liquidar los adeudos pendientes». ¿Cuál conviene en un cartel para familias?",
+      "why": "Usa palabras de todos los días y es cortés.",
+      "choices": [
+       {
+        "text": "Los usuarios morosos procederán a la liquidación.",
+        "correct": false
+       },
+       {
+        "text": "Por favor, pague los cargos por atraso que deba.",
+        "correct": true
+       },
+       {
+        "text": "¡Paguen ya o van a ver!",
+        "correct": false
+       },
+       {
+        "text": "Se exhorta a los usuarios a saldar sus adeudos.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g11.q15",
+      "skill": "writing.g11.m1.s3",
+      "question": "¿Qué letrero de parque funciona mejor para visitantes de todas las edades?",
+      "why": "Lo entienden niños y adultos, y explica por qué.",
+      "choices": [
+       {
+        "text": "Queda prohibida la desviación de las vías designadas.",
+        "correct": false
+       },
+       {
+        "text": "Sigan el sendero para que las plantas puedan crecer.",
+        "correct": true
+       },
+       {
+        "text": "Ni se les ocurra salirse de aquí.",
+        "correct": false
+       },
+       {
+        "text": "El tránsito fuera del sendero impide la revegetación.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g11.q16",
+      "skill": "writing.g11.m1.s3",
+      "question": "Quieres decirle a tu jefa «El sistema nuevo es un desastre». ¿Cuál es profesional y sigue siendo honesta?",
+      "why": "Informa el problema con hechos y sin insultos.",
+      "choices": [
+       {
+        "text": "El sistema nuevo está funcionando perfectamente para todos.",
+        "correct": false
+       },
+       {
+        "text": "El sistema nuevo es lo peor que nos ha pasado.",
+        "correct": false
+       },
+       {
+        "text": "Quien escogió este sistema seguramente estaba dormido.",
+        "correct": false
+       },
+       {
+        "text": "El sistema nuevo causó varios retrasos este mes.",
+        "correct": true
+       }
+      ]
      }
     ]
    },
@@ -4799,6 +4991,198 @@
         "correct": true
        }
       ]
+     },
+     {
+      "id": "es.w.g12.q09",
+      "skill": "writing.g12.m1.s1",
+      "question": "¿Cuál necesita una corrección?",
+      "why": "El sujeto es «la lista», así que va «está».",
+      "choices": [
+       {
+        "text": "Los útiles de la lista son baratos.",
+        "correct": false
+       },
+       {
+        "text": "La lista de útiles es larga.",
+        "correct": false
+       },
+       {
+        "text": "La lista de útiles están en el escritorio.",
+        "correct": true
+       },
+       {
+        "text": "Cada artículo de la lista cuesta muy poco.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g12.q10",
+      "skill": "writing.g12.m1.s1",
+      "question": "¿Cuál usa bien «hay», «ahí» y «ay»?",
+      "why": "«Ahí» indica lugar, «hay» viene de haber y «ay» es una exclamación.",
+      "choices": [
+       {
+        "text": "Hay ahí un gato; ¡ahí, qué susto!",
+        "correct": false
+       },
+       {
+        "text": "Ahí ay un gato; ¡hay, qué susto!",
+        "correct": false
+       },
+       {
+        "text": "Ahí hay un gato; ¡ay, qué susto!",
+        "correct": true
+       },
+       {
+        "text": "Ay hay un gato; ¡ahí, qué susto!",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g12.q11",
+      "skill": "writing.g12.m1.s1",
+      "question": "¿Qué problema tiene «Caminando a la oficina, sonó el teléfono»?",
+      "why": "Después de la primera parte debe aparecer quién caminaba.",
+      "choices": [
+       {
+        "text": "Parece que el teléfono iba caminando.",
+        "correct": true
+       },
+       {
+        "text": "Hay que cambiar «sonó» por «suena».",
+        "correct": false
+       },
+       {
+        "text": "La coma sobra y hay que quitarla.",
+        "correct": false
+       },
+       {
+        "text": "No tiene absolutamente ningún problema.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g12.q12",
+      "skill": "writing.g12.m1.s2",
+      "question": "¿Cuál repite una idea sin necesidad?",
+      "why": "«Repetir» ya quiere decir hacerlo otra vez.",
+      "choices": [
+       {
+        "text": "Por favor, repita la pregunta.",
+        "correct": false
+       },
+       {
+        "text": "Por favor, haga la pregunta otra vez.",
+        "correct": false
+       },
+       {
+        "text": "Por favor, escriba la pregunta en el pizarrón.",
+        "correct": false
+       },
+       {
+        "text": "Por favor, vuelva a repetir otra vez la pregunta.",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g12.q13",
+      "skill": "writing.g12.m1.s2",
+      "question": "Acorta sin cambiar el sentido: «En este momento del tiempo no podemos hacer envíos».",
+      "why": "Conserva el sentido con pocas palabras sencillas.",
+      "choices": [
+       {
+        "text": "En este momento temporal no podemos hacer envíos.",
+        "correct": false
+       },
+       {
+        "text": "Ahora no podemos hacer envíos.",
+        "correct": true
+       },
+       {
+        "text": "Estamos en un momento de no poder hacer envíos.",
+        "correct": false
+       },
+       {
+        "text": "Envíos, ahora, no.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g12.q14",
+      "skill": "writing.g12.m1.s2",
+      "question": "«En mi opinión personal, yo creo que el plan funciona». ¿Qué cambio quita lo que sobra sin cambiar el sentido?",
+      "why": "«Creo» ya muestra que es tu opinión; sin eso suena a certeza.",
+      "choices": [
+       {
+        "text": "En mi opinión, yo personalmente creo que el plan funciona.",
+        "correct": false
+       },
+       {
+        "text": "Creo que el plan funciona.",
+        "correct": true
+       },
+       {
+        "text": "El plan funciona.",
+        "correct": false
+       },
+       {
+        "text": "Personalmente, a mi parecer, creo yo que funciona.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g12.q15",
+      "skill": "writing.g12.m1.s3",
+      "question": "Una guía pide escribir las horas así: «3:00 p. m.». ¿Qué oración la sigue?",
+      "why": "Lleva los dos puntos, los dos ceros y «p. m.» en minúsculas.",
+      "choices": [
+       {
+        "text": "La tienda cierra a las 6 PM.",
+        "correct": false
+       },
+       {
+        "text": "La tienda cierra a las seis de la tarde.",
+        "correct": false
+       },
+       {
+        "text": "La tienda cierra a las 18:00 h.",
+        "correct": false
+       },
+       {
+        "text": "La tienda cierra a las 6:00 p. m.",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g12.q16",
+      "skill": "writing.g12.m1.s3",
+      "question": "¿Qué grupo de títulos sigue un mismo modelo?",
+      "why": "Los tres títulos empiezan con un infinitivo.",
+      "choices": [
+       {
+        "text": "Planear el viaje; Hacer las maletas; Volver a casa",
+        "correct": true
+       },
+       {
+        "text": "Planear el viaje; Cómo empacar; De vuelta en casa",
+        "correct": false
+       },
+       {
+        "text": "El plan; Hacer las maletas; Cómo volvimos",
+        "correct": false
+       },
+       {
+        "text": "Planeando; Las maletas; Volver a casa",
+        "correct": false
+       }
+      ]
      }
     ]
    },
@@ -5041,6 +5425,198 @@
        },
        {
         "text": "nada, porque las palabras son suyas",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g13.q09",
+      "skill": "writing.g13.m1.s1",
+      "question": "¿Cuál conviene en la discusión de un trabajo de investigación?",
+      "why": "Es formal y no afirma más de lo que muestran los resultados.",
+      "choices": [
+       {
+        "text": "¡Qué bárbaro, el horario nuevo lo cambió todo!",
+        "correct": false
+       },
+       {
+        "text": "Yo nada más siento que fue cosa del horario.",
+        "correct": false
+       },
+       {
+        "text": "Estos resultados sugieren que el horario influyó en la asistencia.",
+        "correct": true
+       },
+       {
+        "text": "Se nota a leguas que el horario tuvo que ver.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g13.q10",
+      "skill": "writing.g13.m1.s1",
+      "question": "¿Qué versión de «Nos metimos a ver cómo la gente escoge banco» conviene en un trabajo académico?",
+      "why": "«Analiza», «personas» y «eligen» reemplazan las palabras coloquiales.",
+      "choices": [
+       {
+        "text": "Este estudio analiza cómo las personas eligen un banco.",
+        "correct": true
+       },
+       {
+        "text": "Le echamos un ojo a cómo la gente agarra banco.",
+        "correct": false
+       },
+       {
+        "text": "Este estudio checa cómo la gente agarra un banco.",
+        "correct": false
+       },
+       {
+        "text": "A ver, ¿cómo le hace la gente para escoger banco?",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g13.q11",
+      "skill": "writing.g13.m1.s2",
+      "question": "Una encuesta a usuarios de la biblioteca de un pueblo muestra que la mayoría quiere más horas. ¿Qué afirmación no va más allá de los datos?",
+      "why": "Habla solo de las personas encuestadas.",
+      "choices": [
+       {
+        "text": "La mayoría de la gente del país quiere bibliotecas con más horas.",
+        "correct": false
+       },
+       {
+        "text": "Un horario más amplio duplicaría la cantidad de visitas.",
+        "correct": false
+       },
+       {
+        "text": "Todo el pueblo quiere que la biblioteca abra más horas.",
+        "correct": false
+       },
+       {
+        "text": "La mayoría de los usuarios encuestados en este pueblo quiere más horas.",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g13.q12",
+      "skill": "writing.g13.m1.s2",
+      "question": "Las ventas subieron después de poner un letrero nuevo y no se revisó nada más. ¿Qué oración es cuidadosa?",
+      "why": "Dice lo que pasó y lo que todavía no se sabe.",
+      "choices": [
+       {
+        "text": "El letrero nuevo hizo que subieran las ventas.",
+        "correct": false
+       },
+       {
+        "text": "Las ventas subieron tras poner el letrero, pero no se descartaron otras causas.",
+        "correct": true
+       },
+       {
+        "text": "Esto demuestra que los letreros nuevos siempre aumentan las ventas.",
+        "correct": false
+       },
+       {
+        "text": "Puede que quizá las ventas tal vez hayan hecho algo.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g13.q13",
+      "skill": "writing.g13.m1.s2",
+      "question": "¿Cuál explica con claridad una limitación?",
+      "why": "Nombra lo que faltó y a qué afecta.",
+      "choices": [
+       {
+        "text": "El estudio se realizó perfectamente en todos y cada uno de los sentidos.",
+        "correct": false
+       },
+       {
+        "text": "Como solo participaron adultos, quizá los resultados no valgan para adolescentes.",
+        "correct": true
+       },
+       {
+        "text": "Algunas cositas a lo mejor salieron medio raras.",
+        "correct": false
+       },
+       {
+        "text": "Los resultados valen para todos, aunque solo participaron adultos.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g13.q14",
+      "skill": "writing.g13.m1.s3",
+      "question": "¿Qué referencia sigue el modelo «Salas, N. (2021). Huertos urbanos»?",
+      "why": "El orden es apellido, inicial, año entre paréntesis y título.",
+      "choices": [
+       {
+        "text": "M. Ramos, Mercados nocturnos, 2019.",
+        "correct": false
+       },
+       {
+        "text": "Ramos, M. Mercados nocturnos (2019).",
+        "correct": false
+       },
+       {
+        "text": "(2019) Ramos, M. Mercados nocturnos.",
+        "correct": false
+       },
+       {
+        "text": "Ramos, M. (2019). Mercados nocturnos.",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g13.q15",
+      "skill": "writing.g13.m1.s3",
+      "question": "¿Qué oración cita bien una fuente?",
+      "why": "Solo las palabras exactas van entre comillas, seguidas de la página.",
+      "choices": [
+       {
+        "text": "Ramos (2019) llama al mercado «una segunda plaza» (p. 14).",
+        "correct": true
+       },
+       {
+        "text": "Ramos llama al mercado una segunda plaza.",
+        "correct": false
+       },
+       {
+        "text": "Ramos (2019) llama al mercado «una segunda plaza, p. 14.",
+        "correct": false
+       },
+       {
+        "text": "«Ramos (2019) llama al mercado una segunda plaza» (p. 14).",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g13.q16",
+      "skill": "writing.g13.m1.s3",
+      "question": "¿Qué dato es de conocimiento común y no necesita cita?",
+      "why": "Casi todo el mundo lo sabe y se comprueba fácilmente.",
+      "choices": [
+       {
+        "text": "La mayoría de los inquilinos del condado se mudó el año pasado.",
+        "correct": false
+       },
+       {
+        "text": "Una economista sostiene que los autobuses gratuitos se pagan solos.",
+        "correct": false
+       },
+       {
+        "text": "Al nivel del mar, el agua se congela a 0 grados centígrados.",
+        "correct": true
+       },
+       {
+        "text": "Un ensayo de 2020 halló que el método duplicaba la memoria.",
         "correct": false
        }
       ]

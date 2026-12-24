@@ -4981,6 +4981,214 @@
       "questionEs": "¿Qué cambio adapta mejor un artículo de ciencias a lectores de diez años?",
       "why": "It keeps the fact and explains the hard word.",
       "whyEs": "Conserva el dato y explica la palabra difícil."
+     },
+     {
+      "id": "w.g11.q09",
+      "skill": "writing.g11.m1.s1",
+      "choices": [
+       {
+        "text": "Hey there, board folks!",
+        "correct": false
+       },
+       {
+        "text": "Dear Members of the Board,",
+        "correct": true
+       },
+       {
+        "text": "Hi guys, quick thing!",
+        "correct": false
+       },
+       {
+        "text": "So, about that meeting...",
+        "correct": false
+       }
+      ],
+      "question": "Which greeting fits a letter to a school board?",
+      "questionEs": "¿Qué saludo conviene en una carta a la junta escolar?",
+      "why": "A formal letter opens with \"Dear\" and a title.",
+      "whyEs": "Una carta formal empieza con \"Dear\" y un título."
+     },
+     {
+      "id": "w.g11.q10",
+      "skill": "writing.g11.m1.s1",
+      "choices": [
+       {
+        "text": "Okay, that is me, hit me back soon!",
+        "correct": false
+       },
+       {
+        "text": "Thank you for considering my application.",
+        "correct": true
+       },
+       {
+        "text": "Catch you later, and do not forget about me.",
+        "correct": false
+       },
+       {
+        "text": "Anyway, I am done typing now.",
+        "correct": false
+       }
+      ],
+      "question": "Which closing fits a job application?",
+      "questionEs": "¿Qué despedida conviene en una solicitud de empleo?",
+      "why": "It is polite and stays formal to the last line.",
+      "whyEs": "Es cortés y se mantiene formal hasta la última línea."
+     },
+     {
+      "id": "w.g11.q11",
+      "skill": "writing.g11.m1.s2",
+      "choices": [
+       {
+        "text": "It is going to be super awesome.",
+        "correct": false
+       },
+       {
+        "text": "You guys have got to check it out!",
+        "correct": false
+       },
+       {
+        "text": "Honestly, it took them forever.",
+        "correct": false
+       },
+       {
+        "text": "Visitors may explore it beginning in June.",
+        "correct": true
+       }
+      ],
+      "question": "\"The museum is pleased to announce a new wing. ___\" Which sentence keeps the tone?",
+      "questionEs": "\"The museum is pleased to announce a new wing. ___\" ¿Qué oración mantiene el tono?",
+      "why": "It is calm and formal, like the first sentence.",
+      "whyEs": "Es serena y formal, como la primera oración."
+     },
+     {
+      "id": "w.g11.q12",
+      "skill": "writing.g11.m1.s2",
+      "choices": [
+       {
+        "text": "Kindly be advised that your parcel has been received.",
+        "correct": true
+       },
+       {
+        "text": "Hey, your box came while you were out!",
+        "correct": false
+       },
+       {
+        "text": "I set it just inside my front door.",
+        "correct": false
+       },
+       {
+        "text": "Knock whenever you get home.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence breaks the friendly tone of a note to a neighbor?",
+      "questionEs": "¿Qué oración rompe el tono amistoso de una nota a un vecino?",
+      "why": "\"Kindly be advised\" is stiff office language.",
+      "whyEs": "\"Kindly be advised\" es lenguaje rígido de oficina."
+     },
+     {
+      "id": "w.g11.q13",
+      "skill": "writing.g11.m1.s2",
+      "choices": [
+       {
+        "text": "I totally nailed it, if I do say so.",
+        "correct": false
+       },
+       {
+        "text": "It was no biggie for somebody like me.",
+        "correct": false
+       },
+       {
+        "text": "No shift went uncovered that year.",
+        "correct": true
+       },
+       {
+        "text": "Trust me, I rock at this stuff.",
+        "correct": false
+       }
+      ],
+      "question": "A cover letter says, \"I planned the schedule for a team of six.\" Which next sentence keeps the tone?",
+      "questionEs": "Una carta de presentación dice \"I planned the schedule for a team of six\". ¿Qué oración siguiente mantiene el tono?",
+      "why": "It gives a plain fact in the same professional voice.",
+      "whyEs": "Da un dato concreto con la misma voz profesional."
+     },
+     {
+      "id": "w.g11.q14",
+      "skill": "writing.g11.m1.s3",
+      "choices": [
+       {
+        "text": "Delinquent patrons shall effect remittance.",
+        "correct": false
+       },
+       {
+        "text": "Pay up right now or else!",
+        "correct": false
+       },
+       {
+        "text": "Please pay any late fees you owe.",
+        "correct": true
+       },
+       {
+        "text": "Remittance of arrears is hereby required of patrons.",
+        "correct": false
+       }
+      ],
+      "question": "A library form says \"Patrons must remit outstanding fines.\" Which version is best for a sign families will read?",
+      "questionEs": "Un formulario de biblioteca dice \"Patrons must remit outstanding fines\". ¿Qué versión conviene en un cartel para familias?",
+      "why": "It uses everyday words and stays polite.",
+      "whyEs": "Usa palabras de todos los días y es cortés."
+     },
+     {
+      "id": "w.g11.q15",
+      "skill": "writing.g11.m1.s3",
+      "choices": [
+       {
+        "text": "Please stay on the path so young plants can grow.",
+        "correct": true
+       },
+       {
+        "text": "Deviation from designated thoroughfares is prohibited.",
+        "correct": false
+       },
+       {
+        "text": "Do not even think about leaving this trail.",
+        "correct": false
+       },
+       {
+        "text": "Off-trail pedestrian activity impedes revegetation.",
+        "correct": false
+       }
+      ],
+      "question": "Which park sign works best for visitors of all ages?",
+      "questionEs": "¿Qué letrero de parque funciona mejor para visitantes de todas las edades?",
+      "why": "A child and an adult can both understand it, and it says why.",
+      "whyEs": "Lo entienden niños y adultos, y explica por qué."
+     },
+     {
+      "id": "w.g11.q16",
+      "skill": "writing.g11.m1.s3",
+      "choices": [
+       {
+        "text": "The new system is working perfectly for all of us.",
+        "correct": false
+       },
+       {
+        "text": "The new system is the worst thing that ever happened.",
+        "correct": false
+       },
+       {
+        "text": "Whoever picked this system was clearly asleep.",
+        "correct": false
+       },
+       {
+        "text": "The new system has caused several delays this month.",
+        "correct": true
+       }
+      ],
+      "question": "You want to tell your manager \"The new system is a total mess.\" Which version is professional and still honest?",
+      "questionEs": "Quieres decirle a tu jefe \"The new system is a total mess\". ¿Qué versión es profesional y sigue siendo honesta?",
+      "why": "It reports the problem with facts and no insults.",
+      "whyEs": "Informa el problema con hechos y sin insultos."
      }
     ]
    },
@@ -5251,6 +5459,214 @@
       "questionEs": "¿Qué lista tiene un formato uniforme?",
       "why": "Every date is written as month, then day.",
       "whyEs": "Todas las fechas llevan primero el mes y luego el día."
+     },
+     {
+      "id": "w.g12.q09",
+      "skill": "writing.g12.m1.s1",
+      "choices": [
+       {
+        "text": "The supplies on the list are cheap.",
+        "correct": false
+       },
+       {
+        "text": "The list of supplies are on the desk.",
+        "correct": true
+       },
+       {
+        "text": "The list of supplies is long.",
+        "correct": false
+       },
+       {
+        "text": "Each item on the list costs very little.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence needs a correction?",
+      "questionEs": "¿Qué oración necesita una corrección?",
+      "why": "The subject is \"list\", so the verb should be \"is\".",
+      "whyEs": "El sujeto es \"list\", así que el verbo debe ser \"is\"."
+     },
+     {
+      "id": "w.g12.q10",
+      "skill": "writing.g12.m1.s1",
+      "choices": [
+       {
+        "text": "Its clear that the company changed it's logo.",
+        "correct": false
+       },
+       {
+        "text": "It's clear that the company changed it's logo.",
+        "correct": false
+       },
+       {
+        "text": "Its clear that the company changed its logo.",
+        "correct": false
+       },
+       {
+        "text": "It's clear that the company changed its logo.",
+        "correct": true
+       }
+      ],
+      "question": "Which sentence uses \"its\" and \"it's\" correctly?",
+      "questionEs": "¿Qué oración usa bien \"its\" e \"it's\"?",
+      "why": "\"It's\" means \"it is\"; \"its\" shows belonging.",
+      "whyEs": "\"It's\" significa \"it is\"; \"its\" indica posesión."
+     },
+     {
+      "id": "w.g12.q11",
+      "skill": "writing.g12.m1.s1",
+      "choices": [
+       {
+        "text": "It sounds as if the phone was walking.",
+        "correct": true
+       },
+       {
+        "text": "\"Rang\" should be changed to \"rung\".",
+        "correct": false
+       },
+       {
+        "text": "The comma should be taken out.",
+        "correct": false
+       },
+       {
+        "text": "Nothing at all is wrong with it.",
+        "correct": false
+       }
+      ],
+      "question": "What is wrong with \"Walking into the office, the phone rang\"?",
+      "questionEs": "¿Qué problema tiene \"Walking into the office, the phone rang\"?",
+      "why": "The opening words need to be followed by the person who walked.",
+      "whyEs": "Después de la frase inicial debe ir la persona que caminaba."
+     },
+     {
+      "id": "w.g12.q12",
+      "skill": "writing.g12.m1.s2",
+      "choices": [
+       {
+        "text": "Please return the form to us.",
+        "correct": false
+       },
+       {
+        "text": "Please send the form back to us by mail.",
+        "correct": false
+       },
+       {
+        "text": "Please return the form back to us.",
+        "correct": true
+       },
+       {
+        "text": "Please mail us the form this week.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence repeats itself?",
+      "questionEs": "¿Qué oración repite una idea?",
+      "why": "\"Return\" already means \"give back\".",
+      "whyEs": "\"Return\" ya significa devolver."
+     },
+     {
+      "id": "w.g12.q13",
+      "skill": "writing.g12.m1.s2",
+      "choices": [
+       {
+        "text": "At this time point, we are not able to ship.",
+        "correct": false
+       },
+       {
+        "text": "We are at a point of not being able to ship.",
+        "correct": false
+       },
+       {
+        "text": "We cannot ship now.",
+        "correct": true
+       },
+       {
+        "text": "Shipping, not now, we.",
+        "correct": false
+       }
+      ],
+      "question": "Tighten \"At this point in time, we are not able to ship.\"",
+      "questionEs": "Haz más breve \"At this point in time, we are not able to ship.\"",
+      "why": "It keeps the meaning with four plain words.",
+      "whyEs": "Conserva el sentido con cuatro palabras sencillas."
+     },
+     {
+      "id": "w.g12.q14",
+      "skill": "writing.g12.m1.s2",
+      "choices": [
+       {
+        "text": "I think the plan works.",
+        "correct": true
+       },
+       {
+        "text": "In my opinion, I personally think the plan works.",
+        "correct": false
+       },
+       {
+        "text": "The plan works.",
+        "correct": false
+       },
+       {
+        "text": "Personally, in my own view, I think it works.",
+        "correct": false
+       }
+      ],
+      "question": "\"In my personal opinion, I think the plan works.\" Which edit cuts the waste and keeps the meaning?",
+      "questionEs": "\"In my personal opinion, I think the plan works.\" ¿Qué cambio quita lo que sobra sin cambiar el sentido?",
+      "why": "\"I think\" already shows it is your opinion; dropping it sounds certain.",
+      "whyEs": "\"I think\" ya muestra que es tu opinión; sin eso suena a certeza."
+     },
+     {
+      "id": "w.g12.q15",
+      "skill": "writing.g12.m1.s3",
+      "choices": [
+       {
+        "text": "The shop closes at 6 PM.",
+        "correct": false
+       },
+       {
+        "text": "The shop closes at six in the evening.",
+        "correct": false
+       },
+       {
+        "text": "The shop closes at 1800 hours.",
+        "correct": false
+       },
+       {
+        "text": "The shop closes at 6:00 p.m.",
+        "correct": true
+       }
+      ],
+      "question": "A style sheet says to write times like \"3:00 p.m.\" Which sentence follows it?",
+      "questionEs": "Una guía de estilo pide escribir las horas como \"3:00 p.m.\" ¿Qué oración la sigue?",
+      "why": "It has the colon, two zeros and \"p.m.\" in small letters.",
+      "whyEs": "Tiene los dos puntos, los dos ceros y \"p.m.\" en minúsculas."
+     },
+     {
+      "id": "w.g12.q16",
+      "skill": "writing.g12.m1.s3",
+      "choices": [
+       {
+        "text": "Planning the trip; How to pack; Home again",
+        "correct": false
+       },
+       {
+        "text": "Planning the trip; Packing the bags; Getting home",
+        "correct": true
+       },
+       {
+        "text": "The plan; Packing the bags; How we got home",
+        "correct": false
+       },
+       {
+        "text": "The plan; To pack; Getting home",
+        "correct": false
+       }
+      ],
+      "question": "Which set of headings follows one pattern?",
+      "questionEs": "¿Qué grupo de títulos sigue un mismo modelo?",
+      "why": "All three headings start with an \"-ing\" word.",
+      "whyEs": "Los tres títulos empiezan con una palabra terminada en \"-ing\"."
      }
     ]
    },
@@ -5521,6 +5937,214 @@
       "questionEs": "Expresas la idea de una fuente totalmente con tus propias palabras. ¿Qué necesitas?",
       "why": "The words are yours, but the idea is not.",
       "whyEs": "Las palabras son tuyas, pero la idea no."
+     },
+     {
+      "id": "w.g13.q09",
+      "skill": "writing.g13.m1.s1",
+      "choices": [
+       {
+        "text": "Wow, the new schedule really changed everything!",
+        "correct": false
+       },
+       {
+        "text": "I just have this feeling the schedule did it.",
+        "correct": false
+       },
+       {
+        "text": "You can totally see that the schedule mattered.",
+        "correct": false
+       },
+       {
+        "text": "These findings suggest that the schedule affected attendance.",
+        "correct": true
+       }
+      ],
+      "question": "Which sentence fits the discussion section of a research paper?",
+      "questionEs": "¿Qué oración conviene en la discusión de un trabajo de investigación?",
+      "why": "It is formal and claims no more than the findings show.",
+      "whyEs": "Es formal y no afirma más de lo que muestran los resultados."
+     },
+     {
+      "id": "w.g13.q10",
+      "skill": "writing.g13.m1.s1",
+      "choices": [
+       {
+        "text": "This study examines how people choose a bank.",
+        "correct": true
+       },
+       {
+        "text": "We dug into how folks go about picking a bank.",
+        "correct": false
+       },
+       {
+        "text": "This study checks out how people grab a bank.",
+        "correct": false
+       },
+       {
+        "text": "So how do folks pick a bank? Let us see.",
+        "correct": false
+       }
+      ],
+      "question": "Which revision of \"We looked into how folks pick a bank\" suits an academic paper?",
+      "questionEs": "¿Qué versión de \"We looked into how folks pick a bank\" conviene en un trabajo académico?",
+      "why": "\"Examines\", \"people\" and \"choose\" replace the casual words.",
+      "whyEs": "\"Examines\", \"people\" y \"choose\" reemplazan las palabras coloquiales."
+     },
+     {
+      "id": "w.g13.q11",
+      "skill": "writing.g13.m1.s2",
+      "choices": [
+       {
+        "text": "Most people in the whole country want longer library hours.",
+        "correct": false
+       },
+       {
+        "text": "Longer hours would double the number of visits.",
+        "correct": false
+       },
+       {
+        "text": "Most library users surveyed in this town want longer hours.",
+        "correct": true
+       },
+       {
+        "text": "Everyone in this town wants the library open longer.",
+        "correct": false
+       }
+      ],
+      "question": "A survey of library users in one town finds that most want longer hours. Which claim goes no further than the evidence?",
+      "questionEs": "Una encuesta a usuarios de la biblioteca de un pueblo muestra que la mayoría quiere más horas. ¿Qué afirmación no va más allá de los datos?",
+      "why": "It speaks only about the people who were asked.",
+      "whyEs": "Habla solo de las personas encuestadas."
+     },
+     {
+      "id": "w.g13.q12",
+      "skill": "writing.g13.m1.s2",
+      "choices": [
+       {
+        "text": "The new sign caused the rise in sales.",
+        "correct": false
+       },
+       {
+        "text": "This proves that new signs always raise sales.",
+        "correct": false
+       },
+       {
+        "text": "Sales rose after the sign went up, but other causes were not ruled out.",
+        "correct": true
+       },
+       {
+        "text": "Sales may or may not have possibly done something.",
+        "correct": false
+       }
+      ],
+      "question": "Sales rose after a new sign went up, and nothing else was checked. Which sentence is careful?",
+      "questionEs": "Las ventas subieron después de poner un letrero nuevo y no se revisó nada más. ¿Qué oración es cuidadosa?",
+      "why": "It reports what happened and says what is still unknown.",
+      "whyEs": "Dice lo que pasó y lo que todavía no se sabe."
+     },
+     {
+      "id": "w.g13.q13",
+      "skill": "writing.g13.m1.s2",
+      "choices": [
+       {
+        "text": "Because only adults took part, the results may not apply to teenagers.",
+        "correct": true
+       },
+       {
+        "text": "The study was carried out perfectly in every single way.",
+        "correct": false
+       },
+       {
+        "text": "Some things might maybe be a little bit off.",
+        "correct": false
+       },
+       {
+        "text": "The results apply to everyone, although only adults took part.",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence states a limitation clearly?",
+      "questionEs": "¿Qué oración explica con claridad una limitación?",
+      "why": "It names the gap and what that gap affects.",
+      "whyEs": "Nombra lo que faltó y a qué afecta."
+     },
+     {
+      "id": "w.g13.q14",
+      "skill": "writing.g13.m1.s3",
+      "choices": [
+       {
+        "text": "M. Reyes, Night Markets, 2019.",
+        "correct": false
+       },
+       {
+        "text": "Reyes, M. Night markets (2019).",
+        "correct": false
+       },
+       {
+        "text": "(2019) Reyes, M. Night markets.",
+        "correct": false
+       },
+       {
+        "text": "Reyes, M. (2019). Night markets.",
+        "correct": true
+       }
+      ],
+      "question": "Which reference entry follows the pattern \"Okafor, N. (2021). City gardens.\"?",
+      "questionEs": "¿Qué referencia sigue el modelo \"Okafor, N. (2021). City gardens.\"?",
+      "why": "The order is last name, initial, year in parentheses, then title.",
+      "whyEs": "El orden es apellido, inicial, año entre paréntesis y título."
+     },
+     {
+      "id": "w.g13.q15",
+      "skill": "writing.g13.m1.s3",
+      "choices": [
+       {
+        "text": "Reyes calls the market a second town square.",
+        "correct": false
+       },
+       {
+        "text": "Reyes (2019) calls the market \"a second town square\" (p. 14).",
+        "correct": true
+       },
+       {
+        "text": "Reyes (2019) calls the market \"a second town square, p. 14.",
+        "correct": false
+       },
+       {
+        "text": "\"Reyes (2019) calls the market a second town square\" (p. 14).",
+        "correct": false
+       }
+      ],
+      "question": "Which sentence quotes a source correctly?",
+      "questionEs": "¿Qué oración cita bien una fuente?",
+      "why": "Only the source's exact words go inside the quotation marks, followed by the page.",
+      "whyEs": "Solo las palabras exactas van entre comillas, seguidas de la página."
+     },
+     {
+      "id": "w.g13.q16",
+      "skill": "writing.g13.m1.s3",
+      "choices": [
+       {
+        "text": "Most renters in the county moved at least once last year.",
+        "correct": false
+       },
+       {
+        "text": "At sea level, water freezes at 0 degrees Celsius.",
+        "correct": true
+       },
+       {
+        "text": "One economist argues that free buses pay for themselves.",
+        "correct": false
+       },
+       {
+        "text": "A 2020 trial found that the method doubled recall.",
+        "correct": false
+       }
+      ],
+      "question": "Which statement is common knowledge and needs no citation?",
+      "questionEs": "¿Qué afirmación es de conocimiento común y no necesita cita?",
+      "why": "Nearly everyone knows it, and it is easy to check anywhere.",
+      "whyEs": "Casi todo el mundo lo sabe y se comprueba fácilmente."
      }
     ]
    },
