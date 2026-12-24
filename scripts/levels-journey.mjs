@@ -566,9 +566,8 @@ try {
       await safety(learner.page, `${lang} joined`);
       await shot(learner.page, `${lang}-group-joined`);
 
-      const [mine] = [...server.learners.values()];
-      server.add("SEEDA", mine.label, "under13", levels, true);
-      server.add("SEEDB", mine.label, "teen", levels, true);
+      server.add("SEEDA", "0-0", "under13", levels, true);
+      server.add("SEEDB", "1-1", "teen", levels, true);
       await button(lead.page, k.openGroup).click();
       await lead.page.getByRole("heading", { name: k.together }).waitFor();
       await safety(lead.page, `${lang} group page`);
