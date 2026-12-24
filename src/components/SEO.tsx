@@ -83,8 +83,9 @@ const SEO = ({ title, description, path, type = "website", image = DEFAULT_OG, b
           "@type": "BreadcrumbList",
           "@id": `${url}#breadcrumb`,
           itemListElement: [
+            // Spanish pages start at the Spanish front door; that door itself sits under the site's root.
             lang === "es"
-              ? { "@type": "ListItem", position: 1, name: "Inicio", item: `${SITE_URL}/es` }
+              ? { "@type": "ListItem", position: 1, name: "Inicio", item: path === "/es" ? `${SITE_URL}/` : `${SITE_URL}/es` }
               : { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
             ...trail.map((c, i) => ({
               "@type": "ListItem",

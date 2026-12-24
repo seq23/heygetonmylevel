@@ -56,6 +56,8 @@ jobs:
           for f in dist/index.html dist/reading-practice/index.html dist/levels/reading/index.html dist/levels/writing/index.html dist/levels/math/index.html dist/curriculum/index.html dist/install/index.html dist/privacy/index.html dist/terms/index.html dist/es/index.html dist/es/lectura/index.html dist/es/escritura/index.html dist/es/matematicas/index.html dist/es/privacidad/index.html; do
             grep -q '<div id="root"><' "$f" || { echo "empty root in $f"; exit 1; }
           done
+      - name: Page titles, descriptions, image alt text, breadcrumbs and the contact link
+        run: node --test scripts/page-head.test.mjs
       - name: Spanish pages say they are Spanish, name their English twin both ways, and are in the sitemap
         run: |
           for pair in ":es" "levels/reading:es/lectura" "levels/writing:es/escritura" "levels/math:es/matematicas" "privacy:es/privacidad"; do
