@@ -9,6 +9,10 @@ import PageByline from "@/components/PageByline";
 import { findBand, gradeBands } from "@/data/curriculum";
 import { fitDescription } from "@/lib/seoText";
 import { useStartPractice } from "@/hooks/useStartPractice";
+import Faq, { faqSchema } from "@/components/Faq";
+import { BANDS } from "@/content/faqs.mjs";
+
+const REVIEWED = "2026-12-24";
 
 export const bandSeo = (slug: string) => {
   const gb = findBand(slug)!;
@@ -40,6 +44,7 @@ const CurriculumBand = () => {
   if (!gb) return <NotFound />;
   const seo = bandSeo(gb.slug);
   const guide = bandGuides[gb.slug];
+  const faq = BANDS[isEs ? "es" : "en"][gb.slug];
   const others = gradeBands.filter((o) => o.slug !== gb.slug);
   const moduleCount = gb.modules.length;
   const bandHours = gb.modules.reduce((h, m) => h + m.hours, 0);
@@ -50,7 +55,8 @@ const CurriculumBand = () => {
         title={seo.title}
         description={seo.description}
         path={`/curriculum/${gb.slug}`}
-        reviewed="2026-11-04"
+        reviewed={REVIEWED}
+        schema={[faqSchema(faq)]}
         breadcrumb={[
           { name: "Curriculum", path: "/curriculum" },
           { name: gb.band, path: `/curriculum/${gb.slug}` },
@@ -82,7 +88,7 @@ const CurriculumBand = () => {
               : `What does the ${gb.band} reading curriculum cover?`}
           </h2>
           <p className="text-muted-foreground">{isEs ? guide.definitionEs : guide.definition}</p>
-          <PageByline reviewed="2026-11-04" />
+          <PageByline reviewed={REVIEWED} />
         </section>
 
         <section className="card-elevated">
@@ -107,10 +113,15 @@ const CurriculumBand = () => {
           </section>
         ))}
 
+        <Faq
+          className="card-elevated"
+          titleClass="text-lg font-display font-bold"
+          title={isEs ? "Preguntas frecuentes" : "Common questions"}
+          items={faq}
+        />
+
         <section className="card-elevated">
-          <h2 className="text-lg font-display font-bold">{isEs ? guide.questionEs : guide.question}</h2>
-          <p className="mt-2">{isEs ? guide.answerEs : guide.answer}</p>
-          <h2 className="text-lg font-display font-bold mt-4">{isEs ? "¿En qué se basa este currículo?" : "What is this curriculum based on?"}</h2>
+          <h2 className="text-lg font-display font-bold">{isEs ? "¿En qué se basa este currículo?" : "What is this curriculum based on?"}</h2>
           <p className="mt-2">{isEs
             ? <>Los nombres de los módulos, las habilidades y las horas planificadas describen el diseño del currículo propio de HeyGetOnMyLevel. Las horas son un plan de práctica, no un tiempo medido para alcanzar el dominio. Para más información sobre estrategias explícitas de comprensión, consulta <a className="underline" href="https://www.readingrockets.org/topics/comprehension/articles/seven-strategies-teach-students-text-comprehension">la guía de enseñanza de Reading Rockets</a> (en inglés). Los ejemplos de práctica aquí son sugerencias, no evaluaciones estandarizadas.</>
             : <>Module names, skills and planned hours describe HeyGetOnMyLevel’s own curriculum design. Hours are a practice plan, not a measured time to reach proficiency. For background on explicit comprehension strategies, see <a className="underline" href="https://www.readingrockets.org/topics/comprehension/articles/seven-strategies-teach-students-text-comprehension">Reading Rockets’ teaching guide</a>. Practice examples here are suggestions, not standardized assessments.</>}</p>
