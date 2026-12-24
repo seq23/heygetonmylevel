@@ -39,7 +39,7 @@ export function fixture() {
   const writing = {
     grades: [{
       grade: 3, planned: ["writing.g03.m3", "writing.g03.m4"],
-      sentence: { module: "writing.g03.m1", items: [1, 2, 3, 4, 5, 6].map((i) => ({ id: `w.q${i}`, skill: "writing.g03.m1.s1", question: "q", questionEs: "q", why: "w", whyEs: "w", choices: choices(i) })) },
+      sentence: { module: "writing.g03.m1", items: Array.from({ length: 16 }, (_, k) => k + 1).map((i) => ({ id: `w.q${i}`, skill: "writing.g03.m1.s1", question: "q", questionEs: "q", why: "w", whyEs: "w", choices: choices(i) })) },
       composing: { module: "writing.g03.m2", checks: ["capitals", "endmarks"], prompts: ["child", "teen", "adult"].map((age) => ({ id: `w.p.${age}`, age, prompt: "Tell about a meal.", promptEs: "Habla de una comida." })) },
     }],
   };
@@ -81,5 +81,6 @@ export const breaks = [
   ["writing prompt asks a name", /personal information/, (d) => { d.writing.grades[0].composing.prompts[0].prompt = "Write your full name and your school."; }],
   ["unknown writing check", /unknown check/, (d) => { d.writing.grades[0].composing.checks.push("vibes"); }],
   ["writing missing an age", /no teen prompt/, (d) => { d.writing.grades[0].composing.prompts.splice(1, 1); }],
+  ["writing back at eight questions", /has only 8 sentence items/, (d) => { d.writing.grades[0].sentence.items.splice(8); }],
   ["math template missing", /has no Wrong:/, (d) => { d.math = d.math.replace("\n- Wrong: w", ""); }],
 ];

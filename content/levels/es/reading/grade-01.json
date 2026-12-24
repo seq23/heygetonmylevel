@@ -1377,6 +1377,694 @@
      ]
     }
    ]
+  },
+  {
+   "id": "es.r.g01.child.p09",
+   "grade": 1,
+   "audience": "child",
+   "title": "El charco",
+   "kind": "story",
+   "source": "made up",
+   "text": "Llovió toda la noche. Beto ve un charco grande en la banqueta. Se pone sus botas azules. Salta y el agua vuela. Su abuela se moja la falda. Ella se ríe y salta con él.",
+   "questions": [
+    {
+     "id": "es.r.g01.child.p09.q1",
+     "skill": "reading.g01.m1.s1",
+     "difficulty": 0.7,
+     "question": "¿Qué palabra del cuento empieza con la sílaba «bo»?",
+     "why": "«Botas» empieza con «bo»: bo-tas.",
+     "choices": [
+      {
+       "text": "botas",
+       "correct": true
+      },
+      {
+       "text": "agua",
+       "correct": false
+      },
+      {
+       "text": "azules",
+       "correct": false
+      },
+      {
+       "text": "falda",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.child.p09.q2",
+     "skill": "reading.g01.m2.s1",
+     "difficulty": 0.7,
+     "question": "¿Qué palabra falta? «Llovió toda ___ noche».",
+     "why": "El cuento dice «Llovió toda la noche».",
+     "choices": [
+      {
+       "text": "el",
+       "correct": false
+      },
+      {
+       "text": "un",
+       "correct": false
+      },
+      {
+       "text": "la",
+       "correct": true
+      },
+      {
+       "text": "de",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.child.p09.q3",
+     "skill": "reading.g01.m3.s1",
+     "difficulty": 1,
+     "question": "¿Quién salta con Beto?",
+     "why": "El cuento dice que ella se ríe y salta con él, y «ella» es la abuela.",
+     "choices": [
+      {
+       "text": "Su primo",
+       "correct": false
+      },
+      {
+       "text": "Su abuela",
+       "correct": true
+      },
+      {
+       "text": "Su maestro",
+       "correct": false
+      },
+      {
+       "text": "Su perro",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g01.child.p10",
+   "grade": 1,
+   "audience": "child",
+   "title": "La semilla",
+   "kind": "story",
+   "source": "made up",
+   "text": "Meche pone una semilla en un vaso. Primero echa tierra. Luego echa un poco de agua. Deja el vaso en la ventana. Un día sale una hojita verde. Meche llama a su papá.",
+   "questions": [
+    {
+     "id": "es.r.g01.child.p10.q1",
+     "skill": "reading.g01.m4.s1",
+     "difficulty": 0.7,
+     "question": "¿Qué hace Meche primero con el vaso?",
+     "why": "El cuento dice «Primero echa tierra».",
+     "choices": [
+      {
+       "text": "Lo pone en la ventana",
+       "correct": false
+      },
+      {
+       "text": "Llama a su papá",
+       "correct": false
+      },
+      {
+       "text": "Le echa tierra",
+       "correct": true
+      },
+      {
+       "text": "Corta una hoja",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.child.p10.q2",
+     "skill": "reading.g01.m1.s2",
+     "difficulty": 1,
+     "question": "¿Qué palabra tiene una sola sílaba?",
+     "why": "«Un» se dice en un solo golpe de voz.",
+     "choices": [
+      {
+       "text": "vaso",
+       "correct": false
+      },
+      {
+       "text": "un",
+       "correct": true
+      },
+      {
+       "text": "ventana",
+       "correct": false
+      },
+      {
+       "text": "tierra",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.child.p10.q3",
+     "skill": "reading.g01.m2.s2",
+     "difficulty": 1,
+     "question": "¿Qué palabra falta? «Deja el vaso ___ la ventana».",
+     "why": "El cuento dice «Deja el vaso en la ventana».",
+     "choices": [
+      {
+       "text": "en",
+       "correct": true
+      },
+      {
+       "text": "con",
+       "correct": false
+      },
+      {
+       "text": "sin",
+       "correct": false
+      },
+      {
+       "text": "por",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g01.child.p11",
+   "grade": 1,
+   "audience": "child",
+   "title": "El calcetín",
+   "kind": "story",
+   "source": "made up",
+   "text": "Paco busca un calcetín rojo. Mira bajo la cama. Mira en el cajón. No está. Entonces ve a su perrita Chispa. Chispa duerme encima del calcetín.",
+   "questions": [
+    {
+     "id": "es.r.g01.child.p11.q1",
+     "skill": "reading.g01.m3.s2",
+     "difficulty": 0.7,
+     "question": "¿Dónde estaba el calcetín?",
+     "why": "El cuento dice «Chispa duerme encima del calcetín».",
+     "choices": [
+      {
+       "text": "Debajo de la cama",
+       "correct": false
+      },
+      {
+       "text": "En la mochila de Paco",
+       "correct": false
+      },
+      {
+       "text": "Dentro del cajón",
+       "correct": false
+      },
+      {
+       "text": "Debajo de la perrita",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.child.p11.q2",
+     "skill": "reading.g01.m4.s2",
+     "difficulty": 1,
+     "question": "¿Qué hace Paco antes de mirar en el cajón?",
+     "why": "Primero mira bajo la cama y después mira en el cajón.",
+     "choices": [
+      {
+       "text": "Se pone los zapatos",
+       "correct": false
+      },
+      {
+       "text": "Mira bajo la cama",
+       "correct": true
+      },
+      {
+       "text": "Ve a Chispa",
+       "correct": false
+      },
+      {
+       "text": "Lava el calcetín",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.child.p11.q3",
+     "skill": "reading.g01.m1.s3",
+     "difficulty": 1,
+     "question": "¿Qué palabra empieza con el mismo sonido que «Paco»?",
+     "why": "«Perrita» empieza con p, igual que «Paco».",
+     "choices": [
+      {
+       "text": "cajón",
+       "correct": false
+      },
+      {
+       "text": "cama",
+       "correct": false
+      },
+      {
+       "text": "rojo",
+       "correct": false
+      },
+      {
+       "text": "perrita",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g01.child.p12",
+   "grade": 1,
+   "audience": "child",
+   "title": "El pastel de lodo",
+   "kind": "story",
+   "source": "made up",
+   "text": "Lola hace un pastel de lodo. Le pone una flor arriba. Se lo da a su hermano Leo. Leo dice: «¡Qué rico!». Hace como que come. Los dos se ríen.",
+   "questions": [
+    {
+     "id": "es.r.g01.child.p12.q1",
+     "skill": "reading.g01.m2.s3",
+     "difficulty": 0.7,
+     "question": "¿Qué palabra falta? «Lola hace un pastel ___ lodo».",
+     "why": "El cuento dice «un pastel de lodo».",
+     "choices": [
+      {
+       "text": "de",
+       "correct": true
+      },
+      {
+       "text": "en",
+       "correct": false
+      },
+      {
+       "text": "su",
+       "correct": false
+      },
+      {
+       "text": "la",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.child.p12.q2",
+     "skill": "reading.g01.m3.s3",
+     "difficulty": 1,
+     "question": "¿Para quién es el pastel?",
+     "why": "El cuento dice «Se lo da a su hermano Leo».",
+     "choices": [
+      {
+       "text": "Para su mamá",
+       "correct": false
+      },
+      {
+       "text": "Para un gato",
+       "correct": false
+      },
+      {
+       "text": "Para Leo",
+       "correct": true
+      },
+      {
+       "text": "Para la maestra",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.child.p12.q3",
+     "skill": "reading.g01.m4.s3",
+     "difficulty": 1.3,
+     "question": "¿Qué pasa al final?",
+     "why": "La última oración dice «Los dos se ríen».",
+     "choices": [
+      {
+       "text": "Leo llora",
+       "correct": false
+      },
+      {
+       "text": "Lola se va a dormir",
+       "correct": false
+      },
+      {
+       "text": "La flor se pierde",
+       "correct": false
+      },
+      {
+       "text": "Los dos se ríen",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g01.adult.p09",
+   "grade": 1,
+   "audience": "adult",
+   "title": "La llave",
+   "kind": "story",
+   "source": "made up",
+   "text": "Olga llega a su casa. No halla la llave. Busca en su bolsa. Busca en el carro. Al fin la ve en la bolsa del pan. Olga respira y abre la puerta.",
+   "questions": [
+    {
+     "id": "es.r.g01.adult.p09.q1",
+     "skill": "reading.g01.m1.s1",
+     "difficulty": 0.7,
+     "question": "¿Qué palabra de la historia empieza con la sílaba «ca»?",
+     "why": "«Casa» empieza con «ca»: ca-sa.",
+     "choices": [
+      {
+       "text": "casa",
+       "correct": true
+      },
+      {
+       "text": "bolsa",
+       "correct": false
+      },
+      {
+       "text": "llave",
+       "correct": false
+      },
+      {
+       "text": "puerta",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.adult.p09.q2",
+     "skill": "reading.g01.m2.s1",
+     "difficulty": 0.7,
+     "question": "¿Qué palabra falta? «Olga llega a ___ casa».",
+     "why": "La historia dice «Olga llega a su casa».",
+     "choices": [
+      {
+       "text": "mi",
+       "correct": false
+      },
+      {
+       "text": "es",
+       "correct": false
+      },
+      {
+       "text": "su",
+       "correct": true
+      },
+      {
+       "text": "un",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.adult.p09.q3",
+     "skill": "reading.g01.m3.s1",
+     "difficulty": 1,
+     "question": "¿Dónde estaba la llave?",
+     "why": "La historia dice «Al fin la ve en la bolsa del pan».",
+     "choices": [
+      {
+       "text": "En la bolsa del pan",
+       "correct": true
+      },
+      {
+       "text": "En la puerta",
+       "correct": false
+      },
+      {
+       "text": "En el carro",
+       "correct": false
+      },
+      {
+       "text": "Debajo de una silla",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g01.adult.p10",
+   "grade": 1,
+   "audience": "adult",
+   "title": "El café",
+   "kind": "story",
+   "source": "made up",
+   "text": "Raúl se levanta temprano. Primero pone agua en la olla. Luego pone café y canela. La casa huele rico. Sirve dos tazas. Una es para su vecino Lalo.",
+   "questions": [
+    {
+     "id": "es.r.g01.adult.p10.q1",
+     "skill": "reading.g01.m4.s1",
+     "difficulty": 0.7,
+     "question": "¿Qué hace Raúl primero?",
+     "why": "La historia dice «Primero pone agua en la olla».",
+     "choices": [
+      {
+       "text": "Llama a Lalo",
+       "correct": false
+      },
+      {
+       "text": "Pone agua en la olla",
+       "correct": true
+      },
+      {
+       "text": "Sirve dos tazas",
+       "correct": false
+      },
+      {
+       "text": "Pone la canela",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.adult.p10.q2",
+     "skill": "reading.g01.m1.s2",
+     "difficulty": 1,
+     "question": "¿Qué palabra termina en vocal?",
+     "why": "«Olla» termina en a; las otras terminan en consonante.",
+     "choices": [
+      {
+       "text": "tazas",
+       "correct": false
+      },
+      {
+       "text": "olla",
+       "correct": true
+      },
+      {
+       "text": "Raúl",
+       "correct": false
+      },
+      {
+       "text": "dos",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.adult.p10.q3",
+     "skill": "reading.g01.m2.s2",
+     "difficulty": 1,
+     "question": "¿Qué palabra falta? «Una es ___ su vecino».",
+     "why": "La historia dice «Una es para su vecino Lalo».",
+     "choices": [
+      {
+       "text": "sobre",
+       "correct": false
+      },
+      {
+       "text": "pero",
+       "correct": false
+      },
+      {
+       "text": "para",
+       "correct": true
+      },
+      {
+       "text": "porque",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g01.adult.p11",
+   "grade": 1,
+   "audience": "adult",
+   "title": "La lista",
+   "kind": "story",
+   "source": "made up",
+   "text": "Marta va a la tienda con una lista. Compra arroz, frijol y jabón. Al pagar, falta el jabón. La cajera corre por él. Marta le da las gracias.",
+   "questions": [
+    {
+     "id": "es.r.g01.adult.p11.q1",
+     "skill": "reading.g01.m3.s2",
+     "difficulty": 0.7,
+     "question": "¿Qué falta cuando Marta va a pagar?",
+     "why": "La historia dice «Al pagar, falta el jabón».",
+     "choices": [
+      {
+       "text": "El frijol",
+       "correct": false
+      },
+      {
+       "text": "La lista",
+       "correct": false
+      },
+      {
+       "text": "El arroz",
+       "correct": false
+      },
+      {
+       "text": "El jabón",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.adult.p11.q2",
+     "skill": "reading.g01.m4.s2",
+     "difficulty": 1,
+     "question": "¿Cómo se resuelve el problema?",
+     "why": "La cajera corre por el jabón.",
+     "choices": [
+      {
+       "text": "Marta usa otra lista",
+       "correct": false
+      },
+      {
+       "text": "Un señor le regala jabón",
+       "correct": false
+      },
+      {
+       "text": "La cajera va por el jabón",
+       "correct": true
+      },
+      {
+       "text": "Marta regresa otro día",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.adult.p11.q3",
+     "skill": "reading.g01.m1.s3",
+     "difficulty": 1,
+     "question": "¿Qué palabra empieza con el mismo sonido que «Marta»?",
+     "why": "«Mesa» empieza con m, igual que «Marta».",
+     "choices": [
+      {
+       "text": "lista",
+       "correct": false
+      },
+      {
+       "text": "jabón",
+       "correct": false
+      },
+      {
+       "text": "arroz",
+       "correct": false
+      },
+      {
+       "text": "mesa",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g01.adult.p12",
+   "grade": 1,
+   "audience": "adult",
+   "title": "El foco",
+   "kind": "story",
+   "source": "made up",
+   "text": "El foco de la cocina no prende. Don Efraín trae una silla firme. Su hija la sostiene. Él cambia el foco. La luz vuelve. Ya pueden hacer la cena.",
+   "questions": [
+    {
+     "id": "es.r.g01.adult.p12.q1",
+     "skill": "reading.g01.m2.s3",
+     "difficulty": 0.7,
+     "question": "¿Qué palabra falta? «El foco de ___ cocina no prende».",
+     "why": "La historia dice «El foco de la cocina».",
+     "choices": [
+      {
+       "text": "los",
+       "correct": false
+      },
+      {
+       "text": "el",
+       "correct": false
+      },
+      {
+       "text": "la",
+       "correct": true
+      },
+      {
+       "text": "al",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.adult.p12.q2",
+     "skill": "reading.g01.m3.s3",
+     "difficulty": 1,
+     "question": "¿Quién sostiene la silla?",
+     "why": "La historia dice «Su hija la sostiene».",
+     "choices": [
+      {
+       "text": "La hija de don Efraín",
+       "correct": true
+      },
+      {
+       "text": "La vecina",
+       "correct": false
+      },
+      {
+       "text": "Don Efraín",
+       "correct": false
+      },
+      {
+       "text": "El hijo pequeño",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g01.adult.p12.q3",
+     "skill": "reading.g01.m4.s3",
+     "difficulty": 1.3,
+     "question": "¿Qué pasa después de que él cambia el foco?",
+     "why": "Después del cambio, «La luz vuelve».",
+     "choices": [
+      {
+       "text": "Se rompe la silla",
+       "correct": false
+      },
+      {
+       "text": "Vuelve la luz",
+       "correct": true
+      },
+      {
+       "text": "Llega una visita",
+       "correct": false
+      },
+      {
+       "text": "Se apaga la estufa",
+       "correct": false
+      }
+     ]
+    }
+   ]
   }
  ]
 }
