@@ -85,10 +85,10 @@ const WritingHelp = ({ lang, age, grade, task, piece }: Props) => {
 
   const feedback = reply?.ok ? reply.feedback : undefined;
   let said: string | null = null;
-  if (reply && !reply.ok) said = w.stops[reply.stop];
+  if (reply && reply.ok === false) said = w.stops[reply.stop];
   else if (reply?.ok && reply.nothing) said = w.nothing;
   else if (reply?.ok && !reply.feedback) said = w.rejected;
-  const used = kept.rounds >= ROUNDS || (!!reply && !reply.ok && reply.stop === "rounds");
+  const used = kept.rounds >= ROUNDS || (!!reply && reply.ok === false && reply.stop === "rounds");
 
   return (
     <div className="help" aria-live="polite">
