@@ -197,6 +197,198 @@
         "correct": false
        }
       ]
+     },
+     {
+      "id": "es.w.g01.q09",
+      "skill": "writing.g01.m1.s1",
+      "question": "¿Cuál tiene las palabras en su lugar?",
+      "why": "Primero va «La niña», luego «bebe» y al final «agua».",
+      "choices": [
+       {
+        "text": "Niña la agua bebe.",
+        "correct": false
+       },
+       {
+        "text": "La niña bebe agua.",
+        "correct": true
+       },
+       {
+        "text": "Agua niña la bebe.",
+        "correct": false
+       },
+       {
+        "text": "Bebe agua niña la.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g01.q10",
+      "skill": "writing.g01.m1.s1",
+      "question": "Ordena las palabras: un / hay / nido.",
+      "why": "La palabra «un» va justo antes de «nido».",
+      "choices": [
+       {
+        "text": "Un hay nido.",
+        "correct": false
+       },
+       {
+        "text": "Nido un hay.",
+        "correct": false
+       },
+       {
+        "text": "Hay nido un.",
+        "correct": false
+       },
+       {
+        "text": "Hay un nido.",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g01.q11",
+      "skill": "writing.g01.m1.s2",
+      "question": "¿Cuál dice una idea completa?",
+      "why": "Dice quién, «Papá», y qué hace, «arregla la silla».",
+      "choices": [
+       {
+        "text": "Papá arregla la silla.",
+        "correct": true
+       },
+       {
+        "text": "La silla de.",
+        "correct": false
+       },
+       {
+        "text": "Papá y el.",
+        "correct": false
+       },
+       {
+        "text": "Con un martillo.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g01.q12",
+      "skill": "writing.g01.m1.s2",
+      "question": "¿Cuál NO dice una idea completa?",
+      "why": "«En la canasta» dice dónde, pero no qué pasa.",
+      "choices": [
+       {
+        "text": "Hay una manzana.",
+        "correct": false
+       },
+       {
+        "text": "El bebé duerme.",
+        "correct": false
+       },
+       {
+        "text": "En la canasta.",
+        "correct": true
+       },
+       {
+        "text": "Rita canta.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g01.q13",
+      "skill": "writing.g01.m1.s2",
+      "question": "¿Cuál dice quién y qué hace?",
+      "why": "«Tito» es quién y «corre» es lo que hace.",
+      "choices": [
+       {
+        "text": "Tito y Lola.",
+        "correct": false
+       },
+       {
+        "text": "Una pelota roja.",
+        "correct": false
+       },
+       {
+        "text": "Tito corre.",
+        "correct": true
+       },
+       {
+        "text": "En el parque.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g01.q14",
+      "skill": "writing.g01.m1.s3",
+      "question": "«El pato nada en el lago». ¿Quién nada?",
+      "why": "El pato es quien nada.",
+      "choices": [
+       {
+        "text": "el pato",
+        "correct": true
+       },
+       {
+        "text": "el lago",
+        "correct": false
+       },
+       {
+        "text": "nada",
+        "correct": false
+       },
+       {
+        "text": "en",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g01.q15",
+      "skill": "writing.g01.m1.s3",
+      "question": "¿Qué palabras completan la oración? «Mi abuela ___».",
+      "why": "Ahora dice qué hace la abuela.",
+      "choices": [
+       {
+        "text": "y la sopa",
+        "correct": false
+       },
+       {
+        "text": "la grande",
+        "correct": false
+       },
+       {
+        "text": "con una",
+        "correct": false
+       },
+       {
+        "text": "hace sopa",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g01.q16",
+      "skill": "writing.g01.m1.s3",
+      "question": "¿Qué palabra completa la oración? «El sol ___».",
+      "why": "La oración necesita una palabra que diga qué hace el sol.",
+      "choices": [
+       {
+        "text": "amarillo",
+        "correct": false
+       },
+       {
+        "text": "brilla",
+        "correct": true
+       },
+       {
+        "text": "cielo",
+        "correct": false
+       },
+       {
+        "text": "muy",
+        "correct": false
+       }
+      ]
      }
     ]
    },
@@ -437,6 +629,198 @@
        },
        {
         "text": "Puedes nadar?",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g02.q09",
+      "skill": "writing.g02.m1.s1",
+      "question": "¿Cuál es una oración completa?",
+      "why": "Dice quiénes, «Las niñas», y qué hicieron, «sembraron frijoles».",
+      "choices": [
+       {
+        "text": "Las niñas con los frijoles.",
+        "correct": false
+       },
+       {
+        "text": "Cuando las niñas sembraron.",
+        "correct": false
+       },
+       {
+        "text": "Los frijoles de las.",
+        "correct": false
+       },
+       {
+        "text": "Las niñas sembraron frijoles.",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g02.q10",
+      "skill": "writing.g02.m1.s1",
+      "question": "¿Cuál NO está completa?",
+      "why": "La palabra «Porque» deja la idea esperando: ¿qué pasó por eso?",
+      "choices": [
+       {
+        "text": "Porque dejó de llover.",
+        "correct": true
+       },
+       {
+        "text": "Dejó de llover.",
+        "correct": false
+       },
+       {
+        "text": "Salimos al patio.",
+        "correct": false
+       },
+       {
+        "text": "El suelo sigue mojado.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g02.q11",
+      "skill": "writing.g02.m1.s2",
+      "question": "A «El perrito café.» le falta algo. ¿Qué le falta?",
+      "why": "Sabemos de quién habla, pero no qué hace.",
+      "choices": [
+       {
+        "text": "decir de qué animal habla",
+        "correct": false
+       },
+       {
+        "text": "la mayúscula al empezar",
+        "correct": false
+       },
+       {
+        "text": "decir qué hace el perrito",
+        "correct": true
+       },
+       {
+        "text": "el punto final",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g02.q12",
+      "skill": "writing.g02.m1.s2",
+      "question": "¿Cuál completa bien «El camión de la esquina»?",
+      "why": "Con «vende fruta» ya sabemos qué hace el camión.",
+      "choices": [
+       {
+        "text": "El camión grande de la esquina.",
+        "correct": false
+       },
+       {
+        "text": "El camión de la esquina de.",
+        "correct": false
+       },
+       {
+        "text": "El camión de la esquina vende fruta.",
+        "correct": true
+       },
+       {
+        "text": "En el camión de la esquina.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g02.q13",
+      "skill": "writing.g02.m1.s2",
+      "question": "¿Qué palabra completa «Mi primo ___ la guitarra»?",
+      "why": "Falta lo que hace el primo, y eso es «toca».",
+      "choices": [
+       {
+        "text": "toca",
+        "correct": true
+       },
+       {
+        "text": "suave",
+        "correct": false
+       },
+       {
+        "text": "cuerda",
+        "correct": false
+       },
+       {
+        "text": "nueva",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g02.q14",
+      "skill": "writing.g02.m1.s3",
+      "question": "¿Cuál muestra sorpresa y está bien escrita?",
+      "why": "Lleva «¡» al empezar y «!» al final.",
+      "choices": [
+       {
+        "text": "Qué ola tan grande!",
+        "correct": false
+       },
+       {
+        "text": "¡Qué ola tan grande.",
+        "correct": false
+       },
+       {
+        "text": "¿Qué ola tan grande!",
+        "correct": false
+       },
+       {
+        "text": "¡Qué ola tan grande!",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g02.q15",
+      "skill": "writing.g02.m1.s3",
+      "question": "¿Cuál pide algo con cortesía?",
+      "why": "Pide una acción y añade «por favor».",
+      "choices": [
+       {
+        "text": "La puerta está cerrada.",
+        "correct": false
+       },
+       {
+        "text": "Cierra la puerta, por favor.",
+        "correct": true
+       },
+       {
+        "text": "¿La puerta es azul?",
+        "correct": false
+       },
+       {
+        "text": "¡Qué puerta tan alta!",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g02.q16",
+      "skill": "writing.g02.m1.s3",
+      "question": "Convierte «La tienda está abierta» en una pregunta.",
+      "why": "Una pregunta lleva «¿» al principio y «?» al final.",
+      "choices": [
+       {
+        "text": "Está abierta la tienda?",
+        "correct": false
+       },
+       {
+        "text": "¿Está abierta la tienda?",
+        "correct": true
+       },
+       {
+        "text": "¿Está abierta la tienda.",
+        "correct": false
+       },
+       {
+        "text": "La tienda está abierta.",
         "correct": false
        }
       ]
@@ -683,6 +1067,198 @@
         "correct": true
        }
       ]
+     },
+     {
+      "id": "es.w.g03.q09",
+      "skill": "writing.g03.m1.s1",
+      "question": "¿Qué verbo va? «El cartero ___ al mediodía».",
+      "why": "«El cartero» es una sola persona: «llega».",
+      "choices": [
+       {
+        "text": "llega",
+        "correct": true
+       },
+       {
+        "text": "llegan",
+        "correct": false
+       },
+       {
+        "text": "llego",
+        "correct": false
+       },
+       {
+        "text": "llegamos",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g03.q10",
+      "skill": "writing.g03.m1.s1",
+      "question": "¿Qué oración está bien?",
+      "why": "Es una sola abuela, así que va «siembra».",
+      "choices": [
+       {
+        "text": "Mi abuela siembran tomates.",
+        "correct": false
+       },
+       {
+        "text": "Mi abuela sembrar tomates.",
+        "correct": false
+       },
+       {
+        "text": "Mi abuela siembra tomates.",
+        "correct": true
+       },
+       {
+        "text": "Mi abuela siembras tomates.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g03.q11",
+      "skill": "writing.g03.m1.s2",
+      "question": "¿Qué verbo va? «Los gemelos ___ sus camas antes de salir».",
+      "why": "«Los gemelos» son dos, así que el verbo termina en -n.",
+      "choices": [
+       {
+        "text": "tiende",
+        "correct": false
+       },
+       {
+        "text": "tiendo",
+        "correct": false
+       },
+       {
+        "text": "tienden",
+        "correct": true
+       },
+       {
+        "text": "tender",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g03.q12",
+      "skill": "writing.g03.m1.s2",
+      "question": "¿Qué oración está bien?",
+      "why": "Son varios perros: «Los perros ladran».",
+      "choices": [
+       {
+        "text": "Los perros ladran al camión.",
+        "correct": true
+       },
+       {
+        "text": "Los perros ladra al camión.",
+        "correct": false
+       },
+       {
+        "text": "Los perros ladrar al camión.",
+        "correct": false
+       },
+       {
+        "text": "El perros ladran al camión.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g03.q13",
+      "skill": "writing.g03.m1.s2",
+      "question": "¿Qué verbo va? «Mi mamá y mi abuelo ___ después de cenar».",
+      "why": "Son dos personas, así que va «caminan».",
+      "choices": [
+       {
+        "text": "camina",
+        "correct": false
+       },
+       {
+        "text": "caminas",
+        "correct": false
+       },
+       {
+        "text": "caminar",
+        "correct": false
+       },
+       {
+        "text": "caminan",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g03.q14",
+      "skill": "writing.g03.m1.s3",
+      "question": "¿Qué palabra va? «Yo ___ nueve años».",
+      "why": "Con «yo» decimos «tengo».",
+      "choices": [
+       {
+        "text": "tiene",
+        "correct": false
+       },
+       {
+        "text": "tengo",
+        "correct": true
+       },
+       {
+        "text": "tienes",
+        "correct": false
+       },
+       {
+        "text": "tienen",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g03.q15",
+      "skill": "writing.g03.m1.s3",
+      "question": "¿Qué palabra va? «Anoche la luna ___ muy brillante».",
+      "why": "«Anoche» ya pasó y es una sola luna: «estaba».",
+      "choices": [
+       {
+        "text": "estaban",
+        "correct": false
+       },
+       {
+        "text": "estaba",
+        "correct": true
+       },
+       {
+        "text": "está",
+        "correct": false
+       },
+       {
+        "text": "estar",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g03.q16",
+      "skill": "writing.g03.m1.s3",
+      "question": "¿Qué oración tiene un error?",
+      "why": "Con «Ellos» se dice «estaban».",
+      "choices": [
+       {
+        "text": "Yo estaba cansado después del juego.",
+        "correct": false
+       },
+       {
+        "text": "Nosotros estábamos en la biblioteca.",
+        "correct": false
+       },
+       {
+        "text": "Ella es mi vecina.",
+        "correct": false
+       },
+       {
+        "text": "Ellos estaba jugando afuera.",
+        "correct": true
+       }
+      ]
      }
     ]
    },
@@ -923,6 +1499,198 @@
        },
        {
         "text": "Mi abuela hizo. Pan la casa olía muy bien.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g04.q09",
+      "skill": "writing.g04.m1.s1",
+      "question": "¿En cuál se juntaron dos oraciones sin separarlas?",
+      "why": "Hay dos oraciones completas pegadas, sin punto ni palabra que las una.",
+      "choices": [
+       {
+        "text": "Mi teléfono se apagó y no pude llamarte.",
+        "correct": false
+       },
+       {
+        "text": "Mi teléfono se apagó. No pude llamarte.",
+        "correct": false
+       },
+       {
+        "text": "Mi teléfono se apagó no pude llamarte.",
+        "correct": true
+       },
+       {
+        "text": "Cuando mi teléfono se apagó, no pude llamarte.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g04.q10",
+      "skill": "writing.g04.m1.s1",
+      "question": "¿Cuál está bien escrita y NO tiene oraciones pegadas?",
+      "why": "Es larga, pero es una sola oración.",
+      "choices": [
+       {
+        "text": "Hacía frío nos pusimos dos suéteres.",
+        "correct": false
+       },
+       {
+        "text": "Me gusta la sopa mi hermana prefiere la ensalada.",
+        "correct": false
+       },
+       {
+        "text": "La señora que vende flores en mi calle conoce a todos.",
+        "correct": true
+       },
+       {
+        "text": "El partido terminó todos se fueron.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g04.q11",
+      "skill": "writing.g04.m1.s2",
+      "question": "¿Cuál corrige «La cena está lista lávate las manos»?",
+      "why": "El punto va donde termina la primera idea, y después se escribe mayúscula.",
+      "choices": [
+       {
+        "text": "La cena está lista. Lávate las manos.",
+        "correct": true
+       },
+       {
+        "text": "La cena está. Lista lávate las manos.",
+        "correct": false
+       },
+       {
+        "text": "La cena está lista lávate. Las manos.",
+        "correct": false
+       },
+       {
+        "text": "La cena está lista. lávate las manos.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g04.q12",
+      "skill": "writing.g04.m1.s2",
+      "question": "¿Dónde va el punto en «Cargamos el carro luego salimos antes del amanecer»?",
+      "why": "«Cargamos el carro» es la primera oración completa.",
+      "choices": [
+       {
+        "text": "después de «Cargamos»",
+        "correct": false
+       },
+       {
+        "text": "después de «luego»",
+        "correct": false
+       },
+       {
+        "text": "después de «salimos»",
+        "correct": false
+       },
+       {
+        "text": "después de «carro»",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g04.q13",
+      "skill": "writing.g04.m1.s2",
+      "question": "¿Cuál corrige «La biblioteca cierra a las seis tenemos que apurarnos»?",
+      "why": "Son dos ideas: un punto después de «seis» y mayúscula al seguir.",
+      "choices": [
+       {
+        "text": "La biblioteca cierra a las seis tenemos. Que apurarnos.",
+        "correct": false
+       },
+       {
+        "text": "La biblioteca cierra a las seis. Tenemos que apurarnos.",
+        "correct": true
+       },
+       {
+        "text": "La biblioteca. Cierra a las seis tenemos que apurarnos.",
+        "correct": false
+       },
+       {
+        "text": "La biblioteca cierra a las seis. tenemos que apurarnos.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g04.q14",
+      "skill": "writing.g04.m1.s3",
+      "question": "¿Qué palabra une mejor las ideas? «Llevé paraguas, ___ no llovió nada».",
+      "why": "La segunda parte no es lo que se espera, así que va «pero».",
+      "choices": [
+       {
+        "text": "porque",
+        "correct": false
+       },
+       {
+        "text": "pero",
+        "correct": true
+       },
+       {
+        "text": "así que",
+        "correct": false
+       },
+       {
+        "text": "o",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g04.q15",
+      "skill": "writing.g04.m1.s3",
+      "question": "¿Cuál une bien «El horno estaba caliente» y «esperamos para limpiarlo»?",
+      "why": "«Así que» muestra la consecuencia, y la coma va antes.",
+      "choices": [
+       {
+        "text": "El horno estaba caliente, porque esperamos para limpiarlo.",
+        "correct": false
+       },
+       {
+        "text": "El horno estaba caliente, o esperamos para limpiarlo.",
+        "correct": false
+       },
+       {
+        "text": "El horno estaba caliente así que, esperamos para limpiarlo.",
+        "correct": false
+       },
+       {
+        "text": "El horno estaba caliente, así que esperamos para limpiarlo.",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g04.q16",
+      "skill": "writing.g04.m1.s3",
+      "question": "¿Cuál une bien «Leo lavó los platos» y «Ana los secó»?",
+      "why": "La palabra «y» une las dos acciones sin coma.",
+      "choices": [
+       {
+        "text": "Leo lavó los platos y Ana los secó.",
+        "correct": true
+       },
+       {
+        "text": "Leo lavó los platos Ana los secó.",
+        "correct": false
+       },
+       {
+        "text": "Leo lavó los platos, porque Ana los secó.",
+        "correct": false
+       },
+       {
+        "text": "Leo lavó los platos y, Ana los secó.",
         "correct": false
        }
       ]
@@ -1170,6 +1938,198 @@
         "correct": false
        }
       ]
+     },
+     {
+      "id": "es.w.g05.q09",
+      "skill": "writing.g05.m1.s1",
+      "question": "¿Cuál habla del pasado?",
+      "why": "«Sembró» cuenta algo que ya pasó.",
+      "choices": [
+       {
+        "text": "Julia sembrará un limonero.",
+        "correct": false
+       },
+       {
+        "text": "Julia siembra un limonero.",
+        "correct": false
+       },
+       {
+        "text": "Julia sembró un limonero.",
+        "correct": true
+       },
+       {
+        "text": "Julia va a sembrar un limonero.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g05.q10",
+      "skill": "writing.g05.m1.s1",
+      "question": "¿Qué verbo va? «La próxima semana nuestro club ___ el parque».",
+      "why": "«La próxima semana» todavía no llega, así que va el futuro.",
+      "choices": [
+       {
+        "text": "limpiará",
+        "correct": true
+       },
+       {
+        "text": "limpió",
+        "correct": false
+       },
+       {
+        "text": "limpiaba",
+        "correct": false
+       },
+       {
+        "text": "limpiamos",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g05.q11",
+      "skill": "writing.g05.m1.s2",
+      "question": "¿Cuál mantiene el mismo tiempo verbal?",
+      "why": "«Sube», «tira» y «se va» están en presente.",
+      "choices": [
+       {
+        "text": "El gato sube al estante, tiró una taza y se va corriendo.",
+        "correct": false
+       },
+       {
+        "text": "El gato subió al estante, tira una taza y se fue corriendo.",
+        "correct": false
+       },
+       {
+        "text": "El gato subirá al estante, tiró una taza y se va corriendo.",
+        "correct": false
+       },
+       {
+        "text": "El gato sube al estante, tira una taza y se va corriendo.",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g05.q12",
+      "skill": "writing.g05.m1.s2",
+      "question": "«Mañana viajaremos en tren. Por el camino ___». ¿Qué verbo va?",
+      "why": "La primera oración habla del futuro, así que la segunda también.",
+      "choices": [
+       {
+        "text": "comimos",
+        "correct": false
+       },
+       {
+        "text": "comeremos",
+        "correct": true
+       },
+       {
+        "text": "comíamos",
+        "correct": false
+       },
+       {
+        "text": "habíamos comido",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g05.q13",
+      "skill": "writing.g05.m1.s2",
+      "question": "«Jo llega a la biblioteca. Buscó un libro. Luego se sienta a leer». ¿Qué cambio deja un solo tiempo?",
+      "why": "«Llega» y «se sienta» están en presente, así que va «Busca».",
+      "choices": [
+       {
+        "text": "Cambiar «llega» por «llegó».",
+        "correct": false
+       },
+       {
+        "text": "Cambiar «Buscó» por «Busca».",
+        "correct": true
+       },
+       {
+        "text": "Cambiar «se sienta» por «se sentará».",
+        "correct": false
+       },
+       {
+        "text": "Cambiar «Buscó» por «Buscará».",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g05.q14",
+      "skill": "writing.g05.m1.s3",
+      "question": "¿Cuál está bien escrita?",
+      "why": "El pasado de «escribir» con «Teo» es «escribió».",
+      "choices": [
+       {
+        "text": "Teo escribido una nota para su tía.",
+        "correct": false
+       },
+       {
+        "text": "Teo ha escribido una nota para su tía.",
+        "correct": false
+       },
+       {
+        "text": "Teo escribó una nota para su tía.",
+        "correct": false
+       },
+       {
+        "text": "Teo escribió una nota para su tía.",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g05.q15",
+      "skill": "writing.g05.m1.s3",
+      "question": "¿Qué palabra va? «Ya hemos ___ esa película dos veces».",
+      "why": "El participio de «ver» es irregular: «visto».",
+      "choices": [
+       {
+        "text": "visto",
+        "correct": true
+       },
+       {
+        "text": "vido",
+        "correct": false
+       },
+       {
+        "text": "veído",
+        "correct": false
+       },
+       {
+        "text": "ver",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g05.q16",
+      "skill": "writing.g05.m1.s3",
+      "question": "¿Cuál tiene un error?",
+      "why": "El participio de «poner» es «puesto».",
+      "choices": [
+       {
+        "text": "Él hizo la tarea.",
+        "correct": false
+       },
+       {
+        "text": "Ellos construyeron un cobertizo.",
+        "correct": false
+       },
+       {
+        "text": "Ella ha ponido la mesa.",
+        "correct": true
+       },
+       {
+        "text": "Yo he comido allí antes.",
+        "correct": false
+       }
+      ]
      }
     ]
    },
@@ -1414,6 +2374,198 @@
         "correct": true
        }
       ]
+     },
+     {
+      "id": "es.w.g06.q09",
+      "skill": "writing.g06.m1.s1",
+      "question": "¿Qué palabra va? «Mi hermana y ___ sembramos las semillas».",
+      "why": "El pronombre hace la acción, así que va «yo».",
+      "choices": [
+       {
+        "text": "yo",
+        "correct": true
+       },
+       {
+        "text": "mí",
+        "correct": false
+       },
+       {
+        "text": "me",
+        "correct": false
+       },
+       {
+        "text": "conmigo",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g06.q10",
+      "skill": "writing.g06.m1.s1",
+      "question": "¿Qué palabra va? «El abuelo preparó sopa para Nora y para ___».",
+      "why": "Después de «para» va «mí».",
+      "choices": [
+       {
+        "text": "yo",
+        "correct": false
+       },
+       {
+        "text": "me",
+        "correct": false
+       },
+       {
+        "text": "conmigo",
+        "correct": false
+       },
+       {
+        "text": "mí",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g06.q11",
+      "skill": "writing.g06.m1.s1",
+      "question": "¿Cuál completa bien la pregunta «¿Quién quiere venir ___?», si hablo de mí?",
+      "why": "«Con» y «mí» se unen en una sola palabra: «conmigo».",
+      "choices": [
+       {
+        "text": "con mí",
+        "correct": false
+       },
+       {
+        "text": "conmigo",
+        "correct": true
+       },
+       {
+        "text": "con yo",
+        "correct": false
+       },
+       {
+        "text": "conmí",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g06.q12",
+      "skill": "writing.g06.m1.s2",
+      "question": "¿Qué palabra va? «¿Dónde están las llaves? No ___ encuentro».",
+      "why": "«Las llaves» es femenino y plural: «las».",
+      "choices": [
+       {
+        "text": "los",
+        "correct": false
+       },
+       {
+        "text": "las",
+        "correct": true
+       },
+       {
+        "text": "les",
+        "correct": false
+       },
+       {
+        "text": "la",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g06.q13",
+      "skill": "writing.g06.m1.s2",
+      "question": "¿Qué palabra va? «A Marta ___ encantan las flores».",
+      "why": "Marta es una sola persona y recibe el gusto: «le».",
+      "choices": [
+       {
+        "text": "la",
+        "correct": false
+       },
+       {
+        "text": "les",
+        "correct": false
+       },
+       {
+        "text": "lo",
+        "correct": false
+       },
+       {
+        "text": "le",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g06.q14",
+      "skill": "writing.g06.m1.s3",
+      "question": "«Samuel le dio a Leo su chaqueta». ¿Por qué no es clara?",
+      "why": "No se sabe de quién era la chaqueta.",
+      "choices": [
+       {
+        "text": "«su» puede ser de Samuel o de Leo",
+        "correct": true
+       },
+       {
+        "text": "«chaqueta» puede ser dos cosas",
+        "correct": false
+       },
+       {
+        "text": "«dio» es el verbo equivocado",
+        "correct": false
+       },
+       {
+        "text": "«Leo» necesita un pronombre",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g06.q15",
+      "skill": "writing.g06.m1.s3",
+      "question": "¿Cuál deja claro que se rompió la lámpara y no el piso?",
+      "why": "Dice que la lámpara es la que se rompió.",
+      "choices": [
+       {
+        "text": "La lámpara golpeó el piso y este se rompió.",
+        "correct": false
+       },
+       {
+        "text": "Golpeó el piso y se rompió.",
+        "correct": false
+       },
+       {
+        "text": "La lámpara se rompió al caer al piso.",
+        "correct": true
+       },
+       {
+        "text": "La lámpara y el piso chocaron y se rompió.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g06.q16",
+      "skill": "writing.g06.m1.s3",
+      "question": "¿Cuál deja claro de quién era el teléfono que sonó?",
+      "why": "«Tu» señala a Bea, la persona con quien habla Ana.",
+      "choices": [
+       {
+        "text": "Ana le dijo a Bea que sonó su teléfono.",
+        "correct": false
+       },
+       {
+        "text": "Ana le dijo que había sonado el suyo.",
+        "correct": false
+       },
+       {
+        "text": "Ana le dijo a Bea: «Sonó tu teléfono».",
+        "correct": true
+       },
+       {
+        "text": "Ana le dijo a ella que sonó su teléfono.",
+        "correct": false
+       }
+      ]
      }
     ]
    },
@@ -1655,6 +2807,198 @@
        },
        {
         "text": "Se vende una mesa para niños de madera.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g07.q09",
+      "skill": "writing.g07.m1.s1",
+      "question": "¿Cuál tiene un verbo conjugado y por eso es una oración?",
+      "why": "«Duerme» es un verbo conjugado y «el bebé» es quien lo hace.",
+      "choices": [
+       {
+        "text": "durante la larga noche",
+        "correct": false
+       },
+       {
+        "text": "debajo de la mesa",
+        "correct": false
+       },
+       {
+        "text": "para terminar el trabajo",
+        "correct": false
+       },
+       {
+        "text": "el bebé duerme",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g07.q10",
+      "skill": "writing.g07.m1.s1",
+      "question": "¿Cuál es solo una frase, sin verbo conjugado?",
+      "why": "No hay ningún verbo conjugado.",
+      "choices": [
+       {
+        "text": "después de que comimos",
+        "correct": false
+       },
+       {
+        "text": "después de un almuerzo rápido",
+        "correct": true
+       },
+       {
+        "text": "ella se rio",
+        "correct": false
+       },
+       {
+        "text": "mientras nevaba",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g07.q11",
+      "skill": "writing.g07.m1.s2",
+      "question": "¿Cuál es una oración incompleta?",
+      "why": "«Mientras» nos deja esperando el resto.",
+      "choices": [
+       {
+        "text": "El pan olía muy bien.",
+        "correct": false
+       },
+       {
+        "text": "Mientras se horneaba el pan.",
+        "correct": true
+       },
+       {
+        "text": "Esperé junto al horno.",
+        "correct": false
+       },
+       {
+        "text": "Llovió toda la tarde.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g07.q12",
+      "skill": "writing.g07.m1.s2",
+      "question": "¿Cuál corrige «Cuando se fue la luz.»?",
+      "why": "Faltaba decir qué pasó entonces.",
+      "choices": [
+       {
+        "text": "Cuando se fue la luz en el pasillo.",
+        "correct": false
+       },
+       {
+        "text": "Cuando se fueron la luz y el ventilador.",
+        "correct": false
+       },
+       {
+        "text": "Y cuando se fue la luz.",
+        "correct": false
+       },
+       {
+        "text": "Cuando se fue la luz, encendimos una vela.",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g07.q13",
+      "skill": "writing.g07.m1.s2",
+      "question": "¿Cuál arregla mejor «Visitamos tres lugares. El museo, la biblioteca y el parque.»?",
+      "why": "Los dos puntos unen la lista con la oración que la anuncia.",
+      "choices": [
+       {
+        "text": "Visitamos tres lugares: el museo, la biblioteca y el parque.",
+        "correct": true
+       },
+       {
+        "text": "Visitamos tres lugares, el museo. La biblioteca y el parque.",
+        "correct": false
+       },
+       {
+        "text": "Visitamos tres lugares el museo la biblioteca y el parque.",
+        "correct": false
+       },
+       {
+        "text": "Visitamos. Tres lugares: el museo, la biblioteca y el parque.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g07.q14",
+      "skill": "writing.g07.m1.s3",
+      "question": "¿Cuál dice que la niña tenía el telescopio?",
+      "why": "«Que tenía el telescopio» va justo después de «La niña».",
+      "choices": [
+       {
+        "text": "La niña miró al señor del telescopio.",
+        "correct": false
+       },
+       {
+        "text": "Con su telescopio, el señor miró a la niña.",
+        "correct": false
+       },
+       {
+        "text": "La niña que tenía el telescopio miró al señor.",
+        "correct": true
+       },
+       {
+        "text": "La niña miró al señor que tenía el telescopio.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g07.q15",
+      "skill": "writing.g07.m1.s3",
+      "question": "¿Qué problema tiene «Cubierto de lodo, papá bañó al perro»?",
+      "why": "«Cubierto» se une a «papá», que viene enseguida.",
+      "choices": [
+       {
+        "text": "No tiene sujeto.",
+        "correct": false
+       },
+       {
+        "text": "No tiene verbo.",
+        "correct": false
+       },
+       {
+        "text": "Parece que papá estaba cubierto de lodo.",
+        "correct": true
+       },
+       {
+        "text": "Está en futuro.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g07.q16",
+      "skill": "writing.g07.m1.s3",
+      "question": "¿Cuál corrige «Al leer la carta, sonó el teléfono.»?",
+      "why": "Ahora dice quién leía la carta.",
+      "choices": [
+       {
+        "text": "Mientras yo leía la carta, sonó el teléfono.",
+        "correct": true
+       },
+       {
+        "text": "Al leer la carta, estaba sonando el teléfono.",
+        "correct": false
+       },
+       {
+        "text": "El teléfono sonó al leer la carta.",
+        "correct": false
+       },
+       {
+        "text": "Leyendo la carta, sonó el teléfono.",
         "correct": false
        }
       ]
@@ -1902,6 +3246,198 @@
         "correct": false
        }
       ]
+     },
+     {
+      "id": "es.w.g08.q09",
+      "skill": "writing.g08.m1.s1",
+      "question": "¿Cuál está en voz activa?",
+      "why": "El sujeto, «un voluntario», hace la acción.",
+      "choices": [
+       {
+        "text": "La cerca fue pintada por un voluntario.",
+        "correct": false
+       },
+       {
+        "text": "Un voluntario pintó la cerca.",
+        "correct": true
+       },
+       {
+        "text": "La cerca ha sido pintada.",
+        "correct": false
+       },
+       {
+        "text": "La cerca está siendo pintada por un voluntario.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g08.q10",
+      "skill": "writing.g08.m1.s1",
+      "question": "¿Cuál está en voz pasiva?",
+      "why": "«La ventana» recibe la acción: «fue rota».",
+      "choices": [
+       {
+        "text": "La tormenta rompió la ventana.",
+        "correct": false
+       },
+       {
+        "text": "La ventana fue rota durante la tormenta.",
+        "correct": true
+       },
+       {
+        "text": "La ventana sonó toda la noche.",
+        "correct": false
+       },
+       {
+        "text": "Nosotros barrimos los vidrios.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g08.q11",
+      "skill": "writing.g08.m1.s1",
+      "question": "«Las cartas son entregadas por la señora Díaz». ¿Quién hace la acción?",
+      "why": "Quien va después de «por» hace la entrega.",
+      "choices": [
+       {
+        "text": "las cartas",
+        "correct": false
+       },
+       {
+        "text": "entregadas",
+        "correct": false
+       },
+       {
+        "text": "nadie",
+        "correct": false
+       },
+       {
+        "text": "la señora Díaz",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g08.q12",
+      "skill": "writing.g08.m1.s2",
+      "question": "Pasa a voz activa: «La carrera fue ganada por una estudiante del barrio».",
+      "why": "Se empieza con quien hizo la acción y luego va el verbo.",
+      "choices": [
+       {
+        "text": "Una estudiante del barrio ganó la carrera.",
+        "correct": true
+       },
+       {
+        "text": "La carrera ganó a una estudiante del barrio.",
+        "correct": false
+       },
+       {
+        "text": "La carrera fue ganada en el barrio por una estudiante.",
+        "correct": false
+       },
+       {
+        "text": "Una estudiante del barrio fue ganada por la carrera.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g08.q13",
+      "skill": "writing.g08.m1.s2",
+      "question": "Pasa a voz activa sin cambiar el tiempo: «Los formularios serán revisados por el secretario».",
+      "why": "«Serán revisados» está en futuro, así que va «revisará».",
+      "choices": [
+       {
+        "text": "El secretario revisa los formularios.",
+        "correct": false
+       },
+       {
+        "text": "Los formularios revisarán al secretario.",
+        "correct": false
+       },
+       {
+        "text": "El secretario revisará los formularios.",
+        "correct": true
+       },
+       {
+        "text": "El secretario revisó los formularios.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g08.q14",
+      "skill": "writing.g08.m1.s2",
+      "question": "Pasa a voz activa sin cambiar el tiempo: «El pastel está siendo decorado por mi tío».",
+      "why": "La acción todavía está pasando: «está decorando».",
+      "choices": [
+       {
+        "text": "Mi tío decoró el pastel.",
+        "correct": false
+       },
+       {
+        "text": "El pastel está decorando a mi tío.",
+        "correct": false
+       },
+       {
+        "text": "Mi tío está decorando el pastel.",
+        "correct": true
+       },
+       {
+        "text": "Mi tío ha decorado el pastel.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g08.q15",
+      "skill": "writing.g08.m1.s3",
+      "question": "En un informe de laboratorio, ¿cuál pone la atención en la muestra y no en la persona?",
+      "why": "Con «se calentó» no hace falta decir quién.",
+      "choices": [
+       {
+        "text": "La muestra se calentó a 80 grados.",
+        "correct": true
+       },
+       {
+        "text": "Yo calenté la muestra a 80 grados.",
+        "correct": false
+       },
+       {
+        "text": "Alguien del equipo la calentó a 80 grados.",
+        "correct": false
+       },
+       {
+        "text": "Decidimos que íbamos a calentar la muestra.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g08.q16",
+      "skill": "writing.g08.m1.s3",
+      "question": "¿Cuál esconde quién es responsable?",
+      "why": "No dice quién lo extravió.",
+      "choices": [
+       {
+        "text": "Extraviamos su pago.",
+        "correct": false
+       },
+       {
+        "text": "Nuestro cajero extravió su pago.",
+        "correct": false
+       },
+       {
+        "text": "El banco extravió su pago.",
+        "correct": false
+       },
+       {
+        "text": "Su pago fue extraviado.",
+        "correct": true
+       }
+      ]
      }
     ]
    },
@@ -2143,6 +3679,198 @@
        },
        {
         "text": "estimada Señora Ruiz:",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g09.q09",
+      "skill": "writing.g09.m1.s1",
+      "question": "¿Cuál usa bien las comas?",
+      "why": "La información extra lleva una coma antes y otra después.",
+      "choices": [
+       {
+        "text": "Nuestro chofer que creció cerca, conoce todas las calles.",
+        "correct": false
+       },
+       {
+        "text": "Nuestro chofer, que creció cerca, conoce todas las calles.",
+        "correct": true
+       },
+       {
+        "text": "Nuestro chofer, que creció cerca conoce todas las calles.",
+        "correct": false
+       },
+       {
+        "text": "Nuestro chofer que creció, cerca, conoce todas las calles.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g09.q10",
+      "skill": "writing.g09.m1.s1",
+      "question": "¿Dónde va la coma en «Si la tienda está cerrada iremos al mercado»?",
+      "why": "La coma va al terminar la parte que empieza con «Si».",
+      "choices": [
+       {
+        "text": "después de «tienda»",
+        "correct": false
+       },
+       {
+        "text": "después de «iremos»",
+        "correct": false
+       },
+       {
+        "text": "después de «Si»",
+        "correct": false
+       },
+       {
+        "text": "después de «cerrada»",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g09.q11",
+      "skill": "writing.g09.m1.s1",
+      "question": "¿Cuál quiere decir que solo ALGUNOS inquilinos pagaron una cuota?",
+      "why": "Sin comas, «que tienen mascota» indica cuáles inquilinos.",
+      "choices": [
+       {
+        "text": "Los inquilinos que tienen mascota pagaron una cuota.",
+        "correct": true
+       },
+       {
+        "text": "Los inquilinos, que tienen mascota, pagaron una cuota.",
+        "correct": false
+       },
+       {
+        "text": "Los inquilinos, que tienen mascota pagaron una cuota.",
+        "correct": false
+       },
+       {
+        "text": "Los inquilinos que tienen, mascota, pagaron una cuota.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g09.q12",
+      "skill": "writing.g09.m1.s2",
+      "question": "¿Cuál usa bien el punto y coma?",
+      "why": "El punto y coma une dos oraciones completas relacionadas.",
+      "choices": [
+       {
+        "text": "Quería quedarme más; porque la función era buena.",
+        "correct": false
+       },
+       {
+        "text": "Quería; quedarme más.",
+        "correct": false
+       },
+       {
+        "text": "Quería quedarme más; el último tren no iba a esperar.",
+        "correct": true
+       },
+       {
+        "text": "Aunque quería quedarme; el tren no iba a esperar.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g09.q13",
+      "skill": "writing.g09.m1.s2",
+      "question": "¿Cuál está bien puntuada?",
+      "why": "Va punto y coma antes de «sin embargo» y coma después.",
+      "choices": [
+       {
+        "text": "La receta parece difícil sin embargo; toma diez minutos.",
+        "correct": false
+       },
+       {
+        "text": "La receta parece difícil sin embargo toma diez minutos.",
+        "correct": false
+       },
+       {
+        "text": "La receta parece difícil; sin embargo, toma diez minutos.",
+        "correct": true
+       },
+       {
+        "text": "La receta parece difícil; sin embargo; toma diez minutos.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g09.q14",
+      "skill": "writing.g09.m1.s2",
+      "question": "¿Cuál separa bien las ciudades y sus países?",
+      "why": "El punto y coma separa los elementos que ya llevan coma.",
+      "choices": [
+       {
+        "text": "Pasamos por Lima, Perú; Quito, Ecuador; y Bogotá, Colombia.",
+        "correct": true
+       },
+       {
+        "text": "Pasamos por Lima, Perú, Quito, Ecuador, y Bogotá, Colombia.",
+        "correct": false
+       },
+       {
+        "text": "Pasamos por Lima; Perú, Quito; Ecuador, y Bogotá; Colombia.",
+        "correct": false
+       },
+       {
+        "text": "Pasamos por Lima Perú; Quito Ecuador y; Bogotá Colombia.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g09.q15",
+      "skill": "writing.g09.m1.s3",
+      "question": "¿Cuál usa bien los dos puntos?",
+      "why": "Los dos puntos van después de una oración completa y anuncian lo que sigue.",
+      "choices": [
+       {
+        "text": "El letrero tenía: una sola palabra, cerrado.",
+        "correct": false
+       },
+       {
+        "text": "El: letrero tenía una sola palabra cerrado.",
+        "correct": false
+       },
+       {
+        "text": "El letrero: tenía una sola palabra cerrado.",
+        "correct": false
+       },
+       {
+        "text": "El letrero tenía una sola palabra: cerrado.",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g09.q16",
+      "skill": "writing.g09.m1.s3",
+      "question": "¿Cuál presenta bien una lista?",
+      "why": "Antes de los dos puntos hay una oración completa.",
+      "choices": [
+       {
+        "text": "Empacó: calcetines, un mapa y una linterna.",
+        "correct": false
+       },
+       {
+        "text": "Empacó lo que necesitaba: calcetines, un mapa y una linterna.",
+        "correct": true
+       },
+       {
+        "text": "Empacó calcetines: un mapa y una linterna.",
+        "correct": false
+       },
+       {
+        "text": "Empacó lo que necesitaba, calcetines: un mapa y una linterna.",
         "correct": false
        }
       ]
@@ -2390,6 +4118,198 @@
         "correct": true
        }
       ]
+     },
+     {
+      "id": "es.w.g10.q09",
+      "skill": "writing.g10.m1.s1",
+      "question": "«El entrenador pidió llegar temprano, estirar y que tomemos agua». ¿Qué parte rompe la serie?",
+      "why": "Las otras son infinitivos, así que debería decir «tomar agua».",
+      "choices": [
+       {
+        "text": "llegar temprano",
+        "correct": false
+       },
+       {
+        "text": "estirar",
+        "correct": false
+       },
+       {
+        "text": "El entrenador pidió",
+        "correct": false
+       },
+       {
+        "text": "que tomemos agua",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g10.q10",
+      "skill": "writing.g10.m1.s1",
+      "question": "¿Cuál NO es paralela?",
+      "why": "Mezcla «ahorrar» y «leer» con un sustantivo, «el sueño».",
+      "choices": [
+       {
+        "text": "Mis metas son ahorrar dinero, leer más y el sueño.",
+        "correct": true
+       },
+       {
+        "text": "Mis metas son ahorrar dinero, leer más y dormir temprano.",
+        "correct": false
+       },
+       {
+        "text": "Mis metas son más dinero, más libros y más sueño.",
+        "correct": false
+       },
+       {
+        "text": "Mis metas son el ahorro, la lectura y el descanso.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g10.q11",
+      "skill": "writing.g10.m1.s2",
+      "question": "«La nueva cajera es rápida, cuidadosa y ___». ¿Qué mantiene la serie?",
+      "why": "«Rápida» y «cuidadosa» son adjetivos, así que va otro adjetivo.",
+      "choices": [
+       {
+        "text": "tiene un trato amable",
+        "correct": false
+       },
+       {
+        "text": "ella es amable",
+        "correct": false
+       },
+       {
+        "text": "amable",
+        "correct": true
+       },
+       {
+        "text": "siendo amable",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g10.q12",
+      "skill": "writing.g10.m1.s2",
+      "question": "¿Cuál es paralela?",
+      "why": "Las tres partes son verbo más objeto.",
+      "choices": [
+       {
+        "text": "Arregla bicicletas, afina pianos y es reparador de radios.",
+        "correct": false
+       },
+       {
+        "text": "Arregla bicicletas, afinando pianos y repara radios.",
+        "correct": false
+       },
+       {
+        "text": "Arregla bicicletas, afina pianos y repara radios.",
+        "correct": true
+       },
+       {
+        "text": "Está arreglando bicicletas, afina pianos y los radios son reparados.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g10.q13",
+      "skill": "writing.g10.m1.s2",
+      "question": "¿Qué grupo de avisos es paralelo?",
+      "why": "Cada aviso empieza con un verbo que da una instrucción.",
+      "choices": [
+       {
+        "text": "Cierre la puerta. Ponga el seguro. Apague la luz.",
+        "correct": true
+       },
+       {
+        "text": "Cierre la puerta. El seguro debe ponerse. Apagando la luz.",
+        "correct": false
+       },
+       {
+        "text": "Cerrando la puerta. Ponga el seguro. Luces apagadas.",
+        "correct": false
+       },
+       {
+        "text": "Cierre la puerta. Usted pone el seguro. La luz.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g10.q14",
+      "skill": "writing.g10.m1.s3",
+      "question": "¿Cómo termina bien «Ni la impresora ___»?",
+      "why": "«Ni» va en pareja con otro «ni».",
+      "choices": [
+       {
+        "text": "o el escáner funcionan",
+        "correct": false
+       },
+       {
+        "text": "y el escáner funcionan",
+        "correct": false
+       },
+       {
+        "text": "sino también el escáner funciona",
+        "correct": false
+       },
+       {
+        "text": "ni el escáner funcionan",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g10.q15",
+      "skill": "writing.g10.m1.s3",
+      "question": "¿Cuál usa bien «o... o»?",
+      "why": "Después de cada «o» va un infinitivo.",
+      "choices": [
+       {
+        "text": "Podemos o caminar o tomando el autobús.",
+        "correct": false
+       },
+       {
+        "text": "Podemos o caminar o tomar el autobús.",
+        "correct": true
+       },
+       {
+        "text": "Podemos o caminando o tomar el autobús.",
+        "correct": false
+       },
+       {
+        "text": "Podemos o caminar o que tomemos el autobús.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g10.q16",
+      "skill": "writing.g10.m1.s3",
+      "question": "¿Cuál compara bien las dos acciones?",
+      "why": "Las dos partes de la comparación son infinitivos.",
+      "choices": [
+       {
+        "text": "Es mejor prevenir que lamentando.",
+        "correct": false
+       },
+       {
+        "text": "Es mejor prevenir que lamentar.",
+        "correct": true
+       },
+       {
+        "text": "Es mejor previniendo que lamentar.",
+        "correct": false
+       },
+       {
+        "text": "Es mejor prevenir que el lamento.",
+        "correct": false
+       }
+      ]
      }
     ]
    },
@@ -2632,6 +4552,198 @@
        {
         "text": "¿Se puede o qué onda con la junta?",
         "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g11.q09",
+      "skill": "writing.g11.m1.s1",
+      "question": "¿Qué saludo conviene en una carta a la junta escolar?",
+      "why": "Una carta formal empieza con «Estimados» y a quién va.",
+      "choices": [
+       {
+        "text": "Estimados miembros de la junta:",
+        "correct": true
+       },
+       {
+        "text": "¡Hola a todos! ¿Cómo andan?",
+        "correct": false
+       },
+       {
+        "text": "Oigan, los de la junta:",
+        "correct": false
+       },
+       {
+        "text": "Bueno, sobre la reunión...",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g11.q10",
+      "skill": "writing.g11.m1.s1",
+      "question": "¿Qué expresión es demasiado informal para un informe a la alcaldía?",
+      "why": "«Un montón» es lenguaje de conversación.",
+      "choices": [
+       {
+        "text": "numerosas quejas",
+        "correct": false
+       },
+       {
+        "text": "una gran cantidad de quejas",
+        "correct": false
+       },
+       {
+        "text": "un montón de quejas",
+        "correct": true
+       },
+       {
+        "text": "varias quejas formales",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g11.q11",
+      "skill": "writing.g11.m1.s2",
+      "question": "«El museo se complace en anunciar una nueva sala. ___» ¿Qué oración mantiene el tono?",
+      "why": "Es serena y formal, como la primera oración.",
+      "choices": [
+       {
+        "text": "Va a estar súper padre.",
+        "correct": false
+       },
+       {
+        "text": "¡No se la pueden perder, chavos!",
+        "correct": false
+       },
+       {
+        "text": "El público podrá visitarla a partir de junio.",
+        "correct": true
+       },
+       {
+        "text": "La verdad, se tardaron un buen.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g11.q12",
+      "skill": "writing.g11.m1.s2",
+      "question": "¿Qué oración rompe el tono amistoso de un recado para un vecino?",
+      "why": "«Por medio de la presente» es lenguaje rígido de oficina.",
+      "choices": [
+       {
+        "text": "Por medio de la presente le informo que su paquete fue recibido.",
+        "correct": true
+       },
+       {
+        "text": "¡Hola! Llegó tu caja cuando no estabas.",
+        "correct": false
+       },
+       {
+        "text": "La dejé junto a mi puerta.",
+        "correct": false
+       },
+       {
+        "text": "Toca cuando llegues a tu casa.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g11.q13",
+      "skill": "writing.g11.m1.s2",
+      "question": "«Coordiné los horarios de un equipo de seis personas». En una carta de presentación, ¿qué oración siguiente mantiene el tono?",
+      "why": "Da un dato concreto con la misma voz profesional.",
+      "choices": [
+       {
+        "text": "Me salió de maravilla, la mera verdad.",
+        "correct": false
+       },
+       {
+        "text": "Para alguien como yo fue pan comido.",
+        "correct": false
+       },
+       {
+        "text": "Soy buenísimo para eso, ya van a ver.",
+        "correct": false
+       },
+       {
+        "text": "Ese año no quedó ningún turno sin cubrir.",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g11.q14",
+      "skill": "writing.g11.m1.s3",
+      "question": "Un reglamento dice «Los usuarios deberán liquidar los adeudos pendientes». ¿Cuál conviene en un cartel para familias?",
+      "why": "Usa palabras de todos los días y es cortés.",
+      "choices": [
+       {
+        "text": "Los usuarios morosos procederán a la liquidación.",
+        "correct": false
+       },
+       {
+        "text": "Por favor, pague los cargos por atraso que deba.",
+        "correct": true
+       },
+       {
+        "text": "¡Paguen ya o van a ver!",
+        "correct": false
+       },
+       {
+        "text": "Se exhorta a los usuarios a saldar sus adeudos.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g11.q15",
+      "skill": "writing.g11.m1.s3",
+      "question": "¿Qué letrero de parque funciona mejor para visitantes de todas las edades?",
+      "why": "Lo entienden niños y adultos, y explica por qué.",
+      "choices": [
+       {
+        "text": "Queda prohibida la desviación de las vías designadas.",
+        "correct": false
+       },
+       {
+        "text": "Sigan el sendero para que las plantas puedan crecer.",
+        "correct": true
+       },
+       {
+        "text": "Ni se les ocurra salirse de aquí.",
+        "correct": false
+       },
+       {
+        "text": "El tránsito fuera del sendero impide la revegetación.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g11.q16",
+      "skill": "writing.g11.m1.s3",
+      "question": "Quieres decirle a tu jefa «El sistema nuevo es un desastre». ¿Cuál es profesional y sigue siendo honesta?",
+      "why": "Informa el problema con hechos y sin insultos.",
+      "choices": [
+       {
+        "text": "El sistema nuevo está funcionando perfectamente para todos.",
+        "correct": false
+       },
+       {
+        "text": "El sistema nuevo es lo peor que nos ha pasado.",
+        "correct": false
+       },
+       {
+        "text": "Quien escogió este sistema seguramente estaba dormido.",
+        "correct": false
+       },
+       {
+        "text": "El sistema nuevo causó varios retrasos este mes.",
+        "correct": true
        }
       ]
      }
@@ -2879,6 +4991,198 @@
         "correct": true
        }
       ]
+     },
+     {
+      "id": "es.w.g12.q09",
+      "skill": "writing.g12.m1.s1",
+      "question": "¿Cuál necesita una corrección?",
+      "why": "El sujeto es «la lista», así que va «está».",
+      "choices": [
+       {
+        "text": "Los útiles de la lista son baratos.",
+        "correct": false
+       },
+       {
+        "text": "La lista de útiles es larga.",
+        "correct": false
+       },
+       {
+        "text": "La lista de útiles están en el escritorio.",
+        "correct": true
+       },
+       {
+        "text": "Cada artículo de la lista cuesta muy poco.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g12.q10",
+      "skill": "writing.g12.m1.s1",
+      "question": "¿Cuál usa bien «hay», «ahí» y «ay»?",
+      "why": "«Ahí» indica lugar, «hay» viene de haber y «ay» es una exclamación.",
+      "choices": [
+       {
+        "text": "Hay ahí un gato; ¡ahí, qué susto!",
+        "correct": false
+       },
+       {
+        "text": "Ahí ay un gato; ¡hay, qué susto!",
+        "correct": false
+       },
+       {
+        "text": "Ahí hay un gato; ¡ay, qué susto!",
+        "correct": true
+       },
+       {
+        "text": "Ay hay un gato; ¡ahí, qué susto!",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g12.q11",
+      "skill": "writing.g12.m1.s1",
+      "question": "¿Qué problema tiene «Caminando a la oficina, sonó el teléfono»?",
+      "why": "Después de la primera parte debe aparecer quién caminaba.",
+      "choices": [
+       {
+        "text": "Parece que el teléfono iba caminando.",
+        "correct": true
+       },
+       {
+        "text": "Hay que cambiar «sonó» por «suena».",
+        "correct": false
+       },
+       {
+        "text": "La coma sobra y hay que quitarla.",
+        "correct": false
+       },
+       {
+        "text": "No tiene absolutamente ningún problema.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g12.q12",
+      "skill": "writing.g12.m1.s2",
+      "question": "¿Cuál repite una idea sin necesidad?",
+      "why": "«Repetir» ya quiere decir hacerlo otra vez.",
+      "choices": [
+       {
+        "text": "Por favor, repita la pregunta.",
+        "correct": false
+       },
+       {
+        "text": "Por favor, haga la pregunta otra vez.",
+        "correct": false
+       },
+       {
+        "text": "Por favor, escriba la pregunta en el pizarrón.",
+        "correct": false
+       },
+       {
+        "text": "Por favor, vuelva a repetir otra vez la pregunta.",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g12.q13",
+      "skill": "writing.g12.m1.s2",
+      "question": "Acorta sin cambiar el sentido: «En este momento del tiempo no podemos hacer envíos».",
+      "why": "Conserva el sentido con pocas palabras sencillas.",
+      "choices": [
+       {
+        "text": "En este momento temporal no podemos hacer envíos.",
+        "correct": false
+       },
+       {
+        "text": "Ahora no podemos hacer envíos.",
+        "correct": true
+       },
+       {
+        "text": "Estamos en un momento de no poder hacer envíos.",
+        "correct": false
+       },
+       {
+        "text": "Envíos, ahora, no.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g12.q14",
+      "skill": "writing.g12.m1.s2",
+      "question": "«En mi opinión personal, yo creo que el plan funciona». ¿Qué cambio quita lo que sobra sin cambiar el sentido?",
+      "why": "«Creo» ya muestra que es tu opinión; sin eso suena a certeza.",
+      "choices": [
+       {
+        "text": "En mi opinión, yo personalmente creo que el plan funciona.",
+        "correct": false
+       },
+       {
+        "text": "Creo que el plan funciona.",
+        "correct": true
+       },
+       {
+        "text": "El plan funciona.",
+        "correct": false
+       },
+       {
+        "text": "Personalmente, a mi parecer, creo yo que funciona.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g12.q15",
+      "skill": "writing.g12.m1.s3",
+      "question": "Una guía pide escribir las horas así: «3:00 p. m.». ¿Qué oración la sigue?",
+      "why": "Lleva los dos puntos, los dos ceros y «p. m.» en minúsculas.",
+      "choices": [
+       {
+        "text": "La tienda cierra a las 6 PM.",
+        "correct": false
+       },
+       {
+        "text": "La tienda cierra a las seis de la tarde.",
+        "correct": false
+       },
+       {
+        "text": "La tienda cierra a las 18:00 h.",
+        "correct": false
+       },
+       {
+        "text": "La tienda cierra a las 6:00 p. m.",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g12.q16",
+      "skill": "writing.g12.m1.s3",
+      "question": "¿Qué grupo de títulos sigue un mismo modelo?",
+      "why": "Los tres títulos empiezan con un infinitivo.",
+      "choices": [
+       {
+        "text": "Planear el viaje; Hacer las maletas; Volver a casa",
+        "correct": true
+       },
+       {
+        "text": "Planear el viaje; Cómo empacar; De vuelta en casa",
+        "correct": false
+       },
+       {
+        "text": "El plan; Hacer las maletas; Cómo volvimos",
+        "correct": false
+       },
+       {
+        "text": "Planeando; Las maletas; Volver a casa",
+        "correct": false
+       }
+      ]
      }
     ]
    },
@@ -3121,6 +5425,198 @@
        },
        {
         "text": "nada, porque las palabras son suyas",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g13.q09",
+      "skill": "writing.g13.m1.s1",
+      "question": "¿Cuál conviene en la discusión de un trabajo de investigación?",
+      "why": "Es formal y no afirma más de lo que muestran los resultados.",
+      "choices": [
+       {
+        "text": "¡Qué bárbaro, el horario nuevo lo cambió todo!",
+        "correct": false
+       },
+       {
+        "text": "Yo nada más siento que fue cosa del horario.",
+        "correct": false
+       },
+       {
+        "text": "Estos resultados sugieren que el horario influyó en la asistencia.",
+        "correct": true
+       },
+       {
+        "text": "Se nota a leguas que el horario tuvo que ver.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g13.q10",
+      "skill": "writing.g13.m1.s1",
+      "question": "¿Qué versión de «Nos metimos a ver cómo la gente escoge banco» conviene en un trabajo académico?",
+      "why": "«Analiza», «personas» y «eligen» reemplazan las palabras coloquiales.",
+      "choices": [
+       {
+        "text": "Este estudio analiza cómo las personas eligen un banco.",
+        "correct": true
+       },
+       {
+        "text": "Le echamos un ojo a cómo la gente agarra banco.",
+        "correct": false
+       },
+       {
+        "text": "Este estudio checa cómo la gente agarra un banco.",
+        "correct": false
+       },
+       {
+        "text": "A ver, ¿cómo le hace la gente para escoger banco?",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g13.q11",
+      "skill": "writing.g13.m1.s2",
+      "question": "Una encuesta a usuarios de la biblioteca de un pueblo muestra que la mayoría quiere más horas. ¿Qué afirmación no va más allá de los datos?",
+      "why": "Habla solo de las personas encuestadas.",
+      "choices": [
+       {
+        "text": "La mayoría de la gente del país quiere bibliotecas con más horas.",
+        "correct": false
+       },
+       {
+        "text": "Un horario más amplio duplicaría la cantidad de visitas.",
+        "correct": false
+       },
+       {
+        "text": "Todo el pueblo quiere que la biblioteca abra más horas.",
+        "correct": false
+       },
+       {
+        "text": "La mayoría de los usuarios encuestados en este pueblo quiere más horas.",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g13.q12",
+      "skill": "writing.g13.m1.s2",
+      "question": "Las ventas subieron después de poner un letrero nuevo y no se revisó nada más. ¿Qué oración es cuidadosa?",
+      "why": "Dice lo que pasó y lo que todavía no se sabe.",
+      "choices": [
+       {
+        "text": "El letrero nuevo hizo que subieran las ventas.",
+        "correct": false
+       },
+       {
+        "text": "Las ventas subieron tras poner el letrero, pero no se descartaron otras causas.",
+        "correct": true
+       },
+       {
+        "text": "Esto demuestra que los letreros nuevos siempre aumentan las ventas.",
+        "correct": false
+       },
+       {
+        "text": "Puede que quizá las ventas tal vez hayan hecho algo.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g13.q13",
+      "skill": "writing.g13.m1.s2",
+      "question": "¿Cuál explica con claridad una limitación?",
+      "why": "Nombra lo que faltó y a qué afecta.",
+      "choices": [
+       {
+        "text": "El estudio se realizó perfectamente en todos y cada uno de los sentidos.",
+        "correct": false
+       },
+       {
+        "text": "Como solo participaron adultos, quizá los resultados no valgan para adolescentes.",
+        "correct": true
+       },
+       {
+        "text": "Algunas cositas a lo mejor salieron medio raras.",
+        "correct": false
+       },
+       {
+        "text": "Los resultados valen para todos, aunque solo participaron adultos.",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g13.q14",
+      "skill": "writing.g13.m1.s3",
+      "question": "¿Qué referencia sigue el modelo «Salas, N. (2021). Huertos urbanos»?",
+      "why": "El orden es apellido, inicial, año entre paréntesis y título.",
+      "choices": [
+       {
+        "text": "M. Ramos, Mercados nocturnos, 2019.",
+        "correct": false
+       },
+       {
+        "text": "Ramos, M. Mercados nocturnos (2019).",
+        "correct": false
+       },
+       {
+        "text": "(2019) Ramos, M. Mercados nocturnos.",
+        "correct": false
+       },
+       {
+        "text": "Ramos, M. (2019). Mercados nocturnos.",
+        "correct": true
+       }
+      ]
+     },
+     {
+      "id": "es.w.g13.q15",
+      "skill": "writing.g13.m1.s3",
+      "question": "¿Qué oración cita bien una fuente?",
+      "why": "Solo las palabras exactas van entre comillas, seguidas de la página.",
+      "choices": [
+       {
+        "text": "Ramos (2019) llama al mercado «una segunda plaza» (p. 14).",
+        "correct": true
+       },
+       {
+        "text": "Ramos llama al mercado una segunda plaza.",
+        "correct": false
+       },
+       {
+        "text": "Ramos (2019) llama al mercado «una segunda plaza, p. 14.",
+        "correct": false
+       },
+       {
+        "text": "«Ramos (2019) llama al mercado una segunda plaza» (p. 14).",
+        "correct": false
+       }
+      ]
+     },
+     {
+      "id": "es.w.g13.q16",
+      "skill": "writing.g13.m1.s3",
+      "question": "¿Qué dato es de conocimiento común y no necesita cita?",
+      "why": "Casi todo el mundo lo sabe y se comprueba fácilmente.",
+      "choices": [
+       {
+        "text": "La mayoría de los inquilinos del condado se mudó el año pasado.",
+        "correct": false
+       },
+       {
+        "text": "Una economista sostiene que los autobuses gratuitos se pagan solos.",
+        "correct": false
+       },
+       {
+        "text": "Al nivel del mar, el agua se congela a 0 grados centígrados.",
+        "correct": true
+       },
+       {
+        "text": "Un ensayo de 2020 halló que el método duplicaba la memoria.",
         "correct": false
        }
       ]

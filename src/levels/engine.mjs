@@ -26,7 +26,9 @@ const base = (mode, grade, used) => ({ mode, phase: "ask", grade, lo: 0, hi: TOP
 /** Puts a set of questions on the state, or ends it honestly when there are not enough. */
 function place(state, items, grade, fewest) {
   if (items.length < fewest) return { ...state, grade, items: [], result: { kind: "more", sofar: state.lo } };
-  const used = [...state.used, ...new Set(items.map((x) => x.group))];
+  // `used` is kept oldest first, so its end is what the learner met last.
+  const groups = [...new Set(items.map((x) => x.group))];
+  const used = [...state.used.filter((g) => !groups.includes(g)), ...groups];
   return { ...state, grade, items, i: 0, right: 0, used };
 }
 
@@ -37,13 +39,15 @@ export const startCheck = (inGrade, pick, used = []) => deal(base("check", start
 
 /**
  * The Level Check for one grade: up to ten questions, eight in ten right moves up. Fresh ones first. A
- * small set (writing has eight a grade) then repeats ones asked before: first those whose answers were
- * never shown (`shown` lists the practised ones), and only then practised ones. The screen says so.
+ * small set (writing has sixteen a grade) then repeats ones asked before: first those whose answers were
+ * never shown (`shown` lists the practised ones) and that were not among the last ten met, then any
+ * never shown, and only then practised ones. The screen says so.
  */
 export function startMove(grade, pick, used = [], shown = []) {
   let items = [];
   let repeats = false;
-  for (const skip of [used, shown, []]) {
+  const justSeen = used.slice(-MOVE);
+  for (const skip of [used, [...shown, ...justSeen], shown, []]) {
     items = pick(grade, MOVE, skip);
     if (items.length >= MOVE_FEWEST) break;
     repeats = true;
@@ -99,7 +103,7 @@ export const today = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth
 export function record(subject, rec, run, day = today()) {
   if (!run.result) return { ...rec, run };
   const r = run.result;
-  let next = { ...rec, run, used: [...new Set([...rec.used, ...run.used])] };
+  let next = { ...rec, run, used: [...rec.used.filter((g) => !run.used.includes(g)), ...run.used] };
   if (r.kind === "level") next.level = Math.max(rec.level ?? 0, r.level);
   if (r.kind === "move" && r.passed) next = levelUp(subject, { ...next, passed: [...next.passed, r.grade] }, r.grade);
   // A passed Level Check, or a level that rose, ends the refresh mark.

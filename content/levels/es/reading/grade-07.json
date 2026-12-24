@@ -1377,6 +1377,694 @@
      ]
     }
    ]
+  },
+  {
+   "id": "es.r.g07.teen.p09",
+   "grade": 7,
+   "audience": "teen",
+   "title": "Dos textos sobre la sala de música",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Texto 1, anuncio de la dirección de la escuela\nA partir del lunes, la sala de música estará abierta después de clases los martes y los jueves, de tres a cuatro y media. Habrá un maestro presente. Los estudiantes podrán usar los pianos, los tambores y las guitarras de la sala. No se prestarán instrumentos para llevar a casa. Para entrar basta con anotarse en la hoja de la puerta.\nTexto 2, mensaje de un estudiante en el foro de la escuela\nBuenas noticias: por fin abren la sala de música por las tardes. Fui a preguntar y me dijeron que será los martes y los jueves, hasta las cuatro y media. Un maestro va a estar ahí. Lo mejor es que las guitarras se pueden pedir prestadas el fin de semana, o al menos eso entendí cuando lo comentaban en el pasillo. Yo pienso ir el primer día, porque en mi casa no hay piano y llevo meses con ganas de probar uno. Si quieren practicar en grupo, avisen aquí y nos ponemos de acuerdo.",
+   "questions": [
+    {
+     "id": "es.r.g07.teen.p09.q1",
+     "skill": "reading.g07.m4.s1",
+     "difficulty": 6.7,
+     "question": "¿En qué dato coinciden los dos textos?",
+     "why": "Tanto el anuncio como el mensaje dicen que la sala abrirá los martes y los jueves.",
+     "choices": [
+      {
+       "text": "En los días en que abrirá la sala.",
+       "correct": true
+      },
+      {
+       "text": "En que se pueden llevar las guitarras a casa.",
+       "correct": false
+      },
+      {
+       "text": "En que habrá que pagar para entrar.",
+       "correct": false
+      },
+      {
+       "text": "En que la sala abrirá también los sábados.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.teen.p09.q2",
+     "skill": "reading.g07.m4.s2",
+     "difficulty": 7,
+     "question": "¿En qué punto se contradicen las dos fuentes?",
+     "why": "El anuncio dice que no se prestarán instrumentos; el estudiante dice que las guitarras sí se pueden pedir.",
+     "choices": [
+      {
+       "text": "En la hora en que cierra la sala.",
+       "correct": false
+      },
+      {
+       "text": "En si la sala tiene pianos.",
+       "correct": false
+      },
+      {
+       "text": "En si habrá un maestro presente.",
+       "correct": false
+      },
+      {
+       "text": "En si se pueden llevar instrumentos fuera de la escuela.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.teen.p09.q3",
+     "skill": "reading.g07.m4.s3",
+     "difficulty": 7.3,
+     "question": "Quieres saber si podrás llevarte una guitarra el fin de semana. ¿Qué fuente conviene más y por qué?",
+     "why": "El anuncio viene de quien pone las reglas; el estudiante solo repite algo que creyó oír en el pasillo.",
+     "choices": [
+      {
+       "text": "El mensaje, porque el estudiante piensa ir el primer día.",
+       "correct": false
+      },
+      {
+       "text": "El mensaje, porque es más largo y da más detalles.",
+       "correct": false
+      },
+      {
+       "text": "Cualquiera de los dos, porque dicen lo mismo sobre las guitarras.",
+       "correct": false
+      },
+      {
+       "text": "El anuncio, porque lo publica quien decide las reglas de la sala.",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g07.teen.p10",
+   "grade": 7,
+   "audience": "teen",
+   "title": "El videojuego que nos quieren quitar",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Comentario para el boletín del club de tecnología\nOtra vez los adultos han descubierto un enemigo. Ahora resulta que el club no puede dedicar los viernes a jugar en línea, porque una comisión de señores muy serios, que seguramente no han tocado un control en su vida, decidió que los viernes serán para «proyectos de provecho». Como si aprender a coordinar un equipo de cinco personas no sirviera para nada.\nTodos los que saben algo de tecnología están de nuestro lado. Quien juega mucho desarrolla reflejos de piloto, y eso no lo discute nadie. Lo que proponen a cambio es armar presentaciones, es decir, dormir sentados frente a una pantalla.\nNadie preguntó a los miembros qué opinan antes de cambiar el horario. Si la comisión quiere vaciar el club, va por muy buen camino. Los miembros ya están hablando de no volver. Todavía estamos a tiempo de frenar esta ocurrencia: la reunión es el miércoles, y ahí tenemos que llenar la sala para que entiendan que el viernes no se toca.",
+   "questions": [
+    {
+     "id": "es.r.g07.teen.p10.q1",
+     "skill": "reading.g07.m3.s1",
+     "difficulty": 6.7,
+     "question": "¿Cuál de estas expresiones muestra con más claridad que el comentario toma partido?",
+     "why": "Llamar «dormir sentados» a las presentaciones es burlarse de la propuesta, no describirla.",
+     "choices": [
+      {
+       "text": "«Dormir sentados frente a una pantalla»",
+       "correct": true
+      },
+      {
+       "text": "«Un equipo de cinco personas»",
+       "correct": false
+      },
+      {
+       "text": "«Dedicar los viernes a jugar en línea»",
+       "correct": false
+      },
+      {
+       "text": "«La reunión es el miércoles»",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.teen.p10.q2",
+     "skill": "reading.g07.m3.s2",
+     "difficulty": 7,
+     "question": "¿Qué información falta para saber si «todos los que saben algo de tecnología» están de acuerdo?",
+     "why": "El autor lo afirma, pero no cita a ninguna persona entendida ni dice cómo lo sabe.",
+     "choices": [
+      {
+       "text": "A qué hora es la reunión del miércoles.",
+       "correct": false
+      },
+      {
+       "text": "Quiénes son esas personas y qué dijeron exactamente.",
+       "correct": true
+      },
+      {
+       "text": "Cuántos controles tiene el club.",
+       "correct": false
+      },
+      {
+       "text": "Cómo se llama el videojuego.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.teen.p10.q3",
+     "skill": "reading.g07.m3.s3",
+     "difficulty": 7.3,
+     "question": "¿Qué quiere el autor que hagan sus lectores?",
+     "why": "El comentario termina pidiendo que llenen la sala el miércoles para frenar la decisión.",
+     "choices": [
+      {
+       "text": "Que practiquen sus reflejos en casa.",
+       "correct": false
+      },
+      {
+       "text": "Que vayan a la reunión a oponerse al cambio.",
+       "correct": true
+      },
+      {
+       "text": "Que abandonen el club esta misma semana.",
+       "correct": false
+      },
+      {
+       "text": "Que propongan temas para las presentaciones.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g07.teen.p11",
+   "grade": 7,
+   "audience": "teen",
+   "title": "El banco que no se hundía",
+   "kind": "story",
+   "source": "made up",
+   "text": "El club de ciencias tenía un problema con el banco del patio. Cada vez que llovía, las patas se hundían en la tierra blanda y el banco quedaba torcido. Nadie quería sentarse en él.\nLa primera idea fue la más rápida: meter piedras planas debajo de cada pata. Funcionó una semana. Después las piedras también se hundieron, solo que un poco más despacio.\nEntonces Renata propuso medir antes de volver a probar. Durante varios días echaron la misma cantidad de agua en distintos puntos del patio y anotaron cuánto tardaba en desaparecer. Donde estaba el banco, el agua se quedaba encharcada mucho más tiempo que en el resto, porque justo ahí caía el chorro de un tubo del techo.\nCon ese dato, el plan cambió. Ya no buscaban sostener mejor el banco, sino impedir que el suelo se empapara. Pidieron que se alargara el tubo para que el agua saliera junto al jardín, y después nivelaron la tierra.\nHa llovido varias veces desde entonces. El banco sigue derecho, y las piedras planas sirven ahora de borde para las plantas que reciben el agua.",
+   "questions": [
+    {
+     "id": "es.r.g07.teen.p11.q1",
+     "skill": "reading.g07.m2.s1",
+     "difficulty": 6.7,
+     "question": "¿Cómo está organizado principalmente el texto?",
+     "why": "Se presenta el banco torcido, un intento que falla, una investigación y la solución.",
+     "choices": [
+      {
+       "text": "Como una comparación entre dos bancos distintos.",
+       "correct": false
+      },
+      {
+       "text": "Como una lista de reglas para cuidar el patio.",
+       "correct": false
+      },
+      {
+       "text": "Como un problema que se investiga hasta encontrar la solución.",
+       "correct": true
+      },
+      {
+       "text": "Como una discusión entre dos opiniones opuestas.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.teen.p11.q2",
+     "skill": "reading.g07.m2.s2",
+     "difficulty": 7,
+     "question": "¿Por qué incluye el autor las pruebas con agua?",
+     "why": "Las pruebas descubren la causa verdadera, el chorro del tubo, y por eso cambia el plan.",
+     "choices": [
+      {
+       "text": "Para demostrar que las piedras eran demasiado pequeñas.",
+       "correct": false
+      },
+      {
+       "text": "Para explicar por qué las plantas necesitan poca agua.",
+       "correct": false
+      },
+      {
+       "text": "Para contar que el club disponía de muchos días libres.",
+       "correct": false
+      },
+      {
+       "text": "Para mostrar cómo descubrieron la causa del hundimiento.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.teen.p11.q3",
+     "skill": "reading.g07.m2.s3",
+     "difficulty": 7.3,
+     "question": "¿Cómo se relaciona el final con el primer intento?",
+     "why": "Las piedras, que no resolvieron el problema, terminan teniendo otro uso en la solución final.",
+     "choices": [
+      {
+       "text": "Indica que el banco volvió a torcerse con la lluvia.",
+       "correct": false
+      },
+      {
+       "text": "Explica que nunca se llegaron a usar las piedras.",
+       "correct": false
+      },
+      {
+       "text": "Muestra que lo que falló como apoyo terminó sirviendo para otra cosa.",
+       "correct": true
+      },
+      {
+       "text": "Confirma que las piedras bastaban desde el principio.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g07.teen.p12",
+   "grade": 7,
+   "audience": "teen",
+   "title": "Lo que escribí en la tarjeta",
+   "kind": "story",
+   "source": "made up",
+   "text": "La maestra de español nos pidió una tarjeta de agradecimiento para alguien de la familia, con una sola condición: describir a esa persona con una palabra que de verdad le quedara.\nElegí a mi tía Chela y escribí «terca». Lo pensaba con cariño: cuando se le mete en la cabeza que algo se puede arreglar, no lo suelta. Mi mamá leyó el borrador y arrugó la nariz. Me explicó que «terca» es la persona que no cambia de idea aunque le demuestren que se equivoca. Mi tía, en cambio, cambia de método todas las veces que haga falta; lo que no cambia es el propósito. La palabra para eso, dijo, es «perseverante».\nProbé a defenderme. El año pasado la tía intentó arreglar la lavadora de tres maneras distintas, y cuando el señor del taller le mostró que una pieza estaba rota sin remedio, ella le creyó y dejó de insistir. Mientras lo contaba, me di cuenta de que acababa de darle la razón a mi mamá.\nTaché «terca». Debajo escribí «perseverante», con buena letra, y añadí lo de la lavadora para que la tía supiera de dónde salía.",
+   "questions": [
+    {
+     "id": "es.r.g07.teen.p12.q1",
+     "skill": "reading.g07.m1.s1",
+     "difficulty": 6.7,
+     "question": "Según el texto, ¿qué diferencia hay entre «terca» y «perseverante»?",
+     "why": "La terca no cambia de idea ni con pruebas; la perseverante cambia de método y mantiene el propósito.",
+     "choices": [
+      {
+       "text": "No hay diferencia: las dos palabras son un elogio igual.",
+       "correct": false
+      },
+      {
+       "text": "La terca trabaja más horas que la perseverante.",
+       "correct": false
+      },
+      {
+       "text": "La terca se niega a ver su error; la perseverante busca otras formas de lograr lo que quiere.",
+       "correct": true
+      },
+      {
+       "text": "La terca ayuda a su familia; la perseverante trabaja sola.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.teen.p12.q2",
+     "skill": "reading.g07.m1.s2",
+     "difficulty": 7,
+     "question": "¿Por qué no le quedaba a la tía la palabra «terca»?",
+     "why": "Cuando le demostraron que la pieza no tenía remedio, ella aceptó la explicación y dejó de insistir.",
+     "choices": [
+      {
+       "text": "Porque nunca había intentado arreglar nada.",
+       "correct": false
+      },
+      {
+       "text": "Porque aceptó la prueba de que la pieza no se podía reparar.",
+       "correct": true
+      },
+      {
+       "text": "Porque la maestra prohibió usar esa palabra.",
+       "correct": false
+      },
+      {
+       "text": "Porque la tarjeta era para otra persona de la familia.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.teen.p12.q3",
+     "skill": "reading.g07.m1.s3",
+     "difficulty": 7.3,
+     "question": "En este texto, ¿qué quiere decir que la mamá «arrugó la nariz»?",
+     "why": "Es el gesto de quien lee algo que no le parece bien, antes de explicar por qué.",
+     "choices": [
+      {
+       "text": "Que estaba resfriada y le costaba leer.",
+       "correct": false
+      },
+      {
+       "text": "Que mostró con un gesto que algo no le convencía.",
+       "correct": true
+      },
+      {
+       "text": "Que la tarjeta le pareció muy divertida.",
+       "correct": false
+      },
+      {
+       "text": "Que olió algo quemado en la cocina.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g07.adult.p09",
+   "grade": 7,
+   "audience": "adult",
+   "title": "Dos informes sobre el taller de cocina",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Fuente 1, folleto del centro comunitario Las Palmas\nEl taller de cocina económica se ofrece los miércoles por la noche durante seis semanas. Cada sesión dura dos horas. La cuota incluye los ingredientes y un recetario impreso. Los participantes preparan un platillo completo y se llevan una porción a casa. El cupo es de doce personas.\nFuente 2, comentario de un participante en la página del barrio\nTerminé el taller el mes pasado. Aprendí a aprovechar las sobras y a planear las compras de la semana, y eso ya se nota en la cuenta del supermercado. Las sesiones son los miércoles y duran dos horas, aunque las dos últimas se alargaron porque nadie quería irse. El folleto no lo menciona, pero hay que llevar recipientes propios para transportar la comida; yo no lo sabía y la primera noche volví a casa con las manos vacías. El recetario es claro y las cantidades vienen pensadas para una familia de cuatro. Recomiendo inscribirse pronto, porque el grupo se llena.",
+   "questions": [
+    {
+     "id": "es.r.g07.adult.p09.q1",
+     "skill": "reading.g07.m4.s1",
+     "difficulty": 6.7,
+     "question": "¿En qué coinciden el folleto y el comentario?",
+     "why": "Las dos fuentes dicen que las sesiones son los miércoles y duran dos horas.",
+     "choices": [
+      {
+       "text": "En que el taller es gratuito para los vecinos.",
+       "correct": false
+      },
+      {
+       "text": "En que hay que llevar recipientes de casa.",
+       "correct": false
+      },
+      {
+       "text": "En que las sesiones siempre terminan antes de tiempo.",
+       "correct": false
+      },
+      {
+       "text": "En el día y la duración habitual de las sesiones.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.adult.p09.q2",
+     "skill": "reading.g07.m4.s2",
+     "difficulty": 7,
+     "question": "¿Qué aporta el comentario que no aparece en el folleto?",
+     "why": "Solo el participante advierte que hay que llevar recipientes propios.",
+     "choices": [
+      {
+       "text": "Que conviene llevar recipientes para transportar la comida.",
+       "correct": true
+      },
+      {
+       "text": "Que el cupo del taller es de doce personas.",
+       "correct": false
+      },
+      {
+       "text": "Que la cuota incluye un recetario impreso.",
+       "correct": false
+      },
+      {
+       "text": "Que el taller dura seis semanas en total.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.adult.p09.q3",
+     "skill": "reading.g07.m4.s3",
+     "difficulty": 7.3,
+     "question": "Quieres saber qué cubre la cuota. ¿Qué fuente lo responde mejor?",
+     "why": "El folleto del centro dice expresamente qué incluye la cuota; el comentario no habla de ella.",
+     "choices": [
+      {
+       "text": "Ninguna, porque ninguna de las dos habla de la cuota.",
+       "correct": false
+      },
+      {
+       "text": "El comentario, porque lo escribió alguien que ya terminó.",
+       "correct": false
+      },
+      {
+       "text": "El folleto, porque lo publica quien cobra la cuota y detalla lo que incluye.",
+       "correct": true
+      },
+      {
+       "text": "El comentario, porque menciona la cuenta del supermercado.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g07.adult.p10",
+   "grade": 7,
+   "audience": "adult",
+   "title": "Carta abierta sobre los estacionamientos",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Publicada en el periódico del distrito\nSeñores del concejo: ha llegado a mis oídos su brillante plan de convertir veinte lugares de estacionamiento de la calle Principal en terrazas para dos cafeterías. Qué generosidad la suya, sobre todo con el espacio ajeno. Mientras ustedes imaginan a los vecinos sorbiendo capuchinos bajo sombrillas, los que abrimos la ferretería, la zapatería y la farmacia imaginamos a nuestros clientes dando vueltas a la manzana hasta rendirse.\nCualquiera que tenga un negocio sabe que sin estacionamiento no hay ventas. Las cafeterías, desde luego, celebran: les regalan la banqueta y la calzada. Los demás pagaremos la fiesta.\nNo me opongo a que la calle sea agradable. Me opongo a que se decida en una reunión de martes por la mañana, a la hora en que los comerciantes estamos detrás del mostrador. Pido que el asunto se discuta de noche y que nadie vote antes de escucharnos. De lo contrario, el próximo letrero que verán en muchas vitrinas dirá «Se renta».",
+   "questions": [
+    {
+     "id": "es.r.g07.adult.p10.q1",
+     "skill": "reading.g07.m3.s1",
+     "difficulty": 6.7,
+     "question": "¿Qué expresión revela que la autora se burla del plan del concejo?",
+     "why": "«Su brillante plan» es ironía: elogia en apariencia lo que la carta critica.",
+     "choices": [
+      {
+       "text": "«Veinte lugares de estacionamiento»",
+       "correct": false
+      },
+      {
+       "text": "«Su brillante plan»",
+       "correct": true
+      },
+      {
+       "text": "«El periódico del distrito»",
+       "correct": false
+      },
+      {
+       "text": "«Una reunión de martes por la mañana»",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.adult.p10.q2",
+     "skill": "reading.g07.m3.s2",
+     "difficulty": 7,
+     "question": "¿Qué dato que ayudaría a juzgar el plan NO aparece en la carta?",
+     "why": "La autora asegura que se perderán ventas, pero no dice cuántos clientes llegan hoy en coche.",
+     "choices": [
+      {
+       "text": "Quiénes usarían las terrazas nuevas.",
+       "correct": false
+      },
+      {
+       "text": "Qué día y a qué hora se reunirá el concejo.",
+       "correct": false
+      },
+      {
+       "text": "Cuántos lugares de estacionamiento se quitarían.",
+       "correct": false
+      },
+      {
+       "text": "Cuántos clientes de la calle llegan hoy en coche.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.adult.p10.q3",
+     "skill": "reading.g07.m3.s3",
+     "difficulty": 7.3,
+     "question": "¿Qué pide la autora concretamente?",
+     "why": "Lo dice al final: que se discuta de noche y que no se vote sin escuchar a los comerciantes.",
+     "choices": [
+      {
+       "text": "Que no se vote antes de oír a los comerciantes en una reunión nocturna.",
+       "correct": true
+      },
+      {
+       "text": "Que se construya un estacionamiento de varios pisos.",
+       "correct": false
+      },
+      {
+       "text": "Que las terrazas se abran únicamente los martes.",
+       "correct": false
+      },
+      {
+       "text": "Que se cierren las dos cafeterías de la calle.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g07.adult.p11",
+   "grade": 7,
+   "audience": "adult",
+   "title": "Dos turnos, una libreta",
+   "kind": "story",
+   "source": "made up",
+   "text": "En la panadería de la familia Cordero trabajan dos turnos que casi nunca se ven. El de la madrugada hornea; el de la tarde vende y recibe encargos. Durante años eso bastó.\nLos tropiezos comenzaron cuando creció el número de pedidos para fiestas. Una clienta encargaba por la tarde un pastel sin nuez, y a la mañana siguiente salía del horno con nuez. No había mala voluntad: el recado viajaba en un papelito pegado al refrigerador, que a veces se caía y a veces quedaba tapado por otro.\nLa familia probó primero con una pizarra. Duró poco, porque alguien la borraba para anotar la lista de la harina. Después intentaron las llamadas, pero nadie quería despertar a quien acababa de acostarse.\nLo que resultó fue una libreta con una página por día. Quien recibe el encargo lo escribe en la página de la fecha de entrega, no en la del día en que llega la llamada. El hornero abre la libreta al entrar, lee una sola hoja y marca cada pedido al terminarlo. La tarde, antes de entregar, revisa que la marca esté. Desde entonces, los dos turnos siguen sin verse, pero ya se entienden.",
+   "questions": [
+    {
+     "id": "es.r.g07.adult.p11.q1",
+     "skill": "reading.g07.m2.s1",
+     "difficulty": 6.7,
+     "question": "¿Cómo está estructurado principalmente el texto?",
+     "why": "Plantea los errores en los encargos, cuenta dos intentos fallidos y explica la solución que funcionó.",
+     "choices": [
+      {
+       "text": "Compara la calidad del pan de dos panaderías.",
+       "correct": false
+      },
+      {
+       "text": "Narra la historia de la familia desde la apertura del negocio.",
+       "correct": false
+      },
+      {
+       "text": "Defiende una opinión y responde a quienes la critican.",
+       "correct": false
+      },
+      {
+       "text": "Presenta un problema, recorre intentos que fallan y describe la solución.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.adult.p11.q2",
+     "skill": "reading.g07.m2.s2",
+     "difficulty": 7,
+     "question": "¿Para qué menciona el autor la pizarra y las llamadas?",
+     "why": "Muestran que las primeras salidas tenían fallas, lo que explica por qué hacía falta otra cosa.",
+     "choices": [
+      {
+       "text": "Para recomendarlas como el mejor método para cualquier negocio.",
+       "correct": false
+      },
+      {
+       "text": "Para probar que el turno de la madrugada no quería colaborar.",
+       "correct": false
+      },
+      {
+       "text": "Para mostrar por qué las primeras ideas no resolvieron el problema.",
+       "correct": true
+      },
+      {
+       "text": "Para explicar cómo se hace la lista de la harina.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.adult.p11.q3",
+     "skill": "reading.g07.m2.s3",
+     "difficulty": 7.3,
+     "question": "¿Qué relación tiene la última frase con el primer párrafo?",
+     "why": "Retoma que los turnos casi no se ven y añade que eso ya no causa errores.",
+     "choices": [
+      {
+       "text": "Contradice que hubiera dos horarios de trabajo.",
+       "correct": false
+      },
+      {
+       "text": "Anuncia que los dos turnos se juntarán en uno solo.",
+       "correct": false
+      },
+      {
+       "text": "Recoge la situación inicial y muestra que ahora deja de ser un obstáculo.",
+       "correct": true
+      },
+      {
+       "text": "Indica que la libreta no cambió nada en la panadería.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g07.adult.p12",
+   "grade": 7,
+   "audience": "adult",
+   "title": "La evaluación de Ignacio",
+   "kind": "story",
+   "source": "made up",
+   "text": "A Maribel le tocó por primera vez escribir la evaluación anual de alguien de su equipo. El caso era Ignacio, el encargado del almacén, y ella tenía clara la palabra: «lento».\nAntes de enviarla, se la mostró a don Evaristo, que había dirigido el almacén durante dos décadas. Él le preguntó cuántos pedidos de Ignacio habían regresado por error. Maribel buscó el registro: ninguno en todo el año. «Entonces no escribas lento», dijo don Evaristo. «Lento es quien tarda sin que la tardanza sirva de nada. Este hombre cuenta dos veces las cajas antes de cerrarlas. Eso se llama ser meticuloso».\nMaribel no quiso regalar el elogio. Recordó la tarde en que un camión esperó cuarenta minutos porque Ignacio revisaba una carga que ya estaba revisada. Don Evaristo asintió sin discutir. Le propuso decir las dos cosas: que es meticuloso y que necesita distinguir cuándo una segunda revisión protege el envío y cuándo solo lo retrasa.\nLa evaluación salió con dos párrafos en lugar de una palabra. Ignacio la leyó despacio, como hacía todo, y pidió una lista de los envíos que no admitían espera.",
+   "questions": [
+    {
+     "id": "es.r.g07.adult.p12.q1",
+     "skill": "reading.g07.m1.s1",
+     "difficulty": 6.7,
+     "question": "Según don Evaristo, ¿qué diferencia a alguien «lento» de alguien «meticuloso»?",
+     "why": "El lento tarda sin provecho; en cambio, el tiempo del meticuloso sirve para revisar y evitar errores.",
+     "choices": [
+      {
+       "text": "El lento tarda sin ningún beneficio; el meticuloso usa el tiempo para hacer bien las cosas.",
+       "correct": true
+      },
+      {
+       "text": "El meticuloso termina siempre antes que los demás.",
+       "correct": false
+      },
+      {
+       "text": "El lento comete menos errores que el meticuloso.",
+       "correct": false
+      },
+      {
+       "text": "El lento es nuevo en el puesto; el meticuloso lleva décadas.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.adult.p12.q2",
+     "skill": "reading.g07.m1.s2",
+     "difficulty": 7,
+     "question": "¿Por qué Maribel no quiso quedarse solo con el elogio?",
+     "why": "Recordó que una revisión innecesaria hizo esperar cuarenta minutos a un camión.",
+     "choices": [
+      {
+       "text": "Porque don Evaristo le pidió que fuera más dura.",
+       "correct": false
+      },
+      {
+       "text": "Porque varios pedidos habían regresado con errores.",
+       "correct": false
+      },
+      {
+       "text": "Porque a veces el cuidado de Ignacio causaba retrasos sin necesidad.",
+       "correct": true
+      },
+      {
+       "text": "Porque Ignacio se negaba a contar las cajas.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g07.adult.p12.q3",
+     "skill": "reading.g07.m1.s3",
+     "difficulty": 7.3,
+     "question": "En este texto, ¿qué quiere decir «regalar el elogio»?",
+     "why": "Significa conceder una alabanza completa sin señalar lo que también había que corregir.",
+     "choices": [
+      {
+       "text": "Alabar sin reconocer que había algo que mejorar.",
+       "correct": true
+      },
+      {
+       "text": "Entregar un obsequio junto con la evaluación.",
+       "correct": false
+      },
+      {
+       "text": "Felicitar a alguien delante de todo el equipo.",
+       "correct": false
+      },
+      {
+       "text": "Cobrar menos por escribir un documento.",
+       "correct": false
+      }
+     ]
+    }
+   ]
   }
  ]
 }

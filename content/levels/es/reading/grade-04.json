@@ -1377,6 +1377,694 @@
      ]
     }
    ]
+  },
+  {
+   "id": "es.r.g04.child.p09",
+   "grade": 4,
+   "audience": "child",
+   "title": "El papel del árbol",
+   "kind": "story",
+   "source": "made up",
+   "text": "En el salón de cuarto preparaban una obra. Julieta tenía el papel de la exploradora, el más largo de todos. Había ensayado dos semanas y se sabía cada línea. Mauro, en cambio, hacía de árbol: se quedaba quieto con dos ramas de cartón y no decía nada.\nDurante los ensayos, Julieta notó que Mauro movía los labios. Se sabía las líneas de la exploradora igual que ella. Una tarde él le confesó que había querido ese papel, pero que no levantó la mano por vergüenza.\nLa maestra anunció que habría dos funciones. Julieta lo pensó mientras guardaba su sombrero. Le gustaba mucho ser la exploradora. Aun así, fue con la maestra y le propuso que Mauro hiciera la segunda función.\n—Yo puedo ser el árbol ese día —dijo.\nMauro abrió los ojos muy grandes y casi se le cayeron las ramas.",
+   "questions": [
+    {
+     "id": "es.r.g04.child.p09.q1",
+     "skill": "reading.g04.m4.s1",
+     "difficulty": 3.7,
+     "question": "¿Qué le propone Julieta a la maestra y por qué?",
+     "why": "Julieta sabe que Mauro quería el papel y le ofrece la segunda función.",
+     "choices": [
+      {
+       "text": "Que Mauro haga la segunda función, porque sabe que quería ese papel",
+       "correct": true
+      },
+      {
+       "text": "Que quiten el árbol, porque no dice nada",
+       "correct": false
+      },
+      {
+       "text": "Que Mauro haga las dos funciones, porque ella olvidó sus líneas",
+       "correct": false
+      },
+      {
+       "text": "Que haya una sola función, porque está cansada",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.child.p09.q2",
+     "skill": "reading.g04.m4.s2",
+     "difficulty": 4,
+     "question": "¿Por qué Mauro no pidió el papel de explorador al principio?",
+     "why": "Él confesó que no levantó la mano por vergüenza.",
+     "choices": [
+      {
+       "text": "Porque le dio vergüenza levantar la mano",
+       "correct": true
+      },
+      {
+       "text": "Porque faltó a los ensayos",
+       "correct": false
+      },
+      {
+       "text": "Porque prefería ser un árbol",
+       "correct": false
+      },
+      {
+       "text": "Porque no se sabía las líneas",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.child.p09.q3",
+     "skill": "reading.g04.m4.s3",
+     "difficulty": 4.3,
+     "question": "¿Por qué crees que Julieta lo piensa antes de hablar con la maestra?",
+     "why": "El cuento dice que le gustaba mucho ser la exploradora, así que ceder una función le costaba.",
+     "choices": [
+      {
+       "text": "Porque no quiere que Mauro aprenda las líneas",
+       "correct": false
+      },
+      {
+       "text": "Porque perdió su sombrero de exploradora",
+       "correct": false
+      },
+      {
+       "text": "Porque le gusta su papel y ceder una función le cuesta",
+       "correct": true
+      },
+      {
+       "text": "Porque tiene miedo de la maestra",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g04.child.p10",
+   "grade": 4,
+   "audience": "child",
+   "title": "Latas para el reciclaje",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Los salones de cuarto juntaron latas vacías durante una semana. El dinero del reciclaje servirá para comprar tierra y semillas para el jardín de la escuela. Cada salón anotó sus latas en una tabla grande del pasillo.\nSalón - Latas el lunes - Latas el miércoles - Latas el viernes\nSalón 12 - 30 - 25 - 40\nSalón 14 - 18 - 42 - 20\nSalón 16 - 45 - 15 - 15\nSalón 18 - 10 - 20 - 55\nEl viernes por la tarde sumaron todo. El salón 12 quedó en primer lugar, aunque no ganó ninguno de los tres días. El salón 18 empezó con muy pocas latas. Sus alumnos pidieron ayuda a las familias, y el último día llegaron con tres bolsas llenas.",
+   "questions": [
+    {
+     "id": "es.r.g04.child.p10.q1",
+     "skill": "reading.g04.m3.s1",
+     "difficulty": 3.7,
+     "question": "Según la tabla, ¿cuántas latas juntó el salón 14 el miércoles?",
+     "why": "En la fila del salón 14, la columna del miércoles dice 42.",
+     "choices": [
+      {
+       "text": "18",
+       "correct": false
+      },
+      {
+       "text": "20",
+       "correct": false
+      },
+      {
+       "text": "42",
+       "correct": true
+      },
+      {
+       "text": "25",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.child.p10.q2",
+     "skill": "reading.g04.m3.s2",
+     "difficulty": 4,
+     "question": "¿Cuántas latas juntó en total el salón 12?",
+     "why": "30 más 25 más 40 son 95.",
+     "choices": [
+      {
+       "text": "85",
+       "correct": false
+      },
+      {
+       "text": "95",
+       "correct": true
+      },
+      {
+       "text": "80",
+       "correct": false
+      },
+      {
+       "text": "75",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.child.p10.q3",
+     "skill": "reading.g04.m3.s3",
+     "difficulty": 4.3,
+     "question": "¿Por qué el salón 18 juntó tantas latas el viernes?",
+     "why": "El texto dice que pidieron ayuda a las familias y llegaron con tres bolsas llenas.",
+     "choices": [
+      {
+       "text": "Porque compró latas en la tienda",
+       "correct": false
+      },
+      {
+       "text": "Porque pidió ayuda a las familias",
+       "correct": true
+      },
+      {
+       "text": "Porque otro salón le regaló las suyas",
+       "correct": false
+      },
+      {
+       "text": "Porque empezó el lunes con muchas latas",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g04.child.p11",
+   "grade": 4,
+   "audience": "child",
+   "title": "El baile de las abejas",
+   "kind": "story",
+   "source": "made up",
+   "text": "Una abeja sale de la colmena y encuentra un campo lleno de flores. ¿Cómo avisa a las demás? No tiene palabras, pero tiene un baile. Al volver, camina sobre el panal moviendo el cuerpo de un lado a otro. La dirección de su baile indica hacia dónde volar, y lo que dura el meneo indica qué tan lejos están las flores. Sus compañeras la siguen de cerca, atentas, y luego salen a buscar el lugar.\nLas abejas trabajan en equipo también de otras maneras. En las patas traseras cargan bolitas de polen, como si llevaran canastas. Cuando hace mucho calor, varias se paran cerca de la entrada y agitan las alas sin volar. Así abanican la colmena y la refrescan. Ninguna podría hacer sola todo ese trabajo.",
+   "questions": [
+    {
+     "id": "es.r.g04.child.p11.q1",
+     "skill": "reading.g04.m1.s1",
+     "difficulty": 4,
+     "question": "Las compañeras siguen el baile «atentas». ¿Qué quiere decir «atentas»?",
+     "why": "Siguen el baile de cerca para aprender el camino: ponen mucha atención.",
+     "choices": [
+      {
+       "text": "Sin ningún interés",
+       "correct": false
+      },
+      {
+       "text": "Medio dormidas",
+       "correct": false
+      },
+      {
+       "text": "Con mucho enojo",
+       "correct": false
+      },
+      {
+       "text": "Poniendo mucha atención",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.child.p11.q2",
+     "skill": "reading.g04.m2.s1",
+     "difficulty": 3.7,
+     "question": "¿De qué trata principalmente el texto?",
+     "why": "Todo el texto explica cómo las abejas se avisan y se ayudan en la colmena.",
+     "choices": [
+      {
+       "text": "De una abeja que se pierde lejos de casa",
+       "correct": false
+      },
+      {
+       "text": "De cómo las abejas se avisan y trabajan en equipo",
+       "correct": true
+      },
+      {
+       "text": "De las flores que crecen en el campo",
+       "correct": false
+      },
+      {
+       "text": "De cómo se hace la miel en una fábrica",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.child.p11.q3",
+     "skill": "reading.g04.m2.s2",
+     "difficulty": 4,
+     "question": "¿Qué dos detalles apoyan la idea de que las abejas trabajan en equipo?",
+     "why": "Una avisa dónde hay flores y varias abanican juntas la colmena.",
+     "choices": [
+      {
+       "text": "Las abejas no tienen palabras y vuelan rápido",
+       "correct": false
+      },
+      {
+       "text": "Las flores son de colores y el campo es grande",
+       "correct": false
+      },
+      {
+       "text": "El panal es de cera y la entrada es pequeña",
+       "correct": false
+      },
+      {
+       "text": "Una avisa dónde hay flores y varias refrescan juntas la colmena",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g04.child.p12",
+   "grade": 4,
+   "audience": "child",
+   "title": "La pila del abuelo",
+   "kind": "story",
+   "source": "made up",
+   "text": "El carrito de control de Marcos dejó de moverse justo cuando cruzaba la cocina. Su abuelo lo levantó, le dio la vuelta y abrió la tapita con la uña. «Es la pila», dijo. Buscó en el cajón de las cosas sueltas, donde había ligas, botones y llaves que ya no abrían nada. Encontró una pila nueva, pero no entraba. Era demasiado gruesa.\nEntonces el abuelo sacó sus lentes y leyó la letra diminuta que venía dentro de la tapa. Era tan chiquita que Marcos ni la había visto. Pedía un tipo más delgado. Fueron juntos a la tienda de la esquina y compraron dos. De regreso, el abuelo le dejó ponerlas y le mostró hacia dónde iba cada lado. El carrito arrancó tan de golpe que chocó contra la escoba. Los dos soltaron una carcajada.",
+   "questions": [
+    {
+     "id": "es.r.g04.child.p12.q1",
+     "skill": "reading.g04.m1.s2",
+     "difficulty": 4,
+     "question": "¿Qué quiere decir «diminuta»?",
+     "why": "El cuento explica que la letra era tan chiquita que Marcos ni la había visto.",
+     "choices": [
+      {
+       "text": "Muy antigua",
+       "correct": false
+      },
+      {
+       "text": "Muy borrosa",
+       "correct": false
+      },
+      {
+       "text": "De colores",
+       "correct": false
+      },
+      {
+       "text": "Muy pequeña",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.child.p12.q2",
+     "skill": "reading.g04.m1.s3",
+     "difficulty": 3.7,
+     "question": "En este cuento, ¿qué significa «pila»?",
+     "why": "La pila hace funcionar el carrito: es la que da energía.",
+     "choices": [
+      {
+       "text": "Un lugar para lavar los trastes",
+       "correct": false
+      },
+      {
+       "text": "Un montón de cosas una sobre otra",
+       "correct": false
+      },
+      {
+       "text": "Una fuente en medio de una plaza",
+       "correct": false
+      },
+      {
+       "text": "Lo que da energía a un aparato",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.child.p12.q3",
+     "skill": "reading.g04.m2.s3",
+     "difficulty": 4,
+     "question": "¿Cuál es el mejor resumen?",
+     "why": "El carrito se para, el abuelo y Marcos buscan la pila correcta y lo vuelven a hacer andar.",
+     "choices": [
+      {
+       "text": "El abuelo y Marcos consiguen la pila correcta y el carrito vuelve a andar",
+       "correct": true
+      },
+      {
+       "text": "Marcos ordena el cajón de la cocina con su abuelo",
+       "correct": false
+      },
+      {
+       "text": "El abuelo compra un carrito nuevo en la tienda",
+       "correct": false
+      },
+      {
+       "text": "El carrito choca con la escoba y se rompe para siempre",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g04.adult.p09",
+   "grade": 4,
+   "audience": "adult",
+   "title": "Un lugar en la fila",
+   "kind": "story",
+   "source": "made up",
+   "text": "Gloria llegó a la oficina de correos con una sola caja y el tiempo medido. Su autobús pasaba en quince minutos, y el siguiente, en una hora. Delante de ella había tres personas. La última era un señor mayor que sostenía seis paquetes y los acomodaba una y otra vez en sus brazos.\nCuando por fin le tocó a él, se le cayó uno. Gloria lo recogió. El señor le explicó que eran regalos para sus nietos y que llevaba media mañana tratando de entender qué formulario usar.\nGloria miró el reloj. La ventanilla de al lado acababa de abrir y la empleada le hizo una seña. Ella dudó un momento, dejó pasar a otra persona y se quedó a ayudarlo a llenar los formularios. Perdió el autobús. Mientras esperaba el siguiente en la banca, el señor le ofreció una mandarina de su bolsa.",
+   "questions": [
+    {
+     "id": "es.r.g04.adult.p09.q1",
+     "skill": "reading.g04.m4.s1",
+     "difficulty": 3.7,
+     "question": "¿Qué hace Gloria cuando abre la otra ventanilla y por qué?",
+     "why": "Deja pasar a otra persona para quedarse a ayudar al señor con sus formularios.",
+     "choices": [
+      {
+       "text": "Se va a casa porque olvidó su caja",
+       "correct": false
+      },
+      {
+       "text": "Le pide al señor que la deje pasar primero",
+       "correct": false
+      },
+      {
+       "text": "Deja pasar a otra persona para ayudar al señor con los formularios",
+       "correct": true
+      },
+      {
+       "text": "Corre a la ventanilla porque su autobús ya viene",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.adult.p09.q2",
+     "skill": "reading.g04.m4.s2",
+     "difficulty": 4,
+     "question": "¿Cómo se sentía el señor con los formularios?",
+     "why": "Llevaba media mañana tratando de entender cuál usar: estaba confundido.",
+     "choices": [
+      {
+       "text": "Contento, porque los conocía bien",
+       "correct": false
+      },
+      {
+       "text": "Enojado con la empleada",
+       "correct": false
+      },
+      {
+       "text": "Aburrido de esperar a sus nietos",
+       "correct": false
+      },
+      {
+       "text": "Confundido, porque no sabía cuál usar",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.adult.p09.q3",
+     "skill": "reading.g04.m4.s3",
+     "difficulty": 4.3,
+     "question": "¿Por qué crees que Gloria duda un momento?",
+     "why": "Sabe que si se queda puede perder su autobús, y el siguiente tarda una hora.",
+     "choices": [
+      {
+       "text": "Porque no lleva dinero para el envío",
+       "correct": false
+      },
+      {
+       "text": "Porque quedarse puede hacerle perder el autobús",
+       "correct": true
+      },
+      {
+       "text": "Porque la empleada le cae mal",
+       "correct": false
+      },
+      {
+       "text": "Porque no quiere tocar los paquetes",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g04.adult.p10",
+   "grade": 4,
+   "audience": "adult",
+   "title": "Cursos del sábado",
+   "kind": "doc",
+   "source": "made up",
+   "text": "El centro de oficios de la colonia publicó su horario de cursos para adultos. Las clases son los sábados y duran ocho semanas. El material se paga aparte, el primer día, y cada quien se lo lleva a casa al terminar.\nCurso - Hora de inicio - Lugares - Costo del material\nCostura - 9:00 - 12 - 15 dólares\nElectricidad del hogar - 10:30 - 8 - 25 dólares\nPanadería - 12:00 - 10 - 30 dólares\nComputación - 14:00 - 15 - 0 dólares\nEl año pasado, el curso de panadería se llenó en dos días. Por eso el centro pide inscribirse en la recepción antes del viernes. Quien trabaja por la mañana todavía tiene una opción por la tarde.",
+   "questions": [
+    {
+     "id": "es.r.g04.adult.p10.q1",
+     "skill": "reading.g04.m3.s1",
+     "difficulty": 3.7,
+     "question": "Según la tabla, ¿a qué hora empieza el curso de electricidad del hogar?",
+     "why": "En la fila de electricidad del hogar, la hora de inicio es 10:30.",
+     "choices": [
+      {
+       "text": "12:00",
+       "correct": false
+      },
+      {
+       "text": "10:30",
+       "correct": true
+      },
+      {
+       "text": "14:00",
+       "correct": false
+      },
+      {
+       "text": "9:00",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.adult.p10.q2",
+     "skill": "reading.g04.m3.s2",
+     "difficulty": 4,
+     "question": "¿Cuántos lugares más tiene computación que electricidad del hogar?",
+     "why": "Computación tiene 15 y electricidad 8: 15 menos 8 son 7.",
+     "choices": [
+      {
+       "text": "8",
+       "correct": false
+      },
+      {
+       "text": "5",
+       "correct": false
+      },
+      {
+       "text": "7",
+       "correct": true
+      },
+      {
+       "text": "3",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.adult.p10.q3",
+     "skill": "reading.g04.m3.s3",
+     "difficulty": 4.3,
+     "question": "Una persona trabaja hasta la 13:00 cada sábado. ¿Qué curso puede tomar sin faltar al trabajo?",
+     "why": "Solo computación empieza después de las 13:00.",
+     "choices": [
+      {
+       "text": "Panadería",
+       "correct": false
+      },
+      {
+       "text": "Electricidad del hogar",
+       "correct": false
+      },
+      {
+       "text": "Computación",
+       "correct": true
+      },
+      {
+       "text": "Costura",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g04.adult.p11",
+   "grade": 4,
+   "audience": "adult",
+   "title": "Por qué sube el pan",
+   "kind": "story",
+   "source": "made up",
+   "text": "Quien ha hecho pan en casa conoce el momento: la masa queda tapada en un tazón y, al rato, ha crecido hasta el borde. No es magia. La causa es la levadura, un ser vivo tan pequeño que no se ve a simple vista. La levadura se alimenta de los azúcares de la harina y, al hacerlo, suelta un gas. Ese gas queda atrapado en la masa, que es elástica gracias al gluten, y la va inflando como si tuviera miles de globitos.\nEl calor cambia el ritmo. En una cocina tibia la levadura trabaja rápido; en el refrigerador, muy despacio. Por eso algunos panaderos dejan la masa en frío toda la noche y la hornean por la mañana. En el horno, el calor termina con la levadura y los huecos se quedan fijos. Son los agujeritos que vemos al partir el pan.",
+   "questions": [
+    {
+     "id": "es.r.g04.adult.p11.q1",
+     "skill": "reading.g04.m1.s1",
+     "difficulty": 4,
+     "question": "La masa es «elástica». ¿Qué quiere decir «elástica»?",
+     "why": "Se infla y se estira para guardar el gas sin romperse.",
+     "choices": [
+      {
+       "text": "Que se estira sin romperse",
+       "correct": true
+      },
+      {
+       "text": "Que está muy caliente",
+       "correct": false
+      },
+      {
+       "text": "Que no cambia de tamaño",
+       "correct": false
+      },
+      {
+       "text": "Que se quiebra con facilidad",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.adult.p11.q2",
+     "skill": "reading.g04.m2.s1",
+     "difficulty": 3.7,
+     "question": "¿De qué trata principalmente el texto?",
+     "why": "Explica cómo la levadura y el calor hacen que la masa crezca.",
+     "choices": [
+      {
+       "text": "De una receta para rellenar pan",
+       "correct": false
+      },
+      {
+       "text": "De lo que hace que la masa del pan crezca",
+       "correct": true
+      },
+      {
+       "text": "De las clases de harina que existen",
+       "correct": false
+      },
+      {
+       "text": "De cómo abrir una panadería",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.adult.p11.q3",
+     "skill": "reading.g04.m2.s2",
+     "difficulty": 4,
+     "question": "¿Qué dos detalles apoyan la idea de que la temperatura importa?",
+     "why": "El texto compara la cocina tibia, donde trabaja rápido, con el refrigerador, donde va despacio.",
+     "choices": [
+      {
+       "text": "La levadura es muy pequeña y no se ve",
+       "correct": false
+      },
+      {
+       "text": "La masa se tapa y se deja en un tazón",
+       "correct": false
+      },
+      {
+       "text": "El pan tiene agujeritos y se parte con las manos",
+       "correct": false
+      },
+      {
+       "text": "En lo tibio la levadura va rápido y en frío va despacio",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g04.adult.p12",
+   "grade": 4,
+   "audience": "adult",
+   "title": "La cola del mercado",
+   "kind": "story",
+   "source": "made up",
+   "text": "El sábado, la cola del puesto de pescado daba la vuelta hasta la florería. Ernestina se formó al final con su bolsa de tela. Iba a preparar la cena de cumpleaños de su padre y quería un pescado fresco, de ojos brillantes, como él le había enseñado a escogerlos.\nAvanzaban con lentitud. Un muchacho repartía números y una señora discutía el precio del camarón. Cuando Ernestina llegó al mostrador, quedaban solo dos pescados enteros. El vendedor, afable como siempre, le preguntó por su padre y le guardó el mejor sin que ella lo pidiera. Hasta le regaló un manojo de cilantro. Ernestina pagó, dio las gracias y caminó a casa pensando que había valido la pena cada minuto.",
+   "questions": [
+    {
+     "id": "es.r.g04.adult.p12.q1",
+     "skill": "reading.g04.m1.s2",
+     "difficulty": 4,
+     "question": "¿Qué quiere decir «afable»?",
+     "why": "Pregunta por el padre, guarda el mejor pescado y regala cilantro: es amable.",
+     "choices": [
+      {
+       "text": "Amable en el trato",
+       "correct": true
+      },
+      {
+       "text": "Desconfiado",
+       "correct": false
+      },
+      {
+       "text": "Muy apurado",
+       "correct": false
+      },
+      {
+       "text": "De pocas palabras",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.adult.p12.q2",
+     "skill": "reading.g04.m1.s3",
+     "difficulty": 3.7,
+     "question": "En este texto, ¿qué significa «cola»?",
+     "why": "La gente se forma al final y avanza: es una fila.",
+     "choices": [
+      {
+       "text": "Una fila de personas que esperan",
+       "correct": true
+      },
+      {
+       "text": "Un pegamento para papel",
+       "correct": false
+      },
+      {
+       "text": "La parte trasera de un pez",
+       "correct": false
+      },
+      {
+       "text": "El final de un vestido largo",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g04.adult.p12.q3",
+     "skill": "reading.g04.m2.s3",
+     "difficulty": 4,
+     "question": "¿Cuál es el mejor resumen?",
+     "why": "Ernestina espera en una fila larga y consigue un buen pescado para la cena de su padre.",
+     "choices": [
+      {
+       "text": "Ernestina espera su turno y consigue un buen pescado para su padre",
+       "correct": true
+      },
+      {
+       "text": "Un vendedor cierra su puesto porque no tiene pescado",
+       "correct": false
+      },
+      {
+       "text": "Ernestina aprende a vender pescado en el mercado",
+       "correct": false
+      },
+      {
+       "text": "Una señora logra que bajen el precio del camarón",
+       "correct": false
+      }
+     ]
+    }
+   ]
   }
  ]
 }

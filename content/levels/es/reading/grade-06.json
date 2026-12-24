@@ -1377,6 +1377,694 @@
      ]
     }
    ]
+  },
+  {
+   "id": "es.r.g06.teen.p09",
+   "grade": 6,
+   "audience": "teen",
+   "title": "Luz en la cancha",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Carta al comité del parque de la colonia\nLa cancha de básquetbol del parque tiene cuatro postes de luz. Desde septiembre, tres de ellos no encienden. Lo he revisado cada tarde durante dos semanas y el resultado ha sido siempre el mismo: solo funciona el poste de la esquina norte.\nEn invierno oscurece antes de las seis. Muchos de nosotros salimos de la escuela a las cuatro, hacemos la tarea y llegamos a la cancha cuando ya casi no se ve la canasta. La semana pasada dos compañeros chocaron porque ninguno vio venir al otro. Además, cuando no hay partidos, el parque se queda vacío y los vecinos evitan cruzarlo.\nPor eso pido que reparen los tres postes antes de diciembre. Sé que el comité tiene muchos gastos, pero reparar lo que ya existe suele costar menos que instalar algo nuevo. Varios vecinos han ofrecido acompañar al electricista para enseñarle dónde están las cajas de conexión.\nAtentamente,\nLorena Cisneros, vecina",
+   "questions": [
+    {
+     "id": "es.r.g06.teen.p09.q1",
+     "skill": "reading.g06.m4.s1",
+     "difficulty": 5.7,
+     "question": "¿Cuál de estas afirmaciones de la carta es un hecho que se puede comprobar contando?",
+     "why": "Los postes se pueden contar y revisar: son cuatro y tres no encienden.",
+     "choices": [
+      {
+       "text": "De los cuatro postes de la cancha, tres no encienden.",
+       "correct": true
+      },
+      {
+       "text": "Reparar suele costar menos que instalar algo nuevo.",
+       "correct": false
+      },
+      {
+       "text": "El comité tiene muchos gastos.",
+       "correct": false
+      },
+      {
+       "text": "Los vecinos deberían usar más el parque.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.teen.p09.q2",
+     "skill": "reading.g06.m4.s2",
+     "difficulty": 6,
+     "question": "¿Qué pide principalmente la autora de la carta?",
+     "why": "La petición aparece en el último párrafo: reparar los tres postes.",
+     "choices": [
+      {
+       "text": "Que construyan una cancha nueva en otra esquina.",
+       "correct": false
+      },
+      {
+       "text": "Que cierren el parque cuando oscurece.",
+       "correct": false
+      },
+      {
+       "text": "Que cambien la hora de salida de la escuela.",
+       "correct": false
+      },
+      {
+       "text": "Que reparen los tres postes antes de diciembre.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.teen.p09.q3",
+     "skill": "reading.g06.m4.s3",
+     "difficulty": 6.3,
+     "question": "¿Qué razón apoya de forma más directa lo que pide la carta?",
+     "why": "El choque muestra el daño que causa la falta de luz.",
+     "choices": [
+      {
+       "text": "Sin luz no se ve bien y ya hubo un choque entre jugadores.",
+       "correct": true
+      },
+      {
+       "text": "El poste de la esquina norte todavía funciona.",
+       "correct": false
+      },
+      {
+       "text": "Los vecinos saben dónde están las cajas de conexión.",
+       "correct": false
+      },
+      {
+       "text": "Muchos compañeros salen de la escuela a las cuatro.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g06.teen.p10",
+   "grade": 6,
+   "audience": "teen",
+   "title": "La radio de los martes",
+   "kind": "story",
+   "source": "made up",
+   "text": "El proyecto de radio escolar empezó con un micrófono prestado y un problema evidente: nadie escuchaba. El programa salía los martes a la hora del almuerzo, y el ruido del comedor se tragaba cada palabra. Las tres integrantes del equipo leían noticias sobre el calendario de exámenes mientras la gente masticaba y hablaba de otra cosa.\nDespués del cuarto programa, Itzel propuso cambiar de rumbo. En lugar de anunciar lo que ya estaba en los carteles, saldrían a grabar voces. Entrevistaron a la señora de la cafetería sobre su primer trabajo, al conserje sobre las cosas más raras que había encontrado y a un alumno nuevo sobre lo que extrañaba de su pueblo.\nLa primera entrevista duraba demasiado y tenía un zumbido de fondo. Aprendieron a cortar, a grabar en el cuarto de los mapas, donde no había eco, y a empezar con la frase más interesante. Para el final del semestre, algunas mesas pedían silencio cuando sonaba la música de entrada. No todas. Pero la bibliotecaria empezó a guardar los programas, y el conserje quiso oír el suyo dos veces.",
+   "questions": [
+    {
+     "id": "es.r.g06.teen.p10.q1",
+     "skill": "reading.g06.m3.s1",
+     "difficulty": 5.7,
+     "question": "¿Cuál es la idea central del texto?",
+     "why": "El programa mejora cuando dejan de repetir avisos y graban voces de su escuela.",
+     "choices": [
+      {
+       "text": "Un micrófono prestado siempre produce un zumbido.",
+       "correct": false
+      },
+      {
+       "text": "Al escuchar a su propia escuela, el equipo logró que la escucharan.",
+       "correct": true
+      },
+      {
+       "text": "Los anuncios de exámenes son lo más útil de una radio.",
+       "correct": false
+      },
+      {
+       "text": "El comedor es el único lugar para transmitir un programa.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.teen.p10.q2",
+     "skill": "reading.g06.m3.s2",
+     "difficulty": 6,
+     "question": "¿Cómo desarrolla el texto la idea de que el equipo mejoró?",
+     "why": "Presenta el problema, el cambio de rumbo y lo que fueron aprendiendo.",
+     "choices": [
+      {
+       "text": "Enumera las reglas para usar un micrófono.",
+       "correct": false
+      },
+      {
+       "text": "Compara dos escuelas que tienen radio.",
+       "correct": false
+      },
+      {
+       "text": "Muestra un problema, un cambio y lo que aprendieron paso a paso.",
+       "correct": true
+      },
+      {
+       "text": "Empieza por el final y nunca explica qué pasó antes.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.teen.p10.q3",
+     "skill": "reading.g06.m3.s3",
+     "difficulty": 6.3,
+     "question": "¿Cuál es el mejor resumen del texto, sin opiniones personales?",
+     "why": "Recoge el problema, el cambio y el resultado sin juzgar.",
+     "choices": [
+      {
+       "text": "El conserje encontró cosas raras y las contó por la radio.",
+       "correct": false
+      },
+      {
+       "text": "Tres alumnas hicieron la mejor radio que ha tenido una escuela.",
+       "correct": false
+      },
+      {
+       "text": "Un programa de radio fracasó porque el comedor era muy ruidoso.",
+       "correct": false
+      },
+      {
+       "text": "Un equipo cambió sus avisos por entrevistas, mejoró la grabación y ganó oyentes.",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g06.teen.p11",
+   "grade": 6,
+   "audience": "teen",
+   "title": "Las macetas de la escalera",
+   "kind": "story",
+   "source": "made up",
+   "text": "Desde hacía un mes, alguien cuidaba las macetas abandonadas de la escalera del edificio. Darío lo notó porque las hojas secas habían desaparecido y la tierra amanecía húmeda. Nadie decía nada. Su madre pensaba que era la señora del cuarto piso, pero ella llevaba semanas en casa de su hija.\nDarío empezó a fijarse en los indicios. La tierra solo estaba mojada los lunes, miércoles y viernes. En el escalón más alto quedaban huellas redondas, pequeñas, separadas como las de un bastón. Junto a la maceta de la sábila había una cinta azul, del mismo tipo que usaban en la panadería para amarrar las cajas.\nEl miércoles bajó antes de las seis. Don Primitivo, que entraba a esa hora con su bolsa de pan, apoyaba el bastón en la pared y vaciaba despacio una botella sobre los geranios. Al verlo, se llevó un dedo a los labios. Dijo que a su edad convenía tener un secreto, aunque fuera chiquito. Darío prometió guardarlo y, desde entonces, llena la botella la noche anterior.",
+   "questions": [
+    {
+     "id": "es.r.g06.teen.p11.q1",
+     "skill": "reading.g06.m1.s1",
+     "difficulty": 5.7,
+     "question": "En el texto, ¿qué significa la palabra «indicios»?",
+     "why": "Son las huellas, la cinta y los días: señales que ayudan a descubrir algo.",
+     "choices": [
+      {
+       "text": "Herramientas para sembrar plantas.",
+       "correct": false
+      },
+      {
+       "text": "Señales que ayudan a descubrir algo.",
+       "correct": true
+      },
+      {
+       "text": "Reglas que ponen los vecinos.",
+       "correct": false
+      },
+      {
+       "text": "Plantas que crecen en la sombra.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.teen.p11.q2",
+     "skill": "reading.g06.m2.s1",
+     "difficulty": 6,
+     "question": "¿Qué se puede concluir sobre quien cuida las macetas?",
+     "why": "Las huellas de bastón y la cinta de panadería apuntan a alguien que usa bastón y compra pan.",
+     "choices": [
+      {
+       "text": "Trabaja de noche como electricista.",
+       "correct": false
+      },
+      {
+       "text": "Vive en otra ciudad y visita los domingos.",
+       "correct": false
+      },
+      {
+       "text": "Es un niño pequeño del primer piso.",
+       "correct": false
+      },
+      {
+       "text": "Camina con bastón y suele pasar por la panadería.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.teen.p11.q3",
+     "skill": "reading.g06.m2.s2",
+     "difficulty": 6.3,
+     "question": "¿Qué pista muestra mejor que la persona usa bastón?",
+     "why": "Las huellas redondas, pequeñas y separadas son como las de un bastón.",
+     "choices": [
+      {
+       "text": "Las huellas redondas y pequeñas en el escalón.",
+       "correct": true
+      },
+      {
+       "text": "Las hojas secas que desaparecieron.",
+       "correct": false
+      },
+      {
+       "text": "La tierra húmeda tres días a la semana.",
+       "correct": false
+      },
+      {
+       "text": "La cinta azul junto a la sábila.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g06.teen.p12",
+   "grade": 6,
+   "audience": "teen",
+   "title": "El examen de manejo de bicicleta",
+   "kind": "story",
+   "source": "made up",
+   "text": "Para repartir volantes de la tienda de su tía, Noemí debía pasar primero la prueba de la ruta: dar la vuelta a seis cuadras en bicicleta, señalando con el brazo cada giro. Había practicado en el patio, donde no pasaba nadie. La avenida era otra cosa.\nEn la primera esquina, el ruido de un camión le entró por la espalda y sus dedos se volvieron de madera sobre el manubrio. Frenó, puso un pie en el suelo y esperó. Su tía, que la seguía a pie por la banqueta, no dijo nada. Solo levantó la mano abierta, como habían acordado, y aguardó también.\nNoemí respiró. Miró hacia atrás, sacó el brazo izquierdo y volvió a arrancar. En la tercera cuadra el corazón ya no le golpeaba en los oídos. En la quinta se descubrió tarareando. Al llegar, quiso saber si el alto de la primera esquina contaba como error. Su tía negó con la cabeza y le entregó el primer paquete de volantes. Detenerse cuando hacía falta, dijo, era parte de saber andar.",
+   "questions": [
+    {
+     "id": "es.r.g06.teen.p12.q1",
+     "skill": "reading.g06.m1.s2",
+     "difficulty": 5.7,
+     "question": "¿Qué sensación transmite la frase «sus dedos se volvieron de madera sobre el manubrio»?",
+     "why": "Los dedos de madera no se mueven: el susto la deja rígida.",
+     "choices": [
+      {
+       "text": "Que manejaba con mucha soltura.",
+       "correct": false
+      },
+      {
+       "text": "Que el manubrio era de madera.",
+       "correct": false
+      },
+      {
+       "text": "Que el susto la dejó rígida.",
+       "correct": true
+      },
+      {
+       "text": "Que tenía calor en las manos.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.teen.p12.q2",
+     "skill": "reading.g06.m1.s3",
+     "difficulty": 6,
+     "question": "¿Qué quiere decir que «el corazón ya no le golpeaba en los oídos»?",
+     "why": "El corazón fuerte era señal de nervios; si ya no lo siente, se calmó.",
+     "choices": [
+      {
+       "text": "Que ya no podía oír los camiones.",
+       "correct": false
+      },
+      {
+       "text": "Que le dolían los oídos por el viento.",
+       "correct": false
+      },
+      {
+       "text": "Que estaba demasiado cansada para seguir.",
+       "correct": false
+      },
+      {
+       "text": "Que ya estaba más tranquila.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.teen.p12.q3",
+     "skill": "reading.g06.m2.s3",
+     "difficulty": 6.3,
+     "question": "¿Cuál de estas ideas NO está apoyada por el texto?",
+     "why": "El texto no dice que la tía se enojara; al contrario, espera y aprueba.",
+     "choices": [
+      {
+       "text": "La tía se enojó porque Noemí se detuvo.",
+       "correct": true
+      },
+      {
+       "text": "Noemí había practicado antes en el patio.",
+       "correct": false
+      },
+      {
+       "text": "La tía la acompañó caminando por la banqueta.",
+       "correct": false
+      },
+      {
+       "text": "Noemí ganó confianza durante el recorrido.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g06.adult.p09",
+   "grade": 6,
+   "audience": "adult",
+   "title": "Un cuarto para las bicicletas",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Carta a la administración del edificio Las Palmas\nVivo en el departamento 12 desde hace tres años y uso la bicicleta para ir a trabajar. En este edificio somos, según la lista que hicimos el domingo, catorce personas con bicicleta. No existe un sitio para guardarlas. Unas quedan encadenadas al barandal de la escalera y otras ocupan el pasillo del primer piso.\nEsto causa problemas a todos, no solo a quienes pedaleamos. La señora del 3, que usa andadera, tiene que pasar de lado junto a cuatro manubrios. En agosto, el repartidor de gas no pudo subir el tanque hasta que movimos dos bicicletas. Y el mes pasado robaron una que dormía en la calle porque su dueño no tenía dónde meterla.\nJunto al medidor de agua hay un cuarto que hoy guarda botes de pintura vacíos y una puerta vieja. Propongo vaciarlo y poner ganchos en la pared. Los vecinos interesados podemos hacer la limpieza y colocar los ganchos un sábado; solo pedimos el permiso y la llave.\nGracias por su atención,\nHipólito Marín",
+   "questions": [
+    {
+     "id": "es.r.g06.adult.p09.q1",
+     "skill": "reading.g06.m4.s1",
+     "difficulty": 5.7,
+     "question": "¿Cuál de estas afirmaciones es un hecho que se puede comprobar?",
+     "why": "El número de personas con bicicleta se puede contar en la lista.",
+     "choices": [
+      {
+       "text": "El cuarto quedaría mucho mejor con ganchos.",
+       "correct": false
+      },
+      {
+       "text": "Hay catorce personas con bicicleta en el edificio.",
+       "correct": true
+      },
+      {
+       "text": "Esto causa demasiadas molestias.",
+       "correct": false
+      },
+      {
+       "text": "La administración debería responder pronto.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.adult.p09.q2",
+     "skill": "reading.g06.m4.s2",
+     "difficulty": 6,
+     "question": "¿Cuál es la petición principal de la carta?",
+     "why": "Pide vaciar el cuarto y tener permiso y llave para usarlo.",
+     "choices": [
+      {
+       "text": "Que pinten el pasillo del primer piso.",
+       "correct": false
+      },
+      {
+       "text": "Poder usar el cuarto junto al medidor para las bicicletas.",
+       "correct": true
+      },
+      {
+       "text": "Que la administración compre bicicletas nuevas.",
+       "correct": false
+      },
+      {
+       "text": "Que se prohíban las bicicletas en el edificio.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.adult.p09.q3",
+     "skill": "reading.g06.m4.s3",
+     "difficulty": 6.3,
+     "question": "¿Qué razón apoya de forma más directa la petición?",
+     "why": "El pasillo ocupado estorba a quienes viven y trabajan allí.",
+     "choices": [
+      {
+       "text": "En el cuarto hay botes de pintura vacíos.",
+       "correct": false
+      },
+      {
+       "text": "El autor vive en el edificio desde hace tres años.",
+       "correct": false
+      },
+      {
+       "text": "Las bicicletas estorban el paso en escaleras y pasillos.",
+       "correct": true
+      },
+      {
+       "text": "Un sábado es un buen día para limpiar.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g06.adult.p10",
+   "grade": 6,
+   "audience": "adult",
+   "title": "La cocina de los jueves",
+   "kind": "story",
+   "source": "made up",
+   "text": "En el salón de la iglesia de San Mateo hay una estufa industrial que solo se usaba dos veces al año. Fidencia, que vendía comida sin permiso desde su departamento, preguntó un día si podía alquilarla. Para vender legalmente necesitaba cocinar en un lugar inspeccionado, y rentar un local propio costaba más de lo que ganaba en un mes.\nEl consejo dudó. Había que pagar un seguro, arreglar la campana y decidir quién respondía si algo se rompía. Fidencia juntó a otras cuatro personas en la misma situación: una hacía salsas, otro tamales, dos preparaban pasteles. Entre los cinco cubrirían el seguro y el gas por turnos.\nLa inspectora pidió un fregadero más y termómetros en los refrigeradores. Tardaron tres meses. Hoy la cocina tiene un calendario pegado a la puerta, casi sin huecos, y una lista de espera. Fidencia todavía no tiene local propio. Tiene, en cambio, un permiso con su nombre, clientes que le piden factura y cuatro colegas que le cuidan la olla cuando su hijo se enferma.",
+   "questions": [
+    {
+     "id": "es.r.g06.adult.p10.q1",
+     "skill": "reading.g06.m3.s1",
+     "difficulty": 5.7,
+     "question": "¿Cuál es la idea central del texto?",
+     "why": "Entre varios pueden usar y costear una cocina que una persona sola no podría.",
+     "choices": [
+      {
+       "text": "Compartir una cocina permitió a varias personas trabajar legalmente.",
+       "correct": true
+      },
+      {
+       "text": "Fidencia abrió un restaurante grande en tres meses.",
+       "correct": false
+      },
+      {
+       "text": "Los permisos sanitarios son imposibles de conseguir.",
+       "correct": false
+      },
+      {
+       "text": "Las iglesias deberían vender comida los jueves.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.adult.p10.q2",
+     "skill": "reading.g06.m3.s2",
+     "difficulty": 6,
+     "question": "¿Qué función tiene el segundo párrafo?",
+     "why": "Muestra los obstáculos que había y cómo los enfrentó el grupo.",
+     "choices": [
+      {
+       "text": "Explicar cómo se hacen los tamales.",
+       "correct": false
+      },
+      {
+       "text": "Describir los platillos que se venden.",
+       "correct": false
+      },
+      {
+       "text": "Presentar las dificultades y la forma de repartirlas.",
+       "correct": true
+      },
+      {
+       "text": "Contar la historia de la iglesia.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.adult.p10.q3",
+     "skill": "reading.g06.m3.s3",
+     "difficulty": 6.3,
+     "question": "¿Cuál es el mejor resumen, sin opiniones de quien resume?",
+     "why": "Cuenta el problema, el acuerdo y el resultado sin juzgar.",
+     "choices": [
+      {
+       "text": "Una iglesia compró una estufa nueva para ganar dinero.",
+       "correct": false
+      },
+      {
+       "text": "Cinco personas rentaron juntas una cocina, cumplieron la inspección y ya venden con permiso.",
+       "correct": true
+      },
+      {
+       "text": "Una inspectora cerró una cocina porque faltaban termómetros.",
+       "correct": false
+      },
+      {
+       "text": "Fidencia es la mejor cocinera de su barrio y todos deberían comprarle.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g06.adult.p11",
+   "grade": 6,
+   "audience": "adult",
+   "title": "La cuenta del agua",
+   "kind": "story",
+   "source": "made up",
+   "text": "La factura del agua de Octavia llegó al doble de lo normal. Vivía sola, no había tenido visitas y no regaba nada más grande que una maceta. Llamó a la compañía, donde le dijeron que la lectura del medidor era correcta.\nEntonces decidió hacer su propia verificación. Una noche cerró todas las llaves, apagó la lavadora y bajó a mirar el medidor. La aguja roja seguía girando, despacio, sin detenerse. Cerró la llave de paso del baño y la aguja se quedó quieta. La abrió y volvió a moverse.\nNo había charcos ni manchas de humedad. El lavabo no goteaba. Octavia levantó la tapa del tanque del inodoro y puso unas gotas de colorante de cocina. Sin que nadie tirara de la palanca, a los diez minutos el agua de la taza se había teñido de azul. El tapón de hule, endurecido y torcido, dejaba pasar un hilo constante que no hacía ruido. Lo cambió esa misma tarde por una pieza que costó menos que un almuerzo. El mes siguiente guardó las dos facturas juntas, una al lado de la otra.",
+   "questions": [
+    {
+     "id": "es.r.g06.adult.p11.q1",
+     "skill": "reading.g06.m1.s1",
+     "difficulty": 5.7,
+     "question": "En el texto, ¿qué quiere decir «verificación»?",
+     "why": "Cierra las llaves y mira el medidor para comprobar qué pasa.",
+     "choices": [
+      {
+       "text": "Una queja escrita a la compañía.",
+       "correct": false
+      },
+      {
+       "text": "Una reparación hecha por un plomero.",
+       "correct": false
+      },
+      {
+       "text": "Un descuento en la factura.",
+       "correct": false
+      },
+      {
+       "text": "Una comprobación para saber qué ocurre.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.adult.p11.q2",
+     "skill": "reading.g06.m2.s1",
+     "difficulty": 6,
+     "question": "¿Qué se puede concluir sobre la causa del gasto?",
+     "why": "El colorante llega a la taza sin tirar de la palanca: el tanque se fuga.",
+     "choices": [
+      {
+       "text": "La compañía leyó mal el medidor.",
+       "correct": false
+      },
+      {
+       "text": "La lavadora quedaba encendida toda la noche.",
+       "correct": false
+      },
+      {
+       "text": "El tanque del inodoro tenía una fuga silenciosa.",
+       "correct": true
+      },
+      {
+       "text": "Un vecino usaba el agua de Octavia.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.adult.p11.q3",
+     "skill": "reading.g06.m2.s2",
+     "difficulty": 6.3,
+     "question": "¿Qué observación apoya mejor esa conclusión?",
+     "why": "El agua de la taza se tiñe aunque nadie use el inodoro.",
+     "choices": [
+      {
+       "text": "El lavabo no goteaba.",
+       "correct": false
+      },
+      {
+       "text": "No había charcos ni manchas de humedad.",
+       "correct": false
+      },
+      {
+       "text": "El colorante pasó del tanque a la taza sin que nadie tirara de la palanca.",
+       "correct": true
+      },
+      {
+       "text": "La factura llegó al doble de lo normal.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g06.adult.p12",
+   "grade": 6,
+   "audience": "adult",
+   "title": "El primer turno de Celestino",
+   "kind": "story",
+   "source": "made up",
+   "text": "El despertador sonó a las tres y veinte. Celestino, que había pasado veinte años trabajando de tarde, se puso la camisa al revés y no se dio cuenta hasta llegar a la panificadora. Allí el aire era espeso de harina y los hornos respiraban como animales grandes dormidos.\nLa encargada le asignó la línea de empaque. Las bolsas bajaban por la banda una tras otra, sin pausa, y durante la primera hora sus manos llegaban siempre tarde. Dos veces tuvo que detener la máquina. Nadie le reclamó. Una compañera llamada Perla se puso a su lado y le mostró, sin hablar, que convenía abrir la bolsa siguiente antes de cerrar la que tenía.\nA las siete, el cielo detrás de las ventanas altas pasó de negro a gris. Celestino había dejado de contar las bolsas. A la salida compró un café y se sentó en el coche con las rodillas temblando. Pensó en su hija, que a esa hora estaría buscando los zapatos para la escuela, y en que esta vez él llegaría a tiempo para llevarla.",
+   "questions": [
+    {
+     "id": "es.r.g06.adult.p12.q1",
+     "skill": "reading.g06.m1.s2",
+     "difficulty": 5.7,
+     "question": "¿Qué sensación transmite la frase «los hornos respiraban como animales grandes dormidos»?",
+     "why": "Da la idea de algo enorme, caliente y vivo que no para.",
+     "choices": [
+      {
+       "text": "Que los hornos eran enormes y daban un calor y un ruido constantes.",
+       "correct": true
+      },
+      {
+       "text": "Que los hornos estaban descompuestos.",
+       "correct": false
+      },
+      {
+       "text": "Que el lugar estaba frío y en silencio.",
+       "correct": false
+      },
+      {
+       "text": "Que había animales dentro de la panificadora.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.adult.p12.q2",
+     "skill": "reading.g06.m1.s3",
+     "difficulty": 6,
+     "question": "¿Qué quiere decir que «sus manos llegaban siempre tarde»?",
+     "why": "La banda no se detiene y él no alcanza a seguir el ritmo.",
+     "choices": [
+      {
+       "text": "Que tenía las manos lastimadas.",
+       "correct": false
+      },
+      {
+       "text": "Que entró a trabajar después de la hora.",
+       "correct": false
+      },
+      {
+       "text": "Que Perla le quitaba las bolsas.",
+       "correct": false
+      },
+      {
+       "text": "Que no lograba seguir el ritmo de la banda.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g06.adult.p12.q3",
+     "skill": "reading.g06.m2.s3",
+     "difficulty": 6.3,
+     "question": "¿Cuál de estas suposiciones NO está apoyada por el texto?",
+     "why": "Nadie le reclama y una compañera le ayuda, así que no hay regaño.",
+     "choices": [
+      {
+       "text": "La encargada lo regañó por detener la máquina.",
+       "correct": true
+      },
+      {
+       "text": "El nuevo turno le permite llevar a su hija a la escuela.",
+       "correct": false
+      },
+      {
+       "text": "Perla le enseñó una manera de ahorrar tiempo.",
+       "correct": false
+      },
+      {
+       "text": "Celestino estaba acostumbrado a otro horario.",
+       "correct": false
+      }
+     ]
+    }
+   ]
   }
  ]
 }

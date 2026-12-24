@@ -201,7 +201,7 @@ export function check(data, { partial = false } = {}) {
       if (!g.sentence || !g.composing) { err(`writing grade ${g.grade} needs a sentence and a composing module`); continue; }
       if (g.planned?.length !== 2) err(`writing grade ${g.grade} must mark 2 modules planned`);
       for (const m of [g.sentence.module, g.composing.module]) if (!modules.has(m)) err(`writing module ${m} is not in skills.json`);
-      if (g.sentence.items.length < 6) err(`writing grade ${g.grade} has only ${g.sentence.items.length} sentence items`);
+      if (g.sentence.items.length < 16) err(`writing grade ${g.grade} has only ${g.sentence.items.length} sentence items`);
       for (const q of g.sentence.items) {
         items++; id(q.id); oneRight(q);
         need(q, ["question", "questionEs", "why", "whyEs"], q.id);

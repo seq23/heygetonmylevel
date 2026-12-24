@@ -1377,6 +1377,694 @@
      ]
     }
    ]
+  },
+  {
+   "id": "es.r.g03.child.p09",
+   "grade": 3,
+   "audience": "child",
+   "title": "La pecera de Samuel",
+   "kind": "story",
+   "source": "made up",
+   "text": "Samuel tiene un pececito anaranjado que se llama Frijol. Los domingos le toca limpiar la pecera con su mamá. Primero pasan a Frijol a un frasco con agua de la misma pecera. Después tiran un poco del agua vieja y tallan el vidrio con una esponja limpia. Mientras su mamá llena la pecera, Samuel lava las piedritas en un colador. Las piedritas suenan como lluvia cuando caen al fondo. Al final, Frijol regresa a su casa. Da dos vueltas, se asoma detrás de una planta y abre la boca, como si quisiera decir que todo quedó muy bien.",
+   "questions": [
+    {
+     "id": "es.r.g03.child.p09.q1",
+     "skill": "reading.g03.m1.s1",
+     "difficulty": 2.7,
+     "question": "¿Cuál es la palabra base de «piedritas»?",
+     "why": "«Piedritas» viene de «piedra»: son piedras pequeñas.",
+     "choices": [
+      {
+       "text": "piedra",
+       "correct": true
+      },
+      {
+       "text": "pez",
+       "correct": false
+      },
+      {
+       "text": "pared",
+       "correct": false
+      },
+      {
+       "text": "pie",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.child.p09.q2",
+     "skill": "reading.g03.m2.s1",
+     "difficulty": 3,
+     "question": "Lee: «Mientras su mamá llena la pecera, Samuel lava las piedritas en un colador». ¿Dónde haces una pausa corta?",
+     "why": "La coma después de «pecera» pide una pausa corta.",
+     "choices": [
+      {
+       "text": "Después de «lava»",
+       "correct": false
+      },
+      {
+       "text": "Después de «mamá»",
+       "correct": false
+      },
+      {
+       "text": "Después de «piedritas»",
+       "correct": false
+      },
+      {
+       "text": "Después de «pecera»",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.child.p09.q3",
+     "skill": "reading.g03.m3.s1",
+     "difficulty": 3,
+     "question": "¿Dónde espera Frijol mientras limpian la pecera?",
+     "why": "El cuento dice que pasan a Frijol a un frasco con agua de la misma pecera.",
+     "choices": [
+      {
+       "text": "En un frasco",
+       "correct": true
+      },
+      {
+       "text": "En un colador",
+       "correct": false
+      },
+      {
+       "text": "En una cubeta vacía",
+       "correct": false
+      },
+      {
+       "text": "En el lavabo",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g03.child.p10",
+   "grade": 3,
+   "audience": "child",
+   "title": "La cometa y el barco",
+   "kind": "story",
+   "source": "made up",
+   "text": "Parte 1. Nayeli armó una cometa con papel y dos palitos. En el primer intento, la cometa cayó de punta y se rompió una esquina. Nayeli no la tiró. Se sentó en el pasto a rehacer la esquina con cinta.\nParte 2. Ramiro dobló un barco de papel y lo puso en la tina. El barco se llenó de agua y se hundió. Ramiro dobló otro, con un cartón más fuerte abajo. Su hermana lo miró y preguntó en voz baja: «¿Crees que ahora sí flote?». Él sopló despacio, y el barco cruzó toda la tina.",
+   "questions": [
+    {
+     "id": "es.r.g03.child.p10.q1",
+     "skill": "reading.g03.m4.s1",
+     "difficulty": 2.7,
+     "question": "¿En qué se parecen las dos partes?",
+     "why": "Nayeli arregla su cometa y Ramiro hace otro barco: ninguno se rinde.",
+     "choices": [
+      {
+       "text": "Una hermana ayuda a arreglar un juguete",
+       "correct": false
+      },
+      {
+       "text": "Los dos niños juegan con agua",
+       "correct": false
+      },
+      {
+       "text": "Los dos usan cinta para pegar",
+       "correct": false
+      },
+      {
+       "text": "Un niño vuelve a intentar cuando algo sale mal",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.child.p10.q2",
+     "skill": "reading.g03.m1.s2",
+     "difficulty": 3,
+     "question": "En «rehacer», ¿qué quiere decir «re-»?",
+     "why": "«Re-» quiere decir otra vez: rehacer es hacer algo de nuevo.",
+     "choices": [
+      {
+       "text": "Hacer algo a medias",
+       "correct": false
+      },
+      {
+       "text": "No hacer algo",
+       "correct": false
+      },
+      {
+       "text": "Hacer algo otra vez",
+       "correct": true
+      },
+      {
+       "text": "Hacer algo antes de tiempo",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.child.p10.q3",
+     "skill": "reading.g03.m2.s2",
+     "difficulty": 3,
+     "question": "¿Quién pregunta «¿Crees que ahora sí flote?» y cómo habla?",
+     "why": "El cuento dice que su hermana preguntó en voz baja.",
+     "choices": [
+      {
+       "text": "Ramiro, en voz muy alta",
+       "correct": false
+      },
+      {
+       "text": "La hermana de Ramiro, en voz baja",
+       "correct": true
+      },
+      {
+       "text": "Nayeli, a gritos",
+       "correct": false
+      },
+      {
+       "text": "La mamá de Nayeli, cantando",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g03.child.p11",
+   "grade": 3,
+   "audience": "child",
+   "title": "El limonero y el nopal",
+   "kind": "story",
+   "source": "made up",
+   "text": "Parte 1. En el patio de Iris hay un limonero. Iris lo riega dos veces por semana. Si pasan muchos días sin agua, las hojas se enroscan y se ven tristes. En primavera se llena de flores blancas que huelen muy bien.\nParte 2. En el patio de su vecino Efraín crece un nopal. Efraín casi nunca lo riega. El nopal guarda agua dentro de sus pencas gruesas, y por eso aguanta semanas sin lluvia. Tiene espinas, así que Efraín lo toca con guantes. Es un señor muy cuidadoso.",
+   "questions": [
+    {
+     "id": "es.r.g03.child.p11.q1",
+     "skill": "reading.g03.m3.s2",
+     "difficulty": 3,
+     "question": "¿Qué oración prueba que el limonero necesita agua seguido?",
+     "why": "Las hojas se enroscan cuando pasan muchos días sin agua.",
+     "choices": [
+      {
+       "text": "En el patio de Iris hay un limonero.",
+       "correct": false
+      },
+      {
+       "text": "Es un señor muy cuidadoso.",
+       "correct": false
+      },
+      {
+       "text": "En primavera se llena de flores blancas.",
+       "correct": false
+      },
+      {
+       "text": "Si pasan muchos días sin agua, las hojas se enroscan.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.child.p11.q2",
+     "skill": "reading.g03.m4.s2",
+     "difficulty": 3,
+     "question": "¿En qué son diferentes las dos plantas?",
+     "why": "El limonero necesita riego seguido y el nopal aguanta semanas.",
+     "choices": [
+      {
+       "text": "Una necesita mucha más agua que la otra",
+       "correct": true
+      },
+      {
+       "text": "Una tiene espinas y las dos dan limones",
+       "correct": false
+      },
+      {
+       "text": "Una es de Efraín y la otra es del abuelo",
+       "correct": false
+      },
+      {
+       "text": "Una crece en un patio y la otra en una escuela",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.child.p11.q3",
+     "skill": "reading.g03.m1.s3",
+     "difficulty": 2.7,
+     "question": "¿Qué quiere decir «cuidadoso»?",
+     "why": "«Cuidadoso» viene de «cuidado»: es quien pone mucho cuidado.",
+     "choices": [
+      {
+       "text": "Que tiene mucha prisa",
+       "correct": false
+      },
+      {
+       "text": "Que habla muy fuerte",
+       "correct": false
+      },
+      {
+       "text": "Que pone mucho cuidado",
+       "correct": true
+      },
+      {
+       "text": "Que no sabe cuidar",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g03.child.p12",
+   "grade": 3,
+   "audience": "child",
+   "title": "Dos tardes con público",
+   "kind": "story",
+   "source": "made up",
+   "text": "Parte 1. Zoé iba a cantar en la sala para toda la familia. Antes de empezar, sentía el estómago apretado y se jalaba la manga. Su abuelo le sonrió desde el sillón. Zoé respiró hondo, miró hacia él y cantó la canción completa.\nParte 2. Damián iba a enseñar un truco de magia a sus primos. Las manos le sudaban. Practicó una vez más detrás de la puerta. Luego sacó una moneda de la oreja de su primita y todos pidieron que lo hiciera de nuevo.",
+   "questions": [
+    {
+     "id": "es.r.g03.child.p12.q1",
+     "skill": "reading.g03.m2.s3",
+     "difficulty": 2.7,
+     "question": "Alguien leyó: «Damián sacó una moneda de la oveja de su primita». ¿Qué palabra dice de verdad el cuento?",
+     "why": "El cuento dice «oreja», no «oveja».",
+     "choices": [
+      {
+       "text": "orilla",
+       "correct": false
+      },
+      {
+       "text": "oreja",
+       "correct": true
+      },
+      {
+       "text": "oveja",
+       "correct": false
+      },
+      {
+       "text": "abeja",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.child.p12.q2",
+     "skill": "reading.g03.m3.s3",
+     "difficulty": 3,
+     "question": "¿Cómo se siente Zoé antes de cantar?",
+     "why": "Tiene el estómago apretado y se jala la manga: está nerviosa.",
+     "choices": [
+      {
+       "text": "Nerviosa",
+       "correct": true
+      },
+      {
+       "text": "Enojada",
+       "correct": false
+      },
+      {
+       "text": "Aburrida",
+       "correct": false
+      },
+      {
+       "text": "Con sueño",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.child.p12.q3",
+     "skill": "reading.g03.m4.s3",
+     "difficulty": 3.3,
+     "question": "Según las dos partes, ¿qué tienen en común Zoé y Damián?",
+     "why": "Los dos van a mostrar algo ante su familia y sienten nervios.",
+     "choices": [
+      {
+       "text": "Los dos aprenden un truco de magia",
+       "correct": false
+      },
+      {
+       "text": "Los dos sienten nervios antes de mostrar algo",
+       "correct": true
+      },
+      {
+       "text": "Los dos se esconden y no salen",
+       "correct": false
+      },
+      {
+       "text": "Los dos cantan para sus primos",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g03.adult.p09",
+   "grade": 3,
+   "audience": "adult",
+   "title": "El taller del relojero",
+   "kind": "story",
+   "source": "made up",
+   "text": "Don Aurelio arregla relojes en un local angosto, junto a la parada del autobús. Tiene las herramientas ordenadas en un paño verde: pinzas, lupas y unos desarmadores tan chiquitos que parecen agujas. Cuando llega un cliente, primero escucha la historia del reloj. Después abre la tapa con calma. Ayer, una mujer le llevó el reloj de su madre, que llevaba años parado en un cajón. Mientras ella esperaba, él limpió las piezas y cambió la pila. Al oír el primer tic tac, la mujer se quedó callada un momento y se llevó el reloj al oído.",
+   "questions": [
+    {
+     "id": "es.r.g03.adult.p09.q1",
+     "skill": "reading.g03.m1.s1",
+     "difficulty": 2.7,
+     "question": "¿Cuál es la palabra base de «relojero»?",
+     "why": "«Relojero» viene de «reloj»: es la persona que arregla relojes.",
+     "choices": [
+      {
+       "text": "rojo",
+       "correct": false
+      },
+      {
+       "text": "reja",
+       "correct": false
+      },
+      {
+       "text": "reloj",
+       "correct": true
+      },
+      {
+       "text": "lejos",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.adult.p09.q2",
+     "skill": "reading.g03.m2.s1",
+     "difficulty": 3,
+     "question": "Lee: «Mientras ella esperaba, él limpió las piezas y cambió la pila». ¿Dónde haces una pausa corta?",
+     "why": "La coma después de «esperaba» pide una pausa corta.",
+     "choices": [
+      {
+       "text": "Después de «esperaba»",
+       "correct": true
+      },
+      {
+       "text": "Después de «cambió»",
+       "correct": false
+      },
+      {
+       "text": "Después de «Mientras»",
+       "correct": false
+      },
+      {
+       "text": "Después de «limpió»",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.adult.p09.q3",
+     "skill": "reading.g03.m3.s1",
+     "difficulty": 3,
+     "question": "¿Qué hace don Aurelio primero cuando llega un cliente?",
+     "why": "El texto dice que primero escucha la historia del reloj.",
+     "choices": [
+      {
+       "text": "Cambia la pila",
+       "correct": false
+      },
+      {
+       "text": "Abre la tapa de inmediato",
+       "correct": false
+      },
+      {
+       "text": "Cobra el trabajo",
+       "correct": false
+      },
+      {
+       "text": "Escucha la historia del reloj",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g03.adult.p10",
+   "grade": 3,
+   "audience": "adult",
+   "title": "Dos maneras de aprender",
+   "kind": "story",
+   "source": "made up",
+   "text": "Parte 1. Maritza quería manejar. Los sábados practicaba con su primo en un estacionamiento vacío. La primera vez no pudo estacionarse entre dos conos. Pidió repetir el ejercicio una y otra vez, hasta que le salió.\nParte 2. Don Baltasar quería mandar mensajes de voz a su hija, que vive lejos. Su nieta le enseñó qué botón apretar. Él borró el primero sin querer y tuvo que regrabarlo. Ella le preguntó en voz suave: «¿Lo intentamos otra vez?». Esa noche, su hija le contestó con un audio largo.",
+   "questions": [
+    {
+     "id": "es.r.g03.adult.p10.q1",
+     "skill": "reading.g03.m4.s1",
+     "difficulty": 2.7,
+     "question": "¿En qué se parecen las dos partes?",
+     "why": "Maritza repite el ejercicio y don Baltasar graba de nuevo.",
+     "choices": [
+      {
+       "text": "Las dos personas aprenden a manejar un auto",
+       "correct": false
+      },
+      {
+       "text": "Una hija enseña a su padre por teléfono",
+       "correct": false
+      },
+      {
+       "text": "Una persona adulta practica algo nuevo hasta lograrlo",
+       "correct": true
+      },
+      {
+       "text": "Las dos personas se rinden al primer error",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.adult.p10.q2",
+     "skill": "reading.g03.m1.s2",
+     "difficulty": 3,
+     "question": "En «regrabarlo», ¿qué quiere decir «re-»?",
+     "why": "«Re-» quiere decir otra vez: regrabar es grabar de nuevo.",
+     "choices": [
+      {
+       "text": "Hacer algo por primera vez",
+       "correct": false
+      },
+      {
+       "text": "Hacer algo otra vez",
+       "correct": true
+      },
+      {
+       "text": "Hacer algo sin querer",
+       "correct": false
+      },
+      {
+       "text": "Dejar de hacer algo",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.adult.p10.q3",
+     "skill": "reading.g03.m2.s2",
+     "difficulty": 3,
+     "question": "¿Quién pregunta «¿Lo intentamos otra vez?» y cómo habla?",
+     "why": "El texto dice que su nieta le preguntó en voz suave.",
+     "choices": [
+      {
+       "text": "El primo de Maritza, a gritos",
+       "correct": false
+      },
+      {
+       "text": "La nieta de don Baltasar, en voz suave",
+       "correct": true
+      },
+      {
+       "text": "Maritza, en voz muy alta",
+       "correct": false
+      },
+      {
+       "text": "La hija de don Baltasar, llorando",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g03.adult.p11",
+   "grade": 3,
+   "audience": "adult",
+   "title": "Turno de día y turno de noche",
+   "kind": "story",
+   "source": "made up",
+   "text": "Parte 1. Roxana trabaja en una cafetería desde muy temprano. Cuando abre, todavía hay poca gente en la calle. A las nueve el local está lleno y ella casi no puede sentarse. Sale a las dos y recoge a su sobrino.\nParte 2. Su hermano Néstor limpia oficinas de noche. Entra cuando los empleados ya se fueron, y trabaja con el edificio en silencio. Pone la radio bajito. Es muy silencioso al pasar junto al guardia, que a veces dormita en su silla.",
+   "questions": [
+    {
+     "id": "es.r.g03.adult.p11.q1",
+     "skill": "reading.g03.m3.s2",
+     "difficulty": 3,
+     "question": "¿Qué oración prueba que Néstor trabaja cuando las oficinas están vacías?",
+     "why": "Si los empleados ya se fueron, las oficinas están vacías.",
+     "choices": [
+      {
+       "text": "Sale a las dos y recoge a su sobrino.",
+       "correct": false
+      },
+      {
+       "text": "El guardia a veces dormita en su silla.",
+       "correct": false
+      },
+      {
+       "text": "Pone la radio bajito.",
+       "correct": false
+      },
+      {
+       "text": "Entra cuando los empleados ya se fueron.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.adult.p11.q2",
+     "skill": "reading.g03.m4.s2",
+     "difficulty": 3,
+     "question": "¿En qué son diferentes los dos trabajos?",
+     "why": "Roxana trabaja de día con mucha gente y Néstor de noche casi solo.",
+     "choices": [
+      {
+       "text": "Uno es de día con gente y el otro de noche en silencio",
+       "correct": true
+      },
+      {
+       "text": "Uno paga por hora y el otro por semana",
+       "correct": false
+      },
+      {
+       "text": "Uno es de Néstor y el otro de su sobrino",
+       "correct": false
+      },
+      {
+       "text": "Uno es en una cafetería y el otro en un hospital",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.adult.p11.q3",
+     "skill": "reading.g03.m1.s3",
+     "difficulty": 2.7,
+     "question": "¿Qué quiere decir «silencioso»?",
+     "why": "«Silencioso» viene de «silencio»: es quien casi no hace ruido.",
+     "choices": [
+      {
+       "text": "Que habla todo el tiempo",
+       "correct": false
+      },
+      {
+       "text": "Que no quiere trabajar",
+       "correct": false
+      },
+      {
+       "text": "Que camina muy rápido",
+       "correct": false
+      },
+      {
+       "text": "Que casi no hace ruido",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g03.adult.p12",
+   "grade": 3,
+   "audience": "adult",
+   "title": "Dos llamadas",
+   "kind": "story",
+   "source": "made up",
+   "text": "Parte 1. Araceli esperaba la llamada de una escuela de cocina. Revisaba el teléfono cada cinco minutos y no podía sentarse. Cuando por fin sonó, le dijeron que había un lugar para ella en el curso. Colgó y abrazó a su gata.\nParte 2. Gonzalo tenía que llamar al dueño de un taller para pedir trabajo. Escribió en un papel lo que quería decir. Le temblaba un poco la voz al empezar, pero siguió leyendo su nota. El dueño lo citó para el lunes.",
+   "questions": [
+    {
+     "id": "es.r.g03.adult.p12.q1",
+     "skill": "reading.g03.m2.s3",
+     "difficulty": 2.7,
+     "question": "Alguien leyó: «Escribió en un plato lo que quería decir». ¿Qué palabra dice de verdad el texto?",
+     "why": "El texto dice «papel», no «plato».",
+     "choices": [
+      {
+       "text": "pastel",
+       "correct": false
+      },
+      {
+       "text": "plato",
+       "correct": false
+      },
+      {
+       "text": "papel",
+       "correct": true
+      },
+      {
+       "text": "pared",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.adult.p12.q2",
+     "skill": "reading.g03.m3.s3",
+     "difficulty": 3,
+     "question": "¿Cómo se siente Araceli mientras espera?",
+     "why": "Revisa el teléfono a cada rato y no puede sentarse: está inquieta.",
+     "choices": [
+      {
+       "text": "Aburrida",
+       "correct": false
+      },
+      {
+       "text": "Inquieta",
+       "correct": true
+      },
+      {
+       "text": "Ofendida",
+       "correct": false
+      },
+      {
+       "text": "Tranquila",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g03.adult.p12.q3",
+     "skill": "reading.g03.m4.s3",
+     "difficulty": 3.3,
+     "question": "Según las dos partes, ¿qué tienen en común Araceli y Gonzalo?",
+     "why": "A los dos les importa mucho una llamada y reciben buenas noticias.",
+     "choices": [
+      {
+       "text": "Los dos buscan trabajo en un taller",
+       "correct": false
+      },
+      {
+       "text": "Los dos esperan sin hacer nada",
+       "correct": false
+      },
+      {
+       "text": "Los dos entran a una escuela de cocina",
+       "correct": false
+      },
+      {
+       "text": "Los dos logran un paso nuevo por teléfono",
+       "correct": true
+      }
+     ]
+    }
+   ]
   }
  ]
 }
