@@ -94,7 +94,8 @@ Deno.test("it is off: no other migration, edge function or app file names it, an
     for (const e of Deno.readDirSync(dir)) {
       const u = new URL(e.name + (e.isDirectory ? "/" : ""), dir);
       if (e.isDirectory) walk(u);
-      else if (/\.(sql|tsx?|m?js)$/.test(e.name) && e.name !== FILE) {
+      // The Supabase type file is generated from the live database: it lists every function there, and calls none.
+      else if (/\.(sql|tsx?|m?js)$/.test(e.name) && e.name !== FILE && !u.pathname.endsWith("/integrations/supabase/types.ts")) {
         seen++;
         if (Deno.readTextFileSync(u).includes("purge_old_sessions")) hits.push(u.pathname);
       }

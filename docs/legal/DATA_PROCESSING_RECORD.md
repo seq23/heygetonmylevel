@@ -100,6 +100,7 @@ The following data categories are explicitly NOT collected:
 |-----------|----------|---------|----------|------------|
 | Lovable Cloud | Hosting provider | Application hosting | Cloud infrastructure | Standard security |
 | Lovable AI | AI service | Content generation | Cloud infrastructure | No personal data shared |
+| Cloudflare (Workers AI) | AI service | Writing help, 13 and older | Cloud infrastructure | The learner's short piece, only when sent; not stored by us |
 | Resend | Email service | Feedback delivery | United States | Privacy policy compliance |
 
 ### 5.3 Data Sharing

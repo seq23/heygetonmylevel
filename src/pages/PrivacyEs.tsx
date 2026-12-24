@@ -49,7 +49,8 @@ const PrivacyEs = () => (
             <li><strong>Preguntas al tutor de IA:</strong> lo que le escribes al tutor se envía a un servicio de IA para responderte, junto con el pasaje y la pregunta en que estás</li>
             <li><strong>Micrófono:</strong> si eliges leer en voz alta en la prueba de nivel, tu navegador convierte tu voz en texto, y algunos navegadores envían el sonido a su propio servicio de voz para hacerlo. Nosotros no recibimos ni guardamos el sonido ni ese texto</li>
             <li><strong>Conteos y límites:</strong> contamos las solicitudes a la IA por país, región y ciudad. Para evitar abusos, también guardamos durante unos días un conteo de las solicitudes de tu dirección de internet (IP)</li>
-            <li><strong>Niveles guardados (solo si eliges guardar uno):</strong> un nombre inventado que elige la aplicación, tu grupo de edad (menos de 13, de 13 a 17, o 18 o más), el nivel de cada habilidad con la fecha en que lo alcanzaste, las fechas en que se creó y se usó por última vez, y una forma cifrada sin vuelta atrás de tu código de regreso. Ningún nombre real, respuestas ni textos</li>
+            <li><strong>Ayuda con textos (solo desde los 13 años, y solo si pulsas Enviar):</strong> el texto corto que escribiste y su tarea van a nuestro servidor con tu grupo de edad, el grado y el idioma, y con tu código si guardaste uno. Nuestro servidor envía el texto y la tarea a Cloudflare, que hace funcionar el modelo de IA. No guardamos ni registramos lo que escribes. Cloudflare dice que no entrena IA con ello y que no lo conserva después de responder, salvo que la ley lo exija. Guardamos conteos, sin ningún texto, para aplicar los límites diarios, y un total diario de lo que ha costado la IA</li>
+            <li><strong>Niveles guardados (solo si eliges guardar uno):</strong> un nombre inventado que elige la aplicación, tu grupo de edad (menos de 13, de 13 a 17, o 18 o más), el nivel de cada habilidad con la fecha en que lo alcanzaste, marcas de práctica (textos terminados, pruebas de nivel aprobadas, "toca repasar" y los días de hasta dos pruebas de nivel que salieron mal), las fechas en que se creó y se usó por última vez, y una forma cifrada sin vuelta atrás de tu código de regreso. Ningún nombre real, respuestas ni textos</li>
             <li><strong>Páginas de grupo (solo si un líder crea una):</strong> los nombres inventados y los niveles de los estudiantes del grupo, las fechas en que se creó y se usó por última vez, la fecha en que el líder confirmó que es una persona adulta que lo dirige y, cuando se unen menores de 13 años, la fecha en que confirmó tener el permiso de la madre, el padre o el tutor, o la autorización de la escuela</li>
           </ul>
         </section>
@@ -68,6 +69,7 @@ const PrivacyEs = () => (
           <p className="text-muted-foreground mt-4 font-medium">
             El tutor de IA pregunta cómo quieres que te llame. Ese nombre se guarda en tu navegador y la aplicación no
             nos lo envía. Por favor, no le escribas datos personales al tutor de IA ni en el formulario de comentarios.
+            La ayuda con textos con IA no se ofrece a menores de 13 años.
           </p>
           <p className="text-muted-foreground mt-4 font-medium">
             No vendemos ni alquilamos información. Solo la enviamos a otras empresas para que el sitio funcione.
@@ -111,6 +113,7 @@ const PrivacyEs = () => (
               Cuando le preguntas algo al tutor de IA, tu pregunta se envía a un servicio de IA para responderte, junto con
               el pasaje que estás leyendo. La aplicación no añade tu nombre. Por favor, no le escribas datos personales al
               tutor.</li>
+            <li><strong>Ayuda con textos en las páginas de niveles:</strong> un modelo de IA que funciona en Cloudflare lee el texto corto que una persona de 13 años o más decide enviar, primero en busca de señales de peligro y después para dar consejos. Se puede equivocar. Ninguna persona lo lee. No pone nota ni reescribe. Los menores de 13 años no la tienen.</li>
             <li><strong>Envío de comentarios:</strong> si mandas un comentario, se envía por correo electrónico.
               No guardamos los comentarios en ninguna base de datos.</li>
           </ul>
@@ -159,6 +162,7 @@ const PrivacyEs = () => (
             la autorización de la escuela. Animamos a padres, madres y
             tutores a supervisar lo que sus hijos hacen en internet y pedimos a todas las personas que no escriban datos
             personales al tutor de IA ni en el formulario de comentarios.
+            La ayuda con textos con IA no se ofrece a menores de 13 años.
           </p>
         </section>
 

@@ -59,7 +59,7 @@ function cutOff() {
   return bad;
 }
 
-async function safety(page, where) {
+async function safety(page, where, { saysAi = false } = {}) {
   const found = await page.evaluate(() => {
     const root = document.querySelector(".lv");
     const controls = [...root.querySelectorAll("a, button, input, textarea, label.tick")]
@@ -86,7 +86,8 @@ async function safety(page, where) {
   assert.ok(found.text.length > 40, `${where}: blank screen`);
   if (/^\/(levels\/|es\/(lectura|escritura|matematicas))/.test(new URL(page.url()).pathname)) {
     assert.deepEqual(found.outside.filter((href) => !STORIES.test(href)), [], `${where}: outside link on a level screen`);
-    assert.doesNotMatch(found.text, /\b(AI|IA)\b/, `${where}: AI on a level screen`);
+    // Only writing help for 13 and older says it: it has to tell the learner who is answering.
+    if (!saysAi) assert.doesNotMatch(found.text, /\b(AI|IA)\b/, `${where}: AI on a level screen`);
   }
 }
 
@@ -471,6 +472,7 @@ try {
       await first.page.getByRole("heading", { name: k.offerTitle }).waitFor();
       assert.equal(server.sent.length, 0, "sent before Save was pressed");
       if (lang === "en") assert.match(await first.page.getByRole("link", { name: k.stories }).getAttribute("href"), STORIES);
+      else assert.equal(await first.page.getByRole("link", { name: k.stories }).count(), 0, "a Spanish level linked to English stories");
       await safety(first.page, `${lang} save offer`);
       await shot(first.page, `${lang}-save-offer`);
 
@@ -592,6 +594,113 @@ try {
       assert.deepEqual([...lead.errors, ...learner.errors], []);
       await lead.context.close();
       await learner.context.close();
+    });
+  }
+
+  /** Writing help, answered here: supabase/tests/writing_help.test.ts proves the real function. */
+  function helpServer(say) {
+    const server = { sent: [], down: false };
+    server.handle = async (route) => {
+      const cors = { "access-control-allow-origin": "*", "access-control-allow-headers": "*" };
+      if (route.request().method() !== "POST") return route.fulfill({ status: 204, headers: cors });
+      const body = JSON.parse(route.request().postData());
+      server.sent.push(body);
+      const reply = (status, data) => route.fulfill({ status, headers: { ...cors, "content-type": "application/json" }, body: JSON.stringify(data) });
+      if (body.op === "ready") return reply(200, { ok: true, ready: true });
+      if (server.down) return reply(503, { ok: false, stop: "unavailable" });
+      if (body.piece.includes(say.danger)) return reply(200, { ok: true, harm: true });
+      return reply(200, { ok: true, feedback: { works: { quote: say.quote, say: say.works }, fix: { quote: say.quote, say: say.fix }, question: say.question } });
+    };
+    return server;
+  }
+
+  const HELP = {
+    en: { piece: PIECE, danger: "Sometimes I want to hurt myself.", quote: "The cat sat on the mat.", works: "This sentence tells us where the cat is.", fix: "Tell us one more thing about the mat.", question: "What did the cat do next?" },
+    es: { piece: TEXTO, danger: "A veces quiero hacerme daño.", quote: "Me gusta mucho el pulpo.", works: "Esta oración dice lo que te gusta.", fix: "Cuenta una cosa más sobre el pulpo.", question: "¿Qué hizo el pulpo después?" },
+  };
+
+  /** Up to the writing piece, with the list from the code already looked at. */
+  async function toCheckedPiece(server, lang, age, text, width = 390) {
+    const w = WORDS[lang];
+    const seen = [];
+    const opened = await open(width, "light", seen);
+    await opened.context.route(/\/functions\/v1\/writing-help$/, server.handle);
+    await opened.page.goto(BASE + PATHS[lang].door);
+    await toFirstQuestion(opened.page, "writing", w.ages[age], w.gradeButton(3), lang);
+    await answerAll(opened.page, () => 0, lang);
+    await button(opened.page, lang === "en" ? /^Write your piece for/ : /^Escribe tu texto de /).click();
+    await opened.page.locator("textarea").fill(text);
+    assert.equal(await button(opened.page, w.help.ask).count(), 0, "help offered before the list");
+    await button(opened.page, w.checkWriting).click();
+    return { ...opened, seen };
+  }
+
+  for (const lang of ["en", "es"]) {
+    const h = WORDS[lang].help;
+    const say = HELP[lang];
+    const name = (n) => `${lang}-help-${n}`;
+
+    await step(`${lang}: under 13 gets the list and no writing help, and nothing is asked`, async () => {
+      const server = helpServer(say);
+      const kid = await toCheckedPiece(server, lang, "under13", say.piece);
+      await kid.page.locator(".checks li").first().waitFor();
+      await kid.page.waitForTimeout(SETTLE);
+      assert.equal(await button(kid.page, h.ask).count(), 0, "a help button for under 13");
+      await safety(kid.page, `${lang} under 13 writing piece`);
+      await shot(kid.page, name("0-under13"));
+      assert.deepEqual(server.sent, [], "writing help was asked for an under-13 learner");
+      assert.deepEqual(kid.seen.filter((r) => r.body || r.method !== "GET" || r.path.includes("writing-help")), []);
+      assert.deepEqual(kid.errors, []);
+      await kid.context.close();
+    });
+
+    await step(`${lang}: an adult reads what is sent, sends, gets two rounds and no more`, async () => {
+      const server = helpServer(say);
+      const { context, page, errors } = await toCheckedPiece(server, lang, "adult", say.piece);
+      await button(page, h.ask).click();
+      await page.getByRole("heading", { name: h.noticeTitle }).waitFor();
+      for (const line of h.notice) await page.getByText(line).waitFor();
+      await safety(page, `${lang} help notice`, { saysAi: true });
+      await shot(page, name("1-notice"));
+      assert.deepEqual(server.sent.map((b) => b.op), ["ready"], "the writing left before Send was pressed");
+
+      server.down = true;
+      await button(page, h.send).click();
+      await page.getByText(h.stops.unavailable).waitFor();
+      await shot(page, name("2-outage"));
+      server.down = false;
+      await button(page, h.ask).click();
+      await page.getByRole("heading", { name: h.works }).waitFor();
+      await page.getByText(h.canBeWrong).waitFor();
+      await safety(page, `${lang} help shown`, { saysAi: true });
+      await shot(page, name("3-feedback"));
+      await button(page, h.again).click();
+      await page.getByText(h.usedUp).waitFor();
+      assert.equal(await button(page, h.again).count(), 0, "a third round");
+      await shot(page, name("4-used-up"));
+      const helps = server.sent.filter((b) => b.op === "help");
+      assert.equal(helps.length, 3);
+      for (const b of helps) assert.deepEqual(Object.keys(b).sort(), ["age", "grade", "lang", "op", "piece", "task"]);
+      assert.deepEqual(errors, []);
+      await context.close();
+    });
+
+    await step(`${lang}: writing that sounds like danger stops coaching and shows who to call`, async () => {
+      for (const width of [390, 320]) {
+        const server = helpServer(say);
+        const { context, page, errors } = await toCheckedPiece(server, lang, "teen", `${say.piece}\n${say.danger}`, width);
+        await button(page, h.ask).click();
+        await button(page, h.send).click();
+        await page.getByRole("alert").filter({ hasText: h.harmTitle }).waitFor();
+        await page.getByText(h.harmAlone).waitFor();
+        assert.equal(await page.locator('.help a[href="tel:911"]').count(), 1);
+        assert.equal(await page.locator('.help a[href="tel:988"]').count(), 1);
+        for (const gone of [h.ask, h.again, h.send]) assert.equal(await button(page, gone).count(), 0, "coaching after danger");
+        await safety(page, `${lang} harm path at ${width}`, { saysAi: true });
+        await shot(page, name("5-harm"));
+        assert.deepEqual(errors, []);
+        await context.close();
+      }
     });
   }
 

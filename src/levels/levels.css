@@ -128,6 +128,15 @@
 .lv textarea { width: 100%; min-height: 170px; border-radius: 14px; border: 2px solid var(--line); background: var(--card); color: inherit; padding: 12px; font: 400 17px/1.5 LvInter, system-ui, sans-serif; }
 .lv .checks { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
 .lv .checks .todo { font-weight: 600; }
+.lv .help { display: flex; flex-direction: column; gap: 8px; }
+.lv .help:empty { display: none; }
+.lv .help h3 { margin: 6px 0 0; font-size: 17px; }
+.lv .help p, .lv .help ul { margin: 0; }
+.lv .help blockquote { margin: 0; padding: 6px 12px; border-left: 4px solid var(--line); white-space: pre-wrap; overflow-wrap: anywhere; }
+.lv .help .notice { display: flex; flex-direction: column; gap: 8px; border: 2px solid var(--line); border-radius: 14px; padding: 12px; }
+.lv .help .notice .link { align-self: center; }
+.lv .help.harm { border: 2px solid var(--ink); border-radius: 14px; padding: 14px; }
+.lv .help.harm a { min-height: 44px; display: inline-flex; align-items: center; color: var(--link); font-weight: 700; }
 .lv .tick { display: flex; gap: 12px; align-items: center; min-height: 48px; cursor: pointer; }
 .lv .tick input { width: 24px; height: 24px; flex: none; }
 

@@ -7,6 +7,8 @@ export interface SavedSkill {
   level: number | null;
   passed: number[];
   pieces: number[];
+  /** "Time for a refresh": practice is one grade easier. The level itself does not move. */
+  refresh?: boolean;
   /** When the level last rose (set by the server). */
   at?: string | null;
 }

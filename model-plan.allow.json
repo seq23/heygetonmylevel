@@ -2,6 +2,7 @@
   "allow": [
     { "glob": "scripts/check-llm-routing.mjs", "group": "D", "reason": "the zero-paid guard: its self-test fixtures name off-plan models and endpoints to prove they are refused" },
     { "glob": "supabase/functions/generate-reading/handler.ts", "group": "B", "reason": "the reading product's own runtime (Lovable gateway, Gemini) for readers aged 5-85: customer product runtime of a parked app, pending her ruling (raised 3 Nov 2026)" },
-    { "glob": "config/product_inference.json", "group": "B", "reason": "manifest recording that same reading-product runtime lane and its model: pending her ruling with the handler" }
+    { "glob": "config/product_inference.json", "group": "B", "reason": "manifest recording that same reading-product runtime lane and its model: pending her ruling with the handler" },
+    { "glob": "supabase/functions/writing-help/handler.ts", "group": "B", "reason": "AI writing help in the Levels pages (13 and over only): the product's own runtime on Cloudflare Workers AI, a no-training route with a daily money stop in code; recorded in config/product_inference.json" }
   ]
 }
