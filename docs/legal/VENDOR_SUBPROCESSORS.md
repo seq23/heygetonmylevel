@@ -20,6 +20,7 @@ HeyGetOnMyLevel uses a minimal set of third-party services. This document provid
 |--------|----------|---------|-------------|----------------|----------------|
 | Lovable Cloud | Hosting | Application hosting, database, edge functions | Anonymous session data | No | Platform terms |
 | Lovable AI | AI Service | Educational content generation | Grade level + content type requests only | No | Platform terms |
+| Cloudflare (Workers AI) | AI Service | Writing help for learners 13 and older | The short piece and its task, only when the learner presses Send | May be, if the learner types personal details | Platform terms |
 | Resend | Email Delivery | Feedback message delivery | User-submitted feedback text only | No* | Yes |
 
 *Feedback could contain personal data if user ignores warnings. See risk mitigation below.
@@ -39,6 +40,7 @@ HeyGetOnMyLevel uses a minimal set of third-party services. This document provid
 | Vendor | Risk Factor | Mitigation |
 |--------|------------|------------|
 | Lovable AI | Receives content generation requests | No user data in requests; only grade level + content type |
+| Cloudflare (Workers AI) | Receives learners' short writing | 13 and older only; notice before sending; not stored or logged by us; Cloudflare says no training and no retention after answering; daily money stop |
 | Resend | Transmits feedback emails | PII warnings displayed; 500-char limit; no database storage |
 
 ### Tier 3 — Low Risk (Infrastructure Only)
@@ -53,6 +55,7 @@ No Tier 3 vendors currently. All vendors have some data interaction.
 |--------|---------------|-------|---------------|----------------|
 | Lovable Cloud | Yes | Platform-level | Cloud infrastructure | Yes |
 | Lovable AI | Yes | Platform-level | Cloud infrastructure | Yes |
+| Cloudflare | Yes | Yes | Cloud infrastructure | Yes |
 | Resend | Yes | Yes | United States | Yes |
 
 ---
@@ -116,3 +119,4 @@ When adding new vendors:
 | Version | Date | Changes |
 |---------|------|---------|
 | 1.0 | March 2026 | Initial vendor inventory |
+| 1.1 | December 2026 | Cloudflare Workers AI added for writing help |

@@ -93,7 +93,7 @@ Deno.test("under 13 and a missing or made-up age are refused before any database
   const { post, sent, pg } = await server();
   for (const age of ["under13", undefined, null, "", "13", "Teen", ["adult"], { teen: true }]) {
     const r = await post(ask({ age }));
-    assertEquals([r.status, r.body], [403, { ok: false, stop: "age" }], JSON.stringify(age));
+    assertEquals([r.status, r.body], [200, { ok: false, stop: "age" }], JSON.stringify(age));
   }
   assertEquals(sent.length, 0);
   assertEquals((await pg.query("SELECT * FROM writing_spend")).rows.length, 0);
@@ -104,7 +104,7 @@ Deno.test("a saved profile under 13 is refused whatever age the request claims",
   const child = await saved("under13");
   for (const age of ["teen", "adult"]) {
     const r = await post(ask({ age, code: child }));
-    assertEquals([r.status, r.body], [403, { ok: false, stop: "age" }], age);
+    assertEquals([r.status, r.body], [200, { ok: false, stop: "age" }], age);
   }
   assertEquals((await post(ask({ code: makeCode("learner") }))).body, { ok: false, stop: "not_found" });
   assertEquals((await post(ask({ code: makeCode("group") }))).body, { ok: false, stop: "bad_request" });
@@ -267,4 +267,16 @@ Deno.test("a subject's refresh flag survives a save that does not mention it", a
   assertEquals((await row()).refresh, true);
   await call(pg, "levels_save", { p_code_hash: hash, p_levels: { en: { math: { ...lv(5, [5]), refresh: false } } } });
   assertEquals((await row()).refresh, false);
+});
+
+Deno.test("the days a Level Check went badly are kept until the newer save answers them", async () => {
+  const pg = await db();
+  const hash = "b".repeat(64);
+  const row = async () => (await pg.query<{ levels: { en: { math: Record<string, unknown> } } }>("SELECT levels FROM levels_learners")).rows[0].levels.en.math.missed;
+  const missed = { grade: 6, days: ["2026-12-24"] };
+  await call(pg, "levels_create", { p_code_hash: hash, p_label: "3-7", p_age: "adult", p_levels: { en: { math: { ...lv(5, [5]), missed } } } });
+  await call(pg, "levels_save", { p_code_hash: hash, p_levels: { en: { math: lv(5, [5]) } } });
+  assertEquals(await row(), missed);
+  await call(pg, "levels_save", { p_code_hash: hash, p_levels: { en: { math: { ...lv(5, [5]), missed: { grade: 6, days: [] } } } } });
+  assertEquals(await row(), { grade: 6, days: [] });
 });

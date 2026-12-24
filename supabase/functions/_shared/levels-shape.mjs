@@ -64,12 +64,16 @@ const isObject = (v) => typeof v === "object" && v !== null && !Array.isArray(v)
 const only = (v, keys) => isObject(v) && Object.keys(v).every((k) => keys.includes(k));
 const grade = (g) => Number.isInteger(g) && g >= 1 && g <= TOP_GRADE;
 const grades = (v) => Array.isArray(v) && v.length <= TOP_GRADE && v.every(grade);
+const day = (d) => typeof d === "string" && /^\d{4}-\d{2}-\d{2}$/.test(d);
+/** The days a Level Check went badly: a grade and at most two calendar days. */
+const missed = (m) => only(m, ["grade", "days"]) && grade(m.grade) && Array.isArray(m.days) && m.days.length <= 2 && m.days.every(day);
 
 /** True when `levels` holds levels and nothing else. Anything unknown is refused, not dropped. */
 export function isLevels(levels) {
   return only(levels, LANGS) && Object.values(levels).every((subjects) =>
     only(subjects, SKILLS) && Object.values(subjects).every((s) =>
-      only(s, ["level", "passed", "pieces", "refresh"]) &&
+      only(s, ["level", "passed", "pieces", "refresh", "missed"]) &&
+      (s.missed === undefined || missed(s.missed)) &&
       (s.refresh === undefined || typeof s.refresh === "boolean") &&
       (s.level === null || (Number.isInteger(s.level) && s.level >= 0 && s.level <= TOP_GRADE)) &&
       grades(s.passed) && grades(s.pieces)));

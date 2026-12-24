@@ -4,7 +4,7 @@ import { SUBJECTS, blank } from "./engine.mjs";
 
 export const DEVICE_KEY = "levels.learner";
 const LANGS = ["en", "es"];
-const STOPS = ["not_found", "full", "permission_needed", "too_many"];
+const STOPS = ["not_found", "full", "permission_needed", "too_many", "age", "budget", "rounds"];
 
 const union = (a, b) => [...new Set([...a, ...b])].sort((x, y) => x - y);
 const higher = (a, b) => (a === null || a === undefined ? b ?? null : b === null || b === undefined ? a : Math.max(a, b));
@@ -15,15 +15,23 @@ export function toSaved(all) {
   for (const lang of LANGS) {
     for (const skill of SUBJECTS) {
       const r = all[lang][skill];
-      if (r.level === null && !r.passed.length && !r.pieces.length) continue;
+      if (r.level === null && !r.passed.length && !r.pieces.length && !r.missed) continue;
       (out[lang] ??= {})[skill] = {
         level: r.level, passed: union(r.passed, []), pieces: union(r.pieces, []),
         // Sent only once this tab or the server has said one way or the other: silence keeps the server's.
         ...(typeof r.refresh === "boolean" ? { refresh: r.refresh } : {}),
+        ...(r.missed ? { missed: r.missed } : {}),
       };
     }
   }
   return out;
+}
+
+/** Bad Level Check days from this tab and the server. An empty list here means answered: it wins. */
+function mergeMissed(here, there) {
+  if (!here || !there) return here ?? there;
+  if (here.grade !== there.grade || !here.days.length) return here;
+  return { grade: here.grade, days: union(here.days, there.days).slice(-2) };
 }
 
 /** This tab's records with a saved learner's levels folded in. */
@@ -32,8 +40,9 @@ export function mergeSaved(all, saved) {
     const r = all[lang][skill];
     const s = saved?.[lang]?.[skill];
     const refresh = r.refresh ?? s?.refresh;
+    const missed = mergeMissed(r.missed, s?.missed);
     return [skill, s ? { ...r, level: higher(r.level, s.level), passed: union(r.passed, s.passed ?? []), pieces: union(r.pieces, s.pieces ?? []),
-      ...(refresh === undefined ? {} : { refresh }) } : r];
+      ...(refresh === undefined ? {} : { refresh }), ...(missed ? { missed } : {}) } : r];
   }))]));
 }
 
@@ -48,7 +57,8 @@ export function hasNews(now, synced) {
     return higher(a.level, b.level) !== (b.level ?? null)
       || a.passed.some((g) => !(b.passed ?? []).includes(g))
       || a.pieces.some((g) => !(b.pieces ?? []).includes(g))
-      || (a.refresh !== undefined && a.refresh !== (b.refresh ?? false));
+      || (a.refresh !== undefined && a.refresh !== (b.refresh ?? false))
+      || (a.missed !== undefined && String(a.missed.days) !== String(b.missed?.days ?? []));
   }));
 }
 
@@ -61,6 +71,9 @@ export function readReply(data, error) {
   if (data?.ok === true) return data;
   return { ok: false, stop: data?.ok === false && STOPS.includes(data.stop) ? data.stop : "unavailable" };
 }
+
+/** Writing help from AI is only for 13 and older. A missing or unknown age gets none. */
+export const canHelp = (age) => age === "teen" || age === "adult";
 
 /** The stories that fit a checked reading level. Only the number travels, after the #. */
 export function storiesLink(level) {

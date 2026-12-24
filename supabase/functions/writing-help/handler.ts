@@ -102,7 +102,7 @@ export function makeHandler(deps: Deps, limits = LIMITS) {
   async function help(body: Args, ip: string): Promise<Args> {
     const bad = () => new Stop(400, "bad_request");
     // Age first: nothing else happens for an under-13 or an unsaid age. No database, no model.
-    if (body.age !== "teen" && body.age !== "adult") throw new Stop(403, "age");
+    if (body.age !== "teen" && body.age !== "adult") throw new Stop(200, "age");
     if (body.lang !== "en" && body.lang !== "es") throw bad();
     const lang = body.lang as Lang;
     const grade = body.grade;
@@ -123,7 +123,7 @@ export function makeHandler(deps: Deps, limits = LIMITS) {
     if (hash) {
       const who = await byCode(ip, "learner", hash, () => rpc("levels_writing_who", { p_code_hash: hash }) as Promise<Args | null>, (w) => !w);
       // The saved profile outranks what the request says: a band that is not teen or adult is refused.
-      if (who!.age !== "teen" && who!.age !== "adult") throw new Stop(403, "age");
+      if (who!.age !== "teen" && who!.age !== "adult") throw new Stop(200, "age");
       group = typeof who!.group === "string" ? who!.group : null;
     }
 

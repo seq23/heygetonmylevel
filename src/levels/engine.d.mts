@@ -36,9 +36,16 @@ export interface Run {
   repeats?: boolean;
 }
 
+export interface Missed {
+  grade: number;
+  days: string[];
+}
+
 export interface Rec {
   /** "Time for a refresh": practice is one grade easier until it goes well. */
   refresh?: boolean;
+  /** The days (up to two) a Level Check for this grade went badly. No days: answered or passed. */
+  missed?: Missed;
   level: number | null;
   picked: number | null;
   passed: number[];
@@ -65,7 +72,10 @@ export function moveNeeds(n: number): number;
 export function answer(run: Run, itemId: string, choice: number, pick: Pick): Run;
 export function stop(run: Run): Run;
 export function blank(): Rec;
-export function record(subject: Subject, rec: Rec, run: Run): Rec;
+export function record(subject: Subject, rec: Rec, run: Run, day?: string): Rec;
+export function today(d?: Date): string;
+export function offersEasier(rec: Rec): boolean;
+export function decideEasier(rec: Rec, yes: boolean): Rec;
 export function levelUp(subject: Subject, rec: Rec, grade: number): Rec;
 export function finishPiece(rec: Rec, grade: number): Rec;
 export function practiceGrade(rec: Rec): number | null;

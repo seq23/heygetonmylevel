@@ -278,10 +278,19 @@ test("one door out of the level screens: saved levels go through api.ts, and not
     // The device's store is only ever handed to the two helpers that keep a code when the learner asks.
     assert.doesNotMatch(code.replace(/(readDevice|writeDevice)\(window\.localStorage\b/g, "$1("), /localStorage/, file);
     if (file !== "api.ts") assert.doesNotMatch(code, /@\/integrations|supabase\.|supabase-js|createClient|functions\.invoke/i, file);
-    else assert.deepEqual(code.match(/invoke\([^,)]*/g), ['invoke("levels"'], file);
+    else {
+      assert.deepEqual(code.match(/invoke\([^,)]*/g), ["invoke(fn"], file);
+      // The door opens on two functions and no others.
+      assert.match(code, /\bfn: "levels" \| "writing-help" = "levels"/, file);
+    }
   }
-  // The screens with answers and writing on them cannot reach the server.
-  assert.deepEqual(callers.sort(), ["CodePage.tsx", "GroupPage.tsx", "LevelsContext.tsx", "parts.tsx"]);
+  // The screens with answers on them cannot reach the server. The one screen with writing on it that
+  // can is the writing help, asked for by name and only from a writing piece.
+  assert.deepEqual(callers.sort(), ["CodePage.tsx", "GroupPage.tsx", "LevelsContext.tsx", "WritingHelp.tsx", "parts.tsx"]);
+  assert.deepEqual(files.filter((f) => /from "\.\/WritingHelp"/.test(readFileSync(new URL(f, src), "utf8"))), ["Piece.tsx"]);
+  const help = readFileSync(new URL("WritingHelp.tsx", src), "utf8");
+  assert.deepEqual([...help.matchAll(/\bcall\("(\w+)", [^\n]*?, "([\w-]+)"/g)].map((m) => `${m[1]} ${m[2]}`), ["ready writing-help", "help writing-help"]);
+  assert.match(help, /canHelp\(age\)/);
 });
 
 test("a letter's sign-off is not the last sentence, and a missing end mark above it is still found", () => {

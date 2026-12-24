@@ -32,8 +32,9 @@ REVOKE ALL ON FUNCTION public.levels_writing_who(text) FROM PUBLIC, anon, authen
 GRANT EXECUTE ON FUNCTION public.writing_spend_add(bigint) TO service_role;
 GRANT EXECUTE ON FUNCTION public.levels_writing_who(text) TO service_role;
 
--- levels_merge as before, plus `refresh` ("time for a refresh"): the newer save's yes or no wins, and
--- a save that says nothing leaves the mark as it was. Levels still only go up.
+-- levels_merge as before, plus `refresh` ("time for a refresh") and `missed` (the days a Level Check
+-- went badly): the newer save's value wins, and a save that says nothing leaves it as it was. Levels
+-- still only go up.
 CREATE OR REPLACE FUNCTION public.levels_merge(p_old jsonb, p_new jsonb)
 RETURNS jsonb LANGUAGE plpgsql SET search_path = '' AS $$
 DECLARE
@@ -63,6 +64,12 @@ BEGIN
         part := part || jsonb_build_object('refresh', n -> 'refresh');
       ELSIF jsonb_typeof(o -> 'refresh') = 'boolean' THEN
         part := part || jsonb_build_object('refresh', o -> 'refresh');
+      END IF;
+      -- The days a Level Check went badly (up to two dates): the newer save's list wins.
+      IF jsonb_typeof(n -> 'missed') = 'object' THEN
+        part := part || jsonb_build_object('missed', n -> 'missed');
+      ELSIF jsonb_typeof(o -> 'missed') = 'object' THEN
+        part := part || jsonb_build_object('missed', o -> 'missed');
       END IF;
       merged := merged || jsonb_build_object(l, COALESCE(merged -> l, '{}'::jsonb) || jsonb_build_object(s, part));
     END LOOP;

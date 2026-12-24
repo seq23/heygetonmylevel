@@ -61,8 +61,8 @@ const CodePage = ({ lang = "en" }: { lang?: Lang }) => {
   const rows = SKILLS.map((skill) => ({ skill, shown: shownLevel(levels, skill, lang) }));
   const words = (s: NonNullable<ReturnType<typeof shownLevel>>) =>
     `${s.level === 0 ? k.startFirst : w.gradeName(s.level)}${s.from === lang ? "" : ` (${k.otherLang})`}${s.refresh ? ` · ${k.refresh}` : ""}`;
-  // Stories go by the reading level in the page's language: one language says nothing about the other.
-  const readingLevel = all[lang].reading.level;
+  // Time-2-Read stories are English only, so only an English page, with an English level, links to them.
+  const readingLevel = lang === "en" ? all.en.reading.level : null;
   const stories = storiesLink(readingLevel);
   const storiesPick = stories ? k.storiesPick(readingLevel === 0 ? k.startFirst : w.gradeName(readingLevel!)) : "";
   const name = labelName(saved.label, lang);

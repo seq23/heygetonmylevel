@@ -2,9 +2,10 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import {
-  emptyRecords, hasNews, mergeSaved, readDevice, readReply, shownLevel, storiesLink, toSaved, workTogether, writeDevice,
+  canHelp, emptyRecords, hasNews, mergeSaved, readDevice, readReply, shownLevel, storiesLink, toSaved, workTogether, writeDevice,
 } from "../src/levels/saved.mjs";
-import { blank, practiceGrade, practised, record } from "../src/levels/engine.mjs";
+import { blank, decideEasier, offersEasier, practiceGrade, practised, record } from "../src/levels/engine.mjs";
+import { isLevels } from "../supabase/functions/_shared/levels-shape.mjs";
 
 const lv = (level, passed = [], pieces = []) => ({ level, passed, pieces });
 
@@ -116,4 +117,49 @@ test("time for a refresh: the mark is sent, merged and shown, and silence keeps 
   const quiet = emptyRecords();
   quiet.en.math = { ...quiet.en.math, level: 4 };
   assert.equal("refresh" in toSaved(quiet).en.math, false);
+});
+
+const check = (grade, right, of = 10) => ({ used: [], result: { kind: "move", passed: right >= 8, right, of, grade } });
+
+test("two Level Checks that went badly on different days offer one grade easier, and only then", () => {
+  const one = record("math", { ...blank(), level: 4 }, check(5, 3), "2026-12-24");
+  assert.equal(offersEasier(one), false, "one bad day");
+  assert.equal(offersEasier(record("math", one, check(5, 2), "2026-12-24")), false, "the same day twice");
+  assert.equal(offersEasier(record("math", one, check(5, 6), "2026-12-27")), false, "six of ten is not badly");
+  const two = record("math", one, check(5, 4), "2026-12-27");
+  assert.equal(offersEasier(two), true);
+  assert.deepEqual([two.level, practiceGrade(two)], [4, 4], "nothing changes until someone decides");
+  const yes = decideEasier(two, true);
+  assert.deepEqual([yes.level, yes.refresh, practiceGrade(yes), offersEasier(yes)], [4, true, 3, false]);
+  const no = decideEasier(two, false);
+  assert.deepEqual([no.refresh, practiceGrade(no), offersEasier(no)], [undefined, 4, false]);
+  assert.equal(offersEasier(record("math", two, check(5, 9), "2026-12-28")), false, "a pass ends it");
+});
+
+test("with no checked level the picked grade moves down, and grade 1 is never offered", () => {
+  const miss = (picked) => record("math", record("math", { ...blank(), picked }, check(picked, 1), "2026-12-24"), check(picked, 1), "2026-12-25");
+  assert.equal(decideEasier(miss(3), true).picked, 2);
+  assert.equal(offersEasier(miss(1)), false);
+});
+
+test("the bad days are saved, merged across visits, and an answered offer stays answered", () => {
+  const all = emptyRecords();
+  all.en.math = record("math", { ...all.en.math, picked: 3 }, check(3, 1), "2026-12-24");
+  const sent = toSaved(all);
+  assert.deepEqual(sent.en.math.missed, { grade: 3, days: ["2026-12-24"] });
+  assert.equal(isLevels(sent), true, "the server takes it");
+  assert.equal(isLevels({ en: { math: { ...sent.en.math, missed: { grade: 3, days: ["wrote this"] } } } }), false, "a date and nothing else");
+
+  const next = emptyRecords();
+  next.en.math = record("math", { ...next.en.math, picked: 3 }, check(3, 1), "2026-12-27");
+  const back = mergeSaved(next, sent);
+  assert.equal(offersEasier(back.en.math), true, "the first day came back from the server");
+  const answered = { en: { ...back.en, math: decideEasier(back.en.math, false) }, es: back.es };
+  assert.ok(hasNews(answered, sent), "the answer is news");
+  assert.deepEqual(mergeSaved(answered, sent).en.math.missed.days, [], "an old save does not ask again");
+});
+
+test("writing help is for teen and adult only: under 13, no age and a made-up age get no button", () => {
+  assert.deepEqual(["teen", "adult"].map(canHelp), [true, true]);
+  assert.deepEqual(["under13", "", "child", undefined, null].map(canHelp), [false, false, false, false, false]);
 });
