@@ -53,6 +53,7 @@ const Privacy = () => {
               <li><strong>Reading level:</strong> The grade level you choose to practice, or that the level check picks</li>
               <li><strong>Practice answers:</strong> The answers you pick during reading practice, and whether they were right</li>
               <li><strong>AI tutor questions:</strong> What you type to the AI tutor is sent to an AI service to answer it, with the passage and question you are on</li>
+              <li><strong>Microphone:</strong> If you choose to read out loud in the level check, your browser turns your voice into text, and some browsers send the sound to their own speech service to do it. We do not receive or keep the sound or that text</li>
               <li><strong>Traffic counts and limits:</strong> We count AI requests by country, region and city. To stop misuse, we also keep a count of requests from your internet (IP) address for a few days</li>
             </ul>
           </section>

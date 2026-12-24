@@ -44,6 +44,10 @@ Session → Passages → Questions
 
 All related data is removed when the parent session is deleted.
 
+If the browser's delete request never arrives, the session stays. A clean-up for those,
+`purge_old_sessions()`, is built and **off**: nothing calls it, and by default it only counts.
+How to read it and turn it on: `docs/session-cleanup.md`.
+
 ### 3.2 Cached Passages
 
 Pre-generated reading passages in `cached_passages` table:

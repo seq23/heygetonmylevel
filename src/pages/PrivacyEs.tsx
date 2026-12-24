@@ -47,6 +47,7 @@ const PrivacyEs = () => (
             <li><strong>Nivel de lectura:</strong> el grado que eliges para practicar, o el que sugiere la prueba de nivel</li>
             <li><strong>Respuestas de práctica:</strong> las respuestas que eliges al practicar la lectura y si fueron correctas</li>
             <li><strong>Preguntas al tutor de IA:</strong> lo que le escribes al tutor se envía a un servicio de IA para responderte, junto con el pasaje y la pregunta en que estás</li>
+            <li><strong>Micrófono:</strong> si eliges leer en voz alta en la prueba de nivel, tu navegador convierte tu voz en texto, y algunos navegadores envían el sonido a su propio servicio de voz para hacerlo. Nosotros no recibimos ni guardamos el sonido ni ese texto</li>
             <li><strong>Conteos y límites:</strong> contamos las solicitudes a la IA por país, región y ciudad. Para evitar abusos, también guardamos durante unos días un conteo de las solicitudes de tu dirección de internet (IP)</li>
           </ul>
         </section>
