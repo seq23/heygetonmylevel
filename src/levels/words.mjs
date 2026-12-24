@@ -26,9 +26,9 @@ export const WORDS = {
   en: {
     names: { reading: "Reading", writing: "Writing", math: "Math" },
     about: {
-      reading: "Find a reading level with short stories and questions, then practice. Free, with no account.",
-      writing: "Find a writing level with short questions, then practice and write. Free, with no account.",
-      math: "Find a math level with a few questions at a time, then practice. Free, with no account.",
+      reading: "Find a reading level with short stories and questions, then practice at that level, from 1st grade to college. Free, with no account.",
+      writing: "Find a writing level with short questions, then practice and write short pieces, from 1st grade to college. Free, with no account.",
+      math: "Find a math level with a few questions at a time, then practice at that level, from 1st grade to college. Free, with no account.",
     },
     pageTitle: (name) => `${name}: find your level and practice — HeyGetOnMyLevel`,
     allDoors: "All doors",
@@ -157,9 +157,9 @@ export const WORDS = {
   es: {
     names: { reading: "Lectura", writing: "Escritura", math: "Matemáticas" },
     about: {
-      reading: "Descubre tu nivel de lectura con textos cortos y preguntas, y practica. Gratis y sin cuenta.",
-      writing: "Descubre tu nivel de escritura con preguntas cortas, practica y escribe. Gratis y sin cuenta.",
-      math: "Descubre tu nivel de matemáticas con pocas preguntas a la vez, y practica. Gratis y sin cuenta.",
+      reading: "Descubre tu nivel de lectura con textos cortos y preguntas, y practica desde 1.er grado hasta la universidad. Gratis y sin cuenta.",
+      writing: "Descubre tu nivel de escritura con preguntas cortas, practica y escribe, desde 1.er grado hasta la universidad. Gratis y sin cuenta.",
+      math: "Descubre tu nivel de matemáticas con pocas preguntas a la vez, y practica desde 1.er grado hasta la universidad. Gratis y sin cuenta.",
     },
     pageTitle: (name) => `${name}: descubre tu nivel y practica — HeyGetOnMyLevel`,
     allDoors: "Todas las puertas",
@@ -289,7 +289,7 @@ export const WORDS = {
 
 export const FRONT = {
   en: {
-    title: "Stories and extra help in reading, writing and math — HeyGetOnMyLevel",
+    title: "Extra help in reading, writing and math — HeyGetOnMyLevel",
     description: "Pick what your child needs today: a good story, or extra help. Find a level in reading, writing or math, then practice. Free, with no account.",
     otherName: "Español",
     ask: "What does your child need today?",
@@ -306,10 +306,10 @@ export const FRONT = {
     hintBold: "Behind in reading?",
     hint: "Tap Reading to find their level. Then pick stories that fit.",
     self: "Learning for yourself? Levels goes from 1st grade to college.",
-    foot: { app: "Reading practice app", curriculum: "Curriculum", about: "About", install: "Install", privacy: "Privacy", terms: "Terms" },
+    foot: { app: "Reading practice app", curriculum: "Curriculum", about: "About", install: "Install", privacy: "Privacy", terms: "Terms", contact: "Contact us" },
   },
   es: {
-    title: "Cuentos y ayuda en lectura, escritura y matemáticas — HeyGetOnMyLevel",
+    title: "Ayuda en lectura, escritura y matemáticas — HeyGetOnMyLevel",
     description: "Elige lo que tu hijo o hija necesita hoy: un buen cuento o ayuda extra. Descubre su nivel de lectura, escritura o matemáticas. Gratis y sin cuenta.",
     otherName: "English",
     ask: "¿Qué necesita tu hijo o hija hoy?",
@@ -326,6 +326,6 @@ export const FRONT = {
     hintBold: "¿Le cuesta leer?",
     hint: "Toca «Lectura» para descubrir su nivel y practicar.",
     self: "¿Aprendes por tu cuenta? Niveles va desde 1.er grado hasta la universidad.",
-    foot: { app: "App de práctica de lectura", curriculum: "Plan de estudios", about: "Acerca de (en inglés)", install: "Instalar", privacy: "Privacidad", terms: "Términos (en inglés)" },
+    foot: { app: "App de práctica de lectura", curriculum: "Plan de estudios", about: "Acerca de (en inglés)", install: "Instalar", privacy: "Privacidad", terms: "Términos (en inglés)", contact: "Contáctanos" },
   },
 };

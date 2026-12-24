@@ -120,7 +120,7 @@ All edge function invocations pass the `language` parameter:
 - Language preference is stored **only in the browser** (`localStorage`)
 - The `language` parameter is sent in API requests solely to control content generation language
 - No language preference is stored server-side or associated with any user identity
-- See [Privacy Policy](PRIVACY_POLICY.md) and [Zero-PII Compliance](ZERO_PII_COMPLIANCE_IMPLICATIONS.md) for full details
+- See [Privacy Policy](PRIVACY_POLICY.md) for full details
 
 ---
 
