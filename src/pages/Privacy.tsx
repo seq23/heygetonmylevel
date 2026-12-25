@@ -31,7 +31,7 @@ const Privacy = () => {
       <main id="main-content" className="container max-w-4xl py-8 px-6 flex-1">
         <div className="prose prose-slate dark:prose-invert max-w-none">
           <p className="text-muted-foreground text-sm mb-8">
-            Last updated: December 24, 2026
+            Last updated: December 25, 2026
           </p>
 
           <section className="card-elevated mb-6">
@@ -91,7 +91,8 @@ const Privacy = () => {
             </p>
             <p className="text-muted-foreground mb-4">
               If that request does not get through (for example, the connection drops, or a phone closes the page before
-              it can send it), the session can stay on our server, still with no name attached.
+              it can send it), a daily clean-up on our server deletes the session later: it removes practice sessions that
+              started more than 7 days ago and have had nothing added for 7 days.
             </p>
             <p className="text-muted-foreground mb-4">
               The Levels pages do not keep your answers or your writing. A level is saved only if you choose to save it.

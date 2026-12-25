@@ -21,3 +21,12 @@ test("both privacy pages say what happens with the microphone", () => {
   assert.match(page("Privacy"), /<strong>Microphone:/);
   assert.match(page("PrivacyEs"), /<strong>Micrófono:/);
 });
+
+// The privacy pages promise what the daily clean-up does, so the number of days comes from the job itself.
+test("both privacy pages give the days the session clean-up job really waits", () => {
+  const sql = readFileSync(new URL("../supabase/migrations/20261224000000_purge_old_sessions.sql", import.meta.url), "utf8");
+  const days = sql.match(/interval '(\d+) days'/)[1];
+  const said = (name, sentence) => page(name).replace(/\s+/g, " ").match(sentence)?.slice(1);
+  assert.deepEqual(said("Privacy", /started more than (\d+) days ago and have had nothing added for (\d+) days/), [days, days]);
+  assert.deepEqual(said("PrivacyEs", /empezaron hace más de (\d+) días y a las que no se les ha añadido nada en (\d+) días/), [days, days]);
+});

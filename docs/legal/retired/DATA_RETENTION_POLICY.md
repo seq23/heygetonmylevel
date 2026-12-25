@@ -1,7 +1,7 @@
 # Data Retention Policy
 
-**Document Version:** 1.3  
-**Last Updated:** December 24, 2026
+**Document Version:** 1.4  
+**Last Updated:** December 25, 2026
 
 ---
 
@@ -50,9 +50,10 @@ Session → Passages → Questions
 
 All related data is removed when the parent session is deleted.
 
-If the browser's delete request never arrives, the session stays. A clean-up for those,
-`purge_old_sessions()`, is built and **off**: nothing calls it, and by default it only counts.
-How to read it and turn it on: `docs/session-cleanup.md`.
+If the browser's delete request never arrives, `purge_old_sessions()` removes the session: it runs daily
+and deletes sessions that started more than 7 days ago and have had no passage or answer added for 7
+days, with everything attached to them. It does not touch cached passages, daily counts or saved levels.
+How it is scheduled and checked: `docs/session-cleanup.md`.
 
 ### 3.2 Cached Passages
 
@@ -106,3 +107,4 @@ This policy is reviewed:
 | 1.0 | March 2026 | Initial retention policy |
 | 1.1 | April 2026 | Added anonymous geo stats and AI usage stats retention; both are aggregated daily counts with no PII |
 | 1.3 | December 24, 2026 | Writing help: what is not kept and what is counted |
+| 1.4 | December 25, 2026 | The daily clean-up of old practice sessions is on |

@@ -1,7 +1,7 @@
 # Terms of Service
 
 **Effective Date:** January 2026  
-**Last Updated:** March 2026  
+**Last Updated:** December 25, 2026  
 **Version:** 1.0
 
 ---
@@ -215,7 +215,7 @@ We may update these Terms from time to time. Changes will be indicated by updati
 
 ### By You
 
-You may stop using the Service at any time. When you start a new session from the summary screen, or close the page, the reading practice app tries to delete your session. If that request does not get through, the session can stay on our server, still with no name attached.
+You may stop using the Service at any time. When you start a new session from the summary screen, or close the page, the reading practice app tries to delete your session. If that request does not get through, a daily clean-up on our server deletes the session later: it removes practice sessions that started more than 7 days ago and have had nothing added for 7 days.
 
 ### By Us
 

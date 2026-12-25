@@ -6,7 +6,7 @@ touches cached passages, the daily counts or saved levels.
 
 **It is on.** The owner approved deleting old sessions on 24 December 2026 and the job
 `purge-old-sessions` is scheduled for 09:20 UTC (03:20 Central) every day, up to 500 sessions a run.
-The first run is Friday 25 December 2026. The function keeps no copy of what it deletes.
+Its run on 25 December 2026 at 03:20 Central succeeded. The function keeps no copy of what it deletes.
 
 ## Checking it
 
@@ -32,10 +32,9 @@ All steps are run in the SQL editor.
    SELECT public.purge_old_sessions();
    ```
 
-4. **Only once a run has succeeded and step 3 shows a number under 500**, merge and publish the page
-   wording: the branch `work/levels-cleanup-wording` changes "How Long We Keep Data" on `/privacy`
-   and `/es/privacidad` and the two files in `docs/legal/`. Publishing it earlier would promise a
-   deletion that has not happened yet. Until it is published those pages say a session can stay.
+4. The page wording followed on 25 December 2026, after a run had succeeded: "How Long We Keep Data"
+   on `/privacy` and `/es/privacidad`, and the copies in `docs/legal/`, say the clean-up deletes those
+   sessions.
 
 ## Turning it off again
 

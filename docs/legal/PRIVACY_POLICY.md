@@ -1,8 +1,8 @@
 # Privacy Policy
 
 **Effective Date:** January 2026  
-**Last Updated:** December 24, 2026  
-**Version:** 1.4
+**Last Updated:** December 25, 2026  
+**Version:** 1.5
 
 ---
 
@@ -70,7 +70,7 @@ The AI tutor asks what to call you. That first name is saved in your browser, an
 
 The reading practice app keeps a practice session on our server under a random ID, with no name attached. When you start a new session from the summary screen, or close the page, the app tries to delete it.
 
-If that request does not get through (for example, the connection drops, or a phone closes the page before it can send it), the session can stay on our server, still with no name attached.
+If that request does not get through (for example, the connection drops, or a phone closes the page before it can send it), a daily clean-up on our server deletes the session later: it removes practice sessions that started more than 7 days ago and have had nothing added for 7 days.
 
 The Levels pages do not keep your answers or your writing. A level is saved only if you choose to save it. It stays until you press Delete my code, until a group leader removes a learner who was saved by joining their group or deletes that group, or until it has not been opened or saved for 12 months, when it is deleted automatically. A leader who deletes a group also deletes the learners who were saved by joining it; a learner who had a code before joining keeps it. Deleted entries may stay in our database host's backups until those backups are replaced.
 
@@ -183,3 +183,4 @@ If you have questions about this privacy policy or our practices, please email u
 | 1.2 | December 23, 2026 | Says what the code does about deletion, the AI tutor and browser storage |
 | 1.3 | December 24, 2026 | Saved levels, return codes and group pages: what is kept, for how long and how to delete it |
 | 1.4 | December 24, 2026 | AI writing help for learners 13 and older, on Cloudflare Workers AI |
+| 1.5 | December 25, 2026 | A daily clean-up now deletes practice sessions whose delete request did not get through |

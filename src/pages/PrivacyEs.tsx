@@ -27,7 +27,7 @@ const PrivacyEs = () => (
     <main id="main-content" className="container max-w-4xl py-8 px-6 flex-1">
       <div className="prose prose-slate dark:prose-invert max-w-none">
         <p className="text-muted-foreground text-sm mb-8">
-          Última actualización: 24 de diciembre de 2026
+          Última actualización: 25 de diciembre de 2026
         </p>
 
         <section className="card-elevated mb-6">
@@ -85,7 +85,8 @@ const PrivacyEs = () => (
           </p>
           <p className="text-muted-foreground mb-4">
             Si esa solicitud no llega (por ejemplo, si se corta la conexión o el teléfono cierra la página antes de
-            enviarla), la sesión puede quedarse en nuestro servidor, todavía sin ningún nombre.
+            enviarla), una limpieza diaria en nuestro servidor la borra más tarde: elimina las sesiones de práctica que
+            empezaron hace más de 7 días y a las que no se les ha añadido nada en 7 días.
           </p>
           <p className="text-muted-foreground mb-4">
             Las páginas de niveles no guardan tus respuestas ni tus textos. Un nivel se guarda solo si eliges guardarlo.
