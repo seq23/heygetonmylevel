@@ -184,6 +184,7 @@ For the feedback feature, we recommend parents:
 | No user data in prompts | Only grade level and content type sent |
 | Age-appropriate prompts | Content requests specify appropriate difficulty |
 | Content disclaimer | Terms of Service includes AI content notice |
+| Writing help | 13 and older only, refused by the server for under 13 or a missing age; a harm read runs before any coaching |
 
 ---
 

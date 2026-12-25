@@ -12,6 +12,7 @@ HeyGetOnMyLevel finds each learner's reading level through a short assessment (v
 - [Curriculum](/curriculum): 200-hour curriculum map across 5 grade bands and 20 modules.
 - [Early Elementary](/curriculum/early-elementary), [Upper Elementary](/curriculum/upper-elementary), [Middle School](/curriculum/middle-school), [High School](/curriculum/high-school), [College / Adult](/curriculum/college-adult): the four modules in each grade band.
 - [Install](/install): Add HeyGetOnMyLevel to your phone, tablet, or desktop as a PWA.
+- Writing help (13 and older), inside the writing level pages: short AI coaching on a learner's own piece, with no grade and no rewriting.
 
 ## Optional
 

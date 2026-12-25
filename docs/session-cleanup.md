@@ -1,43 +1,24 @@
-# Old session clean-up (OFF)
+# Old session clean-up (ON)
 
 `public.purge_old_sessions()` removes practice sessions that started over 7 days ago and had no
 passage or answer added in the last 7 days, with their passages, questions and answers. It never
 touches cached passages, the daily counts or saved levels.
 
-**It is off.** Nothing calls it and no schedule exists. Applying the migration deletes nothing.
+**It is on.** The owner approved deleting old sessions on 24 December 2026 and the job
+`purge-old-sessions` is scheduled for 09:20 UTC (03:20 Central) every day, up to 500 sessions a run.
+Its run on 25 December 2026 at 03:20 Central succeeded. The function keeps no copy of what it deletes.
 
-**Turning it on needs the owner's yes: it deletes rows that are on the live database now, and this
-function keeps no copy of them.** All steps are run in the SQL editor.
+## Checking it
 
-## Turning it on, in this order
+All steps are run in the SQL editor.
 
-1. Is the function there? Expect `t`. If `f`, apply
-   `supabase/migrations/20261224000000_purge_old_sessions.sql` first (it deletes nothing).
-
-   ```sql
-   SELECT to_regprocedure('public.purge_old_sessions(boolean,integer)') IS NOT NULL;
-   ```
-
-2. Count only, deletes nothing. Write the number down and show it to the owner with the request.
-
-   ```sql
-   SELECT public.purge_old_sessions();
-   ```
-
-3. After the yes, schedule it (09:20 UTC daily, up to 500 sessions a run):
-
-   ```sql
-   CREATE EXTENSION IF NOT EXISTS pg_cron;
-   SELECT cron.schedule('purge-old-sessions', '20 9 * * *', $$SELECT public.purge_old_sessions(true)$$);
-   ```
-
-4. Check it is there. Expect one row, `active` = `t`:
+1. Is it scheduled? Expect one row, `active` = `t`:
 
    ```sql
    SELECT jobname, schedule, active FROM cron.job WHERE jobname = 'purge-old-sessions';
    ```
 
-5. The next day, check the run. Expect `succeeded`:
+2. Did it run? Expect `succeeded`:
 
    ```sql
    SELECT status, return_message, start_time FROM cron.job_run_details
@@ -45,14 +26,15 @@ function keeps no copy of them.** All steps are run in the SQL editor.
     ORDER BY start_time DESC LIMIT 3;
    ```
 
-   Then run step 2 again. The number should have dropped. With a backlog over 500 it takes one day
-   per 500.
+3. How many are still waiting? Counts only, deletes nothing. It drops by up to 500 a day.
 
-6. **Only once step 2 shows a number under 500** (the backlog is gone), merge and publish the page
-   wording: the branch `work/levels-cleanup-wording` changes "How Long We Keep Data" on `/privacy`
-   and `/es/privacidad` and the two files in `docs/legal/`. Publishing it earlier would promise a
-   deletion that has not happened yet. Until it is published those pages rightly say a session can
-   stay.
+   ```sql
+   SELECT public.purge_old_sessions();
+   ```
+
+4. The page wording followed on 25 December 2026, after a run had succeeded: "How Long We Keep Data"
+   on `/privacy` and `/es/privacidad`, and the copies in `docs/legal/`, say the clean-up deletes those
+   sessions.
 
 ## Turning it off again
 

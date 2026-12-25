@@ -5,17 +5,15 @@
 import { corsFor, clientIp, identify, json, originRefused, type GuardDeps } from "../_shared/guard.ts";
 // @ts-types="../_shared/levels-shape.d.mts"
 import { AGE_BANDS, isLabel, isLevels, makeLabel, readCode, type CodeKind } from "../_shared/levels-shape.mjs";
+import { CODE_LIMITS, counters, DAY, HOUR, sha256, Stop } from "../_shared/levels-codes.ts";
 
 export const LIMITS = {
   requests: { hour: 600, day: 3000, globalDay: 20000 },
-  wrong: { hour: 30, day: 100 }, // wrong codes from one address
-  perCode: { learner: 60, leader: 240, join: 240 }, // requests an hour with one code
+  ...CODE_LIMITS,
   newRows: { hour: 150, globalDay: 2000 }, // learners saved for the first time
   newGroups: { day: 20 },
 };
 const BODY_MAX = 8192;
-const HOUR = 3600;
-const DAY = 86400;
 
 const FIELDS: Record<string, string[]> = {
   create: ["code", "label", "age", "levels"],
@@ -35,15 +33,6 @@ const FIELDS: Record<string, string[]> = {
 
 type Args = Record<string, unknown>;
 
-class Stop extends Error {
-  constructor(public status: number, public stop: string) {
-    super(stop);
-  }
-}
-
-const sha256 = async (text: string) =>
-  [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text)))].map((b) => b.toString(16).padStart(2, "0")).join("");
-
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 export function makeHandler(deps: GuardDeps, limits = LIMITS) {
@@ -54,26 +43,7 @@ export function makeHandler(deps: GuardDeps, limits = LIMITS) {
     return data;
   }
 
-  /** Counts one hit; refuses when that makes more than `max` in the window. */
-  async function count(bucket: string, window: number, max: number) {
-    const n = await rpc("rate_limit_hit", { p_bucket: bucket, p_window_seconds: window });
-    if (typeof n !== "number") throw new Error("no count");
-    if (n > max) throw new Stop(429, "too_many");
-  }
-
-  /** Runs a lookup by code, counted as a wrong guess unless the code turns out to be right. */
-  async function byCode<T>(ip: string, kind: CodeKind, hash: string, look: () => Promise<T>, missed: (found: T) => boolean): Promise<T> {
-    const wrong: [string, number, number][] = [
-      [`levels:wrong:${ip}:h`, HOUR, limits.wrong.hour],
-      [`levels:wrong:${ip}:d`, DAY, limits.wrong.day],
-    ];
-    for (const [bucket, window, max] of wrong) await count(bucket, window, max);
-    await count(`levels:code:${hash}:h`, HOUR, limits.perCode[kind]);
-    const found = await look();
-    if (missed(found)) throw new Stop(200, "not_found");
-    for (const [bucket, window] of wrong) await rpc("rate_limit_refund", { p_bucket: bucket, p_window_seconds: window });
-    return found;
-  }
+  const { count, byCode } = counters(rpc, limits);
 
   async function newRow(ip: string) {
     await count(`levels:new:${ip}:h`, HOUR, limits.newRows.hour);

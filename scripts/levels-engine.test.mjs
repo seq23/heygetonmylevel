@@ -4,7 +4,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 import {
-  AGES, SUBJECTS, TOP, answer, blank, finishPiece, gradeName, moveNeeds, nextGrade, practiceGrade, record,
+  AGES, MOVE, SUBJECTS, TOP, answer, blank, finishPiece, gradeName, moveNeeds, nextGrade, practiceGrade, record,
   startCheck, startGrade, startMove, stop,
 } from "../src/levels/engine.mjs";
 import { ContentError, audienceFor, mathSource, readingSource, writingSource } from "../src/levels/questions.mjs";
@@ -186,11 +186,88 @@ test("a Level Check uses fresh questions, then unanswered ones, then practised o
   const shown = all.slice(0, 2);
   const asked = startMove(1, source("writing", "adult"), all, shown);
   assert.equal(asked.repeats, true);
-  assert.equal(asked.items.length, all.length - shown.length);
+  assert.equal(asked.items.length, MOVE);
   assert.ok(asked.items.every((x) => !shown.includes(x.group)));
-  const practised = startMove(1, source("writing", "adult"), all, all.slice(0, 4));
-  assert.equal(practised.items.length, all.length);
+  // With hardly any unpractised ones left, the practised ones come back.
+  const practised = startMove(1, source("writing", "adult"), all, all.slice(0, 12));
+  assert.equal(practised.items.length, MOVE);
   assert.equal(practised.repeats, true);
+});
+
+const writingBoth = { en: writing, es: json("es/writing.json") };
+const spanishReading = readdirSync(new URL("es/reading/", dir)).filter((f) => /^grade-\d\d\.json$/.test(f)).sort().map((f) => json(`es/reading/${f}`));
+
+test("Spanish reading: a learner part-way through the first eight passages, or done with all of them, carries on with new ones", () => {
+  for (let grade = 1; grade <= TOP; grade++) {
+    for (const age of AGES) {
+      const audience = audienceFor(age, grade);
+      const set = spanishReading[grade - 1].passages.filter((p) => p.audience === audience);
+      const first = Array.from({ length: 8 }, (_, i) => `es.r.g${String(grade).padStart(2, "0")}.${audience}.p0${i + 1}`);
+      assert.ok(first.every((id) => set.some((p) => p.id === id)), `grade ${grade} ${audience}: an old passage is gone`);
+      for (const used of [first.slice(0, 3), first]) {
+        const pick = readingSource(spanishReading, age, seeded(grade));
+        const items = pick(grade, 3, used);
+        assert.equal(items.length, 3, `grade ${grade} ${audience}: nothing new after ${used.length}`);
+        assert.ok(items.every((x) => !used.includes(x.group)));
+        const check = startMove(grade, pick, used, used);
+        assert.equal(check.repeats, false, `grade ${grade} ${audience}: the Level Check repeats after ${used.length}`);
+        assert.ok(check.items.length >= 6 && check.items.every((x) => !used.includes(x.group)));
+      }
+    }
+  }
+});
+
+/** One Level Check answered wrong all the way, and what the learner's record holds after it. */
+function missedCheck(rec, grade, pick) {
+  const started = startMove(grade, pick, rec.used, rec.shown);
+  const { run } = play(started, pick, () => false);
+  return { rec: record("writing", rec, run), groups: started.items.map((x) => x.group), repeats: started.repeats };
+}
+
+for (const [lang, file] of Object.entries(writingBoth)) {
+  test(`${lang} writing: a level repeated meets new sentence questions, then not the ones just seen`, () => {
+    for (let grade = 1; grade <= 13; grade++) {
+      for (let seed = 1; seed <= 20; seed++) {
+        const pick = writingSource(file, seeded(seed));
+        const first = missedCheck(blank(), grade, pick);
+        const second = missedCheck(first.rec, grade, pick);
+        assert.equal(second.repeats, false, `grade ${grade} seed ${seed}: the second check repeats`);
+        assert.ok(second.groups.length >= 6);
+        assert.ok(second.groups.every((g) => !first.groups.includes(g)), `grade ${grade} seed ${seed}: asked again`);
+        // Every question has now been seen.
+        const third = missedCheck(second.rec, grade, pick);
+        assert.equal(third.repeats, true);
+        assert.ok(third.groups.length >= 6);
+        assert.ok(third.groups.every((g) => !second.groups.includes(g)), `grade ${grade} seed ${seed}: just seen`);
+        const fourth = missedCheck(third.rec, grade, pick);
+        assert.ok(fourth.groups.length >= 6);
+        assert.ok(fourth.groups.every((g) => !third.groups.includes(g)), `grade ${grade} seed ${seed}: just seen (fourth)`);
+      }
+    }
+  });
+}
+
+test("when fewer than six questions are fresh, the Level Check still asks every one of them", () => {
+  const all = writing.grades[0].sentence.items.map((x) => x.id);
+  for (let left = 1; left <= 5; left++) {
+    for (let seed = 1; seed <= 40; seed++) {
+      const fresh = all.slice(0, left);
+      const run = startMove(1, source("writing", "adult", seed), all.slice(left), []);
+      const groups = run.items.map((x) => x.group);
+      assert.ok(groups.length >= 6);
+      assert.ok(fresh.every((g) => groups.includes(g)), `${left} fresh, seed ${seed}`);
+    }
+  }
+});
+
+test("what was met last is kept last, so a repeat counts as just seen", () => {
+  const rec = { ...blank(), used: ["q1", "q2", "q3"] };
+  const pick = () => Array.from({ length: 6 }, (_, i) => ({ id: `q${i + 1}`, group: `q${i + 1}`, question: "?", choices: ["a", "b"], answer: 0 }));
+  const run = startMove(1, (grade, count, skip) => (skip.length ? [] : pick()), rec.used, []);
+  assert.deepEqual(run.used, ["q1", "q2", "q3", "q4", "q5", "q6"]);
+  // The record takes the order only from a finished check.
+  const { run: later } = play(startMove(1, () => pick(), ["q9", "q1", "q8"], []), () => pick(), () => false);
+  assert.deepEqual(record("writing", { ...blank(), used: ["q9", "q1", "q8"] }, later).used, ["q9", "q8", "q1", "q2", "q3", "q4", "q5", "q6"]);
 });
 
 for (const subject of SUBJECTS) {
@@ -278,10 +355,19 @@ test("one door out of the level screens: saved levels go through api.ts, and not
     // The device's store is only ever handed to the two helpers that keep a code when the learner asks.
     assert.doesNotMatch(code.replace(/(readDevice|writeDevice)\(window\.localStorage\b/g, "$1("), /localStorage/, file);
     if (file !== "api.ts") assert.doesNotMatch(code, /@\/integrations|supabase\.|supabase-js|createClient|functions\.invoke/i, file);
-    else assert.deepEqual(code.match(/invoke\([^,)]*/g), ['invoke("levels"'], file);
+    else {
+      assert.deepEqual(code.match(/invoke\([^,)]*/g), ["invoke(fn"], file);
+      // The door opens on two functions and no others.
+      assert.match(code, /\bfn: "levels" \| "writing-help" = "levels"/, file);
+    }
   }
-  // The screens with answers and writing on them cannot reach the server.
-  assert.deepEqual(callers.sort(), ["CodePage.tsx", "GroupPage.tsx", "LevelsContext.tsx", "parts.tsx"]);
+  // The screens with answers on them cannot reach the server. The one screen with writing on it that
+  // can is the writing help, asked for by name and only from a writing piece.
+  assert.deepEqual(callers.sort(), ["CodePage.tsx", "GroupPage.tsx", "LevelsContext.tsx", "WritingHelp.tsx", "parts.tsx"]);
+  assert.deepEqual(files.filter((f) => /from "\.\/WritingHelp"/.test(readFileSync(new URL(f, src), "utf8"))), ["Piece.tsx"]);
+  const help = readFileSync(new URL("WritingHelp.tsx", src), "utf8");
+  assert.deepEqual([...help.matchAll(/\bcall\("(\w+)", [^\n]*?, "([\w-]+)"/g)].map((m) => `${m[1]} ${m[2]}`), ["ready writing-help", "help writing-help"]);
+  assert.match(help, /canHelp\(age\)/);
 });
 
 test("a letter's sign-off is not the last sentence, and a missing end mark above it is still found", () => {

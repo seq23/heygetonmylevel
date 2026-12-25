@@ -689,6 +689,350 @@
      ]
     }
    ]
+  },
+  {
+   "id": "es.r.g09.shared.p09",
+   "grade": 9,
+   "audience": "shared",
+   "title": "La encuesta del autobús",
+   "kind": "story",
+   "source": "made up",
+   "text": "La clase de Itzel tenía que presentar un informe sobre un problema de la comunidad, y ella escogió el autobús que pasaba frente a la escuela. Todos decían que siempre llegaba tarde. La profesora Márquez le advirtió que «todos dicen» no era un punto de partida suficiente y le pidió que hiciera un registro.\nDurante diez días hábiles, Itzel anotó la hora en que el autobús se detenía en la parada y la comparó con el horario publicado. Luego tuvo que decidir qué contaría como retraso. Un minuto le parecía demasiado estricto; quince, demasiado generoso. Fijó el límite en cinco minutos y lo escribió al principio de su informe, para que cualquiera supiera con qué medida había juzgado.\nCuando fue a evaluar los datos, se llevó una sorpresa. El autobús de la mañana casi siempre cumplía. El de la tarde, en cambio, llegó tarde en siete de los diez días.\nItzel reconoció en la conclusión que su muestra era pequeña y que las dos semanas habían coincidido con una obra en la avenida. Recomendó repetir la observación cuando la obra terminara. La profesora subrayó esa frase y escribió al margen que un buen informe dice lo que se sabe y también hasta dónde.",
+   "questions": [
+    {
+     "id": "es.r.g09.shared.p09.q1",
+     "skill": "reading.g09.m1.s1",
+     "difficulty": 8.7,
+     "question": "Según el contexto, ¿qué quiere decir «evaluar los datos»?",
+     "why": "Itzel examina las horas anotadas para juzgar qué tan puntual fue el autobús.",
+     "choices": [
+      {
+       "text": "Examinarlos con un criterio para sacar un juicio sobre ellos.",
+       "correct": true
+      },
+      {
+       "text": "Borrarlos para empezar otra observación.",
+       "correct": false
+      },
+      {
+       "text": "Copiarlos en limpio sin cambiar nada.",
+       "correct": false
+      },
+      {
+       "text": "Inventar los que faltan para completar el informe.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g09.shared.p09.q2",
+     "skill": "reading.g09.m1.s2",
+     "difficulty": 9,
+     "question": "En «le pidió que hiciera un registro», «registro» es un sustantivo. ¿En cuál oración aparece un verbo de la misma familia?",
+     "why": "«Registró» es la forma verbal; en las otras oraciones la palabra sigue nombrando una cosa.",
+     "choices": [
+      {
+       "text": "El registro de Itzel duró diez días.",
+       "correct": false
+      },
+      {
+       "text": "Sin registro, solo había comentarios.",
+       "correct": false
+      },
+      {
+       "text": "Itzel registró cada llegada en su cuaderno.",
+       "correct": true
+      },
+      {
+       "text": "La profesora revisó aquel registro.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g09.shared.p09.q3",
+     "skill": "reading.g09.m1.s3",
+     "difficulty": 9.3,
+     "question": "La palabra «muestra» tiene varios usos. ¿Cuál es el sentido que tiene en este informe?",
+     "why": "Habla de las observaciones reunidas, una parte pequeña de todos los viajes del autobús.",
+     "choices": [
+      {
+       "text": "Una sala donde se exhiben cuadros.",
+       "correct": false
+      },
+      {
+       "text": "Una porción de producto que se regala en una tienda.",
+       "correct": false
+      },
+      {
+       "text": "El conjunto de casos observados, que representa solo una parte del total.",
+       "correct": true
+      },
+      {
+       "text": "Una prueba de cariño hacia alguien.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g09.shared.p10",
+   "grade": 9,
+   "audience": "shared",
+   "title": "Clases de manejo",
+   "kind": "story",
+   "source": "made up",
+   "text": "A los cincuenta y dos años, Graciela decidió aprender a manejar, y el único maestro disponible los domingos era su hijo Efrén.\nLa primera lección fue en el estacionamiento vacío de una escuela. Efrén daba las órdenes muy rápido: el espejo, el pie, la vuelta, ahora no, ya. Cuando el coche se apagó por tercera vez, resopló y preguntó cómo era posible que no lo entendiera si era facilísimo. Graciela apagó el radio, puso las manos en el regazo y le contó que él había tardado cuatro meses en aprender a amarrarse los zapatos. Ella había llegado tarde al trabajo muchas mañanas esperando en la puerta mientras él hacía el nudo, lo deshacía y volvía a empezar, porque no quería que nadie se lo hiciera.\nEfrén no contestó. Al domingo siguiente llevó una hoja con los pasos en letra grande y la pegó junto al tablero. Daba una indicación y esperaba. Si el coche se apagaba, miraba por la ventanilla y dejaba que ella encontrara la llave a su ritmo.\nEn la sexta lección, Graciela dio una vuelta completa a la manzana. Al estacionarse quedó con una rueda sobre la banqueta. Efrén abrió la boca, miró la hoja pegada junto al tablero y dijo que había sido una vuelta muy buena y que la banqueta la practicarían la próxima vez.",
+   "questions": [
+    {
+     "id": "es.r.g09.shared.p10.q1",
+     "skill": "reading.g09.m2.s1",
+     "difficulty": 8.7,
+     "question": "¿Cuál es el tema principal del relato?",
+     "why": "El hijo aprende a enseñar con la paciencia que su madre tuvo antes con él.",
+     "choices": [
+      {
+       "text": "Los hijos siempre saben más que sus padres.",
+       "correct": false
+      },
+      {
+       "text": "La paciencia que se recibió puede y debe devolverse.",
+       "correct": true
+      },
+      {
+       "text": "Aprender a manejar es imposible después de los cincuenta.",
+       "correct": false
+      },
+      {
+       "text": "Los coches antiguos se apagan con facilidad.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g09.shared.p10.q2",
+     "skill": "reading.g09.m2.s2",
+     "difficulty": 9,
+     "question": "¿Cómo cambia la forma de enseñar de Efrén?",
+     "why": "Al principio da órdenes rápidas y se irrita; después prepara los pasos y sabe esperar.",
+     "choices": [
+      {
+       "text": "Pasa de apurar a su madre a darle tiempo para aprender.",
+       "correct": true
+      },
+      {
+       "text": "Deja de enseñarle y le paga un instructor.",
+       "correct": false
+      },
+      {
+       "text": "Pasa de la calma a la impaciencia cada domingo.",
+       "correct": false
+      },
+      {
+       "text": "Sigue igual, pero cambia de estacionamiento.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g09.shared.p10.q3",
+     "skill": "reading.g09.m2.s3",
+     "difficulty": 9.3,
+     "question": "¿Qué aporta al tema el momento final en que Efrén mira la hoja antes de hablar?",
+     "why": "Se ve que contiene la crítica y elige animar, como se propuso desde el segundo domingo.",
+     "choices": [
+      {
+       "text": "Demuestra que olvidó cuáles eran los pasos para estacionarse.",
+       "correct": false
+      },
+      {
+       "text": "Muestra que todavía le cuesta, pero ahora decide ser paciente.",
+       "correct": true
+      },
+      {
+       "text": "Revela que no vio dónde había quedado el coche.",
+       "correct": false
+      },
+      {
+       "text": "Indica que la hoja prohíbe subir ruedas a la banqueta.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g09.shared.p11",
+   "grade": 9,
+   "audience": "shared",
+   "title": "Para quien riegue mi huerto",
+   "kind": "story",
+   "source": "made up",
+   "text": "Hola. Si estás leyendo esto, es que Ofelia te dio la llave y te tocó cuidar mis cajones del huerto comunitario mientras visito a mi hermana. Gracias. Son tres cajones, los que tienen una cinta azul.\nRiega temprano, antes de las nueve. A mediodía se pierde mucha agua y las hojas se ven tristes aunque la tierra esté mojada. Mete el dedo en la tierra antes de regar: si sale húmedo, déjala en paz. El cajón del cilantro pide más agua que los otros dos.\nSobre la manguera tengo que confesar algo. En julio la dejé abierta «solo mientras contestaba el teléfono». La llamada duró cuarenta minutos. Cuando colgué, los chiles flotaban, la señora del cajón de junto tenía un lago donde antes tenía rábanos y yo pasé el sábado siguiente sembrándolos de nuevo para pedirle perdón. Desde entonces pongo la alarma del teléfono cada vez que abro la llave, y te ruego que hagas lo mismo.\nLos tomates que se pongan rojos son tuyos. No los dejes en la mata por educación, porque se pasan y atraen bichos.\nCualquier duda, pregúntale a Ofelia, que sabe más que yo y lo admite menos. Vuelvo el veintidós.",
+   "questions": [
+    {
+     "id": "es.r.g09.shared.p11.q1",
+     "skill": "reading.g09.m3.s1",
+     "difficulty": 8.7,
+     "question": "¿Para qué se escribió esta nota?",
+     "why": "La nota explica cuándo regar, cuánto y qué precauciones tomar durante una ausencia.",
+     "choices": [
+      {
+       "text": "Para pedir disculpas a la vecina por unos rábanos.",
+       "correct": false
+      },
+      {
+       "text": "Para vender los tomates y el cilantro de los cajones.",
+       "correct": false
+      },
+      {
+       "text": "Para quejarse de Ofelia ante los demás del huerto.",
+       "correct": false
+      },
+      {
+       "text": "Para indicar a otra persona cómo cuidar el huerto durante un viaje.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g09.shared.p11.q2",
+     "skill": "reading.g09.m3.s2",
+     "difficulty": 9,
+     "question": "¿Quién es el lector más probable de la nota?",
+     "why": "Se dirige a quien recibió la llave para encargarse de los cajones.",
+     "choices": [
+      {
+       "text": "La señora que perdió sus rábanos en julio.",
+       "correct": false
+      },
+      {
+       "text": "El dueño del terreno donde está el huerto.",
+       "correct": false
+      },
+      {
+       "text": "Alguien que va a cuidar los cajones por unos días.",
+       "correct": true
+      },
+      {
+       "text": "La hermana de quien escribe la nota.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g09.shared.p11.q3",
+     "skill": "reading.g09.m3.s3",
+     "difficulty": 9.3,
+     "question": "¿Por qué se cuenta el episodio de la manguera?",
+     "why": "Con un caso propio y gracioso, quien escribe hace memorable la advertencia de poner alarma.",
+     "choices": [
+      {
+       "text": "Para que el lector recuerde no dejar la llave abierta sin vigilancia.",
+       "correct": true
+      },
+      {
+       "text": "Para demostrar que los chiles necesitan flotar en agua.",
+       "correct": false
+      },
+      {
+       "text": "Para explicar por qué ya no contesta el teléfono.",
+       "correct": false
+      },
+      {
+       "text": "Para recomendar que se siembren rábanos en sábado.",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g09.shared.p12",
+   "grade": 9,
+   "audience": "shared",
+   "title": "Préstamo de mesas y sillas",
+   "kind": "doc",
+   "source": "made up",
+   "text": "Casa del Barrio San Isidro: préstamo de mobiliario\nLa Casa presta hasta seis mesas plegables y cuarenta sillas a los vecinos inscritos, sin costo, para reuniones en domicilios o espacios del barrio.\nSolicitud. Se hace en la oficina con al menos diez días de anticipación. Las peticiones se atienden en orden de llegada. No se aceptan por teléfono.\nDepósito. Se deja un depósito en efectivo al recoger el mobiliario. Se devuelve completo si todo regresa limpio y en buen estado. Las actividades abiertas a todo el barrio y sin venta de boletos no pagan depósito.\nRecogida y devolución. El mobiliario se recoge los viernes de cuatro a siete y se devuelve el lunes siguiente antes de las diez de la mañana. El transporte corre por cuenta del solicitante.\nAtrasos. Quien devuelva después de la hora indicada no podrá solicitar otro préstamo durante dos meses. Si avisa antes del lunes de que no podrá llegar a tiempo y acuerda otra hora con la oficina, no se aplica esa medida.\nDaños. Una silla o mesa rota se repone por otra igual o se descuenta del depósito. El desgaste normal por el uso no se cobra.",
+   "questions": [
+    {
+     "id": "es.r.g09.shared.p12.q1",
+     "skill": "reading.g09.m4.s1",
+     "difficulty": 8.7,
+     "question": "¿En qué caso no hay que dejar depósito?",
+     "why": "El texto exime a las actividades abiertas a todo el barrio en las que no se venden boletos.",
+     "choices": [
+      {
+       "text": "Cuando se piden menos de cuarenta sillas.",
+       "correct": false
+      },
+      {
+       "text": "Cuando la actividad está abierta a todo el barrio y no vende boletos.",
+       "correct": true
+      },
+      {
+       "text": "Cuando el vecino recoge las sillas antes de las cinco.",
+       "correct": false
+      },
+      {
+       "text": "Cuando la solicitud se hace por teléfono.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g09.shared.p12.q2",
+     "skill": "reading.g09.m4.s2",
+     "difficulty": 9,
+     "question": "Una vecina quiere sillas para el sábado 20. ¿Qué debe hacer?",
+     "why": "Se solicita en la oficina con diez días de anticipación como mínimo.",
+     "choices": [
+      {
+       "text": "Pedirlas el lunes 15 y pagar un recargo.",
+       "correct": false
+      },
+      {
+       "text": "Llamar por teléfono el viernes 19 por la tarde.",
+       "correct": false
+      },
+      {
+       "text": "Recogerlas el sábado 20 por la mañana sin solicitud.",
+       "correct": false
+      },
+      {
+       "text": "Ir a la oficina a pedirlas a más tardar el día 9.",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g09.shared.p12.q3",
+     "skill": "reading.g09.m4.s3",
+     "difficulty": 9.3,
+     "question": "El sábado, Raúl se da cuenta de que no podrá devolver el lunes a las diez. ¿Qué le conviene hacer?",
+     "why": "Si avisa antes del lunes y acuerda otra hora, no pierde el derecho a pedir de nuevo.",
+     "choices": [
+      {
+       "text": "Dejar las sillas en la puerta de la Casa el domingo sin avisar.",
+       "correct": false
+      },
+      {
+       "text": "Esperar al lunes por la tarde y explicar lo ocurrido.",
+       "correct": false
+      },
+      {
+       "text": "Avisar a la oficina antes del lunes y acordar otra hora.",
+       "correct": true
+      },
+      {
+       "text": "Nada, porque el retraso solo importa si hay algo roto.",
+       "correct": false
+      }
+     ]
+    }
+   ]
   }
  ]
 }

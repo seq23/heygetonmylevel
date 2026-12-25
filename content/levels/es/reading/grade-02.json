@@ -1377,6 +1377,694 @@
      ]
     }
    ]
+  },
+  {
+   "id": "es.r.g02.child.p09",
+   "grade": 2,
+   "audience": "child",
+   "title": "El títere de calcetín",
+   "kind": "story",
+   "source": "made up",
+   "text": "Olivia quiere hacer un títere. Busca un calcetín viejo de su tío. Con hilo azul le cose dos botones para los ojos. Luego pega una lengua de fieltro rojo. Su hermanito Abel se sienta en el piso a mirar. Olivia mete la mano en el calcetín y el títere saluda. Abel aplaude y pide otra función.",
+   "questions": [
+    {
+     "id": "es.r.g02.child.p09.q1",
+     "skill": "reading.g02.m1.s1",
+     "difficulty": 1.7,
+     "question": "¿Qué palabra del cuento empieza con una letra que no suena?",
+     "why": "En «hilo», la letra h no suena.",
+     "choices": [
+      {
+       "text": "hilo",
+       "correct": true
+      },
+      {
+       "text": "rojo",
+       "correct": false
+      },
+      {
+       "text": "ojos",
+       "correct": false
+      },
+      {
+       "text": "mano",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.child.p09.q2",
+     "skill": "reading.g02.m2.s1",
+     "difficulty": 2,
+     "question": "¿Qué palabra está formada por dos palabras?",
+     "why": "«Sacapuntas» se forma con «saca» y «puntas».",
+     "choices": [
+      {
+       "text": "función",
+       "correct": false
+      },
+      {
+       "text": "sacapuntas",
+       "correct": true
+      },
+      {
+       "text": "botones",
+       "correct": false
+      },
+      {
+       "text": "calcetín",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.child.p09.q3",
+     "skill": "reading.g02.m3.s1",
+     "difficulty": 2,
+     "question": "¿De qué trata el cuento?",
+     "why": "Olivia cose y pega las partes del títere y después hace una función para Abel.",
+     "choices": [
+      {
+       "text": "De un tío que compra calcetines nuevos",
+       "correct": false
+      },
+      {
+       "text": "De Abel, que aprende a coser botones",
+       "correct": false
+      },
+      {
+       "text": "De una niña que pierde un botón azul",
+       "correct": false
+      },
+      {
+       "text": "De Olivia, que hace un títere y juega con él",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g02.child.p10",
+   "grade": 2,
+   "audience": "child",
+   "title": "Los frijoles de Teo",
+   "kind": "story",
+   "source": "made up",
+   "text": "Teo y su mamá van a sembrar frijoles. Primero llenan un bote con tierra. Después Teo hace tres hoyos con el dedo. En cada hoyo pone un frijol y lo tapa. Al final le echa un poco de agua. Deja el bote junto a la ventana, donde da el sol. Ahora Teo lo mira cada mañana.",
+   "questions": [
+    {
+     "id": "es.r.g02.child.p10.q1",
+     "skill": "reading.g02.m4.s1",
+     "difficulty": 1.7,
+     "question": "¿Qué hacen Teo y su mamá antes de que Teo haga los hoyos?",
+     "why": "El cuento dice que primero llenan el bote con tierra y después Teo hace los hoyos.",
+     "choices": [
+      {
+       "text": "Tapan los frijoles",
+       "correct": false
+      },
+      {
+       "text": "Echan agua al bote",
+       "correct": false
+      },
+      {
+       "text": "Llenan un bote con tierra",
+       "correct": true
+      },
+      {
+       "text": "Ponen el bote en la ventana",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.child.p10.q2",
+     "skill": "reading.g02.m1.s2",
+     "difficulty": 2,
+     "question": "¿Qué palabra tiene dos vocales juntas en la misma sílaba?",
+     "why": "En «agua», las vocales u y a van juntas: a-gua.",
+     "choices": [
+      {
+       "text": "agua",
+       "correct": true
+      },
+      {
+       "text": "sol",
+       "correct": false
+      },
+      {
+       "text": "bote",
+       "correct": false
+      },
+      {
+       "text": "dedo",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.child.p10.q3",
+     "skill": "reading.g02.m2.s2",
+     "difficulty": 2,
+     "question": "¿Cómo se divide en sílabas la palabra «tierra»?",
+     "why": "«Tierra» tiene dos sílabas: tie-rra. La doble r no se separa.",
+     "choices": [
+      {
+       "text": "ti-er-ra",
+       "correct": false
+      },
+      {
+       "text": "tier-ra",
+       "correct": false
+      },
+      {
+       "text": "tie-rra",
+       "correct": true
+      },
+      {
+       "text": "tie-r-ra",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g02.child.p11",
+   "grade": 2,
+   "audience": "child",
+   "title": "El tambor de Lalo",
+   "kind": "story",
+   "source": "made up",
+   "text": "Hoy hay música en el patio. Lalo quiere tocar el tambor, pero su tambor tiene un hoyo. No suena. Lalo se pone triste. Su prima Yesi le trae un bote grande de plástico. Lo ponen boca abajo y Lalo lo golpea con dos cucharas. ¡Pum, pum! Suena muy bien. Los primos tocan y bailan toda la tarde.",
+   "questions": [
+    {
+     "id": "es.r.g02.child.p11.q1",
+     "skill": "reading.g02.m3.s2",
+     "difficulty": 2,
+     "question": "¿Cuál es la idea principal del cuento?",
+     "why": "El cuento cuenta que el tambor se rompió y que Yesi encontró otra cosa para tocar.",
+     "choices": [
+      {
+       "text": "Yesi compra un tambor en la tienda",
+       "correct": false
+      },
+      {
+       "text": "Los primos limpian el patio",
+       "correct": false
+      },
+      {
+       "text": "Lalo aprende a bailar con su prima",
+       "correct": false
+      },
+      {
+       "text": "Yesi ayuda a Lalo a tener otro tambor",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.child.p11.q2",
+     "skill": "reading.g02.m4.s2",
+     "difficulty": 1.7,
+     "question": "¿Cuál es el problema de Lalo?",
+     "why": "Dice que su tambor tiene un hoyo y no suena.",
+     "choices": [
+      {
+       "text": "Perdió las dos cucharas",
+       "correct": false
+      },
+      {
+       "text": "Su tambor tiene un hoyo",
+       "correct": true
+      },
+      {
+       "text": "Su prima no quiere bailar",
+       "correct": false
+      },
+      {
+       "text": "El patio está mojado",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.child.p11.q3",
+     "skill": "reading.g02.m1.s3",
+     "difficulty": 2,
+     "question": "¿Qué palabra tiene el sonido «pl»?",
+     "why": "«Plástico» empieza con pl: plás-ti-co.",
+     "choices": [
+      {
+       "text": "triste",
+       "correct": false
+      },
+      {
+       "text": "primos",
+       "correct": false
+      },
+      {
+       "text": "plástico",
+       "correct": true
+      },
+      {
+       "text": "tambor",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g02.child.p12",
+   "grade": 2,
+   "audience": "child",
+   "title": "La tortuga y la hoja",
+   "kind": "story",
+   "source": "made up",
+   "text": "La tortuga de Pili se llama Canela. Una mañana, Canela caminó hasta la cocina y se metió debajo de la estufa. Pili la llamó, pero la tortuga no salió. Entonces Pili puso una hoja verde de lechuga en el piso y esperó en silencio. Al poco rato salió una cabecita. Canela se acercó a la hoja y Pili la levantó con cuidado.",
+   "questions": [
+    {
+     "id": "es.r.g02.child.p12.q1",
+     "skill": "reading.g02.m2.s3",
+     "difficulty": 1.7,
+     "question": "¿Qué palabra dice algo que ya pasó?",
+     "why": "«Caminó» cuenta algo que ya pasó.",
+     "choices": [
+      {
+       "text": "caminó",
+       "correct": true
+      },
+      {
+       "text": "caminar",
+       "correct": false
+      },
+      {
+       "text": "camina",
+       "correct": false
+      },
+      {
+       "text": "caminará",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.child.p12.q2",
+     "skill": "reading.g02.m3.s3",
+     "difficulty": 2,
+     "question": "¿De qué color es la hoja de lechuga?",
+     "why": "El cuento dice que Pili puso una hoja verde.",
+     "choices": [
+      {
+       "text": "Amarilla",
+       "correct": false
+      },
+      {
+       "text": "Café",
+       "correct": false
+      },
+      {
+       "text": "Verde",
+       "correct": true
+      },
+      {
+       "text": "Morada",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.child.p12.q3",
+     "skill": "reading.g02.m4.s3",
+     "difficulty": 2.3,
+     "question": "¿Cómo consigue Pili que Canela salga?",
+     "why": "Pone lechuga en el piso y espera sin hacer ruido.",
+     "choices": [
+      {
+       "text": "Mueve la estufa hacia un lado",
+       "correct": false
+      },
+      {
+       "text": "La empuja con una escoba",
+       "correct": false
+      },
+      {
+       "text": "La llama con un silbato",
+       "correct": false
+      },
+      {
+       "text": "Le pone lechuga y espera en silencio",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g02.adult.p09",
+   "grade": 2,
+   "audience": "adult",
+   "title": "El puesto del sábado",
+   "kind": "story",
+   "source": "made up",
+   "text": "Rosaura vende tamales los sábados. Se levanta cuando todavía está oscuro y calienta la olla grande. Su vecino Fermín le ayuda a cargar la mesa. A las ocho ya hay fila en la banqueta. Una señora pide seis de queso y dos dulces. A mediodía la olla está vacía. Rosaura cuenta las monedas y le guarda dos tamales a Fermín.",
+   "questions": [
+    {
+     "id": "es.r.g02.adult.p09.q1",
+     "skill": "reading.g02.m1.s1",
+     "difficulty": 1.7,
+     "question": "¿Qué palabra tiene una «h» que no suena?",
+     "why": "En «hay», la h no se pronuncia.",
+     "choices": [
+      {
+       "text": "fila",
+       "correct": false
+      },
+      {
+       "text": "hay",
+       "correct": true
+      },
+      {
+       "text": "mesa",
+       "correct": false
+      },
+      {
+       "text": "olla",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.adult.p09.q2",
+     "skill": "reading.g02.m2.s1",
+     "difficulty": 2,
+     "question": "¿Qué palabra del texto está formada por dos palabras?",
+     "why": "«Mediodía» se forma con «medio» y «día».",
+     "choices": [
+      {
+       "text": "mediodía",
+       "correct": true
+      },
+      {
+       "text": "monedas",
+       "correct": false
+      },
+      {
+       "text": "vecino",
+       "correct": false
+      },
+      {
+       "text": "banqueta",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.adult.p09.q3",
+     "skill": "reading.g02.m3.s1",
+     "difficulty": 2,
+     "question": "¿De qué trata el texto?",
+     "why": "Cuenta cómo Rosaura prepara, vende y termina sus tamales un sábado.",
+     "choices": [
+      {
+       "text": "De una mañana de venta de Rosaura",
+       "correct": true
+      },
+      {
+       "text": "De un vecino que abre una tienda",
+       "correct": false
+      },
+      {
+       "text": "De cómo se cultiva el maíz",
+       "correct": false
+      },
+      {
+       "text": "De una señora que aprende a cocinar",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g02.adult.p10",
+   "grade": 2,
+   "audience": "adult",
+   "title": "Arroz para veinte",
+   "kind": "story",
+   "source": "made up",
+   "text": "Don Chuy cocina para la reunión de su edificio. Primero lava el arroz en un colador. Después pica cebolla y ajo. Luego fríe el arroz hasta que se pone dorado. Al final agrega caldo caliente y tapa la olla. No la abre en veinte minutos. Cuando por fin levanta la tapa, todo el pasillo huele rico.",
+   "questions": [
+    {
+     "id": "es.r.g02.adult.p10.q1",
+     "skill": "reading.g02.m4.s1",
+     "difficulty": 1.7,
+     "question": "¿Qué hace don Chuy antes de agregar el caldo?",
+     "why": "El texto dice que fríe el arroz y al final agrega el caldo.",
+     "choices": [
+      {
+       "text": "Tapa la olla veinte minutos",
+       "correct": false
+      },
+      {
+       "text": "Fríe el arroz hasta que se dora",
+       "correct": true
+      },
+      {
+       "text": "Levanta la tapa",
+       "correct": false
+      },
+      {
+       "text": "Sirve los platos",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.adult.p10.q2",
+     "skill": "reading.g02.m1.s2",
+     "difficulty": 2,
+     "question": "¿Qué palabra tiene dos vocales juntas en la misma sílaba?",
+     "why": "En «reunión», las vocales i y o van juntas: reu-nión.",
+     "choices": [
+      {
+       "text": "arroz",
+       "correct": false
+      },
+      {
+       "text": "cebolla",
+       "correct": false
+      },
+      {
+       "text": "tapa",
+       "correct": false
+      },
+      {
+       "text": "reunión",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.adult.p10.q3",
+     "skill": "reading.g02.m2.s2",
+     "difficulty": 2,
+     "question": "¿Cómo se divide en sílabas la palabra «caliente»?",
+     "why": "Las vocales i y e van en la misma sílaba: ca-lien-te.",
+     "choices": [
+      {
+       "text": "cal-ien-te",
+       "correct": false
+      },
+      {
+       "text": "ca-lien-te",
+       "correct": true
+      },
+      {
+       "text": "ca-lie-nte",
+       "correct": false
+      },
+      {
+       "text": "ca-li-en-te",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g02.adult.p11",
+   "grade": 2,
+   "audience": "adult",
+   "title": "El buzón atorado",
+   "kind": "story",
+   "source": "made up",
+   "text": "El buzón de Nadia no abre. La llave entra, pero no gira. Nadia espera una carta de su hermana y se preocupa. Le pide ayuda al encargado, el señor Ibarra. Él trae un frasco de aceite y pone una gota en la cerradura. Mueve la llave despacio, dos o tres veces. Por fin la puerta se abre. Adentro está la carta, un poco doblada.",
+   "questions": [
+    {
+     "id": "es.r.g02.adult.p11.q1",
+     "skill": "reading.g02.m3.s2",
+     "difficulty": 2,
+     "question": "¿Cuál es la idea principal del texto?",
+     "why": "Todo el texto trata del buzón que no abre y de cómo el señor Ibarra lo arregla.",
+     "choices": [
+      {
+       "text": "Nadia cambia de casa y pierde su llave",
+       "correct": false
+      },
+      {
+       "text": "Nadia escribe una carta a su hermana",
+       "correct": false
+      },
+      {
+       "text": "El encargado ayuda a Nadia a abrir su buzón",
+       "correct": true
+      },
+      {
+       "text": "El señor Ibarra reparte el correo del edificio",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.adult.p11.q2",
+     "skill": "reading.g02.m4.s2",
+     "difficulty": 1.7,
+     "question": "¿Cuál es el problema de Nadia?",
+     "why": "La llave entra, pero no gira, así que no puede abrir el buzón.",
+     "choices": [
+      {
+       "text": "El encargado no está en el edificio",
+       "correct": false
+      },
+      {
+       "text": "Su hermana no le escribe",
+       "correct": false
+      },
+      {
+       "text": "La carta llegó rota en dos",
+       "correct": false
+      },
+      {
+       "text": "La llave de su buzón no gira",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.adult.p11.q3",
+     "skill": "reading.g02.m1.s3",
+     "difficulty": 2,
+     "question": "¿Qué palabra tiene el sonido «fr»?",
+     "why": "«Frasco» empieza con fr: fras-co.",
+     "choices": [
+      {
+       "text": "puerta",
+       "correct": false
+      },
+      {
+       "text": "frasco",
+       "correct": true
+      },
+      {
+       "text": "doblada",
+       "correct": false
+      },
+      {
+       "text": "carta",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g02.adult.p12",
+   "grade": 2,
+   "audience": "adult",
+   "title": "La silla que cojeaba",
+   "kind": "story",
+   "source": "made up",
+   "text": "La silla favorita de doña Elia cojeaba. Cada vez que se sentaba a tomar café, la silla se movía de un lado a otro. Su nieto Julián la volteó en la sala y vio que un tornillo estaba flojo. Buscó el desarmador y apretó el tornillo. Luego pegó un fieltro café bajo cada pata. Doña Elia se sentó, sonrió y pidió su taza.",
+   "questions": [
+    {
+     "id": "es.r.g02.adult.p12.q1",
+     "skill": "reading.g02.m2.s3",
+     "difficulty": 1.7,
+     "question": "¿Qué palabra dice algo que ya pasó?",
+     "why": "«Apretó» cuenta algo que Julián ya hizo.",
+     "choices": [
+      {
+       "text": "apretará",
+       "correct": false
+      },
+      {
+       "text": "aprieta",
+       "correct": false
+      },
+      {
+       "text": "apretar",
+       "correct": false
+      },
+      {
+       "text": "apretó",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.adult.p12.q2",
+     "skill": "reading.g02.m3.s3",
+     "difficulty": 2,
+     "question": "¿De qué color es el fieltro?",
+     "why": "El texto dice que Julián pegó un fieltro café bajo cada pata.",
+     "choices": [
+      {
+       "text": "Café",
+       "correct": true
+      },
+      {
+       "text": "Negro",
+       "correct": false
+      },
+      {
+       "text": "Gris",
+       "correct": false
+      },
+      {
+       "text": "Blanco",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g02.adult.p12.q3",
+     "skill": "reading.g02.m4.s3",
+     "difficulty": 2.3,
+     "question": "¿Cómo resuelve Julián el problema de la silla?",
+     "why": "Aprieta el tornillo flojo y pone fieltro bajo las patas.",
+     "choices": [
+      {
+       "text": "Compra una silla nueva en el mercado",
+       "correct": false
+      },
+      {
+       "text": "Pone un libro debajo de una pata",
+       "correct": false
+      },
+      {
+       "text": "Corta una pata para que quede más corta",
+       "correct": false
+      },
+      {
+       "text": "Aprieta un tornillo y pone fieltro en las patas",
+       "correct": true
+      }
+     ]
+    }
+   ]
   }
  ]
 }

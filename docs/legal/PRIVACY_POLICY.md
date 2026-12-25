@@ -1,8 +1,8 @@
 # Privacy Policy
 
 **Effective Date:** January 2026  
-**Last Updated:** December 24, 2026  
-**Version:** 1.3
+**Last Updated:** December 25, 2026  
+**Version:** 1.5
 
 ---
 
@@ -39,7 +39,8 @@ We collect only what's necessary for the app to function:
 
 - **Aggregated Usage Counts:** We track daily counts of AI feature usage by type (e.g., "15 passage requests, 8 tutor requests on April 10"). No individual session or user is identifiable from this data.
 
-- **Saved levels (only if you choose to save one):** A made-up name the app picks, your age group (under 13, 13 to 17, or 18 or older), the level for each skill with the date you reached it, the dates it was made and last used, and a scrambled (one-way hashed) form of your return code. No real name, answers or writing.
+- **Writing help (13 and older only, and only if you press Send):** The short piece you wrote and its task go to our server with your age group, grade and language, and your code if you saved one. Our server sends the piece and the task to Cloudflare (Workers AI), which runs the model. It reads for signs of danger first and then coaches: no grade, no rewriting. We do not save or log your writing. Cloudflare says it does not train AI on it and does not keep it after it has answered, unless the law requires it. We keep counts, with no writing in them, to hold the daily limits, and a daily total of what the AI has cost. Learners under 13 do not get writing help.
+- **Saved levels (only if you choose to save one):** A made-up name the app picks, your age group (under 13, 13 to 17, or 18 or older), the level for each skill with the date you reached it, practice marks (finished pieces, passed Level Checks, "time for a refresh" and the days of up to two Level Checks that went badly), the dates it was made and last used, and a scrambled (one-way hashed) form of your return code. No real name, answers or writing.
 
 - **Group pages (only if a leader makes one):** The made-up names and levels of the learners in the group, the dates the group was made and last used, the date the leader confirmed they are an adult who leads it, and, where learners under 13 join, the date the leader confirmed a parent's permission or a school's authorization.
 
@@ -84,6 +85,10 @@ We use the following services to provide our functionality:
 ### AI Content Generation
 
 Reading passages and comprehension questions are made with artificial intelligence. When you ask the AI tutor something, your question is sent to an AI service to answer it, with the passage you are reading. The app does not add your name. Please do not type personal details to the tutor.
+
+### Writing help
+
+Cloudflare Workers AI reads the short piece a learner 13 or older chooses to send. It can be wrong. No person reads it.
 
 ### Feedback Delivery
 
@@ -177,3 +182,5 @@ If you have questions about this privacy policy or our practices, please email u
 | 1.0 | January 2026 | Initial policy |
 | 1.2 | December 23, 2026 | Says what the code does about deletion, the AI tutor and browser storage |
 | 1.3 | December 24, 2026 | Saved levels, return codes and group pages: what is kept, for how long and how to delete it |
+| 1.4 | December 24, 2026 | AI writing help for learners 13 and older, on Cloudflare Workers AI |
+| 1.5 | December 25, 2026 | A daily clean-up now deletes practice sessions whose delete request did not get through |

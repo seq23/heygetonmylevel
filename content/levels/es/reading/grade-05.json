@@ -1377,6 +1377,694 @@
      ]
     }
    ]
+  },
+  {
+   "id": "es.r.g05.child.p09",
+   "grade": 5,
+   "audience": "child",
+   "title": "La partida larga",
+   "kind": "story",
+   "source": "made up",
+   "text": "Mi primo Gael aprendió ajedrez antes que yo y nunca deja que se me olvide. El domingo jugamos en la mesa del patio, con las piezas de madera de mi tío. A la mitad de la partida yo ya había perdido la reina y los dos caballos. Gael bostezó y me preguntó si quería rendirme de una vez.\nLe dije que no. No porque creyera que iba a ganar, sino porque quería ver hasta dónde aguantaba mi rey. Empecé a pensar cada jugada dos veces. Escondí el rey detrás de tres peones y saqué la torre que tenía olvidada en una esquina. Gael dejó de bostezar. Perdí, claro que perdí, pero tardó cuarenta minutos en lograrlo.\nCuando guardamos las piezas, él dijo que había sido la partida más aburrida del año, porque no se acababa nunca. Yo pienso lo contrario. Fue la primera vez que jugué sin apurarme, y ya sé qué quiero practicar antes del próximo domingo.",
+   "questions": [
+    {
+     "id": "es.r.g05.child.p09.q1",
+     "skill": "reading.g05.m4.s1",
+     "difficulty": 4.7,
+     "question": "¿Quién cuenta esta historia?",
+     "why": "El cuento usa «yo» y habla de Gael como «mi primo»: lo cuenta quien jugó contra él.",
+     "choices": [
+      {
+       "text": "La persona que jugó contra Gael",
+       "correct": true
+      },
+      {
+       "text": "Alguien que no jugó y solo miró",
+       "correct": false
+      },
+      {
+       "text": "El tío dueño de las piezas",
+       "correct": false
+      },
+      {
+       "text": "Gael, el primo que sabe más",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.child.p09.q2",
+     "skill": "reading.g05.m4.s2",
+     "difficulty": 5,
+     "question": "¿Qué piensa quien narra al final?",
+     "why": "Dice que jugó sin apurarse y que ya sabe qué practicar.",
+     "choices": [
+      {
+       "text": "Que no vale la pena volver a jugar",
+       "correct": false
+      },
+      {
+       "text": "Que ganó porque Gael se rindió",
+       "correct": false
+      },
+      {
+       "text": "Que las piezas de madera son muy viejas",
+       "correct": false
+      },
+      {
+       "text": "Que la partida le enseñó algo, aunque perdió",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.child.p09.q3",
+     "skill": "reading.g05.m4.s3",
+     "difficulty": 5.3,
+     "question": "¿En qué se diferencian la opinión de Gael y la de quien narra?",
+     "why": "Gael la llama aburrida y quien narra la ve como una primera vez valiosa.",
+     "choices": [
+      {
+       "text": "Los dos creen que fue demasiado corta",
+       "correct": false
+      },
+      {
+       "text": "Gael cree que perdió y quien narra cree que empató",
+       "correct": false
+      },
+      {
+       "text": "Gael quiere jugar más y quien narra no quiere",
+       "correct": false
+      },
+      {
+       "text": "Gael la ve aburrida y quien narra la ve valiosa",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g05.child.p10",
+   "grade": 5,
+   "audience": "child",
+   "title": "Un patio sin sombra",
+   "kind": "doc",
+   "source": "made up",
+   "text": "En la escuela Los Pinos, el patio tenía un problema: a la hora del recreo no había dónde protegerse del sol. El cemento se calentaba tanto que nadie quería sentarse, y los alumnos se amontonaban en el único pasillo techado.\nEl grupo de quinto decidió buscar una solución. Primero midieron dónde pegaba más fuerte el sol. Después propusieron dos cosas. La primera fue colocar una lona grande sobre las bancas, que daría sombra de inmediato. La segunda fue plantar tres árboles de hoja ancha, que tardarían años en crecer, pero durarían mucho más que cualquier lona. La directora aceptó las dos.\n¿Cómo sabrán si funcionó? Los alumnos van a repetir sus mediciones en mayo, a la misma hora y en los mismos lugares. Si el suelo bajo la lona está más fresco y hay más niños sentados en las bancas, el plan habrá dado resultado. Los árboles tendrán que esperar un poco más para que alguien los juzgue.",
+   "questions": [
+    {
+     "id": "es.r.g05.child.p10.q1",
+     "skill": "reading.g05.m3.s1",
+     "difficulty": 5,
+     "question": "¿Cómo está organizado principalmente el texto?",
+     "why": "Primero presenta el problema del sol y después las soluciones.",
+     "choices": [
+      {
+       "text": "Como un problema y las soluciones que se proponen",
+       "correct": true
+      },
+      {
+       "text": "Como una lista de reglas del recreo",
+       "correct": false
+      },
+      {
+       "text": "Como una comparación entre dos escuelas",
+       "correct": false
+      },
+      {
+       "text": "Como la historia de la vida de un árbol",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.child.p10.q2",
+     "skill": "reading.g05.m3.s2",
+     "difficulty": 4.7,
+     "question": "¿Para qué sirve el último párrafo?",
+     "why": "Responde a la pregunta de cómo sabrán si el plan funcionó.",
+     "choices": [
+      {
+       "text": "Para describir cómo es el pasillo techado",
+       "correct": false
+      },
+      {
+       "text": "Para pedir que se quiten las bancas",
+       "correct": false
+      },
+      {
+       "text": "Para explicar cómo van a comprobar si el plan funcionó",
+       "correct": true
+      },
+      {
+       "text": "Para contar quién construyó el patio",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.child.p10.q3",
+     "skill": "reading.g05.m3.s3",
+     "difficulty": 5,
+     "question": "Según el texto, ¿qué ventaja tienen los árboles sobre la lona?",
+     "why": "El texto dice que tardan años en crecer, pero duran mucho más.",
+     "choices": [
+      {
+       "text": "Cuestan menos dinero",
+       "correct": false
+      },
+      {
+       "text": "Dan sombra de inmediato",
+       "correct": false
+      },
+      {
+       "text": "Duran mucho más tiempo",
+       "correct": true
+      },
+      {
+       "text": "Crecen en pocas semanas",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g05.child.p11",
+   "grade": 5,
+   "audience": "child",
+   "title": "El día del acuario",
+   "kind": "story",
+   "source": "made up",
+   "text": "Fabiola quería ver tiburones, pero en el acuario de la ciudad lo primero que encontró fue una sala de plantas. Al principio pasó de largo. Su hermano Abel, en cambio, se quedó pegado al vidrio. Allí había hojas largas que se mecían, caracoles diminutos y un pez del tamaño de una uña que se escondía entre las raíces.\nLa guía les explicó que las plantas acuáticas no son un adorno. Dan oxígeno al agua y sirven de refugio a las crías. Sin ellas, muchos animales pequeños no llegarían a grandes.\nFabiola volvió sobre sus pasos. Se agachó junto a Abel y buscó al pez. Tardó un buen rato en verlo. Cuando por fin apareció, se le olvidó que tenía prisa por llegar a los tiburones. Después los vio, enormes y callados, y le gustaron mucho. Pero esa noche, al hacer su dibujo del paseo, lo primero que pintó fue una raíz con un pez asomado.",
+   "questions": [
+    {
+     "id": "es.r.g05.child.p11.q1",
+     "skill": "reading.g05.m1.s1",
+     "difficulty": 5,
+     "question": "¿Qué raíz comparten «acuario», «acuático» y «acueducto», y con qué idea se relaciona?",
+     "why": "Las tres empiezan con «acu», que se relaciona con el agua.",
+     "choices": [
+      {
+       "text": "«tico», relacionada con los peces",
+       "correct": false
+      },
+      {
+       "text": "«acu», relacionada con el agua",
+       "correct": true
+      },
+      {
+       "text": "«rio», relacionada con los ríos grandes",
+       "correct": false
+      },
+      {
+       "text": "«cua», relacionada con el número cuatro",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.child.p11.q2",
+     "skill": "reading.g05.m2.s1",
+     "difficulty": 4.7,
+     "question": "¿Cuál de estas opciones es un mensaje del cuento y no solo de qué trata?",
+     "why": "Fabiola pasa de largo, regresa y descubre que lo pequeño también vale la pena.",
+     "choices": [
+      {
+       "text": "Hay tiburones enormes en el acuario",
+       "correct": false
+      },
+      {
+       "text": "Lo pequeño puede sorprender si uno se detiene a mirar",
+       "correct": true
+      },
+      {
+       "text": "Dos hermanos visitan el acuario de la ciudad",
+       "correct": false
+      },
+      {
+       "text": "Una guía explica para qué sirven las plantas",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.child.p11.q3",
+     "skill": "reading.g05.m2.s2",
+     "difficulty": 5,
+     "question": "¿Qué enseñanza apoyan mejor los hechos?",
+     "why": "El pez diminuto termina siendo lo primero que Fabiola dibuja.",
+     "choices": [
+      {
+       "text": "Hay que correr para ver primero lo más grande",
+       "correct": false
+      },
+      {
+       "text": "Conviene no juzgar algo antes de mirarlo bien",
+       "correct": true
+      },
+      {
+       "text": "Los hermanos mayores siempre tienen la razón",
+       "correct": false
+      },
+      {
+       "text": "Los dibujos deben hacerse dentro del museo",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g05.child.p12",
+   "grade": 5,
+   "audience": "child",
+   "title": "La mesa portátil",
+   "kind": "story",
+   "source": "made up",
+   "text": "Don Ramiro vendía elotes en la esquina y quería mudarse junto a la cancha, donde los sábados había más gente. El problema era su mesa: pesada, de fierro, con las patas soldadas. Para moverla hacían falta dos personas y muchas quejas.\nSu nieta Lía le propuso construir una mesa portátil. Él no le tuvo mucha fe. «Las cosas ligeras se caen», dijo. Lía no discutió. Juntó una tabla delgada que un vecino iba a tirar, dos caballetes plegables y una correa de mochila. El sábado dobló los caballetes, se colgó la tabla a la espalda con la correa y caminó sola hasta la cancha.\nDon Ramiro la siguió empujando la olla, sin decir palabra. Armaron la mesa en menos de un minuto. Él la sacudió con fuerza para probarla, la sacudió otra vez y, al ver que no se movía, puso encima la sal, el chile y los limones. «Mañana le pintamos el nombre», dijo.",
+   "questions": [
+    {
+     "id": "es.r.g05.child.p12.q1",
+     "skill": "reading.g05.m1.s2",
+     "difficulty": 5,
+     "question": "La palabra «portátil» tiene la raíz «port», de llevar. ¿Qué quiere decir?",
+     "why": "Algo portátil se puede llevar de un lado a otro.",
+     "choices": [
+      {
+       "text": "Que pesa demasiado para moverlo",
+       "correct": false
+      },
+      {
+       "text": "Que está hecho de fierro soldado",
+       "correct": false
+      },
+      {
+       "text": "Que se pone delante de una puerta",
+       "correct": false
+      },
+      {
+       "text": "Que se puede llevar de un lugar a otro",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.child.p12.q2",
+     "skill": "reading.g05.m1.s3",
+     "difficulty": 4.7,
+     "question": "¿Qué detalle del texto confirma el significado de «portátil»?",
+     "why": "Lía camina sola hasta la cancha con la mesa a la espalda.",
+     "choices": [
+      {
+       "text": "Don Ramiro pone sal, chile y limones",
+       "correct": false
+      },
+      {
+       "text": "Don Ramiro vende elotes en la esquina",
+       "correct": false
+      },
+      {
+       "text": "Lía camina sola a la cancha cargando la mesa",
+       "correct": true
+      },
+      {
+       "text": "Los sábados hay más gente junto a la cancha",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.child.p12.q3",
+     "skill": "reading.g05.m2.s3",
+     "difficulty": 5.3,
+     "question": "¿Qué momento muestra mejor que don Ramiro cambia de opinión?",
+     "why": "Al principio dudaba; al probar la mesa pone sus cosas encima y habla de pintarle el nombre.",
+     "choices": [
+      {
+       "text": "Cuando empuja la olla por la banqueta",
+       "correct": false
+      },
+      {
+       "text": "Cuando dice que las cosas ligeras se caen",
+       "correct": false
+      },
+      {
+       "text": "Cuando pone sus cosas en la mesa y quiere pintarle el nombre",
+       "correct": true
+      },
+      {
+       "text": "Cuando quiere mudarse junto a la cancha",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g05.adult.p09",
+   "grade": 5,
+   "audience": "adult",
+   "title": "El sillón de la banqueta",
+   "kind": "story",
+   "source": "made up",
+   "text": "Encontré el sillón un martes, en la banqueta, con un letrero que decía «lléveselo». Tenía la tela gastada y un resorte salido, pero la madera estaba sana. Llamé a mi hermana Delfina para que me ayudara a subirlo al camión de su trabajo. Llegó, lo miró un rato y me preguntó si de verdad quería meter eso a mi casa.\nLe dije que sí. Desde que me mudé, me había sentado a comer en una caja. Durante tres fines de semana arranqué grapas, cambié la espuma y aprendí, a fuerza de pincharme, a usar una aguja curva. La tela nueva quedó un poco torcida de un lado. Yo lo sé y no me importa.\nDelfina vino el mes pasado. Se sentó, pasó la mano por el brazo del sillón y dijo que con lo que gasté en herramientas habría comprado uno nuevo. Puede que tenga razón en las cuentas. Pero yo no tenía ganas de un mueble nuevo. Quería saber si podía arreglar algo con mis manos, y ahora lo sé.",
+   "questions": [
+    {
+     "id": "es.r.g05.adult.p09.q1",
+     "skill": "reading.g05.m4.s1",
+     "difficulty": 4.7,
+     "question": "¿Quién cuenta esta historia?",
+     "why": "El texto usa «yo» y cuenta cómo restauró el sillón.",
+     "choices": [
+      {
+       "text": "La persona que restaura el sillón",
+       "correct": true
+      },
+      {
+       "text": "Delfina, la hermana que tiene camión",
+       "correct": false
+      },
+      {
+       "text": "El vecino que dejó el letrero",
+       "correct": false
+      },
+      {
+       "text": "Un tapicero que da un curso",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.adult.p09.q2",
+     "skill": "reading.g05.m4.s2",
+     "difficulty": 5,
+     "question": "¿Qué piensa quien narra al final?",
+     "why": "Dice que quería saber si podía arreglar algo, y ahora lo sabe.",
+     "choices": [
+      {
+       "text": "Que valió la pena porque aprendió que puede arreglar cosas",
+       "correct": true
+      },
+      {
+       "text": "Que habría sido mejor comprar un sillón nuevo",
+       "correct": false
+      },
+      {
+       "text": "Que nunca volverá a coser una tela",
+       "correct": false
+      },
+      {
+       "text": "Que el sillón quedó perfecto de todos lados",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.adult.p09.q3",
+     "skill": "reading.g05.m4.s3",
+     "difficulty": 5.3,
+     "question": "¿En qué se diferencian la opinión de Delfina y la de quien narra?",
+     "why": "Delfina cuenta el dinero gastado y quien narra valora lo aprendido.",
+     "choices": [
+      {
+       "text": "Delfina cree que la madera está rota y quien narra no",
+       "correct": false
+      },
+      {
+       "text": "Delfina mira el gasto y quien narra mira lo que aprendió",
+       "correct": true
+      },
+      {
+       "text": "Delfina prefiere la tela torcida y quien narra la detesta",
+       "correct": false
+      },
+      {
+       "text": "Delfina quiere quedarse el sillón y quien narra no",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g05.adult.p10",
+   "grade": 5,
+   "audience": "adult",
+   "title": "Dos formas de lavar los platos",
+   "kind": "doc",
+   "source": "made up",
+   "text": "En muchas casas se lavan los platos con la llave abierta de principio a fin. Es cómodo, pero el agua corre incluso mientras se talla, cuando no se está usando. La otra forma consiste en llenar dos tinas, una con agua y jabón y otra con agua limpia.\nLas dos maneras se diferencian en varias cosas. Con la llave abierta no hace falta preparar nada, y siempre cae agua limpia sobre cada plato. Con las tinas hay que organizarse: primero los vasos, después los platos y al final las ollas, para que el agua no se ensucie demasiado pronto. A cambio, se gasta bastante menos agua y el gas del calentador trabaja menos tiempo.\nQuien quiera comprobarlo puede hacer una prueba sencilla. Antes de lavar, coloque una cubeta debajo del chorro y cuente cuánto se llena en un minuto. Luego multiplique por los minutos que suele pasar lavando. El resultado es el agua que se va por el desagüe cada vez, y suele sorprender.",
+   "questions": [
+    {
+     "id": "es.r.g05.adult.p10.q1",
+     "skill": "reading.g05.m3.s1",
+     "difficulty": 5,
+     "question": "¿Cómo está organizado principalmente el texto?",
+     "why": "Presenta dos maneras de lavar y señala en qué se diferencian.",
+     "choices": [
+      {
+       "text": "Como una comparación entre dos maneras de hacer lo mismo",
+       "correct": true
+      },
+      {
+       "text": "Como un problema que no tiene solución",
+       "correct": false
+      },
+      {
+       "text": "Como la historia de cómo se inventó la llave",
+       "correct": false
+      },
+      {
+       "text": "Como una lista de productos de limpieza",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.adult.p10.q2",
+     "skill": "reading.g05.m3.s2",
+     "difficulty": 4.7,
+     "question": "¿Para qué sirve el último párrafo?",
+     "why": "Da una prueba con una cubeta para que cada quien mida su gasto.",
+     "choices": [
+      {
+       "text": "Para decir que las tinas no sirven",
+       "correct": false
+      },
+      {
+       "text": "Para proponer cómo medir cuánta agua se gasta",
+       "correct": true
+      },
+      {
+       "text": "Para explicar cómo arreglar un desagüe",
+       "correct": false
+      },
+      {
+       "text": "Para recomendar una marca de jabón",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.adult.p10.q3",
+     "skill": "reading.g05.m3.s3",
+     "difficulty": 5,
+     "question": "Según el texto, ¿por qué se lavan primero los vasos al usar tinas?",
+     "why": "El orden sirve para que el agua no se ensucie demasiado pronto.",
+     "choices": [
+      {
+       "text": "Para que los vasos se sequen antes de comer",
+       "correct": false
+      },
+      {
+       "text": "Para que no se rompan con los platos",
+       "correct": false
+      },
+      {
+       "text": "Para que las ollas se remojen toda la noche",
+       "correct": false
+      },
+      {
+       "text": "Para que el agua no se ensucie tan pronto",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g05.adult.p11",
+   "grade": 5,
+   "audience": "adult",
+   "title": "La caja de fotografías",
+   "kind": "story",
+   "source": "made up",
+   "text": "Al vaciar el ropero de su tía, Verónica encontró una caja de zapatos llena de fotografías. Casi ninguna tenía nombre ni fecha. Iba a guardarlas tal como estaban, hasta que dio con una en la que reconoció a su madre, muy joven, frente a una máquina de escribir.\nEse domingo llevó la caja a casa de don Eusebio, un vecino de la familia desde hacía medio siglo. Él tomó las fotos una por una, sin prisa. Dio nombres, contó quién se había ido a otro país y quién había puesto una papelería. En el reverso de algunas, Verónica fue anotando lo que él decía. Encontraron además un autógrafo de un maestro querido y dos hojas de una biografía que alguien empezó y nunca terminó.\nVerónica regresó a casa cansada y con la mano adolorida. Había ido a ponerles etiquetas a unas fotos viejas y volvió con la historia de su familia. Antes de dormir, llamó a sus primos para pedirles que buscaran sus propias cajas.",
+   "questions": [
+    {
+     "id": "es.r.g05.adult.p11.q1",
+     "skill": "reading.g05.m1.s1",
+     "difficulty": 5,
+     "question": "¿Qué raíz comparten «fotografía», «autógrafo» y «biografía», y con qué idea se relaciona?",
+     "why": "Las tres llevan «graf», que se relaciona con escribir o trazar.",
+     "choices": [
+      {
+       "text": "«graf», relacionada con escribir o trazar",
+       "correct": true
+      },
+      {
+       "text": "«auto», relacionada con los coches",
+       "correct": false
+      },
+      {
+       "text": "«foto», relacionada con la luz del sol",
+       "correct": false
+      },
+      {
+       "text": "«bio», relacionada con los libros",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.adult.p11.q2",
+     "skill": "reading.g05.m2.s1",
+     "difficulty": 4.7,
+     "question": "¿Cuál de estas opciones es un mensaje del texto y no solo de qué trata?",
+     "why": "Lo que Verónica iba a guardar sin más resulta ser la memoria de su familia, y alguien aún la sabe.",
+     "choices": [
+      {
+       "text": "Don Eusebio mira fotografías un domingo",
+       "correct": false
+      },
+      {
+       "text": "Verónica vacía el ropero de su tía",
+       "correct": false
+      },
+      {
+       "text": "En una caja de zapatos había dos hojas sueltas",
+       "correct": false
+      },
+      {
+       "text": "La memoria de una familia se salva si alguien pregunta a tiempo",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.adult.p11.q3",
+     "skill": "reading.g05.m2.s2",
+     "difficulty": 5,
+     "question": "¿Qué enseñanza apoyan mejor los hechos?",
+     "why": "Don Eusebio conocía nombres que no estaban escritos en ninguna parte.",
+     "choices": [
+      {
+       "text": "Las fotografías viejas deben tirarse si no tienen fecha",
+       "correct": false
+      },
+      {
+       "text": "Los vecinos no saben nada de las familias de al lado",
+       "correct": false
+      },
+      {
+       "text": "Es mejor ordenar solo y sin pedir ayuda",
+       "correct": false
+      },
+      {
+       "text": "Vale la pena hablar con las personas mayores mientras se puede",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es.r.g05.adult.p12",
+   "grade": 5,
+   "audience": "adult",
+   "title": "La luz que llega tarde",
+   "kind": "story",
+   "source": "made up",
+   "text": "Leonel trabaja de guardia en una bodega a las afueras. Las noches son largas y, desde que su hija le regaló un telescopio usado, las pasa de otra manera. Entre ronda y ronda lo apoya sobre una mesa, junto al portón, y busca.\nLa primera semana solo encontró una mancha borrosa. Pensó que el aparato estaba descompuesto. Después entendió que había que esperar a que los ojos se acostumbraran a la oscuridad y mover la perilla muy despacio. Una madrugada apareció Júpiter, redondo, con cuatro puntitos en fila a un lado. Eran sus lunas mayores.\nLeonel leyó que esa luz había tardado más de media hora en llegar hasta él. Lo pensó mucho rato. Algo tan lejano, visto desde el patio de una bodega, con un tubo de segunda mano. Cuando llegó el turno de la mañana, le pidió a su relevo que se acercara. El hombre, que tenía prisa, miró por cortesía. Luego se quedó quince minutos.",
+   "questions": [
+    {
+     "id": "es.r.g05.adult.p12.q1",
+     "skill": "reading.g05.m1.s2",
+     "difficulty": 5,
+     "question": "La palabra «telescopio» empieza con «tele», que quiere decir lejos. ¿Para qué sirve un telescopio?",
+     "why": "«Tele» indica lejos: es un aparato para ver cosas lejanas.",
+     "choices": [
+      {
+       "text": "Para oír sonidos en la oscuridad",
+       "correct": false
+      },
+      {
+       "text": "Para ver cosas que están muy lejos",
+       "correct": true
+      },
+      {
+       "text": "Para medir el frío de la noche",
+       "correct": false
+      },
+      {
+       "text": "Para agrandar las letras de un libro",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.adult.p12.q2",
+     "skill": "reading.g05.m1.s3",
+     "difficulty": 4.7,
+     "question": "¿Qué detalle del texto confirma que el telescopio sirve para ver lo lejano?",
+     "why": "Con él Leonel ve Júpiter y sus lunas.",
+     "choices": [
+      {
+       "text": "Su hija le regaló un aparato usado",
+       "correct": false
+      },
+      {
+       "text": "Las noches en la bodega son largas",
+       "correct": false
+      },
+      {
+       "text": "Leonel ve con él Júpiter y cuatro de sus lunas",
+       "correct": true
+      },
+      {
+       "text": "Leonel lo apoya sobre una mesa junto al portón",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "id": "es.r.g05.adult.p12.q3",
+     "skill": "reading.g05.m2.s3",
+     "difficulty": 5.3,
+     "question": "¿Qué momento muestra mejor que mirar con calma cambia a las personas?",
+     "why": "El relevo tenía prisa y miró por cortesía, pero terminó quedándose quince minutos.",
+     "choices": [
+      {
+       "text": "Cuando el relevo, que tenía prisa, se queda quince minutos",
+       "correct": true
+      },
+      {
+       "text": "Cuando Leonel empieza su ronda de noche",
+       "correct": false
+      },
+      {
+       "text": "Cuando Leonel cree que el aparato está descompuesto",
+       "correct": false
+      },
+      {
+       "text": "Cuando su hija le regala el telescopio",
+       "correct": false
+      }
+     ]
+    }
+   ]
   }
  ]
 }

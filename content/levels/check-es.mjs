@@ -12,8 +12,8 @@ const root = dirname(fileURLToPath(import.meta.url));
 const pad = (n) => String(n).padStart(2, "0");
 const GRADES = Array.from({ length: 13 }, (_, i) => i + 1);
 export const audiences = (g) => (g <= 5 ? ["child", "adult"] : g <= 8 ? ["teen", "adult"] : ["shared"]);
-export const PER_SET = 8;
-export const ITEMS = 8;
+export const PER_SET = 12;
+export const ITEMS = 16;
 export const WORDS = (g) => (g === 1 ? [25, 70] : g === 2 ? [45, 100] : g === 3 ? [75, 140] : g === 4 ? [95, 180] : g <= 6 ? [125, 230] : g <= 8 ? [165, 280] : [185, 360]);
 const PERSONAL = /\b(tu|su) (dirección|teléfono|apellido|escuela|correo|contraseña|nombre completo)\b/i;
 const ENGLISH = /(^|[^\p{L}])(the|and|is|are|with|you|your|what|which)([^\p{L}]|$)/iu;
@@ -122,6 +122,8 @@ export const BROKEN = [
   ["English left in", "English left in", (d) => { d.reading[3].passages[0].text += " The dog is big."; }],
   ["two right answers", "not exactly one right answer", (d) => { d.reading[4].passages[0].questions[0].choices.forEach((c) => { c.correct = true; }); }],
   ["a passage gone", "passages, not", (d) => { d.reading[5].passages.shift(); }],
+  ["a set back at eight passages", "8 passages, not 12", (d) => { d.reading[0].passages = d.reading[0].passages.filter((p) => !(p.audience === "child" && Number(p.id.slice(-2)) > 8)); }],
+  ["a writing grade back at eight questions", "8 items, not 16", (d) => { d.writing.grades[0].sentence.items.splice(8); }],
   ["a passage far too short", "words, grade", (d) => { d.reading[8].passages[0].text = "Es corto."; }],
   ["a writing grade gone", "not written: writing grade 7", (d) => { d.writing.grades = d.writing.grades.filter((g) => g.grade !== 7); }],
   ["a prompt that asks for an address", "personal information", (d) => { d.writing.grades[2].composing.prompts[0].prompt = "Escribe tu dirección."; }],

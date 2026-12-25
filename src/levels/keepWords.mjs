@@ -26,7 +26,8 @@ export const KEEP = {
     rememberWarn: "Leave this off if other people use this device.",
     myCode: "My code and sheet",
     done: "Done",
-    stories: "Open stories at this reading level",
+    stories: "Open stories on Time-2-Read",
+    storiesPick: (grade) => `Time-2-Read asks for the grade there. Your reading level here: ${grade}.`,
 
     codeTitle: "Use your code",
     codeAsk: "Type your code",
@@ -97,6 +98,7 @@ export const KEEP = {
     empty: "No one has joined yet.",
     notChecked: "not checked",
     checked: (date) => `checked ${date}`,
+    refresh: "time for a refresh",
     together: "Work together",
     togetherLine: (skill, level, names) => `${skill}, ${level}: ${names}`,
     noTogether: "No two learners share a level yet.",
@@ -122,7 +124,7 @@ export const KEEP = {
     notGrade: "This is not a school grade or an official test score.",
     joinSheet: "Join our group",
     joinSheetSay: "Go to levels.time-2-read.com, tap Group page, then Join a group. Type this code.",
-    storiesAt: "Stories at this reading level:",
+    storiesAt: "Stories on Time-2-Read:",
   },
   es: {
     offerTitle: "¿Guardar este nivel para la próxima vez?",
@@ -147,7 +149,8 @@ export const KEEP = {
     rememberWarn: "No lo marques si otras personas usan este aparato.",
     myCode: "Mi código y mi hoja",
     done: "Listo",
-    stories: "Abrir cuentos de este nivel de lectura",
+    stories: "Abrir cuentos en Time-2-Read",
+    storiesPick: (grade) => `Time-2-Read te pregunta el grado. Tu nivel de lectura aquí: ${grade}.`,
 
     codeTitle: "Usa tu código",
     codeAsk: "Escribe tu código",
@@ -218,6 +221,7 @@ export const KEEP = {
     empty: "Todavía no se ha unido nadie.",
     notChecked: "sin revisar",
     checked: (date) => `revisado el ${date}`,
+    refresh: "toca repasar",
     together: "Para trabajar juntos",
     togetherLine: (skill, level, names) => `${skill}, ${level}: ${names}`,
     noTogether: "Todavía no hay dos estudiantes con el mismo nivel.",
@@ -243,6 +247,6 @@ export const KEEP = {
     notGrade: "No es una calificación escolar ni el resultado de un examen oficial.",
     joinSheet: "Únete a nuestro grupo",
     joinSheetSay: "Entra en levels.time-2-read.com/es, toca «Página de grupo» y luego «Unirme a un grupo». Escribe este código.",
-    storiesAt: "Cuentos en inglés de este nivel de lectura:",
+    storiesAt: "Cuentos en Time-2-Read:",
   },
 };

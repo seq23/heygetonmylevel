@@ -130,6 +130,7 @@ const GroupPage = ({ lang = "en" }: { lang?: Lang }) => {
         {s.level === 0 ? k.startFirst : w.gradeName(s.level)}
         {s.from === lang ? "" : ` (${k.otherLang})`}
         {s.at && <small> {k.checked(date(s.at))}</small>}
+        {s.refresh && <small> · {k.refresh}</small>}
       </span>
     );
   };

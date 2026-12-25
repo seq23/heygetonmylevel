@@ -10,7 +10,7 @@ const Privacy = () => {
     <div className="min-h-screen bg-background flex flex-col">
       <SEO
         title="Privacy Policy — HeyGetOnMyLevel"
-        description="HeyGetOnMyLevel has no accounts and does not ask you to send it your name or email. Read what is kept, what is sent to an AI service, and how to ask for a deletion."
+        description="HeyGetOnMyLevel has no accounts and does not ask you to send it your name or email. See what is kept, what goes to an AI service, and how to ask for deletion."
         path="/privacy"
         alternates={{ en: "/privacy", es: "/es/privacidad" }}
       />
@@ -31,7 +31,7 @@ const Privacy = () => {
       <main id="main-content" className="container max-w-4xl py-8 px-6 flex-1">
         <div className="prose prose-slate dark:prose-invert max-w-none">
           <p className="text-muted-foreground text-sm mb-8">
-            Last updated: December 24, 2026
+            Last updated: December 25, 2026
           </p>
 
           <section className="card-elevated mb-6">
@@ -55,7 +55,8 @@ const Privacy = () => {
               <li><strong>AI tutor questions:</strong> What you type to the AI tutor is sent to an AI service to answer it, with the passage and question you are on</li>
               <li><strong>Microphone:</strong> If you choose to read out loud in the level check, your browser turns your voice into text, and some browsers send the sound to their own speech service to do it. We do not receive or keep the sound or that text</li>
               <li><strong>Traffic counts and limits:</strong> We count AI requests by country, region and city. To stop misuse, we also keep a count of requests from your internet (IP) address for a few days</li>
-              <li><strong>Saved levels (only if you choose to save one):</strong> A made-up name the app picks, your age group (under 13, 13 to 17, or 18 or older), the level for each skill with the date you reached it, the dates it was made and last used, and a scrambled form of your return code. No real name, answers or writing</li>
+              <li><strong>Writing help (13 and older only, and only if you press Send):</strong> The short piece you wrote and its task go to our server with your age group, grade and language, and your code if you saved one. Our server sends the piece and the task to Cloudflare, which runs the AI model. We do not save or log your writing. Cloudflare says it does not train AI on it and does not keep it after it has answered, unless the law requires it. We keep counts, with no writing in them, to hold the daily limits, and a daily total of what the AI has cost</li>
+              <li><strong>Saved levels (only if you choose to save one):</strong> A made-up name the app picks, your age group (under 13, 13 to 17, or 18 or older), the level for each skill with the date you reached it, practice marks (finished pieces, passed Level Checks, "time for a refresh" and the days of up to two Level Checks that went badly), the dates it was made and last used, and a scrambled form of your return code. No real name, answers or writing</li>
               <li><strong>Group pages (only if a leader makes one):</strong> The made-up names and levels of the learners in the group, the dates the group was made and last used, the date the leader confirmed they are an adult who leads it, and, where learners under 13 join, the date the leader confirmed a parent's permission or a school's authorization</li>
             </ul>
           </section>
@@ -120,6 +121,7 @@ const Privacy = () => {
               <li><strong>AI Content and Tutor:</strong> Reading passages and questions are made with AI. When you ask the
                   AI tutor something, your question is sent to an AI service to answer it, with the passage you are reading.
                   The app does not add your name. Please do not type personal details to the tutor.</li>
+              <li><strong>Writing help on the Levels pages:</strong> An AI model run by Cloudflare reads the short piece a learner 13 or older chooses to send, first for signs of danger and then to coach. It can be wrong. No person reads it. It gives no grade and does not rewrite. Learners under 13 do not get it.</li>
               <li><strong>Feedback Delivery:</strong> If you submit feedback, it's sent via email. 
                   We don't store feedback submissions in any database.</li>
             </ul>
@@ -167,6 +169,7 @@ const Privacy = () => {
               the leader confirms they have a parent's permission or a school's authorization. We encourage parents and guardians to supervise their
               children's online activities, and we ask users of all ages not to type personal details to the AI tutor
               or into the feedback form.
+              Writing help with AI is not offered to learners under 13.
             </p>
           </section>
 

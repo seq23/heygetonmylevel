@@ -153,8 +153,8 @@ const strings = (v) => {
 test("Spanish screen strings do not use English capital rules", () => {
   const shown = [...strings(WORDS.es), ...strings(FRONT.es), ...strings(KEEP.es)];
   assert.ok(shown.length > 80, `only ${shown.length} strings read`);
-  // Product names and the Enter key keep their capitals.
-  const keep = /HeyGetOnMyLevel|Time-2-Read|Enter|English/g;
+  // Product and company names, button names and the Enter key keep their capitals.
+  const keep = /HeyGetOnMyLevel|Time-2-Read|Cloudflare|Revisar mi texto|\bEnviar\b|\bIA\b|Enter|English/g;
   const bad = shown.filter((t) => typeof t === "string" && midSentenceCapitals(t.replace(keep, "x")).length);
   assert.deepEqual(bad, []);
 });

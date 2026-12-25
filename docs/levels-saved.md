@@ -39,6 +39,29 @@ privacy pages promise a 12-month delete that only step 3 provides, so do not pub
    open `/levels/code`, type the code, see the level, tap Delete my code. Then in the SQL editor
    `SELECT count(*) FROM public.levels_learners;` is back to what it was before.
 
+## Second release: writing help (13 and older)
+
+Same order: database, functions, secrets, then publish.
+
+1. SQL editor: run `supabase/migrations/20261224150000_writing_help.sql`. It adds two tables and two
+   functions and teaches `levels_merge` two keys (`refresh`, `missed`).
+2. Deploy the edge functions `levels` and `writing-help` (`verify_jwt = true`). The old `levels`
+   function refuses a save that carries the new keys, so deploy both before publishing.
+3. Set two secrets for the project: `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_WORKERS_AI_TOKEN` (a token
+   that can only run Workers AI). Until both are set the screens show no writing help button.
+4. Publish the site.
+
+Check: an under-13 request is refused and costs nothing (the reply is `{"ok":false,"stop":"age"}`):
+
+```
+curl -s -X POST https://kiokmixifusessprnesk.supabase.co/functions/v1/writing-help \
+  -H "Authorization: Bearer $SUPABASE_ANON_KEY" -H "apikey: $SUPABASE_ANON_KEY" \
+  -H "Origin: https://levels.time-2-read.com" -H "Content-Type: application/json" \
+  -d '{"op":"help","age":"under13","lang":"en","grade":4,"task":"TEST task","piece":"TEST piece, not a real learner."}'
+```
+
+To switch writing help off: remove either secret, or delete the `writing-help` function.
+
 ## Taking it back
 
 - Stop saving and loading: delete the `levels` function. The screens then say the server could not be
