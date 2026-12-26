@@ -46,6 +46,15 @@ test("each built page shows its questions and answers and marks up exactly those
   }
 });
 
+test("every H2 on the level doors and curriculum bands is a question", () => {
+  for (const [path] of pages.filter(([p]) => p !== "/about")) {
+    const html = readFileSync(`dist${path}/index.html`, "utf8");
+    const headings = [...html.matchAll(/<h2\b[^>]*>([\s\S]*?)<\/h2>/g)].map((m) => stripTags(m[1]).trim());
+    assert.ok(headings.length, `${path}: no H2`);
+    assert.deepEqual(headings.filter((h) => !h.endsWith("?")), [], path);
+  }
+});
+
 test("the level doors name only skill groups that are really asked", () => {
   assert.deepEqual(GUIDE, levelGuide(), "run: node scripts/level-guide.mjs");
 });

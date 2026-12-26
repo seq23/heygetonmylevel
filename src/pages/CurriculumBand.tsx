@@ -99,13 +99,15 @@ const CurriculumBand = () => {
 
         {gb.modules.map((mod) => (
           <section key={mod.num} className="card-elevated">
-            <h2 className="text-lg font-display font-bold flex items-center gap-2">
-              <span className="text-xs font-bold text-primary bg-primary/10 w-6 h-6 rounded-full flex items-center justify-center">{mod.num}</span>
-              {isEs ? `¿Qué se practica en ${mod.titleEs}?` : `What does ${mod.title} cover?`}
-              <span className="ml-auto flex items-center gap-1 text-xs text-muted-foreground font-normal">
+            <div className="flex items-center gap-2">
+              <span className="text-xs font-bold text-primary bg-primary/10 w-6 h-6 rounded-full flex items-center justify-center shrink-0">{mod.num}</span>
+              <h2 className="text-lg font-display font-bold">
+                {isEs ? `¿Qué se practica en ${mod.titleEs}?` : `What does ${mod.title} cover?`}
+              </h2>
+              <span className="ml-auto flex items-center gap-1 text-xs text-muted-foreground font-normal shrink-0">
                 <Clock className="w-3 h-3" /> {mod.hours}h
               </span>
-            </h2>
+            </div>
             <p className="text-sm text-muted-foreground mt-2">{isEs ? mod.descEs : mod.desc}</p>
             <p className="text-xs text-muted-foreground mt-2">
               <strong className="text-foreground">{isEs ? "Habilidades:" : "Skills:"}</strong> {isEs ? mod.skillsEs : mod.skills}
@@ -116,7 +118,7 @@ const CurriculumBand = () => {
         <Faq
           className="card-elevated"
           titleClass="text-lg font-display font-bold"
-          title={isEs ? "Preguntas frecuentes" : "Common questions"}
+          title={isEs ? "¿Qué se pregunta sobre esta banda de lectura?" : "What do people ask about this reading band?"}
           items={faq}
         />
 
@@ -141,7 +143,7 @@ const CurriculumBand = () => {
 
         <nav aria-label="Other grade bands" className="pt-2">
           <h2 className="text-sm font-semibold text-foreground mb-2 flex items-center gap-2">
-            <BookOpen className="w-4 h-4 text-primary" /> {isEs ? "Otras bandas de grado" : "Other grade bands"}
+            <BookOpen className="w-4 h-4 text-primary" /> {isEs ? "¿Cuáles son las otras bandas de grado?" : "What are the other grade bands?"}
           </h2>
           <ul className="flex flex-wrap gap-3 text-sm">
             {others.map((o) => (

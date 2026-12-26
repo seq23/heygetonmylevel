@@ -9,7 +9,7 @@ export const answerText = (answer) => (typeof answer === "string" ? answer : [..
 export const DOORS = {
   en: {
     reading: {
-      title: "Common questions about the reading level",
+      title: "What do people ask about the reading level?",
       listTitle: "What does each grade read about?",
       intro: "You read short passages and answer questions about them. The list shows the skills asked at each grade.",
       faq: [
@@ -25,7 +25,7 @@ export const DOORS = {
       ],
     },
     writing: {
-      title: "Common questions about the writing level",
+      title: "What do people ask about the writing level?",
       listTitle: "What does each grade write?",
       intro: "You answer sentence questions, and to move up you also write one short piece. The list shows the skills used at each grade.",
       faq: [
@@ -35,7 +35,7 @@ export const DOORS = {
       ],
     },
     math: {
-      title: "Common questions about the math level",
+      title: "What do people ask about the math level?",
       listTitle: "What math does each grade ask?",
       intro: "You get a few questions at a time, with new numbers drawn as you go. The list shows the topics asked at each grade.",
       faq: [
@@ -53,7 +53,7 @@ export const DOORS = {
   },
   es: {
     reading: {
-      title: "Preguntas frecuentes sobre el nivel de lectura",
+      title: "¿Qué se pregunta sobre el nivel de lectura?",
       listTitle: "¿Qué se lee en cada grado?",
       intro: "Lees textos cortos y respondes preguntas sobre ellos. La lista muestra las destrezas que se preguntan en cada grado.",
       faq: [
@@ -69,7 +69,7 @@ export const DOORS = {
       ],
     },
     writing: {
-      title: "Preguntas frecuentes sobre el nivel de escritura",
+      title: "¿Qué se pregunta sobre el nivel de escritura?",
       listTitle: "¿Qué se escribe en cada grado?",
       intro: "Respondes preguntas sobre oraciones y, para subir, también escribes un texto corto. La lista muestra las destrezas que se usan en cada grado.",
       faq: [
@@ -79,7 +79,7 @@ export const DOORS = {
       ],
     },
     math: {
-      title: "Preguntas frecuentes sobre el nivel de matemáticas",
+      title: "¿Qué se pregunta sobre el nivel de matemáticas?",
       listTitle: "¿Qué matemáticas se preguntan en cada grado?",
       intro: "Recibes pocas preguntas a la vez, con números nuevos cada vez. La lista muestra los temas que se preguntan en cada grado.",
       faq: [
