@@ -1,5 +1,9 @@
 // The questions and answers shown on a page, and marked up as its one FAQPage. Every answer is 40 to
 // 60 words (scripts/page-faq.test.mjs) and says only what the app really does.
+// An answer that walks through steps in order is { steps, note }: shown as a numbered list with the
+// note under it, and marked up as the same words in one string (answerText).
+
+export const answerText = (answer) => (typeof answer === "string" ? answer : [...answer.steps, answer.note].join(" "));
 
 /** The level doors: what the page is for, then its own questions. */
 export const DOORS = {
@@ -9,9 +13,15 @@ export const DOORS = {
       listTitle: "What does each grade read about?",
       intro: "You read short passages and answer questions about them. The list shows the skills asked at each grade.",
       faq: [
-        ["How does the reading check find a level?", "It starts two grades below the grade you give and asks three questions about short passages. Good answers move it up and missed answers move it down. When it settles on a grade, it asks up to six more. One miss is allowed there to confirm the level."],
+        ["How does the reading check find a level?", {
+          steps: ["It starts two grades below the grade you give and asks three questions about short passages.", "Good answers move it up and missed answers move it down.", "When it settles on a grade, it asks up to six more."],
+          note: "One miss is allowed there to confirm the level.",
+        }],
         ["Will the reading check read the passage aloud?", "No. Reading aloud during the check would measure listening instead of reading, so the button is not there. For learners under 13, practice questions offer a Read it to me button, which uses the voice on your own device. If your device has no voice, the page says so."],
-        ["How do I move up a reading level?", "Practice three questions at a time at your grade, then try the Level Check for the next grade. It asks up to ten questions, and you need eight out of every ten right to move up. A missed Level Check never lowers the level you already have."],
+        ["How do I move up a reading level?", {
+          steps: ["Practice three questions at a time at your grade.", "Then try the Level Check for the next grade, which asks up to ten questions.", "Get eight out of every ten right to move up."],
+          note: "A missed Level Check never lowers the level you already have.",
+        }],
       ],
     },
     writing: {
@@ -29,9 +39,15 @@ export const DOORS = {
       listTitle: "What math does each grade ask?",
       intro: "You get a few questions at a time, with new numbers drawn as you go. The list shows the topics asked at each grade.",
       faq: [
-        ["How does the math check find a level?", "It starts two grades below the grade you give and asks three questions from different topics. Good answers move it up and missed answers move it down. When it settles on a grade, it asks up to six more. One miss is allowed there to confirm the level."],
+        ["How does the math check find a level?", {
+          steps: ["It starts two grades below the grade you give and asks three questions from different topics.", "Good answers move it up and missed answers move it down.", "When it settles on a grade, it asks up to six more."],
+          note: "One miss is allowed there to confirm the level.",
+        }],
         ["Can the math questions be read aloud?", "For learners under 13, math questions show a Read it to me button. It reads the question and its choices with the voice on your own device, which helps when the words are harder than the arithmetic. If your device has no voice, the page says so."],
-        ["How do I move up a math level?", "Practice five questions at a time at your grade, then try the Level Check for the next grade. It asks up to ten questions, and you need eight out of every ten right to move up. A missed Level Check never lowers the level you already have."],
+        ["How do I move up a math level?", {
+          steps: ["Practice five questions at a time at your grade.", "Then try the Level Check for the next grade, which asks up to ten questions.", "Get eight out of every ten right to move up."],
+          note: "A missed Level Check never lowers the level you already have.",
+        }],
       ],
     },
   },
@@ -41,9 +57,15 @@ export const DOORS = {
       listTitle: "¿Qué se lee en cada grado?",
       intro: "Lees textos cortos y respondes preguntas sobre ellos. La lista muestra las destrezas que se preguntan en cada grado.",
       faq: [
-        ["¿Cómo encuentra la prueba mi nivel de lectura?", "Empieza dos grados por debajo del grado que indicas y hace tres preguntas sobre textos cortos. Las respuestas correctas la hacen subir y los errores la hacen bajar. Cuando se detiene en un grado, hace hasta seis preguntas más. Allí se permite un solo error para confirmar el nivel."],
+        ["¿Cómo encuentra la prueba mi nivel de lectura?", {
+          steps: ["Empieza dos grados por debajo del grado que indicas y hace tres preguntas sobre textos cortos.", "Las respuestas correctas la hacen subir y los errores la hacen bajar.", "Cuando se detiene en un grado, hace hasta seis preguntas más."],
+          note: "Allí se permite un solo error para confirmar el nivel.",
+        }],
         ["¿La prueba lee el texto en voz alta?", "No. Leer en voz alta durante la prueba mediría la comprensión al escuchar y no la lectura, así que el botón no aparece. Para menores de 13 años, las preguntas de práctica ofrecen el botón «Léemelo», que usa la voz de tu propio aparato. Si no tiene voz, la página lo dice."],
-        ["¿Cómo subo de nivel en lectura?", "Practica tres preguntas a la vez en tu grado y luego intenta la prueba de nivel del grado siguiente. Tiene hasta diez preguntas y necesitas acertar ocho de cada diez para subir. Si no la pasas, nunca bajas del nivel que ya tienes."],
+        ["¿Cómo subo de nivel en lectura?", {
+          steps: ["Practica tres preguntas a la vez en tu grado.", "Luego intenta la prueba de nivel del grado siguiente, que tiene hasta diez preguntas.", "Acierta ocho de cada diez para subir."],
+          note: "Si no la pasas, nunca bajas del nivel que ya tienes.",
+        }],
       ],
     },
     writing: {
@@ -61,9 +83,15 @@ export const DOORS = {
       listTitle: "¿Qué matemáticas se preguntan en cada grado?",
       intro: "Recibes pocas preguntas a la vez, con números nuevos cada vez. La lista muestra los temas que se preguntan en cada grado.",
       faq: [
-        ["¿Cómo encuentra la prueba mi nivel de matemáticas?", "Empieza dos grados por debajo del grado que indicas y hace tres preguntas de temas distintos. Las respuestas correctas la hacen subir y los errores la hacen bajar. Cuando se detiene en un grado, hace hasta seis preguntas más. Allí se permite un solo error para confirmar el nivel."],
+        ["¿Cómo encuentra la prueba mi nivel de matemáticas?", {
+          steps: ["Empieza dos grados por debajo del grado que indicas y hace tres preguntas de temas distintos.", "Las respuestas correctas la hacen subir y los errores la hacen bajar.", "Cuando se detiene en un grado, hace hasta seis preguntas más."],
+          note: "Allí se permite un solo error para confirmar el nivel.",
+        }],
         ["¿Se pueden escuchar las preguntas de matemáticas?", "Para menores de 13 años, las preguntas de matemáticas muestran el botón «Léemelo». Lee la pregunta y sus opciones con la voz de tu propio aparato, lo que ayuda cuando las palabras cuestan más que las cuentas. Si tu aparato no tiene voz, la página lo dice."],
-        ["¿Cómo subo de nivel en matemáticas?", "Practica cinco preguntas a la vez en tu grado y luego intenta la prueba de nivel del grado siguiente. Tiene hasta diez preguntas y necesitas acertar ocho de cada diez para subir. Si no la pasas, nunca bajas del nivel que ya tienes."],
+        ["¿Cómo subo de nivel en matemáticas?", {
+          steps: ["Practica cinco preguntas a la vez en tu grado.", "Luego intenta la prueba de nivel del grado siguiente, que tiene hasta diez preguntas.", "Acierta ocho de cada diez para subir."],
+          note: "Si no la pasas, nunca bajas del nivel que ya tienes.",
+        }],
       ],
     },
   },
