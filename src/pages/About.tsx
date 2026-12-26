@@ -132,7 +132,7 @@ const About = () => {
           <Faq
             className="card-elevated mb-6 text-muted-foreground"
             titleClass="text-lg font-semibold text-foreground mb-3"
-            title="Common questions"
+            title="What do people ask about HeyGetOnMyLevel?"
             items={ABOUT}
           />
 
