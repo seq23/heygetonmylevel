@@ -63,7 +63,7 @@ const About = () => {
           </section>
 
           <section className="card-elevated mb-6">
-            <h2 className="text-lg font-semibold text-foreground mb-3">Who publishes it</h2>
+            <h2 className="text-lg font-semibold text-foreground mb-3">Who publishes HeyGetOnMyLevel?</h2>
             <p className="text-muted-foreground">
               HeyGetOnMyLevel is published by <strong className="text-foreground">Spry Labs</strong>, which
               also publishes{" "}
@@ -82,7 +82,7 @@ const About = () => {
           </section>
 
           <section className="card-elevated mb-6">
-            <h2 className="text-lg font-semibold text-foreground mb-3">How the curriculum is organised</h2>
+            <h2 className="text-lg font-semibold text-foreground mb-3">How is the reading curriculum organised?</h2>
             <p className="text-muted-foreground mb-4">
               Practice is mapped to a{" "}
               <Link to="/curriculum" className="text-primary underline underline-offset-2 hover:opacity-80">
@@ -104,12 +104,14 @@ const About = () => {
           </section>
 
           <section className="card-elevated mb-6">
-            <h2 className="text-lg font-semibold text-foreground mb-3">Why it is judgment-free</h2>
+            <h2 className="text-lg font-semibold text-foreground mb-3">Why is the practice judgment-free?</h2>
             <p className="text-muted-foreground">
               Adults who read below the level they would like are often not short of ability but of a place to
-              practise unobserved. HeyGetOnMyLevel keeps no account, no profile and no history: a session
-              exists while you are in it and is gone afterwards. Nobody — including us — can look up what you
-              read or how you did. What that means in detail is set out in the{" "}
+              practise unobserved. HeyGetOnMyLevel needs no account and asks for no name. The reading practice
+              app keeps a session on our server under a random ID and tries to delete it when you start a new
+              one from the summary screen or close the page; a daily clean-up removes old sessions that were
+              missed. A level is saved only if you choose to save it. What that means in detail is set out in
+              the{" "}
               <Link to="/privacy" className="text-primary underline underline-offset-2 hover:opacity-80">
                 privacy policy
               </Link>
@@ -118,7 +120,7 @@ const About = () => {
           </section>
 
           <section className="card-elevated mb-6">
-            <h2 className="text-lg font-semibold text-foreground mb-3">What it costs</h2>
+            <h2 className="text-lg font-semibold text-foreground mb-3">What does HeyGetOnMyLevel cost?</h2>
             <p className="text-muted-foreground">
               Nothing, for personal use. There is no advertising and no sign-up. Commercial and
               institutional use is covered by the{" "}
@@ -137,7 +139,7 @@ const About = () => {
           />
 
           <section className="card-elevated mb-6">
-            <h2 className="text-lg font-semibold text-foreground mb-3">A note on what this is not</h2>
+            <h2 className="text-lg font-semibold text-foreground mb-3">Is HeyGetOnMyLevel a test or a diagnosis?</h2>
             <p className="text-muted-foreground">
               HeyGetOnMyLevel is reading practice, not assessment or diagnosis. It does not test for dyslexia
               or any other condition, it does not produce a score anyone else should rely on, and it is not a
