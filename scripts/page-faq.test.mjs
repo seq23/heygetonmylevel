@@ -60,7 +60,7 @@ test("the level doors name only skill groups that are really asked", () => {
 });
 
 test("Spanish questions and answers do not use English capital rules", () => {
-  const spanish = [...Object.values(DOORS.es).flatMap((d) => [d.title, d.listTitle, d.intro, ...d.faq.flatMap(([q, a]) => [q, answerText(a)])]), ...Object.values(BANDS.es).flat(2)];
+  const spanish = [...Object.values(DOORS.es).flatMap((d) => [d.title, d.listTitle, d.intro, ...d.faq.flatMap(([q, a]) => [q, answerText(a)])]), ...Object.values(BANDS.es).flatMap((faq) => faq.flatMap(([q, a]) => [q, answerText(a)]))];
   const keep = /HeyGetOnMyLevel|SAT|ACT/g;
   assert.deepEqual(spanish.filter((t) => midSentenceCapitals(t.replace(keep, "x")).length), []);
 });

@@ -119,7 +119,10 @@ export const BANDS = {
     "middle-school": [
       ["How can I tell an inference from an unsupported guess?", "Ask for the clue in the text and the reasoning that joins it to the conclusion. A good inference can point to both. If the passage gives no clue, call the idea a possibility to check. Practice should make the explanation visible instead of rewarding confidence alone."],
       ["Why learn Greek and Latin roots?", "Many school words in science and history share a small set of parts. Knowing that bio means life and graph means writing lets a reader make a sensible start on biography. Roots give a first guess, not a full definition, so check the sentence around the word."],
-      ["How do you spot bias in an article?", "Look at which facts appear, which are missing and whose voices are quoted. Notice words that praise or blame before any evidence is given. Then read a second source on the same subject. A difference between them is a question to investigate, not proof that either one is false."],
+      ["How do you spot bias in an article?", {
+        steps: ["Look at which facts appear, which are missing and whose voices are quoted.", "Notice words that praise or blame before any evidence is given.", "Read a second source on the same subject."],
+        note: "A difference between the sources gives you a question to investigate. Check the evidence each one offers before drawing a conclusion.",
+      }],
     ],
     "high-school": [
       ["Does identifying a persuasive technique prove an argument is wrong?", "No. Naming a technique only starts the analysis. Examine whether the evidence supports the conclusion, whether important context is missing and how another source treats the same claim. A fair argument can use emotion or repetition. Explain your reasoning instead of applying a label and stopping there."],
@@ -146,7 +149,10 @@ export const BANDS = {
     "middle-school": [
       ["¿Cómo distingo una inferencia de una suposición sin fundamento?", "Pide la pista del texto y el razonamiento que la une con la conclusión. Una buena inferencia puede señalar las dos cosas. Si el texto no da ninguna pista, llama a la idea una posibilidad por comprobar. La práctica debe hacer visible la explicación en lugar de premiar la seguridad."],
       ["¿Para qué aprender raíces griegas y latinas?", "Muchas palabras escolares de ciencias e historia comparten un grupo pequeño de partes. Saber que bio significa vida y grafía significa escritura permite empezar a entender biografía. Las raíces dan una primera idea, no una definición completa, así que revisa también la oración que rodea la palabra."],
-      ["¿Cómo se reconoce el sesgo en un artículo?", "Mira qué datos aparecen, cuáles faltan y a quién se cita. Fíjate en las palabras que elogian o culpan antes de dar evidencia. Después lee otra fuente sobre el mismo tema. Una diferencia entre ellas es una pregunta por investigar, no una prueba de que una sea falsa."],
+      ["¿Cómo se reconoce el sesgo en un artículo?", {
+        steps: ["Mira qué datos aparecen, cuáles faltan y a quién se cita.", "Fíjate en las palabras que elogian o culpan antes de dar evidencia.", "Lee otra fuente sobre el mismo tema."],
+        note: "Una diferencia entre las fuentes plantea una pregunta que puedes investigar. Revisa la evidencia de cada fuente antes de sacar una conclusión.",
+      }],
     ],
     "high-school": [
       ["¿Identificar una técnica persuasiva demuestra que un argumento está mal?", "No. Nombrar la técnica solo comienza el análisis. Examina si la evidencia apoya la conclusión, si falta contexto importante y cómo trata otra fuente la misma afirmación. Un argumento justo puede usar la emoción o la repetición. Explica tu razonamiento en lugar de poner una etiqueta y detenerte."],
